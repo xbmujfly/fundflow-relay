@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-29T15:15:57Z",
+ "ts": "2026-11-29T15:30:59Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -407,9 +406,9 @@
   },
   {
    "src": "gnews",
-   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
-   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
+   "title": "China, other US trade partners hit back at new Tariffs - LiveNOW from FOX",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43ZlFzcnB5ckplZ2VBOWtBS3M5c0UwelFCMUprZm1POHpIZllyVVpDenBTdW81RzZPMkRoVVluUmI5TkpSaTZSb20wQXFFNGU1SE1xdDhjR3dpSmlJVHNMQlU4c9IBaEFVX3lxTE1lTldkR0d5RF9pVVh5WUtqcmhCVllER0x4RWxvVS1JRmxZaUpQZmpQNkM4MTJfcmhSTWFPTkNqZ19QQTB6aHp0RjBqOEJLNE5Kc3lMdFl2TjlvOU5MQ0lDWWtqd1RUZ1J6?oc=5",
+   "ts": "Sun, 29 Nov 2026 14:29:08 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +454,129 @@
   },
   {
    "src": "gnews",
-   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
-   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
+   "title": "Economist labels Trump ‘the biggest loser of any president’ as he shreds key trade policy - The Independent",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU1A2WEI5V01wUTVEel9FRTFkRG55MklaTHBZWTdvVHBsZG1EVjhiVUZaZFJBNVByWXRyeVA4TFQ5R0xJemlvQ25zZGEwSlQ4VVV1T2lFbHlVNHZFbFhEOFByZE5OX2MyeTl3VzU0d0RIUnRMOV9yQ1EzTVFOLWFfVWxsaVFVdjd6WVo5TF8xdnlBejRyaVhHMDZOdDFRcDEyWTFXbkdoSEdtNUM4ZUtfNXhmeU5YbGFrZEJXaVQtNA?oc=5",
+   "ts": "Fri, 27 Nov 2026 21:16:00 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "US rights group sues Trump administration over crackdown on immigration agency",
+   "url": "https://www.presstv.co.uk/Detail/2026/11/29/781868/aclu-sues-us-government-for-targeting-pro-immigration-proponents",
+   "ts": "20261129T144500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "5 ways states could expand voting access after Democrat election gains",
+   "url": "https://www.whqr.org/2026-11-29/5-ways-states-could-expand-voting-access-after-democrats-election-gains",
+   "ts": "20261129T144500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Zelenskyy Warns Trump Not To  Make Ukraine Pay  For Putin Aggression",
+   "url": "https://www.huffingtonpost.co.uk/entry/zelenskyy-trump-ukraine-pay-putin_uk_6b0be84de4b094408824f43d",
+   "ts": "20261129T144500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "After helping Democrats win , left - wing creators consider how to champion and challenge them",
+   "url": "https://www.stcatharinesstandard.ca/news/world/united-states/after-helping-democrats-win-left-wing-creators-consider-how-to-champion-and-challenge-them/article_4bd12693-cd2f-5f5d-a78f-ecfa8c34dae7.html",
+   "ts": "20261129T144500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Beach Boys co - founder Mike Love dies at 85",
+   "url": "https://www.wxyz.com/obituaries/beach-boys-co-found-mike-love-dies-at-85",
+   "ts": "20261129T144500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Golden Dome faces questions",
+   "url": "https://gazette.com/2026/11/29/white-house-seeks-money-to-keep-golden-dome-moving-questions-remain/",
+   "ts": "20261129T144500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Sessão em Câmara do RS termina em pancadaria :  parecia roda punk  ",
+   "url": "https://www.gazetadigital.com.br/editorias/politica-nacional/sessao-em-camara-do-rs-termina-em-pancadaria-parecia-roda-punk/866570",
+   "ts": "20261129T144500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "ACLU sues Trump administration over investigations into online ICE critics",
+   "url": "https://www.1039wvbo.com/2026/11/29/aclu-sues-trump-administration-over-investigations-into-online-ice-critics/",
+   "ts": "20261129T144500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "This Colorado Republican sees himself as  low drama  and hard - working . It might have saved his job",
+   "url": "http://www.hngnews.com/nation_world/this-colorado-republican-sees-himself-as-low-drama-and-hard-working-it-might-have-saved/article_18623267-7432-5463-b68e-1d43a65e3a71.html",
+   "ts": "20261129T144500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "5 ways states could expand voting access after Democrat election gains",
+   "url": "https://www.interlochenpublicradio.org/2026-11-29/5-ways-states-could-expand-voting-access-after-democrats-election-gains",
+   "ts": "20261129T144500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Home | Carlsbad Current Argus",
+   "url": "https://currentargus.com/page/394/",
+   "ts": "20261129T144500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Last Week At The Sh * t Show – 29Nov26",
+   "url": "https://lobotero.com/2026/11/29/last-week-at-the-sht-show-29nov26/",
+   "ts": "20261129T144500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": " « Инженерия хаоса »: как под маской гуманитарной помощи USAID * годами строила сети смены режимов , и почему Илон Маск решил вскрыть эту схему",
+   "url": "https://argumenti.ru/opinion/inzheneriya-haosa-kak-pod-maskoy-gumanitarnoy-pomoshhi-usaid-godami-stroila-1016165",
+   "ts": "20261129T144500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Les collaborateurs de lAFP votent une grève de 24 heures pour leurs salaires - Image",
+   "url": "https://www.cbnews.fr/medias/les-collaborateurs-afp-votent-greve-24-heures-leurs-salaires",
+   "ts": "20261129T144500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "H - 1B reform debate spans US party lines",
+   "url": "https://www.morungexpress.com/h-1b-reform-debate-spans-us-party-lines",
+   "ts": "20261129T144500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Letter : With  friend like these",
+   "url": "https://www.citizensvoice.com/2026/11/29/letter-with-friends-like-these/",
+   "ts": "20261129T144500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Département d  Étimboué : le député Régis Onanga Ndiaye manifeste sa solidarité envers les populations à travers des actions sociales - ",
+   "url": "https://gabonactu.com/blog/2026/11/29/departement-detimboue-le-depute-regis-onanga-ndiaye-manifeste-sa-solidarite-envers-les-populations-a-travers-des-actions-sociales/",
+   "ts": "20261129T144500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "AP News in Brief at 6 : 04 a . m . EST",
+   "url": "http://www.hngnews.com/nation_world/ap-news-in-brief-at-6-04-a-m-est/article_6a8c89dd-c6af-5fdb-9256-3b352ec8ded0.html",
+   "ts": "20261129T144500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Обзор наушников Noble Audio FoKus Artemis : три драйвера и честный звук",
+   "url": "https://rg.ru/2026/11/29/obzor-naushnikov-noble-audio-fokus-artemis-tri-drajvera-i-chestnyj-zvuk.html",
+   "ts": "20261129T144500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Bis zu −16 Grad : Österreichs Winterwetter bringt Sonne am Berg und Nebel im Tal – DiePresse . com",
+   "url": "https://www.diepresse.com/41504415/bis-zu-16-grad-oesterreichs-winterwetter-bringt-sonne-am-berg-und-nebel",
+   "ts": "20261129T144500Z"
   }
  ]
 }

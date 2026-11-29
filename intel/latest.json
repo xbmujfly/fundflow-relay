@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-29T12:31:01Z",
+ "ts": "2026-11-29T12:45:59Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -412,12 +413,6 @@
   },
   {
    "src": "gnews",
-   "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNbWY3Z2hNLWJsb3dsYmdKakJjZEVaU21VaTV3WEFZV196bldhMGJEeUlFMHJlSjV2UHU5eFhrTS1BQldGTTdKemhscThySFJfLW55ZE1PUGpFeHN0bUtjaDR5MzNHZ3RVODBhU0IxTnBuNmdySG400gF8QVVfeXFMTkRUVDZGZkdHZ1VDMWpGcWtvc01hVlJwd0lwdDJUYU9OZXV2NjdYRFNTUmprbFRuWEkxd1lrOFJfR1NVbXE3S0dMMXBLNk9qTGlsSFBDVEtqYWxuOXc4WTMzUHFZTENRQlFLeDM3cldOTHpxVlYzR2NNRC1BcQ?oc=5",
-   "ts": "Thu, 26 Nov 2026 07:58:19 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Is the US-China trade truce unravelling? Nvidia, rare earths, and the consequences for Europe - European Union Institute for Security Studies |",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR0JBTFRQT0FabnR2aG9IdGswaDg0bEtBakRRZkZMaDFEeXBMNFprVmJzMG9tSE5laHJjcXI3dFljSG5GR0lpTEhqVmt4SV9EcC1PdkdjSHgxNEVTQ2VLQzVjbFJPeTZLZmtGQWVnakVGQkpUNHpCb3RFUlE5WlIta1VJNVAwZDMyZ1lCZHBUMjV5aUU5OExSdWFSWnVaeXRadHJxWDc5SEtyd2x2WTJRVmRKaVI1cDcyd3FB?oc=5",
    "ts": "Wed, 25 Nov 2026 12:00:00 GMT"
@@ -459,124 +454,10 @@
    "ts": "Thu, 26 Nov 2026 12:25:47 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "עב  ם דמוי מדוזה : הקונגרס האמריקאי דורש לחשוף את הדוח הסובייטי",
-   "url": "https://www.maariv.co.il/news/viral/article-1393316",
-   "ts": "20261129T104500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "В Испании проходят судьбоносные парламентские выборы",
-   "url": "https://charter97.org/ru/news/2026/11/29/707222/",
-   "ts": "20261129T104500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Beach Boys co - founder Mike Love dies aged 85",
-   "url": "https://radio.wpsu.org/2026-11-29/beach-boys-co-founder-mike-love-dies-aged-85",
-   "ts": "20261129T104500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Трамп высказался об использовании термина « сверхинтеллект » ",
-   "url": "https://kazpravda.kz/n/tramp-vyskazalsya-ob-ispolzovanii-termina-sverhintellekt/",
-   "ts": "20261129T104500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Le loup  Mal Aimé  dIntermarché revient accompagné le 5 décembre , un an après son succès mondial",
-   "url": "https://www.laprovence.com/article/economie/1092085456574915/le-loup-mal-aime-dintermarche-revient-accompagne-le-5-decembre-un-an-apres-son-succes-mondial",
-   "ts": "20261129T104500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "李 ,  골프 최고 실력  질문에  나는 백돌이  ",
-   "url": "https://biz.chosun.com/policy/politics/president_office/2026/11/29/WK3XYGN3BZGURH7G7HL5BHAB6U/",
-   "ts": "20261129T104500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Beach Boys co - founder Mike Love dies aged 85",
-   "url": "https://www.kcbx.org/npr-top-news/2026-11-28/beach-boys-co-founder-mike-love-dies-aged-85",
-   "ts": "20261129T104500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Millions of Spaniards go to the polls in election that could thrust far - right into power for first time since Franco as voters have their say on Socialist PM Pedro Sanchez",
-   "url": "https://www.dailymail.com/news/article-16330467/Millions-Spaniards-polls-election-thrust-far-right-power-time-Franco-voters-say-Socialist-PM-Pedro-Sanchez.html",
-   "ts": "20261129T104500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "एमसीसीको म्याद थपियो , अब बोर्डको स्वीकृति पर्खाइमा | Nepal first 24 - hour updated news portal",
-   "url": "https://www.ratopati.com/story/608363/mcc-deadline-extended-now-awaiting-board-approval",
-   "ts": "20261129T104500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Spaniards vote in contentious election that could see far - right gains",
-   "url": "https://www.wnmufm.org/2026-11-29/spaniards-vote-in-contentious-election-that-could-see-far-right-gains",
-   "ts": "20261129T104500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Alaska is showing America a future with ranked - choice voting",
-   "url": "http://www.minnpost.com/community-voices/2026/11/alaska-is-showing-america-the-future-of-democracy-with-ranked-choice-voting/",
-   "ts": "20261129T104500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Spaniards vote in contentious election that could see far - right gains",
-   "url": "https://www.wkms.org/npr-news/2026-11-29/spaniards-vote-in-contentious-election-that-could-see-far-right-gains",
-   "ts": "20261129T104500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Spaniards vote in contentious election that could see far - right gains",
-   "url": "https://radio.wpsu.org/2026-11-29/spaniards-vote-in-contentious-election-that-could-see-far-right-gains",
-   "ts": "20261129T104500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Amazon Trainium3 превзошёл Nvidia в эффективности генерации токенов",
-   "url": "https://echo.msk.ru/news/tehnologii/amazon-trainium3-prevzoshyol-nvidia-v-effektivnosti-generatsii-tokenov/",
-   "ts": "20261129T104500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Today in History : November 29 , United Nations votes to upgrade status of Palestine",
-   "url": "https://www.denverpost.com/2026/11/29/today-in-history-november-29-united-nations-votes-to-upgrade-status-of-palestine/",
-   "ts": "20261129T104500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "The Roundhouse Report : Groundbreaking Tuesday for Navajo Code Talkers Museum",
-   "url": "https://www.santafenewmexican.com/news/local_news/the-roundhouse-report-groundbreaking-tuesday-for-navajo-code-talkers-museum/article_deba7bb7-d55d-4d98-8783-e825e9684292.html",
-   "ts": "20261129T104500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Netanyahu offers power - share deal to rival | Northwest Arkansas Democrat - Gazette",
-   "url": "https://www.nwaonline.com/news/2026/nov/29/netanyahu-offers-power-share-deal-to-rival/",
-   "ts": "20261129T104500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Sarkozy appeal and tax deadlines : What on the Agenda in France this week",
-   "url": "https://www.thelocal.fr/20261129/sarkozy-appeal-and-tax-deadlines-whats-on-the-agenda-in-france-this-week",
-   "ts": "20261129T104500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "美 광주 팹 견제에 李  할 일 하면 된다 … 中경제협력은  실력 ( 종합 ) ",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=02040166645650640&mediaCodeNo=257",
-   "ts": "20261129T104500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Mike Love , co - founder of Beach Boys and lead singer of  California Girls , has died at 85 | News",
-   "url": "https://www.santafenewmexican.com/news/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-has-died/article_9cdeaddf-d21d-57e7-883d-e7e010a05a94.html",
-   "ts": "20261129T104500Z"
+   "src": "gnews",
+   "title": "Economist labels Trump ‘the biggest loser of any president’ as he shreds key trade policy - The Independent",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU1A2WEI5V01wUTVEel9FRTFkRG55MklaTHBZWTdvVHBsZG1EVjhiVUZaZFJBNVByWXRyeVA4TFQ5R0xJemlvQ25zZGEwSlQ4VVV1T2lFbHlVNHZFbFhEOFByZE5OX2MyeTl3VzU0d0RIUnRMOV9yQ1EzTVFOLWFfVWxsaVFVdjd6WVo5TF8xdnlBejRyaVhHMDZOdDFRcDEyWTFXbkdoSEdtNUM4ZUtfNXhmeU5YbGFrZEJXaVQtNA?oc=5",
+   "ts": "Fri, 27 Nov 2026 21:16:00 GMT"
   }
  ]
 }

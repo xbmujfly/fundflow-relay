@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-29T09:01:02Z",
+ "ts": "2026-11-29T09:15:57Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -364,15 +365,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump tariffs: Trade partners threaten retaliation - FOX 10 Phoenix",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQbmVaano2dkRuZUNTWnptVUpMWXQtU19fWWlvMjBERE5hUE52S3JBUllVRmZxQWx6UTBFcW5EY25WZVdJYVNtWFpsNm0tdkFfNk5Yb3VRTUI2eE1RS0hzYUVRLXdMZ9IBa0FVX3lxTE9hSGVMaGtybW92WGU1YWt5elRxbzA2aWxvZGZwRGNqZEJjZHA5aFZ0SU8tNTZTZjB2WjZuZmM4bmlIbGpaYjNKU0hNV0gwamswS1d6YldsUUNSdmFmbDR4OEktbGZ2WlFxWWFR?oc=5",
-   "ts": "Sun, 29 Nov 2026 01:28:38 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump embraced Xi, then slapped new tariffs on China: What’s his game plan? - Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMXRrMjFFcHlmR0hqa0dhQ3UzLTlXZi1BdEphd1VMYVQ2Um1rMlp1bzVtNmFGcWNqdEZlZ3o0bTRLMEJoa3E5MTZRRkdITmhxQlpOM19QbnNhZ2RUZ1F1ZGdNSWdBVDk3SDRJQTc0ZHV4Z2ljU1ZRTUFUdm4zRmZiYmZoamtuYWt0cFRCWElNLVY2T2V1clVlVWdMLXltWThmZGtQZWJ2OElxd3BvTS1sSzl2Xy1ma2Zm0gG-AUFVX3lxTE05bWo1cEplMVQtNjlEaERCcXJpRU1YN3NocHEzWF9nVXUyMG1CNXhZbVR6Y215N1BQaXZ1dzZVWkRsc0lEV3p3ajZTUVRCVDdtNGR0TFVlU3NCOGFQdmhrX1FwOFdNY3RHaHAtb3hoTlcyLUt1eHRyenNZcVJDY053MDV1REFOZ1k5dDM3X0FtNWpkZ0daR2Q3QWZ2V054b2xQVnBfYVFNSDJ5ZUlHREdMLXZsazBTZXJCZ0FNV2c?oc=5",
    "ts": "Fri, 27 Nov 2026 12:56:54 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump tariffs: Trade partners threaten retaliation - FOX 10 Phoenix",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQbmVaano2dkRuZUNTWnptVUpMWXQtU19fWWlvMjBERE5hUE52S3JBUllVRmZxQWx6UTBFcW5EY25WZVdJYVNtWFpsNm0tdkFfNk5Yb3VRTUI2eE1RS0hzYUVRLXdMZ9IBa0FVX3lxTE9hSGVMaGtybW92WGU1YWt5elRxbzA2aWxvZGZwRGNqZEJjZHA5aFZ0SU8tNTZTZjB2WjZuZmM4bmlIbGpaYjNKU0hNV0gwamswS1d6YldsUUNSdmFmbDR4OEktbGZ2WlFxWWFR?oc=5",
+   "ts": "Sun, 29 Nov 2026 01:28:38 GMT"
   },
   {
    "src": "gnews",
@@ -394,9 +395,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump Administration Unveils New Tariffs for Dozens of Countries, Citing Unfair Practices - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkN05tSHVLN1V3cFRSaUY1d0l6MGkyY1dhRnN6R08tWW5uSm91eXlXQ1VHXzhnMEZpNHQtR0QzYWI5NHlFcjg4bFBhN0ZyMXZZQU9oQUJlVzNwUERxRFFWQThTOXMzM1laQjQzSXNjeXNlUnNGT3Zv?oc=5",
-   "ts": "Wed, 25 Nov 2026 13:17:38 GMT"
+   "title": "Trump’s Latest Tariffs Revive Focus on Pressuring China - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1odENQTk1RR0JMbTlRYWhYcnh6cGdvcktJUGVNZURvbUFtTHZ0end3RjhpclNNNEF0ZnZFTDVHTy1Vcy1jMF90U240MEZFUURvdkJDN3I2aE55R193X1VjVW9PaU5sVWZvU1Y4dmt5M3ZmeE1YcVE?oc=5",
+   "ts": "Thu, 26 Nov 2026 14:00:34 GMT"
   },
   {
    "src": "gnews",
@@ -406,27 +407,21 @@
   },
   {
    "src": "gnews",
-   "title": "Bumpier U.S.-China Trade Is Coming - China-US Focus",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdEJNUURnenNwRV9MaTlCUFZOejU2T2xNeTRSTzlOaFBRLTNNcmhrbVdlSjZ6b1g4RDJnSXBuSlJFZ3dzeDdEc3ZlY21ES0lQZFYyWm9TWHBtTm1haUhKaFJnM1JDcjVmRVQyOU5tTmRHM1RzUnl3YXRmM3FVc0RIUzIybw?oc=5",
-   "ts": "Tue, 24 Nov 2026 13:02:14 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US announces new tariffs on host of countries including China - BBC",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IQkloM185eWdfMGhXTkZBYmdEWHM2cy1CQjNpODYzQTRRV0V1VzU4akFoUkdsLTJucFZKTlF2MlZtMTgxMV9xZTRoZjdnTjdkRmMtTnd3Y3pZV28?oc=5",
    "ts": "Thu, 26 Nov 2026 04:10:58 GMT"
   },
   {
    "src": "gnews",
-   "title": "Is the US-China trade truce unravelling? Nvidia, rare earths, and the consequences for Europe - European Union Institute for Security Studies |",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR0JBTFRQT0FabnR2aG9IdGswaDg0bEtBakRRZkZMaDFEeXBMNFprVmJzMG9tSE5laHJjcXI3dFljSG5GR0lpTEhqVmt4SV9EcC1PdkdjSHgxNEVTQ2VLQzVjbFJPeTZLZmtGQWVnakVGQkpUNHpCb3RFUlE5WlIta1VJNVAwZDMyZ1lCZHBUMjV5aUU5OExSdWFSWnVaeXRadHJxWDc5SEtyd2x2WTJRVmRKaVI1cDcyd3FB?oc=5",
-   "ts": "Wed, 25 Nov 2026 12:00:00 GMT"
+   "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNbWY3Z2hNLWJsb3dsYmdKakJjZEVaU21VaTV3WEFZV196bldhMGJEeUlFMHJlSjV2UHU5eFhrTS1BQldGTTdKemhscThySFJfLW55ZE1PUGpFeHN0bUtjaDR5MzNHZ3RVODBhU0IxTnBuNmdySG400gF8QVVfeXFMTkRUVDZGZkdHZ1VDMWpGcWtvc01hVlJwd0lwdDJUYU9OZXV2NjdYRFNTUmprbFRuWEkxd1lrOFJfR1NVbXE3S0dMMXBLNk9qTGlsSFBDVEtqYWxuOXc4WTMzUHFZTENRQlFLeDM3cldOTHpxVlYzR2NNRC1BcQ?oc=5",
+   "ts": "Thu, 26 Nov 2026 07:58:19 GMT"
   },
   {
    "src": "gnews",
-   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
-   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
+   "title": "How Trump's newest tariffs could impact Americans and the economy - PBS",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV3QyRGktREcxdDFwR0lJdlo4VWZtVlFZamtGcnpscFJTZU5fYm56bURqV214SHEyc1ZwWHB2Ti1kWVJOaHlKRWxfTGU1S3hrWUJUWG5oN05nOU94M1hnM01MeHRHWTdhTl9lTU5ta1BTNF85a2pDcnlMTmFNUU41TVlvRWp5VVctQjRyRlk4UXlsOGxUai0tS1VlRi1nSzg?oc=5",
+   "ts": "Wed, 25 Nov 2026 23:50:40 GMT"
   },
   {
    "src": "gnews",
@@ -436,9 +431,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump’s Latest Tariffs Revive Focus on Pressuring China - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1odENQTk1RR0JMbTlRYWhYcnh6cGdvcktJUGVNZURvbUFtTHZ0end3RjhpclNNNEF0ZnZFTDVHTy1Vcy1jMF90U240MEZFUURvdkJDN3I2aE55R193X1VjVW9PaU5sVWZvU1Y4dmt5M3ZmeE1YcVE?oc=5",
-   "ts": "Thu, 26 Nov 2026 14:00:34 GMT"
+   "title": "Trump Administration Unveils New Tariffs for Dozens of Countries, Citing Unfair Practices - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkN05tSHVLN1V3cFRSaUY1d0l6MGkyY1dhRnN6R08tWW5uSm91eXlXQ1VHXzhnMEZpNHQtR0QzYWI5NHlFcjg4bFBhN0ZyMXZZQU9oQUJlVzNwUERxRFFWQThTOXMzM1laQjQzSXNjeXNlUnNGT3Zv?oc=5",
+   "ts": "Wed, 25 Nov 2026 13:17:38 GMT"
   },
   {
    "src": "gnews",
@@ -454,129 +449,15 @@
   },
   {
    "src": "gnews",
-   "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNbWY3Z2hNLWJsb3dsYmdKakJjZEVaU21VaTV3WEFZV196bldhMGJEeUlFMHJlSjV2UHU5eFhrTS1BQldGTTdKemhscThySFJfLW55ZE1PUGpFeHN0bUtjaDR5MzNHZ3RVODBhU0IxTnBuNmdySG400gF8QVVfeXFMTkRUVDZGZkdHZ1VDMWpGcWtvc01hVlJwd0lwdDJUYU9OZXV2NjdYRFNTUmprbFRuWEkxd1lrOFJfR1NVbXE3S0dMMXBLNk9qTGlsSFBDVEtqYWxuOXc4WTMzUHFZTENRQlFLeDM3cldOTHpxVlYzR2NNRC1BcQ?oc=5",
-   "ts": "Thu, 26 Nov 2026 07:58:19 GMT"
+   "title": "How Trump's proposed tariffs for India compare with rival nations - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNazJTSjI3dk40ZnhoM2ZJR2N2eXp0NUFoaWUxNUI4NW9wV19YWEtpd24tS0t5YnFHV2YzSkRmSXdiTnR6cjRuMTROY1d1VlQ2NUR3UjNNMUJkeU5XQVBOeUQ1VnVTQmtQU3BVOUNndHdyeUhvWDcxdmRHMGtheVJCREs4UzdCWS1VVDQwcmdQYWtILXltMHRhN1UxeTVtdGhuMFhpemlOdDRkLTB5?oc=5",
+   "ts": "Thu, 26 Nov 2026 11:10:56 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "£100 energy payment for households in council tax bands A - D",
-   "url": "https://www.glasgowtimes.co.uk/news/26769940.100-energy-payment-council-tax-direct-debit-rules-claim/",
-   "ts": "20261129T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  الكابينيت  يبحث دخول قوات دولية إلى غزة",
-   "url": "https://pnn.ps/news/730733",
-   "ts": "20261129T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Beach Boys co - founder Mike Love dies aged 85",
-   "url": "https://www.aspenpublicradio.org/2026-11-28/beach-boys-co-founder-mike-love-dies-aged-85",
-   "ts": "20261129T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "France election rules bar big spenders like Musk and can derail maverick runs for the presidency",
-   "url": "http://www.idahopress.com/news/world/frances-election-rules-bar-big-spenders-like-musk-and-can-derail-maverick-runs-for-the/article_409a9838-062b-5132-90c3-c3e6f3beb7af.html",
-   "ts": "20261129T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Bi se Nataša Pirc Musar sploh želela slikati s Trumpom ? ",
-   "url": "https://reporter.si/clanek/slovenija/bi-se-natasa-pirc-musar-sploh-zelela-slikati-s-trumpom-1943975",
-   "ts": "20261129T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Зеленський : Ми готові припинити вогонь по лінії фронту . Це великий компроміс",
-   "url": "https://kp.ua/ua/politics/a739652-zelenskij-mi-hotovi-pripiniti-vohon-po-liniji-frontu-tse-velikij-kompromis",
-   "ts": "20261129T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Beach Boys co - founder Mike Love dies aged 85",
-   "url": "https://www.kvpr.org/npr-news/2026-11-28/beach-boys-co-founder-mike-love-dies-aged-85",
-   "ts": "20261129T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Cum a folosit Iranul Starlink , serviciul de internet prin satelit al lui Elon Musk , în atacuri împotriva bazelor americane ? ",
-   "url": "https://ziare.com/iran-razboi/dezvaluiri-iran-razboi-starlink-elon-musk-2050536",
-   "ts": "20261129T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "العراق .. السجن 7 سنوات لمسؤولين سهّلا تهريب الوقود في نينوى | الأردن اليوم | وكالة أنباء سرايا الإخبارية",
-   "url": "https://www.sarayanews.com/article/1123864/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D8%B3%D8%AC%D9%86-7-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%84%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D9%86-%D8%B3%D9%87%D9%91%D9%84%D8%A7-%D8%AA%D9%87%D8%B1%D9%8A%D8%A8",
-   "ts": "20261129T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Somali American Uber driver who was assaulted in Minnesota dies from injuries",
-   "url": "https://www.933thedrive.com/2026/11/28/somali-american-uber-driver-who-was-assaulted-in-minnesota-dies-from-injuries/",
-   "ts": "20261129T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Beach Boys co - founder Mike Love dies aged 85",
-   "url": "https://www.wfae.org/united-states-world/2026-11-29/beach-boys-co-founder-mike-love-dies-aged-85",
-   "ts": "20261129T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "مشارکت نظامیان اسراییلی با عربستان علیه یمن",
-   "url": "http://www.afghanpaper.com/nbody.php?id=201409",
-   "ts": "20261129T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Актер Мэттью Макконахи допустил участие в президентской гонке США 2028 года",
-   "url": "https://www.vedomosti.ru/politics/news/2026/11/29/1416303-akter-mettyu-makkonahi",
-   "ts": "20261129T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Ειρήνευση χωρίς ειρήνη ; ",
-   "url": "https://www.huffingtonpost.gr/blogs/eirinefsi-choris-eirini/",
-   "ts": "20261129T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "特朗普称美国证券交易委员会拟强制使用  SI  取代  AI _ 凤凰网",
-   "url": "https://news.ifeng.com/c/8yRtMFlOYYf",
-   "ts": "20261129T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Cât câștigi după impozit dintr - un depozit în lei",
-   "url": "https://financiarul.ro/investitii/cat-castigi-dupa-impozit-dintr-un-depozit-in-lei-de-10-000-de-lei-cu-6-pe-an/",
-   "ts": "20261129T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Ex - Philippine President Duterte faces ICC trial over drug war killings as families seek justice",
-   "url": "https://www.stcatharinesstandard.ca/news/world/europe/ex-philippine-president-duterte-faces-icc-trial-over-drug-war-killings-as-families-seek-justice/article_227d394b-15a3-5f16-9671-333e92f57756.html",
-   "ts": "20261129T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Congress will be considering Medicare for All . What is it ? ",
-   "url": "https://www.4029tv.com/article/congress-medicare-for-all-explained/74524600",
-   "ts": "20261129T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Лондон переходит к новой стратегии сдерживания РФ : что задумали союзники",
-   "url": "https://glavred.info/politics/protiv-kremlya-mozhet-obedinitsya-koaliciya-stran-v-britanii-zagovorili-o-novoy-strategii-10816496.html",
-   "ts": "20261129T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Beach Boys co - founder Mike Love dies aged 85",
-   "url": "https://www.mynspr.org/npr-news/2026-11-28/beach-boys-co-founder-mike-love-dies-aged-85",
-   "ts": "20261129T073000Z"
+   "src": "gnews",
+   "title": "China’s green energy trading revolution - Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNlI4OTVTMWtfbFFWczNWNEZ2MDdON2pwTXJiNjlvbjdSVUlISTY3UWtCSlJLRUNfd3VQcGRzTUVnenh3ak15ZGxxbE12NjFLMHcwR1p3NEw2ZVZlUUh6SDMtRTd6ZkljMGx2VUxXbjQzM2N5QWN3U0drOVA5bndROTh3Z2w?oc=5",
+   "ts": "Sun, 29 Nov 2026 01:17:41 GMT"
   }
  ]
 }

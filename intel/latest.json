@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-29T15:30:59Z",
+ "ts": "2026-11-29T15:45:58Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -29,8 +29,9 @@
    "err": "HTTPError: HTTP Error 403: Forbidden"
   },
   "gnews": {
-   "ok": true,
-   "n": 25
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "gdelt": {
    "ok": true,
@@ -339,124 +340,100 @@
    "ts": "Wed, 7 Oct 2026 18:00:00 GMT"
   },
   {
-   "src": "gnews",
-   "title": "Republicans have tried not to break with Trump on trade. It's getting harder. - Politico",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wbHN0WlIzUUhBTEhOZDlmcGF5UUtPNmpTZHNPZUpWaTgwWEdiWjBNZnRjcTcwU2hQMzloTVRNY3I4UFg5VzY3STdHdjFLZExjRnpvNGp6MVhqRVNTS1VmOTU5TFdScHhGNkVZWGFkbXZmOVBJWGYtZFFLT3JtWXc?oc=5",
-   "ts": "Sat, 28 Nov 2026 19:00:00 GMT"
+   "src": "gdelt",
+   "title": "Congress returns from Thanksgiving recess with little time to prevent government shutdown",
+   "url": "https://www.ketv.com/article/congress-thanksgiving-recess-little-time-government-shutdown/74556373",
+   "ts": "20261129T151500Z"
   },
   {
-   "src": "gnews",
-   "title": "China and other US trading partners hit back at Trump's new tariff plans - ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZHEyWGNGaUVkTzJNblpLLTJDVVhCWkJlOXdpNUpVbU5KSlo0SnNqN0pXSTRKQWZGU1dZX0EtakpDWTdPZHhDZkZIaFp1MlRWSG10RkZnLUdoNjAtSksydjZVMExWTUpoOXZLWTdteS1EYTBnbmNqalg1ZktWVGF2aUl4UlotS3BFRnA1a3pvdXNhd9IBlwFBVV95cUxOR3VPUGxOSXRDSzRVT0tjcUdEaFAwSHo2dEZ2aE9VUDZxY283Q2R4SjNVcUpzZmR1RGFWTnBRTzBKWVRKeXo4VHI1eHkyNTl5X1dhcHMtMXRXNHBqVmxhTk82d3VFWThsaHJUOTNQNmtxUnBWNjNNQUwxX2h0TXRDdzFWT0d6QW5kUFJDcE9oUUY2LXVnZ1ZN?oc=5",
-   "ts": "Fri, 27 Nov 2026 02:57:26 GMT"
+   "src": "gdelt",
+   "title": "Mamdani  disbanded  SRG subdues anti - Israel protest : Letters",
+   "url": "https://nypost.com/2026/11/29/opinion/mamdanis-disbanded-srg-subdues-anti-israel-protest-letters/",
+   "ts": "20261129T151500Z"
   },
   {
-   "src": "gnews",
-   "title": "Trump proposes a new wave of tariffs on China, E.U. and other trade partners - NBC News",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSEhIWkhHU2FmSW5HZm1STUdfNlgzRWF6TXR1Njc2cDZ5SXF0RmVSY2NyS2tIQmJxWHlTZTJxVTg1bmI5YzcxemluVXFFdVZEUW1xUHZuTXhQN2ZaTjVtMzl0bEdwcGFNTFR5aU0wLTY3cDVJbnpXMjVQVWItMUoyOGVQakp1OHpocUlJWmc3ZWxZM1NHUWFiT2NsMXA2TXM?oc=5",
-   "ts": "Wed, 25 Nov 2026 13:58:10 GMT"
+   "src": "gdelt",
+   "title": "Trump - in - law Charles Kushner breaks with president and Vance",
+   "url": "https://www.dailymail.com/news/article-16322473/Trump-Charles-Kushner-president-Vance.html",
+   "ts": "20261129T151500Z"
   },
   {
-   "src": "gnews",
-   "title": "Trump embraced Xi, then slapped new tariffs on China: What’s his game plan? - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMXRrMjFFcHlmR0hqa0dhQ3UzLTlXZi1BdEphd1VMYVQ2Um1rMlp1bzVtNmFGcWNqdEZlZ3o0bTRLMEJoa3E5MTZRRkdITmhxQlpOM19QbnNhZ2RUZ1F1ZGdNSWdBVDk3SDRJQTc0ZHV4Z2ljU1ZRTUFUdm4zRmZiYmZoamtuYWt0cFRCWElNLVY2T2V1clVlVWdMLXltWThmZGtQZWJ2OElxd3BvTS1sSzl2Xy1ma2Zm0gG-AUFVX3lxTE05bWo1cEplMVQtNjlEaERCcXJpRU1YN3NocHEzWF9nVXUyMG1CNXhZbVR6Y215N1BQaXZ1dzZVWkRsc0lEV3p3ajZTUVRCVDdtNGR0TFVlU3NCOGFQdmhrX1FwOFdNY3RHaHAtb3hoTlcyLUt1eHRyenNZcVJDY053MDV1REFOZ1k5dDM3X0FtNWpkZ0daR2Q3QWZ2V054b2xQVnBfYVFNSDJ5ZUlHREdMLXZsazBTZXJCZ0FNV2c?oc=5",
-   "ts": "Fri, 27 Nov 2026 12:56:54 GMT"
+   "src": "gdelt",
+   "title": "Congress returns from Thanksgiving recess with little time to prevent government shutdown",
+   "url": "https://www.wcvb.com/article/congress-thanksgiving-recess-little-time-government-shutdown/74556373",
+   "ts": "20261129T151500Z"
   },
   {
-   "src": "gnews",
-   "title": "New Tariffs on China Risk Undermining Trade Truce With U.S. - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWUcwQ3JjLUlNWjhSZnFuYWMzVEFGd0RMR2lZT2VmWUdBejNHckpxbWFSb0lsTUNuTzktdm9qTk94eTgxMXFRQkplOTdZZkFDSEVaUkVZcWFfb1lEMTNEVzFHd013bXhoRFU4ajZjOTB0UXFhM1FacVliRVdqcFY5dG11UURVYmFZang5ZEpaZEVCazhBMjFz?oc=5",
-   "ts": "Thu, 26 Nov 2026 08:42:00 GMT"
+   "src": "gdelt",
+   "title": "Trump tariff war escalates as China , EU and allies push back – NaturalNews . com",
+   "url": "https://www.naturalnews.com/2026-11-29-tariff-war-escalates-china-eu-allies-push-back.html",
+   "ts": "20261129T151500Z"
   },
   {
-   "src": "gnews",
-   "title": "Trump tariffs: Trade partners threaten retaliation - FOX 10 Phoenix",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQbmVaano2dkRuZUNTWnptVUpMWXQtU19fWWlvMjBERE5hUE52S3JBUllVRmZxQWx6UTBFcW5EY25WZVdJYVNtWFpsNm0tdkFfNk5Yb3VRTUI2eE1RS0hzYUVRLXdMZ9IBa0FVX3lxTE9hSGVMaGtybW92WGU1YWt5elRxbzA2aWxvZGZwRGNqZEJjZHA5aFZ0SU8tNTZTZjB2WjZuZmM4bmlIbGpaYjNKU0hNV0gwamswS1d6YldsUUNSdmFmbDR4OEktbGZ2WlFxWWFR?oc=5",
-   "ts": "Sun, 29 Nov 2026 01:28:38 GMT"
+   "src": "gdelt",
+   "title": "EPA : Water tests after Iowa blast show no contamination of drinking supplies",
+   "url": "https://www.fultonsun.com/news/2026/nov/29/epa-water-tests-after-iowa-blast-show-no/",
+   "ts": "20261129T151500Z"
   },
   {
-   "src": "gnews",
-   "title": "Trump unveils new tariffs over excess industrial capacity, undeterred by midterms defeat - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcjZ1MUw5RG5fdk0tUjNTRFNIRzl5amR0VklFSzdTOUlUS2hxNWk5aV9xcm5VWmQtZGRkdXVKMWZ3Um5qZHluSFp4MGNIdHNETlZPck1RcmJmUC1oZHFtWFdYT29PbkdjUU1IbjQyWE9GRFJZdXFwTVFRMEtDcl81bXpDS3RHSHNka3VSbGlHNmNFV09uMTE1aExBRVkxUldZUmpwX3hYdGduS1BJcW1QRlY4ZjdyYkZyWTI0dVBB?oc=5",
-   "ts": "Thu, 26 Nov 2026 01:02:52 GMT"
+   "src": "gdelt",
+   "title": "Corona capitaliza el auge de las cervezas mexicanas en el mercado de EE . UU . ",
+   "url": "http://hsbnoticias.com/noticias/corona-capitaliza-el-auge-de-las-cervezas-mexicanas-en-el-mercado-de-ee-uu",
+   "ts": "20261129T151500Z"
   },
   {
-   "src": "gnews",
-   "title": "China and Brazil Lead Pushback Against Trump’s ‘Unacceptable’ Tariff Threats - Time Magazine",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd0o3Tl9wSlp6TkNJeGc2VW5oT1hPeHR2dGZpcnIzSkF2N3R2REt1WTZxZXNoeGVOZjZUZWo5dVNzQ0RFUVVLOXM3cmVRX0tIY3ZfU09KSXBhY3NqNzlHaHJzUUk5MmdsbEE4cW5SN3k3Nk0yRUt1bUJLV1UwXzhodkNYTXFUZDZmc0x4bg?oc=5",
-   "ts": "Thu, 26 Nov 2026 18:42:35 GMT"
+   "src": "gdelt",
+   "title": "ICE Agent Charged With Felony Assault After Allegedly Pointing Gun at Mall of America Shoppers in SUV",
+   "url": "https://www.ibtimes.co.uk/ice-agent-charged-felony-assault-after-allegedly-pointing-gun-mall-america-shoppers-suv-1835450",
+   "ts": "20261129T151500Z"
   },
   {
-   "src": "gnews",
-   "title": "Trump’s Latest Tariffs Revive Focus on Pressuring China - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1odENQTk1RR0JMbTlRYWhYcnh6cGdvcktJUGVNZURvbUFtTHZ0end3RjhpclNNNEF0ZnZFTDVHTy1Vcy1jMF90U240MEZFUURvdkJDN3I2aE55R193X1VjVW9PaU5sVWZvU1Y4dmt5M3ZmeE1YcVE?oc=5",
-   "ts": "Thu, 26 Nov 2026 14:00:34 GMT"
+   "src": "gdelt",
+   "title": "Gov . Gavin Newsom took on homelessness . As he exits , California crisis remains",
+   "url": "https://www.wamc.org/2026-11-29/gov-gavin-newsom-took-on-homelessness-as-he-exits-californias-crisis-remains",
+   "ts": "20261129T151500Z"
   },
   {
-   "src": "gnews",
-   "title": "Trump proposes new tariffs on China, Europe and other trade partners - The Washington Post",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRG9IZXZjbjBEQ2tzam5pT0FPZWNFc2hac3ZURjRUaTJITlQwQmt4RElZVGlnM0luQndHeXdRaGRwTUVVbHVqQlcyZC01OC1adzBLT3JWWlNadmw2N01zR3JZT1VwWG1mVVNaSkNUSWExNTlYRWtCejNRUE1KSXk0TFpjaUt5X0Z4LUFLMzB1c3QtRXNpUVc5UzNMeHY4d2paMjVEVGpveFlpM1BvZWRlZzFR?oc=5",
-   "ts": "Thu, 26 Nov 2026 01:24:25 GMT"
+   "src": "gdelt",
+   "title": "France election rules bar big spenders like Musk , can derail maverick runs for presidency",
+   "url": "https://www.kmbc.com/article/frances-election-bar-big-spender-presidency/74556567",
+   "ts": "20261129T151500Z"
   },
   {
-   "src": "gnews",
-   "title": "Why Trump’s Trade War May Benefit Canada in the Long Run - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUUpCVmZTdFlpRHVKQUMtR3VjUXRxUXprOFlFanpJa0xrY1FqRGVnMjlnOG00TkhVdmt1elBLUmJ5dUZGMVNnV0FsUlJnS3lHdlFkYWROWGktUjVTT19fZVV1NFp5eEhXdlU0NWtOLXpQakdnYXlyRXlMUWVwMTFFX0laeVl1MXNyaUJSU0VKaFdVcVpNTHVUWHB1T3RrTURDN3JmelRYTHR6cXc?oc=5",
-   "ts": "Thu, 26 Nov 2026 22:22:43 GMT"
+   "src": "gdelt",
+   "title": "După opt ani de tarife înghețate , intră la plată și medicii rezidenți",
+   "url": "https://www.ziarulevenimentul.ro/stiri/sanatate/dupa-opt-ani-de-tarife-inghetate-intra-la-plata-i-medicii-rezidenti--217603820.html",
+   "ts": "20261129T151500Z"
   },
   {
-   "src": "gnews",
-   "title": "China, other US trade partners hit back at new Tariffs - LiveNOW from FOX",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43ZlFzcnB5ckplZ2VBOWtBS3M5c0UwelFCMUprZm1POHpIZllyVVpDenBTdW81RzZPMkRoVVluUmI5TkpSaTZSb20wQXFFNGU1SE1xdDhjR3dpSmlJVHNMQlU4c9IBaEFVX3lxTE1lTldkR0d5RF9pVVh5WUtqcmhCVllER0x4RWxvVS1JRmxZaUpQZmpQNkM4MTJfcmhSTWFPTkNqZ19QQTB6aHp0RjBqOEJLNE5Kc3lMdFl2TjlvOU5MQ0lDWWtqd1RUZ1J6?oc=5",
-   "ts": "Sun, 29 Nov 2026 14:29:08 GMT"
+   "src": "gdelt",
+   "title": "Выборы в Испании – к власти впервые с 1975 года могут вернуться правые силы – результаты голосования",
+   "url": "https://www.obozrevatel.com/section-politics-news/news-v-ispaniyi-startuvaly-dostrokovi-vybory-do-vlady-vpershe-za-piv-stolittya-mozhut-povernutysya-pravi-syly-29-11-2026.html",
+   "ts": "20261129T151500Z"
   },
   {
-   "src": "gnews",
-   "title": "Is the US-China trade truce unravelling? Nvidia, rare earths, and the consequences for Europe - European Union Institute for Security Studies |",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR0JBTFRQT0FabnR2aG9IdGswaDg0bEtBakRRZkZMaDFEeXBMNFprVmJzMG9tSE5laHJjcXI3dFljSG5GR0lpTEhqVmt4SV9EcC1PdkdjSHgxNEVTQ2VLQzVjbFJPeTZLZmtGQWVnakVGQkpUNHpCb3RFUlE5WlIta1VJNVAwZDMyZ1lCZHBUMjV5aUU5OExSdWFSWnVaeXRadHJxWDc5SEtyd2x2WTJRVmRKaVI1cDcyd3FB?oc=5",
-   "ts": "Wed, 25 Nov 2026 12:00:00 GMT"
+   "src": "gdelt",
+   "title": "Trump Is Rebuilding US Cyber Defences After More Than 1 , 000 Staff Left Under His Own Cost - Cutting Drive",
+   "url": "https://www.ibtimes.co.uk/white-house-cisa-cybersecurity-hiring-drive-1835420",
+   "ts": "20261129T151500Z"
   },
   {
-   "src": "gnews",
-   "title": "How Trump's newest tariffs could impact Americans and the economy - PBS",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV3QyRGktREcxdDFwR0lJdlo4VWZtVlFZamtGcnpscFJTZU5fYm56bURqV214SHEyc1ZwWHB2Ti1kWVJOaHlKRWxfTGU1S3hrWUJUWG5oN05nOU94M1hnM01MeHRHWTdhTl9lTU5ta1BTNF85a2pDcnlMTmFNUU41TVlvRWp5VVctQjRyRlk4UXlsOGxUai0tS1VlRi1nSzg?oc=5",
-   "ts": "Wed, 25 Nov 2026 23:50:40 GMT"
+   "src": "gdelt",
+   "title": "Iran is going broke , but the regime wont budge",
+   "url": "https://www.ynetnews.com/opinions-analysis/article/sy4bthkkql",
+   "ts": "20261129T151500Z"
   },
   {
-   "src": "gnews",
-   "title": "Trump announces new trade tariffs: Which countries are affected? - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeEJUV292VEZ6TjdJalc2UkRBWGVDaUVVa1ZyMFZGbE5kakN2VTA2bnNuSUFsNVJSZE9jMTdnVDFEZExLbEhLcy1oTHRkbV9GYzdzV05vREFrNXM5RWRTS1lGdTZzMUhTQzRoQ2FqNW9oakZNT0l0R3RyTjZrMkZkeDlKVjFiaFB2a09wRWp4Q050eXNib1M1U3hLNndVQW12cE9KbFBtYWRyaGJj0gGyAUFVX3lxTE1zaEVXa2ZXOGhyOHJ1Yk1SSENISGhHZVpwekNrMGpkaENvVTNuT1lmN01ESWZSeUVCelJKbGlEV203eWRXLTdjRGU3Ny1vOG85OVBOSklDN1dPRWdpSHRrQ2JmWlNxR2FNYTF4V19mRjhPemsxcnJsZkJqU2haVkRoNzNkdFFRdkI5YzRRcVBVbV9VUzRmVFdPaThCQVNHTXdxaGFkVmJJLWNMOXRqZzN5UXc?oc=5",
-   "ts": "Wed, 25 Nov 2026 15:00:52 GMT"
+   "src": "gdelt",
+   "title": "Edinho dá recado ao PL às vésperas de encontro de Lula com Valdemar :  Não aceitamos anistia  ",
+   "url": "https://revistaforum.com.br/politica/edinho-anistia-valdemar-lula/",
+   "ts": "20261129T151500Z"
   },
   {
-   "src": "gnews",
-   "title": "Trump Administration Unveils New Tariffs for Dozens of Countries, Citing Unfair Practices - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkN05tSHVLN1V3cFRSaUY1d0l6MGkyY1dhRnN6R08tWW5uSm91eXlXQ1VHXzhnMEZpNHQtR0QzYWI5NHlFcjg4bFBhN0ZyMXZZQU9oQUJlVzNwUERxRFFWQThTOXMzM1laQjQzSXNjeXNlUnNGT3Zv?oc=5",
-   "ts": "Wed, 25 Nov 2026 13:17:38 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Watch How Canada May Be Winning Trump’s Trade War - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNzJ3STJlSnpxSTZLaWJfNFoxazBkSGpTUFhJMmd3d1JjUDNMZVNMUmRWRUxQYXZ4OU9uemhoSmNwQ1ZqYTZ0d2pnTUltY3g5aUZUSXBMZzZYYTdsbHAteDEyYnlMYTNMY1NfYW0xZGlUVkV3cURQd3dsZ3ppbDNfX3lqRjNuemVPTTZyTEsxVEotRk5sMzFtQ3V5UnkzY28?oc=5",
-   "ts": "Thu, 26 Nov 2026 22:04:18 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Are Trump’s tariffs aimed at securing US-friendly trade deals? - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdWVQTU9Bem1UcHdtT2s5T005dlJvaDZfMTZ3aTQ1UHpDVUNMbERrRTFpQ0pKNFI0alRqWWp6ODBNYTJuSVNIX2JBMEpDRFh2RmlvYkNISXByQlJrR0dvb1BvQ0hxZmlPSXhtY3FfZjB6eUl0S0dtb2hxcHJwZ2U3X3ZudWpyMFRodlVackNmbU5DOVJENVhmS0s5bzQ2Z3BSMEdyZNIBqgFBVV95cUxPc2NjTE95RV9JMXdFTy1CdVNSdm1mRUt3cGxydjdid21HVFAza2pLcGRiY2FzOEUxeHhKNHZRcjdFeHRxQ0h5ZjYzZHRFWWhMSTFqSnJmVU9BNnB5WnB4VGpYN2Z3RU5vT24wVlhQeXpqYURoWnlXLW5QbXNvWS1DSzd5VGVNM0dPcnkyQkE1NEJCRlROejRDaE0tSXR0aXFYakJyMVNQYkRyZw?oc=5",
-   "ts": "Thu, 26 Nov 2026 11:16:29 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Pakistan’s donkey trade to China puts rural livelihoods at risk - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTEtQMWo1dTd5dWpGRFpzeW8tRnYtM0duallUb2JuNmxkM3FLMVJybkZGMnJQSU5SZ3pzTVFWSTdDR3dQTHR1eVVTMlNxbkJLd20wNDlYOXNXa0JLNmJWWVRfLW5uM3pPcERxTldobzR0aWE2cDFGRHU4SEJYYzRWRi1ERVU2TkxtUVI3RjRNNEJoRFBRMm9BaUlQdXR5MHlFMm9ZVjBOa9IBrAFBVV95cUxQYUw0R0ZDbzlIY1RlUmlwT0RBLU1XN2lraUFGUjVYSkE3NkxvVU5ZWVZsQTJJSGw4YXUwZUlxSnd3WEM2MURMbnV6WUdzYkVfRlkyOUY2dVk3QXYzeXI2b0xNTDIzU21yTXJXLUJjUnllN0YwZ1RQWUQ5NHpnVkxkUzdsTmthb051LUNqNzE5RHpZNmpEb2VfNlFrakt4TEI4VXRaVE40NkpBUWR4?oc=5",
-   "ts": "Sun, 29 Nov 2026 09:45:46 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Economist labels Trump ‘the biggest loser of any president’ as he shreds key trade policy - The Independent",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU1A2WEI5V01wUTVEel9FRTFkRG55MklaTHBZWTdvVHBsZG1EVjhiVUZaZFJBNVByWXRyeVA4TFQ5R0xJemlvQ25zZGEwSlQ4VVV1T2lFbHlVNHZFbFhEOFByZE5OX2MyeTl3VzU0d0RIUnRMOV9yQ1EzTVFOLWFfVWxsaVFVdjd6WVo5TF8xdnlBejRyaVhHMDZOdDFRcDEyWTFXbkdoSEdtNUM4ZUtfNXhmeU5YbGFrZEJXaVQtNA?oc=5",
-   "ts": "Fri, 27 Nov 2026 21:16:00 GMT"
+   "src": "gdelt",
+   "title": "Beach Boys co - founder Mike Love dies",
+   "url": "https://radio.wpsu.org/2026-11-29/beach-boys-co-founder-mike-love-dies",
+   "ts": "20261129T151500Z"
   },
   {
    "src": "gdelt",
@@ -480,102 +457,6 @@
    "src": "gdelt",
    "title": "After helping Democrats win , left - wing creators consider how to champion and challenge them",
    "url": "https://www.stcatharinesstandard.ca/news/world/united-states/after-helping-democrats-win-left-wing-creators-consider-how-to-champion-and-challenge-them/article_4bd12693-cd2f-5f5d-a78f-ecfa8c34dae7.html",
-   "ts": "20261129T144500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Beach Boys co - founder Mike Love dies at 85",
-   "url": "https://www.wxyz.com/obituaries/beach-boys-co-found-mike-love-dies-at-85",
-   "ts": "20261129T144500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Golden Dome faces questions",
-   "url": "https://gazette.com/2026/11/29/white-house-seeks-money-to-keep-golden-dome-moving-questions-remain/",
-   "ts": "20261129T144500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Sessão em Câmara do RS termina em pancadaria :  parecia roda punk  ",
-   "url": "https://www.gazetadigital.com.br/editorias/politica-nacional/sessao-em-camara-do-rs-termina-em-pancadaria-parecia-roda-punk/866570",
-   "ts": "20261129T144500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ACLU sues Trump administration over investigations into online ICE critics",
-   "url": "https://www.1039wvbo.com/2026/11/29/aclu-sues-trump-administration-over-investigations-into-online-ice-critics/",
-   "ts": "20261129T144500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "This Colorado Republican sees himself as  low drama  and hard - working . It might have saved his job",
-   "url": "http://www.hngnews.com/nation_world/this-colorado-republican-sees-himself-as-low-drama-and-hard-working-it-might-have-saved/article_18623267-7432-5463-b68e-1d43a65e3a71.html",
-   "ts": "20261129T144500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "5 ways states could expand voting access after Democrat election gains",
-   "url": "https://www.interlochenpublicradio.org/2026-11-29/5-ways-states-could-expand-voting-access-after-democrats-election-gains",
-   "ts": "20261129T144500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Home | Carlsbad Current Argus",
-   "url": "https://currentargus.com/page/394/",
-   "ts": "20261129T144500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Last Week At The Sh * t Show – 29Nov26",
-   "url": "https://lobotero.com/2026/11/29/last-week-at-the-sht-show-29nov26/",
-   "ts": "20261129T144500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": " « Инженерия хаоса »: как под маской гуманитарной помощи USAID * годами строила сети смены режимов , и почему Илон Маск решил вскрыть эту схему",
-   "url": "https://argumenti.ru/opinion/inzheneriya-haosa-kak-pod-maskoy-gumanitarnoy-pomoshhi-usaid-godami-stroila-1016165",
-   "ts": "20261129T144500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Les collaborateurs de lAFP votent une grève de 24 heures pour leurs salaires - Image",
-   "url": "https://www.cbnews.fr/medias/les-collaborateurs-afp-votent-greve-24-heures-leurs-salaires",
-   "ts": "20261129T144500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "H - 1B reform debate spans US party lines",
-   "url": "https://www.morungexpress.com/h-1b-reform-debate-spans-us-party-lines",
-   "ts": "20261129T144500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Letter : With  friend like these",
-   "url": "https://www.citizensvoice.com/2026/11/29/letter-with-friends-like-these/",
-   "ts": "20261129T144500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Département d  Étimboué : le député Régis Onanga Ndiaye manifeste sa solidarité envers les populations à travers des actions sociales - ",
-   "url": "https://gabonactu.com/blog/2026/11/29/departement-detimboue-le-depute-regis-onanga-ndiaye-manifeste-sa-solidarite-envers-les-populations-a-travers-des-actions-sociales/",
-   "ts": "20261129T144500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "AP News in Brief at 6 : 04 a . m . EST",
-   "url": "http://www.hngnews.com/nation_world/ap-news-in-brief-at-6-04-a-m-est/article_6a8c89dd-c6af-5fdb-9256-3b352ec8ded0.html",
-   "ts": "20261129T144500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Обзор наушников Noble Audio FoKus Artemis : три драйвера и честный звук",
-   "url": "https://rg.ru/2026/11/29/obzor-naushnikov-noble-audio-fokus-artemis-tri-drajvera-i-chestnyj-zvuk.html",
-   "ts": "20261129T144500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Bis zu −16 Grad : Österreichs Winterwetter bringt Sonne am Berg und Nebel im Tal – DiePresse . com",
-   "url": "https://www.diepresse.com/41504415/bis-zu-16-grad-oesterreichs-winterwetter-bringt-sonne-am-berg-und-nebel",
    "ts": "20261129T144500Z"
   }
  ]

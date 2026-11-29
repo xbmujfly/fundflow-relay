@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-29T12:45:59Z",
+ "ts": "2026-11-29T13:01:00Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -458,6 +457,126 @@
    "title": "Economist labels Trump ‘the biggest loser of any president’ as he shreds key trade policy - The Independent",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU1A2WEI5V01wUTVEel9FRTFkRG55MklaTHBZWTdvVHBsZG1EVjhiVUZaZFJBNVByWXRyeVA4TFQ5R0xJemlvQ25zZGEwSlQ4VVV1T2lFbHlVNHZFbFhEOFByZE5OX2MyeTl3VzU0d0RIUnRMOV9yQ1EzTVFOLWFfVWxsaVFVdjd6WVo5TF8xdnlBejRyaVhHMDZOdDFRcDEyWTFXbkdoSEdtNUM4ZUtfNXhmeU5YbGFrZEJXaVQtNA?oc=5",
    "ts": "Fri, 27 Nov 2026 21:16:00 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Spaniards vote in contentious election that could see far - right gains",
+   "url": "https://www.publicradiotulsa.org/npr-national-news/2026-11-29/spaniards-vote-in-contentious-election-that-could-see-far-right-gains",
+   "ts": "20261129T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Taiwan votes to end  nuclear - free homeland  policy , reopen nuclear power use",
+   "url": "https://www.wyff4.com/article/taiwan-end-nuclear-free-homeland-policy-nuclear-power/74556321",
+   "ts": "20261129T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "SpaceX shares for every American child , Musk says",
+   "url": "http://www.taiwansun.com/news/279461176/spacex-shares-for-every-american-child-musk-says",
+   "ts": "20261129T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Beþiktaþ  ta Galatasaray derbisinin iki kozu : Trossard ve Vlahovic ! ",
+   "url": "https://www.sporx.com/www.sporx.com/besiktas-ta-galatasaray-derbisinin-iki-kozu-trossard-ve-vlahovic-SXHBQ1184533SXQ",
+   "ts": "20261129T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "أخطر لاعب في أول أغسطس الأنجولي .. من هو داغو تشيبامبا ؟ ",
+   "url": "https://www.elwatannews.com/news/details/8406328",
+   "ts": "20261129T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Bondi Beach attack hero receives Australia highest bravery award - Dominican Republic Post – Caribbean News , Business , Travel & Culture",
+   "url": "https://dominicanrepublicpost.com/bondi-beach-attack-hero-receives-australias-highest-bravery-award/",
+   "ts": "20261129T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Spaniards vote in contentious election that could see far - right gains",
+   "url": "https://www.kunr.org/world-headlines/2026-11-29/spaniards-vote-in-contentious-election-that-could-see-far-right-gains",
+   "ts": "20261129T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "伊朗强硬表态要将美国逐出西亚 释放何种信号 ？ ",
+   "url": "https://www.163.com/dy/article/LCU5LUPD0514R9OJ.html",
+   "ts": "20261129T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Electric car drivers to pay £9 extra to charge from 2027",
+   "url": "https://www.walesonline.co.uk/news/uk-news/electric-car-drivers-pay-9-34982075",
+   "ts": "20261129T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Κρίσιμες εκλογές στην Ισπανία : Το διακύβευμα για τη χώρα και την Ευρώπη",
+   "url": "https://www.madata.gr/epikairotita/politics/998089-krisimes-ekloges-stin-ispania-to-diakyveyma-gia-ti-chora-kai-tin-eyropi.html",
+   "ts": "20261129T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Gov . Gavin Newsom took on homelessness . As he exits , California crisis remains",
+   "url": "https://www.publicradiotulsa.org/npr-national-news/2026-11-29/gov-gavin-newsom-took-on-homelessness-as-he-exits-californias-crisis-remains",
+   "ts": "20261129T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Gov . Gavin Newsom took on homelessness . As he exits , California crisis remains",
+   "url": "https://www.kvnf.org/npr-news/2026-11-29/gov-gavin-newsom-took-on-homelessness-as-he-exits-californias-crisis-remains",
+   "ts": "20261129T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Spaniards vote in contentious election that could see far - right gains",
+   "url": "https://www.wvik.org/npr-top-stories/2026-11-29/spaniards-vote-in-contentious-election-that-could-see-far-right-gains",
+   "ts": "20261129T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "5 ways states could expand voting access after Democrat election gains",
+   "url": "https://www.kunr.org/npr-news/2026-11-29/5-ways-states-could-expand-voting-access-after-democrats-election-gains",
+   "ts": "20261129T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "5 ways states could expand voting access after Democrat election gains",
+   "url": "https://www.wrvo.org/2026-11-29/5-ways-states-could-expand-voting-access-after-democrats-election-gains",
+   "ts": "20261129T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Зеленский заявил о готовности к прекращению огня по линии фронта и переговорам | Газета « Совершенно Секретно » ",
+   "url": "https://www.sovsekretno.ru/news/zelenskiy-zayavil-o-gotovnosti-k-prekrashcheniyu-ognya-po-linii-fronta-i-peregovoram/",
+   "ts": "20261129T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Supreme Court at crossroads over gun rights , assault weapons | Jefferson City News Tribune",
+   "url": "https://www.newstribune.com/news/2026/nov/29/supreme-court-at-crossroads-over-gun-rights/",
+   "ts": "20261129T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Gov . Gavin Newsom took on homelessness . As he exits , California crisis remains",
+   "url": "https://knpr.org/npr/2026-11-29/gov-gavin-newsom-took-on-homelessness-as-he-exits-californias-crisis-remains",
+   "ts": "20261129T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Gov . Gavin Newsom took on homelessness . As he exits , California crisis remains",
+   "url": "https://www.kunr.org/npr-news/2026-11-29/gov-gavin-newsom-took-on-homelessness-as-he-exits-californias-crisis-remains",
+   "ts": "20261129T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump turns tide , scores early wins in defamation lawsuits | Jefferson City News Tribune",
+   "url": "https://www.newstribune.com/news/2026/nov/29/trump-turns-tide-scores-early-wins-in-defamation/",
+   "ts": "20261129T123000Z"
   }
  ]
 }

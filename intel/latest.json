@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-29T15:45:58Z",
+ "ts": "2026-11-29T23:01:01Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -34,8 +34,9 @@
    "err": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -338,126 +339,6 @@
    "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
    "ts": "Wed, 7 Oct 2026 18:00:00 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "Congress returns from Thanksgiving recess with little time to prevent government shutdown",
-   "url": "https://www.ketv.com/article/congress-thanksgiving-recess-little-time-government-shutdown/74556373",
-   "ts": "20261129T151500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Mamdani  disbanded  SRG subdues anti - Israel protest : Letters",
-   "url": "https://nypost.com/2026/11/29/opinion/mamdanis-disbanded-srg-subdues-anti-israel-protest-letters/",
-   "ts": "20261129T151500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump - in - law Charles Kushner breaks with president and Vance",
-   "url": "https://www.dailymail.com/news/article-16322473/Trump-Charles-Kushner-president-Vance.html",
-   "ts": "20261129T151500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Congress returns from Thanksgiving recess with little time to prevent government shutdown",
-   "url": "https://www.wcvb.com/article/congress-thanksgiving-recess-little-time-government-shutdown/74556373",
-   "ts": "20261129T151500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump tariff war escalates as China , EU and allies push back – NaturalNews . com",
-   "url": "https://www.naturalnews.com/2026-11-29-tariff-war-escalates-china-eu-allies-push-back.html",
-   "ts": "20261129T151500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "EPA : Water tests after Iowa blast show no contamination of drinking supplies",
-   "url": "https://www.fultonsun.com/news/2026/nov/29/epa-water-tests-after-iowa-blast-show-no/",
-   "ts": "20261129T151500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Corona capitaliza el auge de las cervezas mexicanas en el mercado de EE . UU . ",
-   "url": "http://hsbnoticias.com/noticias/corona-capitaliza-el-auge-de-las-cervezas-mexicanas-en-el-mercado-de-ee-uu",
-   "ts": "20261129T151500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ICE Agent Charged With Felony Assault After Allegedly Pointing Gun at Mall of America Shoppers in SUV",
-   "url": "https://www.ibtimes.co.uk/ice-agent-charged-felony-assault-after-allegedly-pointing-gun-mall-america-shoppers-suv-1835450",
-   "ts": "20261129T151500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Gov . Gavin Newsom took on homelessness . As he exits , California crisis remains",
-   "url": "https://www.wamc.org/2026-11-29/gov-gavin-newsom-took-on-homelessness-as-he-exits-californias-crisis-remains",
-   "ts": "20261129T151500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "France election rules bar big spenders like Musk , can derail maverick runs for presidency",
-   "url": "https://www.kmbc.com/article/frances-election-bar-big-spender-presidency/74556567",
-   "ts": "20261129T151500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "După opt ani de tarife înghețate , intră la plată și medicii rezidenți",
-   "url": "https://www.ziarulevenimentul.ro/stiri/sanatate/dupa-opt-ani-de-tarife-inghetate-intra-la-plata-i-medicii-rezidenti--217603820.html",
-   "ts": "20261129T151500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Выборы в Испании – к власти впервые с 1975 года могут вернуться правые силы – результаты голосования",
-   "url": "https://www.obozrevatel.com/section-politics-news/news-v-ispaniyi-startuvaly-dostrokovi-vybory-do-vlady-vpershe-za-piv-stolittya-mozhut-povernutysya-pravi-syly-29-11-2026.html",
-   "ts": "20261129T151500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump Is Rebuilding US Cyber Defences After More Than 1 , 000 Staff Left Under His Own Cost - Cutting Drive",
-   "url": "https://www.ibtimes.co.uk/white-house-cisa-cybersecurity-hiring-drive-1835420",
-   "ts": "20261129T151500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Iran is going broke , but the regime wont budge",
-   "url": "https://www.ynetnews.com/opinions-analysis/article/sy4bthkkql",
-   "ts": "20261129T151500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Edinho dá recado ao PL às vésperas de encontro de Lula com Valdemar :  Não aceitamos anistia  ",
-   "url": "https://revistaforum.com.br/politica/edinho-anistia-valdemar-lula/",
-   "ts": "20261129T151500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Beach Boys co - founder Mike Love dies",
-   "url": "https://radio.wpsu.org/2026-11-29/beach-boys-co-founder-mike-love-dies",
-   "ts": "20261129T151500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US rights group sues Trump administration over crackdown on immigration agency",
-   "url": "https://www.presstv.co.uk/Detail/2026/11/29/781868/aclu-sues-us-government-for-targeting-pro-immigration-proponents",
-   "ts": "20261129T144500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "5 ways states could expand voting access after Democrat election gains",
-   "url": "https://www.whqr.org/2026-11-29/5-ways-states-could-expand-voting-access-after-democrats-election-gains",
-   "ts": "20261129T144500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Zelenskyy Warns Trump Not To  Make Ukraine Pay  For Putin Aggression",
-   "url": "https://www.huffingtonpost.co.uk/entry/zelenskyy-trump-ukraine-pay-putin_uk_6b0be84de4b094408824f43d",
-   "ts": "20261129T144500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "After helping Democrats win , left - wing creators consider how to champion and challenge them",
-   "url": "https://www.stcatharinesstandard.ca/news/world/united-states/after-helping-democrats-win-left-wing-creators-consider-how-to-champion-and-challenge-them/article_4bd12693-cd2f-5f5d-a78f-ecfa8c34dae7.html",
-   "ts": "20261129T144500Z"
   }
  ]
 }

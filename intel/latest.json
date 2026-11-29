@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-29T07:45:59Z",
+ "ts": "2026-11-29T08:00:59Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -352,21 +353,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump proposes a new wave of tariffs on China, E.U. and other trade partners - NBC News",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSEhIWkhHU2FmSW5HZm1STUdfNlgzRWF6TXR1Njc2cDZ5SXF0RmVSY2NyS2tIQmJxWHlTZTJxVTg1bmI5YzcxemluVXFFdVZEUW1xUHZuTXhQN2ZaTjVtMzl0bEdwcGFNTFR5aU0wLTY3cDVJbnpXMjVQVWItMUoyOGVQakp1OHpocUlJWmc3ZWxZM1NHUWFiT2NsMXA2TXM?oc=5",
-   "ts": "Wed, 25 Nov 2026 13:58:10 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "New Tariffs on China Risk Undermining Trade Truce With U.S. - WSJ",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWUcwQ3JjLUlNWjhSZnFuYWMzVEFGd0RMR2lZT2VmWUdBejNHckpxbWFSb0lsTUNuTzktdm9qTk94eTgxMXFRQkplOTdZZkFDSEVaUkVZcWFfb1lEMTNEVzFHd013bXhoRFU4ajZjOTB0UXFhM1FacVliRVdqcFY5dG11UURVYmFZang5ZEpaZEVCazhBMjFz?oc=5",
    "ts": "Fri, 27 Nov 2026 08:00:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump tariffs: Trade partners threaten retaliation - FOX 10 Phoenix",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQbmVaano2dkRuZUNTWnptVUpMWXQtU19fWWlvMjBERE5hUE52S3JBUllVRmZxQWx6UTBFcW5EY25WZVdJYVNtWFpsNm0tdkFfNk5Yb3VRTUI2eE1RS0hzYUVRLXdMZ9IBa0FVX3lxTE9hSGVMaGtybW92WGU1YWt5elRxbzA2aWxvZGZwRGNqZEJjZHA5aFZ0SU8tNTZTZjB2WjZuZmM4bmlIbGpaYjNKU0hNV0gwamswS1d6YldsUUNSdmFmbDR4OEktbGZ2WlFxWWFR?oc=5",
-   "ts": "Sun, 29 Nov 2026 01:28:38 GMT"
+   "title": "Trump proposes a new wave of tariffs on China, E.U. and other trade partners - NBC News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSEhIWkhHU2FmSW5HZm1STUdfNlgzRWF6TXR1Njc2cDZ5SXF0RmVSY2NyS2tIQmJxWHlTZTJxVTg1bmI5YzcxemluVXFFdVZEUW1xUHZuTXhQN2ZaTjVtMzl0bEdwcGFNTFR5aU0wLTY3cDVJbnpXMjVQVWItMUoyOGVQakp1OHpocUlJWmc3ZWxZM1NHUWFiT2NsMXA2TXM?oc=5",
+   "ts": "Wed, 25 Nov 2026 13:58:10 GMT"
   },
   {
    "src": "gnews",
@@ -376,9 +371,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump unveils new tariffs over excess industrial capacity, undeterred by midterms defeat - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcjZ1MUw5RG5fdk0tUjNTRFNIRzl5amR0VklFSzdTOUlUS2hxNWk5aV9xcm5VWmQtZGRkdXVKMWZ3Um5qZHluSFp4MGNIdHNETlZPck1RcmJmUC1oZHFtWFdYT29PbkdjUU1IbjQyWE9GRFJZdXFwTVFRMEtDcl81bXpDS3RHSHNka3VSbGlHNmNFV09uMTE1aExBRVkxUldZUmpwX3hYdGduS1BJcW1QRlY4ZjdyYkZyWTI0dVBB?oc=5",
-   "ts": "Thu, 26 Nov 2026 01:02:52 GMT"
+   "title": "Trump tariffs: Trade partners threaten retaliation - FOX 10 Phoenix",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQbmVaano2dkRuZUNTWnptVUpMWXQtU19fWWlvMjBERE5hUE52S3JBUllVRmZxQWx6UTBFcW5EY25WZVdJYVNtWFpsNm0tdkFfNk5Yb3VRTUI2eE1RS0hzYUVRLXdMZ9IBa0FVX3lxTE9hSGVMaGtybW92WGU1YWt5elRxbzA2aWxvZGZwRGNqZEJjZHA5aFZ0SU8tNTZTZjB2WjZuZmM4bmlIbGpaYjNKU0hNV0gwamswS1d6YldsUUNSdmFmbDR4OEktbGZ2WlFxWWFR?oc=5",
+   "ts": "Sun, 29 Nov 2026 01:28:38 GMT"
   },
   {
    "src": "gnews",
@@ -388,15 +383,27 @@
   },
   {
    "src": "gnews",
-   "title": "China and Brazil Lead Pushback Against Trump’s ‘Unacceptable’ Tariff Threats - Time Magazine",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd0o3Tl9wSlp6TkNJeGc2VW5oT1hPeHR2dGZpcnIzSkF2N3R2REt1WTZxZXNoeGVOZjZUZWo5dVNzQ0RFUVVLOXM3cmVRX0tIY3ZfU09KSXBhY3NqNzlHaHJzUUk5MmdsbEE4cW5SN3k3Nk0yRUt1bUJLV1UwXzhodkNYTXFUZDZmc0x4bg?oc=5",
-   "ts": "Thu, 26 Nov 2026 18:42:35 GMT"
+   "title": "Trump unveils new tariffs over excess industrial capacity, undeterred by midterms defeat - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcjZ1MUw5RG5fdk0tUjNTRFNIRzl5amR0VklFSzdTOUlUS2hxNWk5aV9xcm5VWmQtZGRkdXVKMWZ3Um5qZHluSFp4MGNIdHNETlZPck1RcmJmUC1oZHFtWFdYT29PbkdjUU1IbjQyWE9GRFJZdXFwTVFRMEtDcl81bXpDS3RHSHNka3VSbGlHNmNFV09uMTE1aExBRVkxUldZUmpwX3hYdGduS1BJcW1QRlY4ZjdyYkZyWTI0dVBB?oc=5",
+   "ts": "Thu, 26 Nov 2026 01:02:52 GMT"
   },
   {
    "src": "gnews",
    "title": "Trump’s Latest Tariffs Revive Focus on Pressuring China - The New York Times",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1odENQTk1RR0JMbTlRYWhYcnh6cGdvcktJUGVNZURvbUFtTHZ0end3RjhpclNNNEF0ZnZFTDVHTy1Vcy1jMF90U240MEZFUURvdkJDN3I2aE55R193X1VjVW9PaU5sVWZvU1Y4dmt5M3ZmeE1YcVE?oc=5",
    "ts": "Thu, 26 Nov 2026 14:00:34 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Bumpier U.S.-China Trade Is Coming - China-US Focus",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdEJNUURnenNwRV9MaTlCUFZOejU2T2xNeTRSTzlOaFBRLTNNcmhrbVdlSjZ6b1g4RDJnSXBuSlJFZ3dzeDdEc3ZlY21ES0lQZFYyWm9TWHBtTm1haUhKaFJnM1JDcjVmRVQyOU5tTmRHM1RzUnl3YXRmM3FVc0RIUzIybw?oc=5",
+   "ts": "Tue, 24 Nov 2026 13:02:14 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China and Brazil Lead Pushback Against Trump’s ‘Unacceptable’ Tariff Threats - Time Magazine",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd0o3Tl9wSlp6TkNJeGc2VW5oT1hPeHR2dGZpcnIzSkF2N3R2REt1WTZxZXNoeGVOZjZUZWo5dVNzQ0RFUVVLOXM3cmVRX0tIY3ZfU09KSXBhY3NqNzlHaHJzUUk5MmdsbEE4cW5SN3k3Nk0yRUt1bUJLV1UwXzhodkNYTXFUZDZmc0x4bg?oc=5",
+   "ts": "Thu, 26 Nov 2026 18:42:35 GMT"
   },
   {
    "src": "gnews",
@@ -409,12 +416,6 @@
    "title": "Why Trump’s Trade War May Benefit Canada in the Long Run - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUUpCVmZTdFlpRHVKQUMtR3VjUXRxUXprOFlFanpJa0xrY1FqRGVnMjlnOG00TkhVdmt1elBLUmJ5dUZGMVNnV0FsUlJnS3lHdlFkYWROWGktUjVTT19fZVV1NFp5eEhXdlU0NWtOLXpQakdnYXlyRXlMUWVwMTFFX0laeVl1MXNyaUJSU0VKaFdVcVpNTHVUWHB1T3RrTURDN3JmelRYTHR6cXc?oc=5",
    "ts": "Thu, 26 Nov 2026 22:22:43 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Bumpier U.S.-China Trade Is Coming - China-US Focus",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdEJNUURnenNwRV9MaTlCUFZOejU2T2xNeTRSTzlOaFBRLTNNcmhrbVdlSjZ6b1g4RDJnSXBuSlJFZ3dzeDdEc3ZlY21ES0lQZFYyWm9TWHBtTm1haUhKaFJnM1JDcjVmRVQyOU5tTmRHM1RzUnl3YXRmM3FVc0RIUzIybw?oc=5",
-   "ts": "Tue, 24 Nov 2026 13:02:14 GMT"
   },
   {
    "src": "gnews",
@@ -454,129 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNbWY3Z2hNLWJsb3dsYmdKakJjZEVaU21VaTV3WEFZV196bldhMGJEeUlFMHJlSjV2UHU5eFhrTS1BQldGTTdKemhscThySFJfLW55ZE1PUGpFeHN0bUtjaDR5MzNHZ3RVODBhU0IxTnBuNmdySG400gF8QVVfeXFMTkRUVDZGZkdHZ1VDMWpGcWtvc01hVlJwd0lwdDJUYU9OZXV2NjdYRFNTUmprbFRuWEkxd1lrOFJfR1NVbXE3S0dMMXBLNk9qTGlsSFBDVEtqYWxuOXc4WTMzUHFZTENRQlFLeDM3cldOTHpxVlYzR2NNRC1BcQ?oc=5",
-   "ts": "Thu, 26 Nov 2026 07:58:19 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "WHO Chief Urges US to Lift Sanctions on Cuba",
-   "url": "https://arynews.tv/who-chief-urges-us-lift-sanctions-cuba",
-   "ts": "20261129T071500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Киевствр будет блокировать входящие звонки на мобильные телефоны : что изменится для абонентов с 1 декабря",
-   "url": "https://www.obozrevatel.com/section-ekonomika-glavnaya/economy/news-ukrayintsyam-blokuvatymut-dzvinky-na-mobilni-telefony-operator-zminyuye-pravyla-vzhe-z-1-hrudnya-29-11-2026.html",
-   "ts": "20261129T071500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Ex - Philippine President Duterte faces ICC trial over drug war killings as families seek justice",
-   "url": "http://www.rockymounttelegram.com/news/world/ex-philippine-president-duterte-faces-icc-trial-over-drug-war-killings-as-families-seek-justice/article_6963014e-0b84-5416-ae2a-899a51fc47bb.html",
-   "ts": "20261129T071500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Spaniards vote in an election dominated by housing issues and potential far - right gains",
-   "url": "http://www.rockymounttelegram.com/news/world/spaniards-vote-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains/article_5461f58e-f59f-5869-a126-7bdd262d28ce.html",
-   "ts": "20261129T071500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Julio Ceballos : Que Dios nos ampare | El Diario Montas",
-   "url": "https://www.eldiariomontanes.es/opinion/julio-ceballos-dios-ampare-20261129073257-nt.html",
-   "ts": "20261129T071500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "AP News in Brief at 12 : 04 a . m . EST",
-   "url": "http://www.idahostatejournal.com/news/national/ap-news-in-brief-at-12-04-a-m-est/article_b5781a8e-0523-5cfc-b319-69dd23622156.html",
-   "ts": "20261129T071500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump calls for use of  super intelligence  instead of  artificial intelligence  ",
-   "url": "https://en.apa.az/america/trump-calls-for-use-of-super-intelligence-instead-of-artificial-intelligence-539165",
-   "ts": "20261129T071500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Mike Love , co - founder of Beach Boys and lead singer of  California Girls , has died at 85 | Nation",
-   "url": "http://www.stardem.com/ap/nation/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-has-died/article_494a93bf-66a8-5597-bdf2-42d04d8dd42b.html",
-   "ts": "20261129T071500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Beach Boys co - founder Mike Love dies aged 85",
-   "url": "https://www.wsiu.org/music/2026-11-29/beach-boys-co-founder-mike-love-dies-aged-85",
-   "ts": "20261129T071500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Đóng cửa nhà máy Trung Quốc , hãng điện tử Mỹ tăng gấp đôi quy mô ở Việt Nam , doanh thu tăng hơn 100 % ",
-   "url": "https://cafebiz.vn/dong-cua-nha-may-trung-quoc-hang-dien-tu-my-tang-gap-doi-quy-mo-o-viet-nam-doanh-thu-tang-hon-100-176261129133022997.chn",
-   "ts": "20261129T071500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Mike Love , co - founder of Beach Boys and lead singer of  California Girls , has died at 85 | Nation",
-   "url": "http://www.rockymounttelegram.com/news/national/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-has-died/article_3d3d604b-5652-5e18-b726-1c22cb1b3521.html",
-   "ts": "20261129T071500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Why a US pilot prefers the F - 16 over the F - 22 and F - 35",
-   "url": "https://news.az/news/why-a-us-pilot-prefers-the-f-16-over-the-f-22-and-f-35",
-   "ts": "20261129T071500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Nifty NBFC Index stocks : Is owning the broader NBFC ecosystem better than owning one stock ? 8 stocks from the NBFC space with upside potential of up to 41 % ",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/is-owning-the-broader-nbfc-ecosystem-better-than-owning-one-stock-8-stocks-from-the-nbfc-space-with-upside-potential-of-up-to-41/articleshow/136260466.cms",
-   "ts": "20261129T071500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Украина бьет Россию в пяти морях , дальность ударов достигла 2400 км – NYT",
-   "url": "https://war.obozrevatel.com/section-war/news-ukrayina-rozryvaye-merezhu-shcho-zhyvyt-viyskovu-mashynu-rf-viyna-uzhe-tochytsya-v-pyaty-moryakh-nyt-29-11-2026.html",
-   "ts": "20261129T071500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Minaj praises Musk for promising shares of SpaceX stock to kids",
-   "url": "https://www.themarysue.com/elon-musk-promises-two-shares-of-spacex-stock-to-every-child-in-america-then-nicki-minaj-weighs-in-on-the-18-billion-plan/",
-   "ts": "20261129T071500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Chips , China , espionage : Nvidia boss to face scrutiny from U . S . Congress",
-   "url": "https://www.digitaljournal.com/article/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-u-s-congress/",
-   "ts": "20261129T071500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Beach Boys co - founder Mike Love dies aged 85",
-   "url": "https://www.wvxu.org/news-from-npr/2026-11-29/beach-boys-co-founder-mike-love-dies-aged-85",
-   "ts": "20261129T071500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "허프포스트코리아",
-   "url": "https://www.huffingtonpost.kr:443/article/262494",
-   "ts": "20261129T071500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Spaniards vote in an election dominated by housing issues and potential far - right gains",
-   "url": "http://www.stardem.com/ap/world/spaniards-vote-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains/article_e529ad14-f454-51c2-8276-192d3bac0b24.html",
-   "ts": "20261129T071500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Iran allegedly uses Starlink to attack American troops",
-   "url": "https://www.themarysue.com/us-government-smuggles-thousands-of-starlink-terminals-into-iran-then-the-country-allegedly-uses-the-tech-to-attack-american-troops/",
-   "ts": "20261129T071500Z"
+   "title": "How Trump's proposed tariffs for India compare with rival nations - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNazJTSjI3dk40ZnhoM2ZJR2N2eXp0NUFoaWUxNUI4NW9wV19YWEtpd24tS0t5YnFHV2YzSkRmSXdiTnR6cjRuMTROY1d1VlQ2NUR3UjNNMUJkeU5XQVBOeUQ1VnVTQmtQU3BVOUNndHdyeUhvWDcxdmRHMGtheVJCREs4UzdCWS1VVDQwcmdQYWtILXltMHRhN1UxeTVtdGhuMFhpemlOdDRkLTB5?oc=5",
+   "ts": "Thu, 26 Nov 2026 11:10:56 GMT"
   }
  ]
 }

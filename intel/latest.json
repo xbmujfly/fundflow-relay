@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-29T14:31:01Z",
+ "ts": "2026-11-29T14:45:58Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -34,9 +34,8 @@
    "err": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -339,6 +338,126 @@
    "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
    "ts": "Wed, 7 Oct 2026 18:00:00 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Зеленский : Украина готова к прекращению огня по линии фронта",
+   "url": "https://www.svoboda.org/a/zelenskiy-ukraina-gotova-k-razdelu-po-linii-fronta/33907931.html",
+   "ts": "20261129T141500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Sanayi siteleri hurda araç mezarlığına döndü ! 9 bin 440 liralık ceza da yetmedi",
+   "url": "https://www.turkiyegazetesi.com.tr/yasam/sanayi-siteleri-hurda-arac-mezarligina-dondu-9-bin-440-liralik-ceza-da-yetmedi-1832464",
+   "ts": "20261129T141500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  Linflation dans lalimentaire est inévitable  : pourquoi les prix risquent fort daugmenter au supermarché dans les prochains mois",
+   "url": "https://www.nouvelobs.com/economie/20261129.OBS121444/l-inflation-dans-l-alimentaire-est-inevitable-pourquoi-les-prix-risquent-fort-d-augmenter-au-supermarche-dans-les-prochains-mois.html",
+   "ts": "20261129T141500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Rywale Trumpa chcą obejść filibuster . Szukają czterech głosów",
+   "url": "https://wiadomosci.onet.pl/swiat/rywale-trumpa-chca-obejsc-filibuster-szukaja-czterech-glosow/eekyd9n",
+   "ts": "20261129T141500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Spaniards vote in contentious election that could see far - right gains",
+   "url": "https://www.wmra.org/2026-11-29/spaniards-vote-in-contentious-election-that-could-see-far-right-gains",
+   "ts": "20261129T141500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "नवंबर में विदेशी निवेशकों का ₹1 . 54 लाख करोड़ का निवेश : 2020 का ₹60 , 358 करोड़ का पुराना रिकॉर्ड टूटा , 2026 की निकासी घटकर ₹1 . 41 लाख करोड़ पर आई - FPI Investment Record",
+   "url": "https://www.bhaskar.com/g/business/news/fpi-investment-record-india-stock-market-november-data-update-139835799.html",
+   "ts": "20261129T141500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "5 ways states could expand voting access after Democrat election gains",
+   "url": "https://www.wmra.org/2026-11-29/5-ways-states-could-expand-voting-access-after-democrats-election-gains",
+   "ts": "20261129T141500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Iran Used SpaceX Starlink in Attacks on US Forces – Washington Post",
+   "url": "https://www.kyivpost.com/post/91530",
+   "ts": "20261129T141500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Har fått flybilletter for over 600 . 000 kroner : Slik blir du en god bonusjeger",
+   "url": "https://www.abcnyheter.no/smarte-valg/har-fatt-flybilletter-for-over-600000-kroner-slik-blir-du-en-god-bonusjeger/1742275",
+   "ts": "20261129T141500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Cash or Quick Pass ? Choosing a Costa Rica Toll Lane in a Rental Car – The Costa Rican Times",
+   "url": "https://www.costaricantimes.com/costa-rica-toll-lanes-rental-car/79534",
+   "ts": "20261129T141500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Poverty , abject poverty and statistics",
+   "url": "https://www.dw.com/en/why-are-there-so-many-systems-for-tracking-inequality-and-deprivation/a-80027986",
+   "ts": "20261129T141500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "RBA war on inflation punishes the wrong Australians",
+   "url": "http://www.australianherald.com/news/279464940/rba-war-on-inflation-punishes-the-wrong-australians",
+   "ts": "20261129T141500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Как вырастет плата за коммунальные услуги в Петербурге в 2027 году , индексы роста - 29 ноября 2026",
+   "url": "https://www.fontanka.ru/2026/11/29/76798785/",
+   "ts": "20261129T141500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Beach Boys co - founder Mike Love dies",
+   "url": "https://www.wmra.org/2026-11-29/beach-boys-co-founder-mike-love-dies",
+   "ts": "20261129T141500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Były oficer armii brytyjskiej o  przyjaźni  Trumpa i Putina .  Sytuacja jest alarmująca  ",
+   "url": "https://wiadomosci.onet.pl/swiat/byly-oficer-armii-brytyjskiej-o-przyjazni-trumpa-i-putina-sytuacja-jest-alarmujaca/fzn91hd",
+   "ts": "20261129T141500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Beşiktaş - Galatasaray derbisinde hava sıcaklığı kaç derece olacak ? ",
+   "url": "https://ajansspor.com/haber/besiktas-galatasaray-derbisinde-hava-sicakligi-kac-derece-olacak-739658",
+   "ts": "20261129T141500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Wamiqa Gabbi features in dance number in Vijay Sethupathi Pocket Novel",
+   "url": "https://www.orissapost.com/wamiqa-gabbi-features-in-dance-number-in-vijay-sethupathis-pocket-novel/",
+   "ts": "20261129T141500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Hàn Quốc bảo vệ chính sách hỗ trợ ngành bán dẫn trước sức ép thuế quan",
+   "url": "https://baotintuc.vn/han-quoc-bao-ve-chinh-sach-ho-tro-nganh-ban-dan-truoc-suc-ep-thue-quan-post1406861.html",
+   "ts": "20261129T141500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "W united states rosną obawy , że Trump posunął się za daleko w kwestii ceł .  Powinniśmy słuchać  ",
+   "url": "https://wiadomosci.onet.pl/swiat/w-usa-rosna-obawy-ze-trump-posunal-sie-za-daleko-w-kwestii-cel-powinnismy-sluchac/cq08w22",
+   "ts": "20261129T141500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "After helping Democrats win , left - wing creators consider how to champion and challenge them",
+   "url": "https://www.wfmj.com/news/national/after-helping-democrats-win-left-wing-creators-consider-how-to-champion-and-challenge-them/article_b73fe01d-24fe-54e7-855e-32ec102cef60.html",
+   "ts": "20261129T141500Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-29T07:30:59Z",
+ "ts": "2026-11-29T07:45:59Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -10,9 +10,8 @@
    "n": 10
   },
   "fed": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 404: Not Found"
+   "ok": true,
+   "n": 20
   },
   "reuters": {
    "ok": false,
@@ -220,6 +219,126 @@
    "ts": "Mon, 02 Nov 2026 20:27:17 +0000"
   },
   {
+   "src": "fed",
+   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+   "ts": "Wed, 25 Nov 2026 20:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+   "ts": "Wed, 25 Nov 2026 20:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+   "ts": "Tue, 24 Nov 2026 19:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve announces College Fed Challenge winners",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+   "ts": "Fri, 20 Nov 2026 21:15:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+   "ts": "Fri, 20 Nov 2026 15:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+   "ts": "Thu, 19 Nov 2026 16:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+   "ts": "Wed, 18 Nov 2026 19:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Agencies extend comment period for proposed third-party risk management guidance",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
+   "ts": "Fri, 13 Nov 2026 21:15:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check ",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+   "ts": "Thu, 12 Nov 2026 18:30:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+   "ts": "Thu, 12 Nov 2026 17:45:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
+   "ts": "Thu, 12 Nov 2026 16:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
+   "ts": "Mon, 9 Nov 2026 21:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
+   "ts": "Thu, 5 Nov 2026 16:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
+   "ts": "Thu, 29 Oct 2026 20:30:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve issues FOMC statement",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+   "ts": "Wed, 28 Oct 2026 18:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261016a.htm",
+   "ts": "Fri, 16 Oct 2026 15:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
+   "ts": "Tue, 13 Oct 2026 18:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
+   "ts": "Fri, 9 Oct 2026 14:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity rel",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
+   "ts": "Thu, 8 Oct 2026 20:30:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
+   "ts": "Wed, 7 Oct 2026 18:00:00 GMT"
+  },
+  {
    "src": "gnews",
    "title": "Republicans have tried not to break with Trump on trade. It's getting harder. - Politico",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wbHN0WlIzUUhBTEhOZDlmcGF5UUtPNmpTZHNPZUpWaTgwWEdiWjBNZnRjcTcwU2hQMzloTVRNY3I4UFg5VzY3STdHdjFLZExjRnpvNGp6MVhqRVNTS1VmOTU5TFdScHhGNkVZWGFkbXZmOVBJWGYtZFFLT3JtWXc?oc=5",
@@ -275,15 +394,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump proposes new tariffs on China, Europe and other trade partners - The Washington Post",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRG9IZXZjbjBEQ2tzam5pT0FPZWNFc2hac3ZURjRUaTJITlQwQmt4RElZVGlnM0luQndHeXdRaGRwTUVVbHVqQlcyZC01OC1adzBLT3JWWlNadmw2N01zR3JZT1VwWG1mVVNaSkNUSWExNTlYRWtCejNRUE1KSXk0TFpjaUt5X0Z4LUFLMzB1c3QtRXNpUVc5UzNMeHY4d2paMjVEVGpveFlpM1BvZWRlZzFR?oc=5",
-   "ts": "Thu, 26 Nov 2026 01:24:25 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump’s Latest Tariffs Revive Focus on Pressuring China - The New York Times",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1odENQTk1RR0JMbTlRYWhYcnh6cGdvcktJUGVNZURvbUFtTHZ0end3RjhpclNNNEF0ZnZFTDVHTy1Vcy1jMF90U240MEZFUURvdkJDN3I2aE55R193X1VjVW9PaU5sVWZvU1Y4dmt5M3ZmeE1YcVE?oc=5",
    "ts": "Thu, 26 Nov 2026 14:00:34 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump proposes new tariffs on China, Europe and other trade partners - The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRG9IZXZjbjBEQ2tzam5pT0FPZWNFc2hac3ZURjRUaTJITlQwQmt4RElZVGlnM0luQndHeXdRaGRwTUVVbHVqQlcyZC01OC1adzBLT3JWWlNadmw2N01zR3JZT1VwWG1mVVNaSkNUSWExNTlYRWtCejNRUE1KSXk0TFpjaUt5X0Z4LUFLMzB1c3QtRXNpUVc5UzNMeHY4d2paMjVEVGpveFlpM1BvZWRlZzFR?oc=5",
+   "ts": "Thu, 26 Nov 2026 01:24:25 GMT"
   },
   {
    "src": "gnews",
@@ -293,15 +412,21 @@
   },
   {
    "src": "gnews",
-   "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNbWY3Z2hNLWJsb3dsYmdKakJjZEVaU21VaTV3WEFZV196bldhMGJEeUlFMHJlSjV2UHU5eFhrTS1BQldGTTdKemhscThySFJfLW55ZE1PUGpFeHN0bUtjaDR5MzNHZ3RVODBhU0IxTnBuNmdySG400gF8QVVfeXFMTkRUVDZGZkdHZ1VDMWpGcWtvc01hVlJwd0lwdDJUYU9OZXV2NjdYRFNTUmprbFRuWEkxd1lrOFJfR1NVbXE3S0dMMXBLNk9qTGlsSFBDVEtqYWxuOXc4WTMzUHFZTENRQlFLeDM3cldOTHpxVlYzR2NNRC1BcQ?oc=5",
-   "ts": "Thu, 26 Nov 2026 07:58:19 GMT"
+   "title": "Bumpier U.S.-China Trade Is Coming - China-US Focus",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdEJNUURnenNwRV9MaTlCUFZOejU2T2xNeTRSTzlOaFBRLTNNcmhrbVdlSjZ6b1g4RDJnSXBuSlJFZ3dzeDdEc3ZlY21ES0lQZFYyWm9TWHBtTm1haUhKaFJnM1JDcjVmRVQyOU5tTmRHM1RzUnl3YXRmM3FVc0RIUzIybw?oc=5",
+   "ts": "Tue, 24 Nov 2026 13:02:14 GMT"
   },
   {
    "src": "gnews",
-   "title": "China’s green energy trading revolution - Financial Times",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNlI4OTVTMWtfbFFWczNWNEZ2MDdON2pwTXJiNjlvbjdSVUlISTY3UWtCSlJLRUNfd3VQcGRzTUVnenh3ak15ZGxxbE12NjFLMHcwR1p3NEw2ZVZlUUh6SDMtRTd6ZkljMGx2VUxXbjQzM2N5QWN3U0drOVA5bndROTh3Z2w?oc=5",
-   "ts": "Sun, 29 Nov 2026 01:17:41 GMT"
+   "title": "Is the US-China trade truce unravelling? Nvidia, rare earths, and the consequences for Europe - European Union Institute for Security Studies |",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR0JBTFRQT0FabnR2aG9IdGswaDg0bEtBakRRZkZMaDFEeXBMNFprVmJzMG9tSE5laHJjcXI3dFljSG5GR0lpTEhqVmt4SV9EcC1PdkdjSHgxNEVTQ2VLQzVjbFJPeTZLZmtGQWVnakVGQkpUNHpCb3RFUlE5WlIta1VJNVAwZDMyZ1lCZHBUMjV5aUU5OExSdWFSWnVaeXRadHJxWDc5SEtyd2x2WTJRVmRKaVI1cDcyd3FB?oc=5",
+   "ts": "Wed, 25 Nov 2026 12:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
+   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -329,135 +454,129 @@
   },
   {
    "src": "gnews",
-   "title": "How Trump's newest tariffs could impact Americans and the economy - PBS",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV3QyRGktREcxdDFwR0lJdlo4VWZtVlFZamtGcnpscFJTZU5fYm56bURqV214SHEyc1ZwWHB2Ti1kWVJOaHlKRWxfTGU1S3hrWUJUWG5oN05nOU94M1hnM01MeHRHWTdhTl9lTU5ta1BTNF85a2pDcnlMTmFNUU41TVlvRWp5VVctQjRyRlk4UXlsOGxUai0tS1VlRi1nSzg?oc=5",
-   "ts": "Wed, 25 Nov 2026 23:50:40 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "How Trump's proposed tariffs for India compare with rival nations - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNazJTSjI3dk40ZnhoM2ZJR2N2eXp0NUFoaWUxNUI4NW9wV19YWEtpd24tS0t5YnFHV2YzSkRmSXdiTnR6cjRuMTROY1d1VlQ2NUR3UjNNMUJkeU5XQVBOeUQ1VnVTQmtQU3BVOUNndHdyeUhvWDcxdmRHMGtheVJCREs4UzdCWS1VVDQwcmdQYWtILXltMHRhN1UxeTVtdGhuMFhpemlOdDRkLTB5?oc=5",
-   "ts": "Thu, 26 Nov 2026 11:10:56 GMT"
+   "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNbWY3Z2hNLWJsb3dsYmdKakJjZEVaU21VaTV3WEFZV196bldhMGJEeUlFMHJlSjV2UHU5eFhrTS1BQldGTTdKemhscThySFJfLW55ZE1PUGpFeHN0bUtjaDR5MzNHZ3RVODBhU0IxTnBuNmdySG400gF8QVVfeXFMTkRUVDZGZkdHZ1VDMWpGcWtvc01hVlJwd0lwdDJUYU9OZXV2NjdYRFNTUmprbFRuWEkxd1lrOFJfR1NVbXE3S0dMMXBLNk9qTGlsSFBDVEtqYWxuOXc4WTMzUHFZTENRQlFLeDM3cldOTHpxVlYzR2NNRC1BcQ?oc=5",
+   "ts": "Thu, 26 Nov 2026 07:58:19 GMT"
   },
   {
    "src": "gdelt",
-   "title": "Letters to the editor – November 29 , 2026",
-   "url": "https://timesofmalta.com/article/letters-editor-november-29-2026.1137741",
-   "ts": "20261129T063000Z"
+   "title": "WHO Chief Urges US to Lift Sanctions on Cuba",
+   "url": "https://arynews.tv/who-chief-urges-us-lift-sanctions-cuba",
+   "ts": "20261129T071500Z"
   },
   {
    "src": "gdelt",
-   "title": "Mike Love , co - founder of Beach Boys and lead singer of  California Girls , has died at 85",
-   "url": "https://www.cbs58.com/news/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-has-died-at-85",
-   "ts": "20261129T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Трамп проигнорировал попытку премьера Японии заговорить с ним на саммите АТЭС РБК",
-   "url": "https://www.rbc.ru/rbcfreenews/6b0ba22df0c406ce2a08392d",
-   "ts": "20261129T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Thank You , Trump , for Making America Great Again ! ",
-   "url": "https://www.phillytrib.com/commentary/thank-you-trump-for-making-america-great-again/article_d32b79e4-3a90-49d7-afe9-22b89a6605de.html",
-   "ts": "20261129T063000Z"
+   "title": "Киевствр будет блокировать входящие звонки на мобильные телефоны : что изменится для абонентов с 1 декабря",
+   "url": "https://www.obozrevatel.com/section-ekonomika-glavnaya/economy/news-ukrayintsyam-blokuvatymut-dzvinky-na-mobilni-telefony-operator-zminyuye-pravyla-vzhe-z-1-hrudnya-29-11-2026.html",
+   "ts": "20261129T071500Z"
   },
   {
    "src": "gdelt",
    "title": "Ex - Philippine President Duterte faces ICC trial over drug war killings as families seek justice",
-   "url": "http://www.cecildaily.com/ap/world/ex-philippine-president-duterte-faces-icc-trial-over-drug-war-killings-as-families-seek-justice/article_ee1834d8-1a56-503a-a84c-7753cf466057.html",
-   "ts": "20261129T063000Z"
+   "url": "http://www.rockymounttelegram.com/news/world/ex-philippine-president-duterte-faces-icc-trial-over-drug-war-killings-as-families-seek-justice/article_6963014e-0b84-5416-ae2a-899a51fc47bb.html",
+   "ts": "20261129T071500Z"
   },
   {
    "src": "gdelt",
-   "title": "Plătești taxe , apoi plătești ca să afli pe ce s - au dus . Proiectul PSD care închide ușa informațiilor publice . Politolog : „ Este un atac iliberal  ",
-   "url": "https://adevarul.ro/politica/platesti-taxe-apoi-platesti-ca-sa-afli-pe-ce-s-au-2575068.html",
-   "ts": "20261129T063000Z"
+   "title": "Spaniards vote in an election dominated by housing issues and potential far - right gains",
+   "url": "http://www.rockymounttelegram.com/news/world/spaniards-vote-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains/article_5461f58e-f59f-5869-a126-7bdd262d28ce.html",
+   "ts": "20261129T071500Z"
   },
   {
    "src": "gdelt",
-   "title": "Beach Boys co - founder Mike Love dies",
-   "url": "https://www.wsfa.com/2026/11/29/beach-boys-co-founder-mike-love-dies-85-reports-say/",
-   "ts": "20261129T063000Z"
+   "title": "Julio Ceballos : Que Dios nos ampare | El Diario Montas",
+   "url": "https://www.eldiariomontanes.es/opinion/julio-ceballos-dios-ampare-20261129073257-nt.html",
+   "ts": "20261129T071500Z"
   },
   {
    "src": "gdelt",
-   "title": "Franche - Comté . Morbier : du lait AOP déclassé et des prix rognés ... sans analyses officielles",
-   "url": "https://www.leprogres.fr/economie/2026/11/29/morbier-du-lait-aop-declasse-et-des-prix-rognes-sans-analyses-officielles",
-   "ts": "20261129T063000Z"
+   "title": "AP News in Brief at 12 : 04 a . m . EST",
+   "url": "http://www.idahostatejournal.com/news/national/ap-news-in-brief-at-12-04-a-m-est/article_b5781a8e-0523-5cfc-b319-69dd23622156.html",
+   "ts": "20261129T071500Z"
   },
   {
    "src": "gdelt",
-   "title": "Иран использовал Starlink для поддержки военных операций против сил США , - The Washington Post CentralAsia . media",
-   "url": "https://centralasia.media/news:2574613/",
-   "ts": "20261129T063000Z"
+   "title": "Trump calls for use of  super intelligence  instead of  artificial intelligence  ",
+   "url": "https://en.apa.az/america/trump-calls-for-use-of-super-intelligence-instead-of-artificial-intelligence-539165",
+   "ts": "20261129T071500Z"
   },
   {
    "src": "gdelt",
-   "title": "WP : Иран использовал Starlink для атак на базы США",
-   "url": "https://charter97.org/ru/news/2026/11/29/707203/",
-   "ts": "20261129T063000Z"
+   "title": "Mike Love , co - founder of Beach Boys and lead singer of  California Girls , has died at 85 | Nation",
+   "url": "http://www.stardem.com/ap/nation/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-has-died/article_494a93bf-66a8-5597-bdf2-42d04d8dd42b.html",
+   "ts": "20261129T071500Z"
   },
   {
    "src": "gdelt",
-   "title": "Трамп вышел из себя из - за нейросетей : Президент США требует сменить их название",
-   "url": "https://news.mail.ru/politics/73277331/",
-   "ts": "20261129T063000Z"
+   "title": "Beach Boys co - founder Mike Love dies aged 85",
+   "url": "https://www.wsiu.org/music/2026-11-29/beach-boys-co-founder-mike-love-dies-aged-85",
+   "ts": "20261129T071500Z"
   },
   {
    "src": "gdelt",
-   "title": "Трамп счёл важным использовать термин « суперинтеллект » вместо « искусственного интеллекта » ",
-   "url": "https://ru.apa.az/amerika/tramp-scyol-vaznym-ispolzovat-termin-superintellekt-vmesto-iskusstvennogo-intellekta-687095",
-   "ts": "20261129T063000Z"
+   "title": "Đóng cửa nhà máy Trung Quốc , hãng điện tử Mỹ tăng gấp đôi quy mô ở Việt Nam , doanh thu tăng hơn 100 % ",
+   "url": "https://cafebiz.vn/dong-cua-nha-may-trung-quoc-hang-dien-tu-my-tang-gap-doi-quy-mo-o-viet-nam-doanh-thu-tang-hon-100-176261129133022997.chn",
+   "ts": "20261129T071500Z"
   },
   {
    "src": "gdelt",
-   "title": "Somali American Uber driver who was assaulted in Minnesota dies from injuries",
-   "url": "https://kfgo.com/2026/11/28/somali-american-uber-driver-who-was-assaulted-in-minnesota-dies-from-injuries/",
-   "ts": "20261129T063000Z"
+   "title": "Mike Love , co - founder of Beach Boys and lead singer of  California Girls , has died at 85 | Nation",
+   "url": "http://www.rockymounttelegram.com/news/national/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-has-died/article_3d3d604b-5652-5e18-b726-1c22cb1b3521.html",
+   "ts": "20261129T071500Z"
   },
   {
    "src": "gdelt",
-   "title": "NYT : ФИФА может упразднить врученную Трампу премию мира",
-   "url": "https://1news.az/news/20261129090029454-NYT-FIFA-mozhet-uprazdnit-vruchennuyu-Trampu-premiyu-mira",
-   "ts": "20261129T063000Z"
+   "title": "Why a US pilot prefers the F - 16 over the F - 22 and F - 35",
+   "url": "https://news.az/news/why-a-us-pilot-prefers-the-f-16-over-the-f-22-and-f-35",
+   "ts": "20261129T071500Z"
   },
   {
    "src": "gdelt",
-   "title": "Mike Love , co - founder of Beach Boys and lead singer of  California Girls , has died at 85 | National News",
-   "url": "https://www.2news.com/news/national/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-has-died/article_d2f6a6ac-e0c5-4a6b-a6c6-b3c6a527ecb9.html",
-   "ts": "20261129T063000Z"
+   "title": "Nifty NBFC Index stocks : Is owning the broader NBFC ecosystem better than owning one stock ? 8 stocks from the NBFC space with upside potential of up to 41 % ",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/is-owning-the-broader-nbfc-ecosystem-better-than-owning-one-stock-8-stocks-from-the-nbfc-space-with-upside-potential-of-up-to-41/articleshow/136260466.cms",
+   "ts": "20261129T071500Z"
   },
   {
    "src": "gdelt",
-   "title": "Congress will be considering Medicare for All . What is it ? ",
-   "url": "https://www.wbaltv.com/article/congress-medicare-for-all-explained/74524600",
-   "ts": "20261129T063000Z"
+   "title": "Украина бьет Россию в пяти морях , дальность ударов достигла 2400 км – NYT",
+   "url": "https://war.obozrevatel.com/section-war/news-ukrayina-rozryvaye-merezhu-shcho-zhyvyt-viyskovu-mashynu-rf-viyna-uzhe-tochytsya-v-pyaty-moryakh-nyt-29-11-2026.html",
+   "ts": "20261129T071500Z"
   },
   {
    "src": "gdelt",
-   "title": "Somali American Uber driver who was assaulted in Minnesota dies from injuries",
-   "url": "https://kelo.com/2026/11/28/somali-american-uber-driver-who-was-assaulted-in-minnesota-dies-from-injuries/",
-   "ts": "20261129T063000Z"
+   "title": "Minaj praises Musk for promising shares of SpaceX stock to kids",
+   "url": "https://www.themarysue.com/elon-musk-promises-two-shares-of-spacex-stock-to-every-child-in-america-then-nicki-minaj-weighs-in-on-the-18-billion-plan/",
+   "ts": "20261129T071500Z"
   },
   {
    "src": "gdelt",
-   "title": "Nghị định số 378 / 2026 / NĐ - CP quy định chi tiết và biện pháp thi hành Luật Phát triển đô thị",
-   "url": "https://baomoi.com/nghi-dinh-so-378-2026-nd-cp-quy-dinh-chi-tiet-va-bien-phap-thi-hanh-luat-phat-trien-do-thi-c56628645.epi",
-   "ts": "20261129T063000Z"
+   "title": "Chips , China , espionage : Nvidia boss to face scrutiny from U . S . Congress",
+   "url": "https://www.digitaljournal.com/article/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-u-s-congress/",
+   "ts": "20261129T071500Z"
   },
   {
    "src": "gdelt",
-   "title": "Ισπανία : Ανοίγουν οι κάλπες με τη μάχη Σάντσεθ – Φεϊχό να κρίνει την επόμενη ημέρα – Προβάδισμα της δεξιάς δείχνουν οι δημοσκοπήσεις",
-   "url": "https://www.inewsgr.com/500/ispania-anoigoun-oi-kalpes-me-ti-machi-santseth--feicho-na-krinei-tin-epomeni-imera--provadisma-tis-dexias-deichnoun-oi-dimoskopiseis.htm",
-   "ts": "20261129T063000Z"
+   "title": "Beach Boys co - founder Mike Love dies aged 85",
+   "url": "https://www.wvxu.org/news-from-npr/2026-11-29/beach-boys-co-founder-mike-love-dies-aged-85",
+   "ts": "20261129T071500Z"
   },
   {
    "src": "gdelt",
-   "title": "Ukraine restricts media coverage of Russian attack damage , repair timelines at energy sites ahead of winter",
-   "url": "https://aninews.in/news/world/europe/ukraine-restricts-media-coverage-of-russian-attack-damage-repair-timelines-at-energy-sites-ahead-of-winter20261129093545/",
-   "ts": "20261129T054500Z"
+   "title": "허프포스트코리아",
+   "url": "https://www.huffingtonpost.kr:443/article/262494",
+   "ts": "20261129T071500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Spaniards vote in an election dominated by housing issues and potential far - right gains",
+   "url": "http://www.stardem.com/ap/world/spaniards-vote-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains/article_e529ad14-f454-51c2-8276-192d3bac0b24.html",
+   "ts": "20261129T071500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Iran allegedly uses Starlink to attack American troops",
+   "url": "https://www.themarysue.com/us-government-smuggles-thousands-of-starlink-terminals-into-iran-then-the-country-allegedly-uses-the-tech-to-attack-american-troops/",
+   "ts": "20261129T071500Z"
   }
  ]
 }

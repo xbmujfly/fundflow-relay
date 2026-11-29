@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-29T15:00:59Z",
+ "ts": "2026-11-29T15:15:57Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -29,13 +29,13 @@
    "err": "HTTPError: HTTP Error 403: Forbidden"
   },
   "gnews": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -340,124 +340,124 @@
    "ts": "Wed, 7 Oct 2026 18:00:00 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "Perks used to get healthcare workers to rural Hawaii areas with a catch",
-   "url": "https://www.hawaiitribune-herald.com/2026/11/29/hawaii-news/perks-used-to-get-healthcare-workers-to-rural-hawaii-areas-with-a-catch/",
-   "ts": "20261129T143000Z"
+   "src": "gnews",
+   "title": "Republicans have tried not to break with Trump on trade. It's getting harder. - Politico",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wbHN0WlIzUUhBTEhOZDlmcGF5UUtPNmpTZHNPZUpWaTgwWEdiWjBNZnRjcTcwU2hQMzloTVRNY3I4UFg5VzY3STdHdjFLZExjRnpvNGp6MVhqRVNTS1VmOTU5TFdScHhGNkVZWGFkbXZmOVBJWGYtZFFLT3JtWXc?oc=5",
+   "ts": "Sat, 28 Nov 2026 19:00:00 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village - Grenada Chronicle – Daily Grenada And Caribbean News",
-   "url": "https://grenadachronicle.com/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village/",
-   "ts": "20261129T143000Z"
+   "src": "gnews",
+   "title": "China and other US trading partners hit back at Trump's new tariff plans - ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZHEyWGNGaUVkTzJNblpLLTJDVVhCWkJlOXdpNUpVbU5KSlo0SnNqN0pXSTRKQWZGU1dZX0EtakpDWTdPZHhDZkZIaFp1MlRWSG10RkZnLUdoNjAtSksydjZVMExWTUpoOXZLWTdteS1EYTBnbmNqalg1ZktWVGF2aUl4UlotS3BFRnA1a3pvdXNhd9IBlwFBVV95cUxOR3VPUGxOSXRDSzRVT0tjcUdEaFAwSHo2dEZ2aE9VUDZxY283Q2R4SjNVcUpzZmR1RGFWTnBRTzBKWVRKeXo4VHI1eHkyNTl5X1dhcHMtMXRXNHBqVmxhTk82d3VFWThsaHJUOTNQNmtxUnBWNjNNQUwxX2h0TXRDdzFWT0d6QW5kUFJDcE9oUUY2LXVnZ1ZN?oc=5",
+   "ts": "Fri, 27 Nov 2026 02:57:26 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "Editorial : Under the cover of Thanksgiving , Gov JB Pritzker makes a nakedly political decision",
-   "url": "https://www.chicagotribune.com/2026/11/29/editorial-under-the-cover-of-thanksgiving-gov-jb-pritzker-makes-a-nakedly-political-decision/",
-   "ts": "20261129T143000Z"
+   "src": "gnews",
+   "title": "Trump proposes a new wave of tariffs on China, E.U. and other trade partners - NBC News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSEhIWkhHU2FmSW5HZm1STUdfNlgzRWF6TXR1Njc2cDZ5SXF0RmVSY2NyS2tIQmJxWHlTZTJxVTg1bmI5YzcxemluVXFFdVZEUW1xUHZuTXhQN2ZaTjVtMzl0bEdwcGFNTFR5aU0wLTY3cDVJbnpXMjVQVWItMUoyOGVQakp1OHpocUlJWmc3ZWxZM1NHUWFiT2NsMXA2TXM?oc=5",
+   "ts": "Wed, 25 Nov 2026 13:58:10 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "Cât plătești pentru vacanța de iarnă la munte cu copilul",
-   "url": "https://financiarul.ro/timp-liber/cand-incepe-vacanta-de-iarna-2026-2027-si-cat-platesti-pentru-sapte-nopti-la-munte-cu-copilul/",
-   "ts": "20261129T143000Z"
+   "src": "gnews",
+   "title": "Trump embraced Xi, then slapped new tariffs on China: What’s his game plan? - Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMXRrMjFFcHlmR0hqa0dhQ3UzLTlXZi1BdEphd1VMYVQ2Um1rMlp1bzVtNmFGcWNqdEZlZ3o0bTRLMEJoa3E5MTZRRkdITmhxQlpOM19QbnNhZ2RUZ1F1ZGdNSWdBVDk3SDRJQTc0ZHV4Z2ljU1ZRTUFUdm4zRmZiYmZoamtuYWt0cFRCWElNLVY2T2V1clVlVWdMLXltWThmZGtQZWJ2OElxd3BvTS1sSzl2Xy1ma2Zm0gG-AUFVX3lxTE05bWo1cEplMVQtNjlEaERCcXJpRU1YN3NocHEzWF9nVXUyMG1CNXhZbVR6Y215N1BQaXZ1dzZVWkRsc0lEV3p3ajZTUVRCVDdtNGR0TFVlU3NCOGFQdmhrX1FwOFdNY3RHaHAtb3hoTlcyLUt1eHRyenNZcVJDY053MDV1REFOZ1k5dDM3X0FtNWpkZ0daR2Q3QWZ2V054b2xQVnBfYVFNSDJ5ZUlHREdMLXZsazBTZXJCZ0FNV2c?oc=5",
+   "ts": "Fri, 27 Nov 2026 12:56:54 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "States to drive 15 - fold expansion in energy storage for round - the - clock power supply",
-   "url": "https://aninews.in/news/business/states-to-drive-15-fold-expansion-in-energy-storage-for-round-the-clock-power-supply20261129174010/",
-   "ts": "20261129T143000Z"
+   "src": "gnews",
+   "title": "New Tariffs on China Risk Undermining Trade Truce With U.S. - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWUcwQ3JjLUlNWjhSZnFuYWMzVEFGd0RMR2lZT2VmWUdBejNHckpxbWFSb0lsTUNuTzktdm9qTk94eTgxMXFRQkplOTdZZkFDSEVaUkVZcWFfb1lEMTNEVzFHd013bXhoRFU4ajZjOTB0UXFhM1FacVliRVdqcFY5dG11UURVYmFZang5ZEpaZEVCazhBMjFz?oc=5",
+   "ts": "Thu, 26 Nov 2026 08:42:00 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "Ισραήλ : Το « σωσίβιο » Χέρτσογκ στον Νετανιάχου για τη δίκη διαφθοράς",
-   "url": "https://www.topontiki.gr/2026/11/29/israil-to-sosivio-chertsogk-ston-netaniachou-gia-ti-diki-diafthoras/",
-   "ts": "20261129T143000Z"
+   "src": "gnews",
+   "title": "Trump tariffs: Trade partners threaten retaliation - FOX 10 Phoenix",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQbmVaano2dkRuZUNTWnptVUpMWXQtU19fWWlvMjBERE5hUE52S3JBUllVRmZxQWx6UTBFcW5EY25WZVdJYVNtWFpsNm0tdkFfNk5Yb3VRTUI2eE1RS0hzYUVRLXdMZ9IBa0FVX3lxTE9hSGVMaGtybW92WGU1YWt5elRxbzA2aWxvZGZwRGNqZEJjZHA5aFZ0SU8tNTZTZjB2WjZuZmM4bmlIbGpaYjNKU0hNV0gwamswS1d6YldsUUNSdmFmbDR4OEktbGZ2WlFxWWFR?oc=5",
+   "ts": "Sun, 29 Nov 2026 01:28:38 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "Mike Love , co - founder of Beach Boys and lead singer of  California Girls , has died at 85 – KTBB News , Weather , Talk",
-   "url": "https://ktbb.com/post/?p=1565093",
-   "ts": "20261129T143000Z"
+   "src": "gnews",
+   "title": "Trump unveils new tariffs over excess industrial capacity, undeterred by midterms defeat - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcjZ1MUw5RG5fdk0tUjNTRFNIRzl5amR0VklFSzdTOUlUS2hxNWk5aV9xcm5VWmQtZGRkdXVKMWZ3Um5qZHluSFp4MGNIdHNETlZPck1RcmJmUC1oZHFtWFdYT29PbkdjUU1IbjQyWE9GRFJZdXFwTVFRMEtDcl81bXpDS3RHSHNka3VSbGlHNmNFV09uMTE1aExBRVkxUldZUmpwX3hYdGduS1BJcW1QRlY4ZjdyYkZyWTI0dVBB?oc=5",
+   "ts": "Thu, 26 Nov 2026 01:02:52 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "Column : A Chicago Bears player and a legendary writer bond",
-   "url": "https://www.chicagotribune.com/2026/11/29/chicago-bears-cubs-blackhawks-high-schools/",
-   "ts": "20261129T143000Z"
+   "src": "gnews",
+   "title": "China and Brazil Lead Pushback Against Trump’s ‘Unacceptable’ Tariff Threats - Time Magazine",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd0o3Tl9wSlp6TkNJeGc2VW5oT1hPeHR2dGZpcnIzSkF2N3R2REt1WTZxZXNoeGVOZjZUZWo5dVNzQ0RFUVVLOXM3cmVRX0tIY3ZfU09KSXBhY3NqNzlHaHJzUUk5MmdsbEE4cW5SN3k3Nk0yRUt1bUJLV1UwXzhodkNYTXFUZDZmc0x4bg?oc=5",
+   "ts": "Thu, 26 Nov 2026 18:42:35 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "Beach Boys co - founder Mike Love dies at 85",
-   "url": "https://www.turnto23.com/obituaries/beach-boys-co-found-mike-love-dies-at-85",
-   "ts": "20261129T143000Z"
+   "src": "gnews",
+   "title": "Trump’s Latest Tariffs Revive Focus on Pressuring China - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1odENQTk1RR0JMbTlRYWhYcnh6cGdvcktJUGVNZURvbUFtTHZ0end3RjhpclNNNEF0ZnZFTDVHTy1Vcy1jMF90U240MEZFUURvdkJDN3I2aE55R193X1VjVW9PaU5sVWZvU1Y4dmt5M3ZmeE1YcVE?oc=5",
+   "ts": "Thu, 26 Nov 2026 14:00:34 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "Gov . Gavin Newsom took on homelessness . As he exits , California crisis remains",
-   "url": "https://www.wutc.org/2026-11-29/gov-gavin-newsom-took-on-homelessness-as-he-exits-californias-crisis-remains",
-   "ts": "20261129T143000Z"
+   "src": "gnews",
+   "title": "Trump proposes new tariffs on China, Europe and other trade partners - The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRG9IZXZjbjBEQ2tzam5pT0FPZWNFc2hac3ZURjRUaTJITlQwQmt4RElZVGlnM0luQndHeXdRaGRwTUVVbHVqQlcyZC01OC1adzBLT3JWWlNadmw2N01zR3JZT1VwWG1mVVNaSkNUSWExNTlYRWtCejNRUE1KSXk0TFpjaUt5X0Z4LUFLMzB1c3QtRXNpUVc5UzNMeHY4d2paMjVEVGpveFlpM1BvZWRlZzFR?oc=5",
+   "ts": "Thu, 26 Nov 2026 01:24:25 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "Who sending the most LGBTQ+ lawmakers to Sacramento , DC ? It not the Bay Area – San Bernardino Sun",
-   "url": "https://www.sbsun.com/2026/11/29/whos-sending-the-most-lgbtq-lawmakers-to-sacramento-dc-its-not-the-bay-area/",
-   "ts": "20261129T143000Z"
+   "src": "gnews",
+   "title": "Why Trump’s Trade War May Benefit Canada in the Long Run - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUUpCVmZTdFlpRHVKQUMtR3VjUXRxUXprOFlFanpJa0xrY1FqRGVnMjlnOG00TkhVdmt1elBLUmJ5dUZGMVNnV0FsUlJnS3lHdlFkYWROWGktUjVTT19fZVV1NFp5eEhXdlU0NWtOLXpQakdnYXlyRXlMUWVwMTFFX0laeVl1MXNyaUJSU0VKaFdVcVpNTHVUWHB1T3RrTURDN3JmelRYTHR6cXc?oc=5",
+   "ts": "Thu, 26 Nov 2026 22:22:43 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "Beach Boys co - founder Mike Love dies",
-   "url": "https://www.ksfr.org/npr-news/2026-11-28/beach-boys-co-founder-mike-love-dies",
-   "ts": "20261129T143000Z"
+   "src": "gnews",
+   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
+   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "This Colorado Republican sees himself as  low drama  and hard - working . It might have saved his job",
-   "url": "https://www.niagarafallsreview.ca/news/world/united-states/this-colorado-republican-sees-himself-as-low-drama-and-hard-working-it-might-have-saved-his-job/article_03b0bf45-f9cc-50dd-a76a-86bcaea292f9.html",
-   "ts": "20261129T143000Z"
+   "src": "gnews",
+   "title": "Is the US-China trade truce unravelling? Nvidia, rare earths, and the consequences for Europe - European Union Institute for Security Studies |",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR0JBTFRQT0FabnR2aG9IdGswaDg0bEtBakRRZkZMaDFEeXBMNFprVmJzMG9tSE5laHJjcXI3dFljSG5GR0lpTEhqVmt4SV9EcC1PdkdjSHgxNEVTQ2VLQzVjbFJPeTZLZmtGQWVnakVGQkpUNHpCb3RFUlE5WlIta1VJNVAwZDMyZ1lCZHBUMjV5aUU5OExSdWFSWnVaeXRadHJxWDc5SEtyd2x2WTJRVmRKaVI1cDcyd3FB?oc=5",
+   "ts": "Wed, 25 Nov 2026 12:00:00 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "SpaceX shares for every American child , Musk says",
-   "url": "http://www.philippinetimes.com/news/279461176/spacex-shares-for-every-american-child-musk-says",
-   "ts": "20261129T143000Z"
+   "src": "gnews",
+   "title": "How Trump's newest tariffs could impact Americans and the economy - PBS",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV3QyRGktREcxdDFwR0lJdlo4VWZtVlFZamtGcnpscFJTZU5fYm56bURqV214SHEyc1ZwWHB2Ti1kWVJOaHlKRWxfTGU1S3hrWUJUWG5oN05nOU94M1hnM01MeHRHWTdhTl9lTU5ta1BTNF85a2pDcnlMTmFNUU41TVlvRWp5VVctQjRyRlk4UXlsOGxUai0tS1VlRi1nSzg?oc=5",
+   "ts": "Wed, 25 Nov 2026 23:50:40 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "What the China summit actually produced besides a photo op",
-   "url": "https://www.niagarafallsreview.ca/opinion/contributors/janice-stein-on-what-the-china-summit-actually-produced-besides-a-photo-op/article_0f6ff376-e5a4-5d31-9177-75d8efb5d61c.html",
-   "ts": "20261129T143000Z"
+   "src": "gnews",
+   "title": "Trump announces new trade tariffs: Which countries are affected? - Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeEJUV292VEZ6TjdJalc2UkRBWGVDaUVVa1ZyMFZGbE5kakN2VTA2bnNuSUFsNVJSZE9jMTdnVDFEZExLbEhLcy1oTHRkbV9GYzdzV05vREFrNXM5RWRTS1lGdTZzMUhTQzRoQ2FqNW9oakZNT0l0R3RyTjZrMkZkeDlKVjFiaFB2a09wRWp4Q050eXNib1M1U3hLNndVQW12cE9KbFBtYWRyaGJj0gGyAUFVX3lxTE1zaEVXa2ZXOGhyOHJ1Yk1SSENISGhHZVpwekNrMGpkaENvVTNuT1lmN01ESWZSeUVCelJKbGlEV203eWRXLTdjRGU3Ny1vOG85OVBOSklDN1dPRWdpSHRrQ2JmWlNxR2FNYTF4V19mRjhPemsxcnJsZkJqU2haVkRoNzNkdFFRdkI5YzRRcVBVbV9VUzRmVFdPaThCQVNHTXdxaGFkVmJJLWNMOXRqZzN5UXc?oc=5",
+   "ts": "Wed, 25 Nov 2026 15:00:52 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "France election rules bar big spenders like Musk , can derail maverick runs for presidency",
-   "url": "https://www.koat.com/article/frances-election-bar-big-spender-presidency/74556567",
-   "ts": "20261129T143000Z"
+   "src": "gnews",
+   "title": "Trump Administration Unveils New Tariffs for Dozens of Countries, Citing Unfair Practices - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkN05tSHVLN1V3cFRSaUY1d0l6MGkyY1dhRnN6R08tWW5uSm91eXlXQ1VHXzhnMEZpNHQtR0QzYWI5NHlFcjg4bFBhN0ZyMXZZQU9oQUJlVzNwUERxRFFWQThTOXMzM1laQjQzSXNjeXNlUnNGT3Zv?oc=5",
+   "ts": "Wed, 25 Nov 2026 13:17:38 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "Предложение Зеленского о прекращении огня : ослабление позиций , ответ России",
-   "url": "https://ura.news/news/1053148377",
-   "ts": "20261129T143000Z"
+   "src": "gnews",
+   "title": "Watch How Canada May Be Winning Trump’s Trade War - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNzJ3STJlSnpxSTZLaWJfNFoxazBkSGpTUFhJMmd3d1JjUDNMZVNMUmRWRUxQYXZ4OU9uemhoSmNwQ1ZqYTZ0d2pnTUltY3g5aUZUSXBMZzZYYTdsbHAteDEyYnlMYTNMY1NfYW0xZGlUVkV3cURQd3dsZ3ppbDNfX3lqRjNuemVPTTZyTEsxVEotRk5sMzFtQ3V5UnkzY28?oc=5",
+   "ts": "Thu, 26 Nov 2026 22:04:18 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "Мэттью Макконахи может стать президентом США : биография , фильмы , « Оскар » и планы в политике",
-   "url": "https://ura.news/articles/1053148359",
-   "ts": "20261129T143000Z"
+   "src": "gnews",
+   "title": "Are Trump’s tariffs aimed at securing US-friendly trade deals? - Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdWVQTU9Bem1UcHdtT2s5T005dlJvaDZfMTZ3aTQ1UHpDVUNMbERrRTFpQ0pKNFI0alRqWWp6ODBNYTJuSVNIX2JBMEpDRFh2RmlvYkNISXByQlJrR0dvb1BvQ0hxZmlPSXhtY3FfZjB6eUl0S0dtb2hxcHJwZ2U3X3ZudWpyMFRodlVackNmbU5DOVJENVhmS0s5bzQ2Z3BSMEdyZNIBqgFBVV95cUxPc2NjTE95RV9JMXdFTy1CdVNSdm1mRUt3cGxydjdid21HVFAza2pLcGRiY2FzOEUxeHhKNHZRcjdFeHRxQ0h5ZjYzZHRFWWhMSTFqSnJmVU9BNnB5WnB4VGpYN2Z3RU5vT24wVlhQeXpqYURoWnlXLW5QbXNvWS1DSzd5VGVNM0dPcnkyQkE1NEJCRlROejRDaE0tSXR0aXFYakJyMVNQYkRyZw?oc=5",
+   "ts": "Thu, 26 Nov 2026 11:16:29 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "SNCF : une femme handicapée reçoit une amende de 100 euros dans un TER , la compagnie finit par lannuler",
-   "url": "https://econostrum.info/sncf-femme-handicapee-amende/",
-   "ts": "20261129T143000Z"
+   "src": "gnews",
+   "title": "Pakistan’s donkey trade to China puts rural livelihoods at risk - Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTEtQMWo1dTd5dWpGRFpzeW8tRnYtM0duallUb2JuNmxkM3FLMVJybkZGMnJQSU5SZ3pzTVFWSTdDR3dQTHR1eVVTMlNxbkJLd20wNDlYOXNXa0JLNmJWWVRfLW5uM3pPcERxTldobzR0aWE2cDFGRHU4SEJYYzRWRi1ERVU2TkxtUVI3RjRNNEJoRFBRMm9BaUlQdXR5MHlFMm9ZVjBOa9IBrAFBVV95cUxQYUw0R0ZDbzlIY1RlUmlwT0RBLU1XN2lraUFGUjVYSkE3NkxvVU5ZWVZsQTJJSGw4YXUwZUlxSnd3WEM2MURMbnV6WUdzYkVfRlkyOUY2dVk3QXYzeXI2b0xNTDIzU21yTXJXLUJjUnllN0YwZ1RQWUQ5NHpnVkxkUzdsTmthb051LUNqNzE5RHpZNmpEb2VfNlFrakt4TEI4VXRaVE40NkpBUWR4?oc=5",
+   "ts": "Sun, 29 Nov 2026 09:45:46 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "Как привлечь инвестора из ОАЭ или Катара : три модели партнерства",
-   "url": "https://forbes.kz/articles/kak-privlech-investora-iz-oae-ili-katara-tri-modeli-partnerstva-0b22f6",
-   "ts": "20261129T143000Z"
+   "src": "gnews",
+   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
+   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
   }
  ]
 }

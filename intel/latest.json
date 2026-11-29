@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-29T05:15:36Z",
+ "ts": "2026-11-29T05:30:35Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -448,135 +449,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump set to add new sweeping tariffs, undeterred by midterms defeat - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNklFaE54bEV6OGdKT29ScUxHUlZwRDNyREJ0MzBSZzZGdnptTkVxaXNHeWx2WjFWYVMzMzdMeU92dC1PVmYyZ1BTT3lCTWVRVnJ5ODFEb0NXYWpDd1ZQUlg4bkZ5QVAyck9KQUhMbldjY2FqMmtsZGs3MTFUY0xLZm9wMWRRTFAyS3VvZUZ6Wnk0VzlxTjR3VS1GSkJ1S3VCU2xmZ09FX1E5dUVjTUhfR21wMG1pcktxdGc?oc=5",
-   "ts": "Wed, 25 Nov 2026 12:07:49 GMT"
+   "title": "How Trump's newest tariffs could impact Americans and the economy - PBS",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV3QyRGktREcxdDFwR0lJdlo4VWZtVlFZamtGcnpscFJTZU5fYm56bURqV214SHEyc1ZwWHB2Ti1kWVJOaHlKRWxfTGU1S3hrWUJUWG5oN05nOU94M1hnM01MeHRHWTdhTl9lTU5ta1BTNF85a2pDcnlMTmFNUU41TVlvRWp5VVctQjRyRlk4UXlsOGxUai0tS1VlRi1nSzg?oc=5",
+   "ts": "Wed, 25 Nov 2026 23:50:40 GMT"
   },
   {
    "src": "gnews",
    "title": "Trump’s tariffs have become America’s new normal - Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkRXTlVRWkRPclk0V1VrRkJ5eVIwUlh3YzdSVVQxb3FaLW9seFBGZEVGTVY4TzZMTFl4QU0zOURPSGdEQTBXdnUxaVNnOWdUNm03dk9CdTA5SUIxaGd1Q3BkS0t0d1ptdVlDeWV6WUtsdTZ2X0p6VUVBa1EtQ0NTVmU4RnpsVUg4UWZVTkk3TGVuN25ZWXdV0gGcAUFVX3lxTE1CbzQ4NGhaaDhwODNKdjZmT2JVaTRmTTVpQUZjVTBaYTNaVGJIbWdZVE04LUVQUkxwWlduN1VJc3dkNzRfcUIzU29FSmd4N084N1B5OUNrMzNkZlJ6LTYzMnlnRDVpRmN6S2ttdFpGRVp0Wm5OOU9sYkw2Mmpkc2dyeUpLSVhpLVpNMEc5WFJZOUc1bnhnUWZhNkJRaA?oc=5",
    "ts": "Sat, 28 Nov 2026 06:58:56 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "What is causing America recent outages - The Economic Times",
-   "url": "https://economictimes.indiatimes.com/the-economist/what-is-causing-americas-recent-outages/articleshow/136194011.cms",
-   "ts": "20261129T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Eskom new nuclear build might fetch R1 . 6 - trillion bill",
-   "url": "https://www.timeslive.co.za/news/business/2026-11-29-eskoms-new-nuclear-build-might-fetch-r16-trillion-bill/",
-   "ts": "20261129T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Francesca Albanese , UN special rapporteur on West Bank and Gaza , leaves Costa Rica after being denied entry , arrives in Mexico",
-   "url": "https://abc7chicago.com/post/francesca-albanese-special-rapporteur-west-bank-gaza-leaves-costa-rica-being-denied-entry-arrives-mexico/20097565/",
-   "ts": "20261129T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Midwest economy stagnant ahead of possible December Fed rate hike",
-   "url": "https://www.fox6now.com/news/midwest-economy-stagnant-ahead-possible-december-fed-rate-hike",
-   "ts": "20261129T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Kansas realtor accused of numerous financial crimes",
-   "url": "https://jcpost.com/posts/d8d0c28c-19d5-4dba-a906-c8936bb8e3df",
-   "ts": "20261129T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Years after Sandy Hook massacre , U . S . Supreme Court case targets assault weapons ban",
-   "url": "https://www.spokesman.com/stories/2026/nov/28/years-after-sandy-hook-massacre-us-supreme-court-c/",
-   "ts": "20261129T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Saturday Final Word",
-   "url": "https://hotair.com/ed-morrissey/2026/11/28/saturdays-final-word-n3821407",
-   "ts": "20261129T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "| ParlamentniListy . cz – politika ze všech stran",
-   "url": "https://www.parlamentnilisty.cz/nastaveni-souhlasu?r=%2farena%2fmonitor%2fVerejne-sbirky-Nekdo-sbira-prachy-na-zbrane-a-valku-jiny-na-pritele-v-nouzi-800094",
-   "ts": "20261129T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Offensive launched to target regs for gun suppressors * WorldNetDaily * by Harold Hutchison , Daily Caller News Foundation",
-   "url": "https://www.wnd.com/2026/11/offensive-launched-target-regs-gun-suppressors/",
-   "ts": "20261129T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Did Iran use Starlink for its deadly attacks on US forces ? Here what a new report claims about Elon Musk troubled satellite internet service",
-   "url": "https://economictimes.indiatimes.com/world/us/did-iran-use-starlink-for-its-deadly-attacks-on-us-forces-heres-what-a-new-report-claims-about-elon-musks-troubled-satellite-internet-service/articleshow/136258465.cms",
-   "ts": "20261129T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Spain heads into decisive election on Nov 29 as Sanchez faces possible conservative shift",
-   "url": "http://www.middleeaststar.com/news/279471922/spain-heads-into-decisive-election-on-nov-29-as-sanchez-faces-possible-conservative-shift",
-   "ts": "20261129T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Crime and Punishment on the International Level",
-   "url": "https://www.pressenza.com/2026/11/crime-and-punishment-on-the-international-level/",
-   "ts": "20261129T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Bummer : Trump Is Bad Man For Stopping Guatemalan Climate ( scam ) Refugees » Pirate Cove",
-   "url": "https://www.thepiratescove.us/2026/11/28/bummer-trump-is-bad-man-for-stopping-guatemalan-climate-scam-refugees/comment-page-1/",
-   "ts": "20261129T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Iran Used Elon Musk Starlink to Attack US Forces : Report",
-   "url": "https://www.newsweek.com/iran-used-elon-musks-starlink-to-attack-us-forces-report-12776137",
-   "ts": "20261129T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump to break ground on TSMC Arizona expansion , expected to generate 21 , 000 jobs",
-   "url": "http://www.middleeaststar.com/news/279471926/trump-to-break-ground-on-tsmc-arizona-expansion-expected-to-generate-21000-jobs",
-   "ts": "20261129T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "| ParlamentniListy . cz – politika ze všech stran",
-   "url": "https://www.parlamentnilisty.cz/nastaveni-souhlasu?r=%2farena%2fmonitor%2fRozhovory-PL-Petr-Robejsek-800191",
-   "ts": "20261129T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump tariffs and the Pacific – Islands Business",
-   "url": "https://islandsbusiness.com/features/trumps-tariffs-and-the-pacific/",
-   "ts": "20261129T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "The GOP Majority Should Go Out in Glory",
-   "url": "https://hotair.com/headlines/2026/11/28/the-gop-majority-should-go-out-in-glory-n3821376",
-   "ts": "20261129T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Después de todo , la gratuidad sí merece ser evaluada",
-   "url": "https://www.elmostrador.cl/noticias/opinion/columnas/2026/11/29/despues-de-todo-la-gratuidad-si-merece-ser-evaluada/",
-   "ts": "20261129T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Rudy Giuliani Defines the Presidential Medal of Freedom",
-   "url": "https://hotair.com/headlines/2026/11/28/rudy-giuliani-defines-the-presidential-medal-of-freedom-n3821379",
-   "ts": "20261129T041500Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-29T14:45:58Z",
+ "ts": "2026-11-29T15:00:59Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -31,7 +31,7 @@
   "gnews": {
    "ok": false,
    "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "gdelt": {
    "ok": true,
@@ -341,123 +341,123 @@
   },
   {
    "src": "gdelt",
-   "title": "Зеленский : Украина готова к прекращению огня по линии фронта",
-   "url": "https://www.svoboda.org/a/zelenskiy-ukraina-gotova-k-razdelu-po-linii-fronta/33907931.html",
-   "ts": "20261129T141500Z"
+   "title": "Perks used to get healthcare workers to rural Hawaii areas with a catch",
+   "url": "https://www.hawaiitribune-herald.com/2026/11/29/hawaii-news/perks-used-to-get-healthcare-workers-to-rural-hawaii-areas-with-a-catch/",
+   "ts": "20261129T143000Z"
   },
   {
    "src": "gdelt",
-   "title": "Sanayi siteleri hurda araç mezarlığına döndü ! 9 bin 440 liralık ceza da yetmedi",
-   "url": "https://www.turkiyegazetesi.com.tr/yasam/sanayi-siteleri-hurda-arac-mezarligina-dondu-9-bin-440-liralik-ceza-da-yetmedi-1832464",
-   "ts": "20261129T141500Z"
+   "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village - Grenada Chronicle – Daily Grenada And Caribbean News",
+   "url": "https://grenadachronicle.com/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village/",
+   "ts": "20261129T143000Z"
   },
   {
    "src": "gdelt",
-   "title": "  Linflation dans lalimentaire est inévitable  : pourquoi les prix risquent fort daugmenter au supermarché dans les prochains mois",
-   "url": "https://www.nouvelobs.com/economie/20261129.OBS121444/l-inflation-dans-l-alimentaire-est-inevitable-pourquoi-les-prix-risquent-fort-d-augmenter-au-supermarche-dans-les-prochains-mois.html",
-   "ts": "20261129T141500Z"
+   "title": "Editorial : Under the cover of Thanksgiving , Gov JB Pritzker makes a nakedly political decision",
+   "url": "https://www.chicagotribune.com/2026/11/29/editorial-under-the-cover-of-thanksgiving-gov-jb-pritzker-makes-a-nakedly-political-decision/",
+   "ts": "20261129T143000Z"
   },
   {
    "src": "gdelt",
-   "title": "Rywale Trumpa chcą obejść filibuster . Szukają czterech głosów",
-   "url": "https://wiadomosci.onet.pl/swiat/rywale-trumpa-chca-obejsc-filibuster-szukaja-czterech-glosow/eekyd9n",
-   "ts": "20261129T141500Z"
+   "title": "Cât plătești pentru vacanța de iarnă la munte cu copilul",
+   "url": "https://financiarul.ro/timp-liber/cand-incepe-vacanta-de-iarna-2026-2027-si-cat-platesti-pentru-sapte-nopti-la-munte-cu-copilul/",
+   "ts": "20261129T143000Z"
   },
   {
    "src": "gdelt",
-   "title": "Spaniards vote in contentious election that could see far - right gains",
-   "url": "https://www.wmra.org/2026-11-29/spaniards-vote-in-contentious-election-that-could-see-far-right-gains",
-   "ts": "20261129T141500Z"
+   "title": "States to drive 15 - fold expansion in energy storage for round - the - clock power supply",
+   "url": "https://aninews.in/news/business/states-to-drive-15-fold-expansion-in-energy-storage-for-round-the-clock-power-supply20261129174010/",
+   "ts": "20261129T143000Z"
   },
   {
    "src": "gdelt",
-   "title": "नवंबर में विदेशी निवेशकों का ₹1 . 54 लाख करोड़ का निवेश : 2020 का ₹60 , 358 करोड़ का पुराना रिकॉर्ड टूटा , 2026 की निकासी घटकर ₹1 . 41 लाख करोड़ पर आई - FPI Investment Record",
-   "url": "https://www.bhaskar.com/g/business/news/fpi-investment-record-india-stock-market-november-data-update-139835799.html",
-   "ts": "20261129T141500Z"
+   "title": "Ισραήλ : Το « σωσίβιο » Χέρτσογκ στον Νετανιάχου για τη δίκη διαφθοράς",
+   "url": "https://www.topontiki.gr/2026/11/29/israil-to-sosivio-chertsogk-ston-netaniachou-gia-ti-diki-diafthoras/",
+   "ts": "20261129T143000Z"
   },
   {
    "src": "gdelt",
-   "title": "5 ways states could expand voting access after Democrat election gains",
-   "url": "https://www.wmra.org/2026-11-29/5-ways-states-could-expand-voting-access-after-democrats-election-gains",
-   "ts": "20261129T141500Z"
+   "title": "Mike Love , co - founder of Beach Boys and lead singer of  California Girls , has died at 85 – KTBB News , Weather , Talk",
+   "url": "https://ktbb.com/post/?p=1565093",
+   "ts": "20261129T143000Z"
   },
   {
    "src": "gdelt",
-   "title": "Iran Used SpaceX Starlink in Attacks on US Forces – Washington Post",
-   "url": "https://www.kyivpost.com/post/91530",
-   "ts": "20261129T141500Z"
+   "title": "Column : A Chicago Bears player and a legendary writer bond",
+   "url": "https://www.chicagotribune.com/2026/11/29/chicago-bears-cubs-blackhawks-high-schools/",
+   "ts": "20261129T143000Z"
   },
   {
    "src": "gdelt",
-   "title": "Har fått flybilletter for over 600 . 000 kroner : Slik blir du en god bonusjeger",
-   "url": "https://www.abcnyheter.no/smarte-valg/har-fatt-flybilletter-for-over-600000-kroner-slik-blir-du-en-god-bonusjeger/1742275",
-   "ts": "20261129T141500Z"
+   "title": "Beach Boys co - founder Mike Love dies at 85",
+   "url": "https://www.turnto23.com/obituaries/beach-boys-co-found-mike-love-dies-at-85",
+   "ts": "20261129T143000Z"
   },
   {
    "src": "gdelt",
-   "title": "Cash or Quick Pass ? Choosing a Costa Rica Toll Lane in a Rental Car – The Costa Rican Times",
-   "url": "https://www.costaricantimes.com/costa-rica-toll-lanes-rental-car/79534",
-   "ts": "20261129T141500Z"
+   "title": "Gov . Gavin Newsom took on homelessness . As he exits , California crisis remains",
+   "url": "https://www.wutc.org/2026-11-29/gov-gavin-newsom-took-on-homelessness-as-he-exits-californias-crisis-remains",
+   "ts": "20261129T143000Z"
   },
   {
    "src": "gdelt",
-   "title": "Poverty , abject poverty and statistics",
-   "url": "https://www.dw.com/en/why-are-there-so-many-systems-for-tracking-inequality-and-deprivation/a-80027986",
-   "ts": "20261129T141500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "RBA war on inflation punishes the wrong Australians",
-   "url": "http://www.australianherald.com/news/279464940/rba-war-on-inflation-punishes-the-wrong-australians",
-   "ts": "20261129T141500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Как вырастет плата за коммунальные услуги в Петербурге в 2027 году , индексы роста - 29 ноября 2026",
-   "url": "https://www.fontanka.ru/2026/11/29/76798785/",
-   "ts": "20261129T141500Z"
+   "title": "Who sending the most LGBTQ+ lawmakers to Sacramento , DC ? It not the Bay Area – San Bernardino Sun",
+   "url": "https://www.sbsun.com/2026/11/29/whos-sending-the-most-lgbtq-lawmakers-to-sacramento-dc-its-not-the-bay-area/",
+   "ts": "20261129T143000Z"
   },
   {
    "src": "gdelt",
    "title": "Beach Boys co - founder Mike Love dies",
-   "url": "https://www.wmra.org/2026-11-29/beach-boys-co-founder-mike-love-dies",
-   "ts": "20261129T141500Z"
+   "url": "https://www.ksfr.org/npr-news/2026-11-28/beach-boys-co-founder-mike-love-dies",
+   "ts": "20261129T143000Z"
   },
   {
    "src": "gdelt",
-   "title": "Były oficer armii brytyjskiej o  przyjaźni  Trumpa i Putina .  Sytuacja jest alarmująca  ",
-   "url": "https://wiadomosci.onet.pl/swiat/byly-oficer-armii-brytyjskiej-o-przyjazni-trumpa-i-putina-sytuacja-jest-alarmujaca/fzn91hd",
-   "ts": "20261129T141500Z"
+   "title": "This Colorado Republican sees himself as  low drama  and hard - working . It might have saved his job",
+   "url": "https://www.niagarafallsreview.ca/news/world/united-states/this-colorado-republican-sees-himself-as-low-drama-and-hard-working-it-might-have-saved-his-job/article_03b0bf45-f9cc-50dd-a76a-86bcaea292f9.html",
+   "ts": "20261129T143000Z"
   },
   {
    "src": "gdelt",
-   "title": "Beşiktaş - Galatasaray derbisinde hava sıcaklığı kaç derece olacak ? ",
-   "url": "https://ajansspor.com/haber/besiktas-galatasaray-derbisinde-hava-sicakligi-kac-derece-olacak-739658",
-   "ts": "20261129T141500Z"
+   "title": "SpaceX shares for every American child , Musk says",
+   "url": "http://www.philippinetimes.com/news/279461176/spacex-shares-for-every-american-child-musk-says",
+   "ts": "20261129T143000Z"
   },
   {
    "src": "gdelt",
-   "title": "Wamiqa Gabbi features in dance number in Vijay Sethupathi Pocket Novel",
-   "url": "https://www.orissapost.com/wamiqa-gabbi-features-in-dance-number-in-vijay-sethupathis-pocket-novel/",
-   "ts": "20261129T141500Z"
+   "title": "What the China summit actually produced besides a photo op",
+   "url": "https://www.niagarafallsreview.ca/opinion/contributors/janice-stein-on-what-the-china-summit-actually-produced-besides-a-photo-op/article_0f6ff376-e5a4-5d31-9177-75d8efb5d61c.html",
+   "ts": "20261129T143000Z"
   },
   {
    "src": "gdelt",
-   "title": "Hàn Quốc bảo vệ chính sách hỗ trợ ngành bán dẫn trước sức ép thuế quan",
-   "url": "https://baotintuc.vn/han-quoc-bao-ve-chinh-sach-ho-tro-nganh-ban-dan-truoc-suc-ep-thue-quan-post1406861.html",
-   "ts": "20261129T141500Z"
+   "title": "France election rules bar big spenders like Musk , can derail maverick runs for presidency",
+   "url": "https://www.koat.com/article/frances-election-bar-big-spender-presidency/74556567",
+   "ts": "20261129T143000Z"
   },
   {
    "src": "gdelt",
-   "title": "W united states rosną obawy , że Trump posunął się za daleko w kwestii ceł .  Powinniśmy słuchać  ",
-   "url": "https://wiadomosci.onet.pl/swiat/w-usa-rosna-obawy-ze-trump-posunal-sie-za-daleko-w-kwestii-cel-powinnismy-sluchac/cq08w22",
-   "ts": "20261129T141500Z"
+   "title": "Предложение Зеленского о прекращении огня : ослабление позиций , ответ России",
+   "url": "https://ura.news/news/1053148377",
+   "ts": "20261129T143000Z"
   },
   {
    "src": "gdelt",
-   "title": "After helping Democrats win , left - wing creators consider how to champion and challenge them",
-   "url": "https://www.wfmj.com/news/national/after-helping-democrats-win-left-wing-creators-consider-how-to-champion-and-challenge-them/article_b73fe01d-24fe-54e7-855e-32ec102cef60.html",
-   "ts": "20261129T141500Z"
+   "title": "Мэттью Макконахи может стать президентом США : биография , фильмы , « Оскар » и планы в политике",
+   "url": "https://ura.news/articles/1053148359",
+   "ts": "20261129T143000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "SNCF : une femme handicapée reçoit une amende de 100 euros dans un TER , la compagnie finit par lannuler",
+   "url": "https://econostrum.info/sncf-femme-handicapee-amende/",
+   "ts": "20261129T143000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Как привлечь инвестора из ОАЭ или Катара : три модели партнерства",
+   "url": "https://forbes.kz/articles/kak-privlech-investora-iz-oae-ili-katara-tri-modeli-partnerstva-0b22f6",
+   "ts": "20261129T143000Z"
   }
  ]
 }

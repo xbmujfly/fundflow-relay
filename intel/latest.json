@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-29T23:15:58Z",
+ "ts": "2026-11-29T23:30:58Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -395,15 +394,15 @@
   },
   {
    "src": "gnews",
-   "title": "The Trump Tariffs, Round IV - Paul Krugman | Substack",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ic3BrM2xIU1hhWlRhM1RVLUVQT0dESXVUeHNUOXhxeFplekxUWDB1MDQ1bDJLak0zVTQzUVgzSHh0WFZsbmhXMVk2R0lPT0o4NTQwYThHMmRBUGRQeU5HOGlodFRZYjhjeXN2Wjhn?oc=5",
-   "ts": "Sun, 29 Nov 2026 11:31:03 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Why Trump’s Trade War May Benefit Canada in the Long Run - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUUpCVmZTdFlpRHVKQUMtR3VjUXRxUXprOFlFanpJa0xrY1FqRGVnMjlnOG00TkhVdmt1elBLUmJ5dUZGMVNnV0FsUlJnS3lHdlFkYWROWGktUjVTT19fZVV1NFp5eEhXdlU0NWtOLXpQakdnYXlyRXlMUWVwMTFFX0laeVl1MXNyaUJSU0VKaFdVcVpNTHVUWHB1T3RrTURDN3JmelRYTHR6cXc?oc=5",
    "ts": "Thu, 26 Nov 2026 22:22:43 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "The Trump Tariffs, Round IV - Paul Krugman | Substack",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ic3BrM2xIU1hhWlRhM1RVLUVQT0dESXVUeHNUOXhxeFplekxUWDB1MDQ1bDJLak0zVTQzUVgzSHh0WFZsbmhXMVk2R0lPT0o4NTQwYThHMmRBUGRQeU5HOGlodFRZYjhjeXN2Wjhn?oc=5",
+   "ts": "Sun, 29 Nov 2026 11:31:03 GMT"
   },
   {
    "src": "gnews",
@@ -458,6 +457,126 @@
    "title": "White House announces new tariffs on China, EU, and more - Marketplace.org",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNFh0ZXJJb3dDWW1GS25tR3RFTjlBMEVBWjM0d0Fvd0UyTW9fRnU5U1RCVG5tOE1GM0R3RjZxVlpIcldvNXRkZmZub1VmUkpVZnhhaFlYZi1DRzFRRlhDV2xkcGliREhUZ3RmNXVzY3VlX3VrbUlrbzd2eURmYnM1YzlVVl9BZDNWZkR3elplUVJVNHhkQ1E?oc=5",
    "ts": "Wed, 25 Nov 2026 22:12:45 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Netanyahu - Eisenkot unity government talks end without agreement in Israel",
+   "url": "https://www.borehamwoodtimes.co.uk/news/national/26772908.netanyahu-eisenkot-unity-government-talks-end-without-agreement-israel/",
+   "ts": "20261129T214500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Kevin Hassett Says This Is Why AI Boom Is Not Like Dot - Com Bubble",
+   "url": "https://www.businessinsider.com/ai-boom-dot-com-bubble-differences-kevin-hassett-2026-11",
+   "ts": "20261129T214500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Netanyahu - Eisenkot unity government talks end without agreement in Israel",
+   "url": "https://www.peeblesshirenews.com/news/national/26772908.netanyahu-eisenkot-unity-government-talks-end-without-agreement-israel/",
+   "ts": "20261129T214500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Chancellor to write to households suggesting they consider fixing energy bills",
+   "url": "https://www.gazetteherald.co.uk/news/national/26772911.chancellor-write-households-suggesting-consider-fixing-energy-bills/",
+   "ts": "20261129T214500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "آيزنكوت يحسم خياراته ويضع معسكر التغيير أمام اختبار الأغلبية – تلفزيون الفجر",
+   "url": "https://alfajertv.com/news/worldnews/749241.html",
+   "ts": "20261129T214500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "دولت اسرائیل با استقرار « آزمایشی » نیروهای بین‌المللی در نوار غزه موافقت کرد",
+   "url": "https://www.radiofarda.com/a/33907997.html",
+   "ts": "20261129T214500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Fundraiser aims to save US St Patrick Day parade under threat from  anti - woke  law – The Irish News",
+   "url": "https://www.irishnews.com/news/northern-ireland/fundraiser-aims-to-save-us-st-patricks-day-parade-under-threat-from-anti-woke-law-N63OI3EPH5EVPN4PAEZY7NMP6M/",
+   "ts": "20261129T214500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Chancellor to write to households suggesting they consider fixing energy bills",
+   "url": "https://www.ledburyreporter.co.uk/news/national/26772911.chancellor-write-households-suggesting-consider-fixing-energy-bills/",
+   "ts": "20261129T214500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Netanyahu - Eisenkot talks end without agreement",
+   "url": "https://www.northerndailyleader.com.au/story/9400200/netanyahu-eisenkot-talks-end-without-agreement/",
+   "ts": "20261129T214500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Лавров рассказал о ситуации с реализацией договоренностей Анкориджа",
+   "url": "https://news.mail.ru/politics/73283435/",
+   "ts": "20261129T214500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Self - described  low drama  Colorado Republican survived midterm wipeout",
+   "url": "https://www.latimes.com/world-nation/story/2026-11-29/self-described-low-drama-colorado-republican-survived-midterm-wipeout",
+   "ts": "20261129T214500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Black Friday spending climbs nearly 6 % with a focus on tech",
+   "url": "https://www.ksbw.com/article/black-friday-spending-tech/74557627",
+   "ts": "20261129T214500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "FIFA May Scrap the Peace Prize It Gave to Trump",
+   "url": "https://politicalwire.com/2026/11/29/fifa-may-scrap-the-peace-prize-it-gave-to-trump/",
+   "ts": "20261129T214500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Netanyahu - Eisenkot unity government talks end without agreement in Israel",
+   "url": "https://www.somersetcountygazette.co.uk/news/national/26772908.netanyahu-eisenkot-unity-government-talks-end-without-agreement-israel/",
+   "ts": "20261129T214500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Chancellor to write to households suggesting they consider fixing energy bills",
+   "url": "https://www.barryanddistrictnews.co.uk/news/national/26772911.chancellor-write-households-suggesting-consider-fixing-energy-bills/",
+   "ts": "20261129T214500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "newsroomamerica . com",
+   "url": "https://newsroomamerica.com/?before=125405",
+   "ts": "20261129T214500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Netanyahu - Eisenkot unity government talks end without agreement in Israel",
+   "url": "https://www.gazetteherald.co.uk/news/national/26772908.netanyahu-eisenkot-unity-government-talks-end-without-agreement-israel/",
+   "ts": "20261129T214500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Netanyahu - Eisenkot unity government talks end without agreement in Israel",
+   "url": "https://www.ledburyreporter.co.uk/news/national/26772908.netanyahu-eisenkot-unity-government-talks-end-without-agreement-israel/",
+   "ts": "20261129T214500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Netanyahu - Eisenkot unity government talks end without agreement in Israel",
+   "url": "https://www.barryanddistrictnews.co.uk/news/national/26772908.netanyahu-eisenkot-unity-government-talks-end-without-agreement-israel/",
+   "ts": "20261129T214500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Opnieuw dreigen Amerikaanse importheffingen , Europa moet terugduwen",
+   "url": "https://nos.nl/artikel/2641589-opnieuw-dreigen-amerikaanse-importheffingen-europa-moet-terugduwen",
+   "ts": "20261129T214500Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-30T07:01:00Z",
+ "ts": "2026-11-30T07:16:04Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -383,6 +382,18 @@
   },
   {
    "src": "gnews",
+   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
+   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Bumpier U.S.-China Trade Is Coming - China-US Focus",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdEJNUURnenNwRV9MaTlCUFZOejU2T2xNeTRSTzlOaFBRLTNNcmhrbVdlSjZ6b1g4RDJnSXBuSlJFZ3dzeDdEc3ZlY21ES0lQZFYyWm9TWHBtTm1haUhKaFJnM1JDcjVmRVQyOU5tTmRHM1RzUnl3YXRmM3FVc0RIUzIybw?oc=5",
+   "ts": "Tue, 24 Nov 2026 13:02:14 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Why Trump’s Trade War May Benefit Canada in the Long Run - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUUpCVmZTdFlpRHVKQUMtR3VjUXRxUXprOFlFanpJa0xrY1FqRGVnMjlnOG00TkhVdmt1elBLUmJ5dUZGMVNnV0FsUlJnS3lHdlFkYWROWGktUjVTT19fZVV1NFp5eEhXdlU0NWtOLXpQakdnYXlyRXlMUWVwMTFFX0laeVl1MXNyaUJSU0VKaFdVcVpNTHVUWHB1T3RrTURDN3JmelRYTHR6cXc?oc=5",
    "ts": "Thu, 26 Nov 2026 22:22:43 GMT"
@@ -392,18 +403,6 @@
    "title": "GOP, Trump on course to clash over chip export controls - The Hill",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41Q18xTkRldklLNG02RnlEMElsMU5jeElici1hX1d2enc2cjJZVDdXUjEwWUV2N3Bwb3hhcDdqcHJIN01NbldINEh2eW5yczdRakRUeFJFaUNCbmJ2ZGhsNDU0Vm1DNVRXRUllLXFsREdJX2h0OUZGQWk5WW_SAYIBQVVfeXFMT1ZEZXkwMjR2QTF5RzIzTkUxWl9HdU9fWjhlUzBaSHdRdC1yR2tSQ0Z0TjR6MnZjejlzblZvUlJYclFKWVg4WDJ3WjEzR3FLdWNrcVBfcDI0YzZEQXgtWWRHWlFiOFkwanlybG5FdUdORklCNWRMT3UxWWlXaW94NW5LQQ?oc=5",
    "ts": "Sun, 29 Nov 2026 11:00:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Economist labels Trump ‘the biggest loser of any president’ as he shreds key trade policy - The Independent",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU1A2WEI5V01wUTVEel9FRTFkRG55MklaTHBZWTdvVHBsZG1EVjhiVUZaZFJBNVByWXRyeVA4TFQ5R0xJemlvQ25zZGEwSlQ4VVV1T2lFbHlVNHZFbFhEOFByZE5OX2MyeTl3VzU0d0RIUnRMOV9yQ1EzTVFOLWFfVWxsaVFVdjd6WVo5TF8xdnlBejRyaVhHMDZOdDFRcDEyWTFXbkdoSEdtNUM4ZUtfNXhmeU5YbGFrZEJXaVQtNA?oc=5",
-   "ts": "Fri, 27 Nov 2026 21:16:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "The Trump Tariffs, Round IV - Paul Krugman | Substack",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ic3BrM2xIU1hhWlRhM1RVLUVQT0dESXVUeHNUOXhxeFplekxUWDB1MDQ1bDJLak0zVTQzUVgzSHh0WFZsbmhXMVk2R0lPT0o4NTQwYThHMmRBUGRQeU5HOGlodFRZYjhjeXN2Wjhn?oc=5",
-   "ts": "Sun, 29 Nov 2026 11:31:03 GMT"
   },
   {
    "src": "gnews",
@@ -437,27 +436,147 @@
   },
   {
    "src": "gnews",
-   "title": "What's in a name? How a trade war became a war of words - CBS News",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZm96Sm9OU01jU2xKbmwwWTBLeTN1T19DWHhURm5DVndzcmwzNnVWUlJXVm5YX1RGR2VYMENhUjdZNEZPMEQ3emVmSndleUN5X1VYZWxheXpaamR3R2RDeF93TnByMVNVbGozRnk1YWtsS0pGTUdtUUJ0U19DN01WSTV3Y3dBWFBfeU44?oc=5",
-   "ts": "Sun, 29 Nov 2026 14:16:04 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump announces new trade tariffs: Which countries are affected? - Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeEJUV292VEZ6TjdJalc2UkRBWGVDaUVVa1ZyMFZGbE5kakN2VTA2bnNuSUFsNVJSZE9jMTdnVDFEZExLbEhLcy1oTHRkbV9GYzdzV05vREFrNXM5RWRTS1lGdTZzMUhTQzRoQ2FqNW9oakZNT0l0R3RyTjZrMkZkeDlKVjFiaFB2a09wRWp4Q050eXNib1M1U3hLNndVQW12cE9KbFBtYWRyaGJj0gGyAUFVX3lxTE1zaEVXa2ZXOGhyOHJ1Yk1SSENISGhHZVpwekNrMGpkaENvVTNuT1lmN01ESWZSeUVCelJKbGlEV203eWRXLTdjRGU3Ny1vOG85OVBOSklDN1dPRWdpSHRrQ2JmWlNxR2FNYTF4V19mRjhPemsxcnJsZkJqU2haVkRoNzNkdFFRdkI5YzRRcVBVbV9VUzRmVFdPaThCQVNHTXdxaGFkVmJJLWNMOXRqZzN5UXc?oc=5",
    "ts": "Wed, 25 Nov 2026 15:00:52 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump’s tariff fiasco could save free trade - PubAffairs Bruxelles",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU2VXSTBQMEhCU3RTZ1BPS0hfekNTei0tODdjM000eW56UTBOdHVLQVVMbmVjTnNScGY5WUQ1Y1AxaEtWeG1TdVB0UEZUYlJPVGRQX2FpSGdFVEcyNFFlYU4zOWxDYkFxWDdkbkxEQUV2dnFEMXIyQTFZY19XOE5saHNqZFRZNDdReTRoTnItTTF5UEVyVFNzd2VYSQ?oc=5",
-   "ts": "Fri, 27 Nov 2026 12:33:50 GMT"
+   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
+   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "Two Years After Trump’s Tariff Declaration, Canada Tries to Move On - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWdwNl9jTnFFSS10Z3BXNVZOWjR6N3ItM3d4MHhIcXZ1TGtyQS03UUV4a0FuYVdMd3FaZ0VVQ09QUTl6d3RDU1RJQW1fcVM3aGZMWURHanZmN3BQanNhT1FVa3Fwb0pUYmtmb3poMm5ZZ0gwelVieGVOQUozVHlXYlkxV1Q4azV5MlNfbEw1T1lSbnFyNndwNjlWUDVBWGFjZkZiUVJLY1dRcU9PU1QwQUZ4V2lnZ3IwNTNGcXMwQldueE5fVWc?oc=5",
-   "ts": "Fri, 27 Nov 2026 10:22:48 GMT"
+   "title": "What's in a name? How a trade war became a war of words - CBS News",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZm96Sm9OU01jU2xKbmwwWTBLeTN1T19DWHhURm5DVndzcmwzNnVWUlJXVm5YX1RGR2VYMENhUjdZNEZPMEQ3emVmSndleUN5X1VYZWxheXpaamR3R2RDeF93TnByMVNVbGozRnk1YWtsS0pGTUdtUUJ0U19DN01WSTV3Y3dBWFBfeU44?oc=5",
+   "ts": "Sun, 29 Nov 2026 14:16:04 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Economist labels Trump ‘the biggest loser of any president’ as he shreds key trade policy - The Independent",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU1A2WEI5V01wUTVEel9FRTFkRG55MklaTHBZWTdvVHBsZG1EVjhiVUZaZFJBNVByWXRyeVA4TFQ5R0xJemlvQ25zZGEwSlQ4VVV1T2lFbHlVNHZFbFhEOFByZE5OX2MyeTl3VzU0d0RIUnRMOV9yQ1EzTVFOLWFfVWxsaVFVdjd6WVo5TF8xdnlBejRyaVhHMDZOdDFRcDEyWTFXbkdoSEdtNUM4ZUtfNXhmeU5YbGFrZEJXaVQtNA?oc=5",
+   "ts": "Fri, 27 Nov 2026 21:16:00 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Си Дзинпин покани Ким Чен Ун в Китай",
+   "url": "https://www.focus-news.net/novini/mejdunarodni/Si-Dzinpin-pokani-Kim-Chen-Un-v-Kitai-3064361",
+   "ts": "20261130T064500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": " « آي صاغة »: كل تراجع للجنيه أمام الدولار بمقدار جنيه يرفع جرام الذهب 100 إلى 150 جنيها",
+   "url": "https://www.shorouknews.com/news/view.aspx?cdate=30112026&id=805028ac-6507-41f4-b1f5-7e9e89e2eebe",
+   "ts": "20261130T064500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Spain conservative party wins , but will need far - right to govern",
+   "url": "https://www.wyomingpublicmedia.org/2026-11-29/spains-conservative-party-wins-but-will-need-far-right-to-govern",
+   "ts": "20261130T064500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Poland aid to Ukraine if Russia invades",
+   "url": "https://polishforums.com/news/poland-aid-ukraine-russia-invades-part-89288/",
+   "ts": "20261130T064500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump administration faces lawsuit over changes to George Washington slavery exhibit",
+   "url": "https://www.canadianlawyermag.com/news/international/trump-administration-faces-lawsuit-over-changes-to-george-washington-slavery-exhibit/394982",
+   "ts": "20261130T064500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Spain conservative party wins , but will need far - right to govern",
+   "url": "https://www.wbaa.org/npr-news/2026-11-29/spains-conservative-party-wins-but-will-need-far-right-to-govern",
+   "ts": "20261130T064500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "When can you get the most out of your Social Security benefits ? A new law is designed to clear that up",
+   "url": "https://www.fox2detroit.com/news/when-can-you-get-most-out-your-social-security-benefits-new-law-is-designed-make-more-clear",
+   "ts": "20261130T064500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "A new law aims to help retirees decide when to claim Social Security benefits . Here what to know",
+   "url": "https://www.times-news.com/news/a-new-law-aims-to-help-retirees-decide-when-to-claim-social-security-benefits-heres/article_873a3f38-80c1-5012-8998-1956aef8b3f8.html",
+   "ts": "20261130T064500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Asian markets extend gains as tech firms build on recovery",
+   "url": "https://www.philstar.com/business/2026/11/30/2573679/asian-markets-extend-gains-tech-firms-build-recovery",
+   "ts": "20261130T064500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Оппозиция лидирует на досрочном голосовании в парламент Испании",
+   "url": "https://ria.ru/20261130/pobeda-2134777379.html",
+   "ts": "20261130T064500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "ARKA Armenia Weekly : ключевые события недели : политика , экономика и рынки ( 23 – 29 ноября 2026 года ) ",
+   "url": "https://arka.am/news/analytics/arka-armenia-weekly-klyuchevye-sobytiya-nedeli-politika-ekonomika-i-rynki-23-29-noyabrya-2026-goda/",
+   "ts": "20261130T064500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "When can you get the most out of your Social Security benefits ? A new law is designed to clear that up",
+   "url": "https://www.fox32chicago.com/news/when-can-you-get-most-out-your-social-security-benefits-new-law-is-designed-make-more-clear",
+   "ts": "20261130T064500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Трамп про переговори – оцінив готовність України до припинення вогню | Новини України",
+   "url": "https://news.liga.net/ua/war/news/tramp-otsinyv-hotovnist-ukrainy-do-prypynennia-vohniu-po-nynishniy-linii-frontu",
+   "ts": "20261130T064500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "特朗普称SEC将强制企业使用SI 此前他曾炮轰AI不准确",
+   "url": "https://www.163.com/dy/article/LCVMADTH05198CJN.html",
+   "ts": "20261130T064500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Kim Jong Un to Visit China Soon ; Second Meeting with President Xi Jinping This Year",
+   "url": "https://www.khaskhabar.com/news/world-news/news-kim-jong-un-to-visit-china-soon-second-meeting-with-president-xi-jinping-this-year-news-hindi-1-864243-KKN.html",
+   "ts": "20261130T064500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Find all the latest news about China",
+   "url": "https://www.euronews.com/location/asia/china",
+   "ts": "20261130T064500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  Without Jensen , it wouldnt be the same : Trump praises Nvidia CEO , teases 2 new chips",
+   "url": "https://timesofindia.indiatimes.com/business/international-business/without-jensen-it-wouldnt-be-the-same-trump-praises-nvidia-ceo-teases-2-new-chips/articleshow/136283185.cms",
+   "ts": "20261130T064500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "巴基斯坦正式出兵沙特 ， 以色列 、 伊朗都怎么看 ？ ",
+   "url": "https://www.163.com/dy/article/LD03EHT10550A0OW.html",
+   "ts": "20261130T064500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "PM Modi and Trump have been true friends for years ; the President has once again acknowledged this without hesitation : Sergio Gor , Delhi News in Hindi",
+   "url": "https://www.khaskhabar.com/local/delhi-ncr/delhi-news/news-pm-modi-and-trump-have-been-true-friends-for-years-the-president-has-once-again-acknowledged-this-without-hesitation-sergio-gor-news-hindi-1-864233-KKN.html",
+   "ts": "20261130T064500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Spain conservative party wins , but will need far - right to govern",
+   "url": "https://www.kpcw.org/npr-news/2026-11-29/spains-conservative-party-wins-but-will-need-far-right-to-govern",
+   "ts": "20261130T064500Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-30T06:01:00Z",
+ "ts": "2026-11-30T06:15:58Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -382,6 +383,18 @@
   },
   {
    "src": "gnews",
+   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
+   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Bumpier U.S.-China Trade Is Coming - China-US Focus",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdEJNUURnenNwRV9MaTlCUFZOejU2T2xNeTRSTzlOaFBRLTNNcmhrbVdlSjZ6b1g4RDJnSXBuSlJFZ3dzeDdEc3ZlY21ES0lQZFYyWm9TWHBtTm1haUhKaFJnM1JDcjVmRVQyOU5tTmRHM1RzUnl3YXRmM3FVc0RIUzIybw?oc=5",
+   "ts": "Tue, 24 Nov 2026 13:02:14 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Why Trump’s Trade War May Benefit Canada in the Long Run - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUUpCVmZTdFlpRHVKQUMtR3VjUXRxUXprOFlFanpJa0xrY1FqRGVnMjlnOG00TkhVdmt1elBLUmJ5dUZGMVNnV0FsUlJnS3lHdlFkYWROWGktUjVTT19fZVV1NFp5eEhXdlU0NWtOLXpQakdnYXlyRXlMUWVwMTFFX0laeVl1MXNyaUJSU0VKaFdVcVpNTHVUWHB1T3RrTURDN3JmelRYTHR6cXc?oc=5",
    "ts": "Thu, 26 Nov 2026 22:22:43 GMT"
@@ -394,33 +407,21 @@
   },
   {
    "src": "gnews",
-   "title": "The Trump Tariffs, Round IV - Paul Krugman | Substack",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ic3BrM2xIU1hhWlRhM1RVLUVQT0dESXVUeHNUOXhxeFplekxUWDB1MDQ1bDJLak0zVTQzUVgzSHh0WFZsbmhXMVk2R0lPT0o4NTQwYThHMmRBUGRQeU5HOGlodFRZYjhjeXN2Wjhn?oc=5",
-   "ts": "Sun, 29 Nov 2026 11:31:03 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Economist labels Trump ‘the biggest loser of any president’ as he shreds key trade policy - The Independent",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU1A2WEI5V01wUTVEel9FRTFkRG55MklaTHBZWTdvVHBsZG1EVjhiVUZaZFJBNVByWXRyeVA4TFQ5R0xJemlvQ25zZGEwSlQ4VVV1T2lFbHlVNHZFbFhEOFByZE5OX2MyeTl3VzU0d0RIUnRMOV9yQ1EzTVFOLWFfVWxsaVFVdjd6WVo5TF8xdnlBejRyaVhHMDZOdDFRcDEyWTFXbkdoSEdtNUM4ZUtfNXhmeU5YbGFrZEJXaVQtNA?oc=5",
-   "ts": "Fri, 27 Nov 2026 21:16:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Are Trump’s tariffs aimed at securing US-friendly trade deals? - Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdWVQTU9Bem1UcHdtT2s5T005dlJvaDZfMTZ3aTQ1UHpDVUNMbERrRTFpQ0pKNFI0alRqWWp6ODBNYTJuSVNIX2JBMEpDRFh2RmlvYkNISXByQlJrR0dvb1BvQ0hxZmlPSXhtY3FfZjB6eUl0S0dtb2hxcHJwZ2U3X3ZudWpyMFRodlVackNmbU5DOVJENVhmS0s5bzQ2Z3BSMEdyZNIBqgFBVV95cUxPc2NjTE95RV9JMXdFTy1CdVNSdm1mRUt3cGxydjdid21HVFAza2pLcGRiY2FzOEUxeHhKNHZRcjdFeHRxQ0h5ZjYzZHRFWWhMSTFqSnJmVU9BNnB5WnB4VGpYN2Z3RU5vT24wVlhQeXpqYURoWnlXLW5QbXNvWS1DSzd5VGVNM0dPcnkyQkE1NEJCRlROejRDaE0tSXR0aXFYakJyMVNQYkRyZw?oc=5",
    "ts": "Thu, 26 Nov 2026 11:16:29 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump Administration Unveils New Tariffs for Dozens of Countries, Citing Unfair Practices - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkN05tSHVLN1V3cFRSaUY1d0l6MGkyY1dhRnN6R08tWW5uSm91eXlXQ1VHXzhnMEZpNHQtR0QzYWI5NHlFcjg4bFBhN0ZyMXZZQU9oQUJlVzNwUERxRFFWQThTOXMzM1laQjQzSXNjeXNlUnNGT3Zv?oc=5",
-   "ts": "Wed, 25 Nov 2026 13:17:38 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer - Reuters",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTERyVW5SQ2FCNVJFTE1qd09TUWNCd3hzMFVCVVlCeDJ4MWdLR2l1bjFiLW8wLXZkaXlSMUZXX1ZMYmsyUFNMRlkwU1VGckEwdEpta1pyYVUzOXlrZGRua1FUbUhYRndVeGUzVXRkcWdUVW1qNEF4dDhVOHRzOVppX1hMdHBMbnhLTEw5RHR0X0s3Q2wwS3docU8wSTZ4QjJZTXVxQjBTOHNSdWZSa0JGeDNNWkxwVHIzUXpMTQ?oc=5",
    "ts": "Mon, 30 Nov 2026 00:32:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump Administration Unveils New Tariffs for Dozens of Countries, Citing Unfair Practices - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkN05tSHVLN1V3cFRSaUY1d0l6MGkyY1dhRnN6R08tWW5uSm91eXlXQ1VHXzhnMEZpNHQtR0QzYWI5NHlFcjg4bFBhN0ZyMXZZQU9oQUJlVzNwUERxRFFWQThTOXMzM1laQjQzSXNjeXNlUnNGT3Zv?oc=5",
+   "ts": "Wed, 25 Nov 2026 13:17:38 GMT"
   },
   {
    "src": "gnews",
@@ -448,135 +449,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump’s tariff fiasco could save free trade - PubAffairs Bruxelles",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU2VXSTBQMEhCU3RTZ1BPS0hfekNTei0tODdjM000eW56UTBOdHVLQVVMbmVjTnNScGY5WUQ1Y1AxaEtWeG1TdVB0UEZUYlJPVGRQX2FpSGdFVEcyNFFlYU4zOWxDYkFxWDdkbkxEQUV2dnFEMXIyQTFZY19XOE5saHNqZFRZNDdReTRoTnItTTF5UEVyVFNzd2VYSQ?oc=5",
-   "ts": "Fri, 27 Nov 2026 12:33:50 GMT"
+   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
+   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "Two Years After Trump’s Tariff Declaration, Canada Tries to Move On - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWdwNl9jTnFFSS10Z3BXNVZOWjR6N3ItM3d4MHhIcXZ1TGtyQS03UUV4a0FuYVdMd3FaZ0VVQ09QUTl6d3RDU1RJQW1fcVM3aGZMWURHanZmN3BQanNhT1FVa3Fwb0pUYmtmb3poMm5ZZ0gwelVieGVOQUozVHlXYlkxV1Q4azV5MlNfbEw1T1lSbnFyNndwNjlWUDVBWGFjZkZiUVJLY1dRcU9PU1QwQUZ4V2lnZ3IwNTNGcXMwQldueE5fVWc?oc=5",
-   "ts": "Fri, 27 Nov 2026 10:22:48 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "马斯克现身海湖庄园与特朗普同框合照 ： 两人面带微笑 竖起大拇指 _ 东方财富网",
-   "url": "https://finance.eastmoney.com/a/202611303942728764.html",
-   "ts": "20261130T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Duterte goes before ICC as landmark drug war trial gets underway",
-   "url": "https://www.freemalaysiatoday.com/category/highlight/2026/11/30/duterte-goes-before-icc-as-landmark-drug-war-trial-gets-underway",
-   "ts": "20261130T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Fort Hood gunman goes to court in a last - minute bid to stop US military first execution in decades",
-   "url": "http://www.wdtimes.com/news/national/fort-hood-gunman-goes-to-court-in-a-last-minute-bid-to-stop-us-militarys/article_aa985379-52a0-578e-8953-04ed98e185c0.html",
-   "ts": "20261130T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": " [ 크립토하나 ] 美 금리 결정 · 고용지표 주목 … 디지털자산법 여야 합의 이뤄질까",
-   "url": "https://zdnet.co.kr/view/?no=20261130080708",
-   "ts": "20261130T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "马斯克连发10多条帖子猛批美国国际开发署 - 新闻中心 - 中国宁波网",
-   "url": "http://news.cnnb.com.cn/system/2026/11/30/030839672.shtml",
-   "ts": "20261130T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "White House defends Trump Nvidia intervention as Jensen Huang faces Capitol Hill hearings",
-   "url": "https://www.fox4news.com/news/white-house-defends-trumps-nvidia-intervention-jensen-huang-faces-capitol-hill-hearings",
-   "ts": "20261130T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "స్వల్పంగా పెరిగిన గోల్డ్ ధరలు | Gold and Silver Rates on 30 Nov 2026 in Hyderabad Chennai New Delhi pcs",
-   "url": "https://www.andhrajyothy.com/2026/business/gold-and-silver-rates-on-30-nov-2026-in-hyderabad-chennai-new-delhi-pcs-1581135.html",
-   "ts": "20261130T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Civilians reportedly killed in wave of covert UAE - US strikes in Somalia",
-   "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
-   "ts": "20261130T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Akhilesh Yadav leaves for Delhi to attend Parliament special session on delimitation , women reservation",
-   "url": "http://www.indiagazette.com/news/279474119/akhilesh-yadav-leaves-for-delhi-to-attend-parliament-special-session-on-delimitation-women-reservation",
-   "ts": "20261130T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Spain conservative party wins , but will need far - right to govern",
-   "url": "https://www.wknofm.org/news-from-npr/2026-11-29/spains-conservative-party-wins-but-will-need-far-right-to-govern",
-   "ts": "20261130T051500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Netanyahu - Eisenkot unity government talks end without agreement in Israel",
-   "url": "https://www.royston-crow.co.uk/news/national/26772908.netanyahu-eisenkot-unity-government-talks-end-without-agreement-israel/",
-   "ts": "20261130T051500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Conservative and far - right parties win Spain national election , defeating Sánchez",
-   "url": "https://www.thehindubusinessline.com/news/world/conservative-and-far-right-parties-win-spains-national-election-defeating-sanchez/article71759567.ece",
-   "ts": "20261130T051500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Gold poised for third monthly decline",
-   "url": "http://www.bignewsnetwork.com/news/279474170/gold-poised-for-third-monthly-decline",
-   "ts": "20261130T051500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US Treasury Secretary Bessent targets Iranian regime over  economic war ; vows to keep cutting Iran financial lifelines",
-   "url": "https://economictimes.indiatimes.com/news/international/world-news/us-treasury-secretary-bessent-targets-iranian-regime-over-economic-war-vows-to-keep-cutting-irans-financial-lifelines/articleshow/136280884.cms",
-   "ts": "20261130T051500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  Гениальный парень . Трамп опять расхвалил гендиректора Nvidia Хуанга",
-   "url": "https://rg.ru/2026/11/30/tramp-sravnil-huanga-s-legendarnym-bejsbolistom-bejbom-rutom.html",
-   "ts": "20261130T051500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Київстар обмежує вхідні дзвінки : ліміт 500 хв з 1 грудня",
-   "url": "https://uapress.info/2026/11/30/kyivstar-vkhidni-dzvinky-1-grudnya/",
-   "ts": "20261130T051500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "What driving Sensex , Nifty higher at opening bell ? - The HinduBusinessLine",
-   "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-open-higher-on-global-rebound/article71759683.ece",
-   "ts": "20261130T051500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Spain swings right as Vox comes within reach of power",
-   "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power",
-   "ts": "20261130T051500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Prix des carburants dans Paris : où trouver les stations les moins chères ce lundi 30 novembre ? ",
-   "url": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-paris-ou-trouver-les-stations-les-moins-cheres-ce-lundi-30-novembre-30-11-2026-CH3VIDK2JVAQXAQHWHSZRW7CUY.php",
-   "ts": "20261130T051500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "North Korean leader Kim Jong Un to visit China",
-   "url": "http://www.heraldglobe.com/news/279474127/north-korean-leader-kim-jong-un-to-visit-china-soon-on-invitation-of-president-xi-jinping",
-   "ts": "20261130T051500Z"
+   "title": "The Trump Tariffs, Round IV - Paul Krugman | Substack",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ic3BrM2xIU1hhWlRhM1RVLUVQT0dESXVUeHNUOXhxeFplekxUWDB1MDQ1bDJLak0zVTQzUVgzSHh0WFZsbmhXMVk2R0lPT0o4NTQwYThHMmRBUGRQeU5HOGlodFRZYjhjeXN2Wjhn?oc=5",
+   "ts": "Sun, 29 Nov 2026 11:31:03 GMT"
   }
  ]
 }

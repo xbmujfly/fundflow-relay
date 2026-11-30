@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-30T01:31:00Z",
+ "ts": "2026-11-30T01:45:59Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -389,15 +389,27 @@
   },
   {
    "src": "gnews",
-   "title": "The Trump Tariffs, Round IV - Paul Krugman | Substack",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ic3BrM2xIU1hhWlRhM1RVLUVQT0dESXVUeHNUOXhxeFplekxUWDB1MDQ1bDJLak0zVTQzUVgzSHh0WFZsbmhXMVk2R0lPT0o4NTQwYThHMmRBUGRQeU5HOGlodFRZYjhjeXN2Wjhn?oc=5",
-   "ts": "Sun, 29 Nov 2026 11:31:03 GMT"
+   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
+   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Bumpier U.S.-China Trade Is Coming - China-US Focus",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdEJNUURnenNwRV9MaTlCUFZOejU2T2xNeTRSTzlOaFBRLTNNcmhrbVdlSjZ6b1g4RDJnSXBuSlJFZ3dzeDdEc3ZlY21ES0lQZFYyWm9TWHBtTm1haUhKaFJnM1JDcjVmRVQyOU5tTmRHM1RzUnl3YXRmM3FVc0RIUzIybw?oc=5",
+   "ts": "Tue, 24 Nov 2026 13:02:14 GMT"
   },
   {
    "src": "gnews",
    "title": "Why Trump’s Trade War May Benefit Canada in the Long Run - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUUpCVmZTdFlpRHVKQUMtR3VjUXRxUXprOFlFanpJa0xrY1FqRGVnMjlnOG00TkhVdmt1elBLUmJ5dUZGMVNnV0FsUlJnS3lHdlFkYWROWGktUjVTT19fZVV1NFp5eEhXdlU0NWtOLXpQakdnYXlyRXlMUWVwMTFFX0laeVl1MXNyaUJSU0VKaFdVcVpNTHVUWHB1T3RrTURDN3JmelRYTHR6cXc?oc=5",
    "ts": "Thu, 26 Nov 2026 22:22:43 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "The Trump Tariffs, Round IV - Paul Krugman | Substack",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ic3BrM2xIU1hhWlRhM1RVLUVQT0dESXVUeHNUOXhxeFplekxUWDB1MDQ1bDJLak0zVTQzUVgzSHh0WFZsbmhXMVk2R0lPT0o4NTQwYThHMmRBUGRQeU5HOGlodFRZYjhjeXN2Wjhn?oc=5",
+   "ts": "Sun, 29 Nov 2026 11:31:03 GMT"
   },
   {
    "src": "gnews",
@@ -419,18 +431,6 @@
   },
   {
    "src": "gnews",
-   "title": "Economist labels Trump ‘the biggest loser of any president’ as he shreds key trade policy - The Independent",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU1A2WEI5V01wUTVEel9FRTFkRG55MklaTHBZWTdvVHBsZG1EVjhiVUZaZFJBNVByWXRyeVA4TFQ5R0xJemlvQ25zZGEwSlQ4VVV1T2lFbHlVNHZFbFhEOFByZE5OX2MyeTl3VzU0d0RIUnRMOV9yQ1EzTVFOLWFfVWxsaVFVdjd6WVo5TF8xdnlBejRyaVhHMDZOdDFRcDEyWTFXbkdoSEdtNUM4ZUtfNXhmeU5YbGFrZEJXaVQtNA?oc=5",
-   "ts": "Fri, 27 Nov 2026 21:16:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "White House announces new tariffs on China, EU, and more - Marketplace.org",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNFh0ZXJJb3dDWW1GS25tR3RFTjlBMEVBWjM0d0Fvd0UyTW9fRnU5U1RCVG5tOE1GM0R3RjZxVlpIcldvNXRkZmZub1VmUkpVZnhhaFlYZi1DRzFRRlhDV2xkcGliREhUZ3RmNXVzY3VlX3VrbUlrbzd2eURmYnM1YzlVVl9BZDNWZkR3elplUVJVNHhkQ1E?oc=5",
-   "ts": "Wed, 25 Nov 2026 22:12:45 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Are Trump’s tariffs aimed at securing US-friendly trade deals? - Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdWVQTU9Bem1UcHdtT2s5T005dlJvaDZfMTZ3aTQ1UHpDVUNMbERrRTFpQ0pKNFI0alRqWWp6ODBNYTJuSVNIX2JBMEpDRFh2RmlvYkNISXByQlJrR0dvb1BvQ0hxZmlPSXhtY3FfZjB6eUl0S0dtb2hxcHJwZ2U3X3ZudWpyMFRodlVackNmbU5DOVJENVhmS0s5bzQ2Z3BSMEdyZNIBqgFBVV95cUxPc2NjTE95RV9JMXdFTy1CdVNSdm1mRUt3cGxydjdid21HVFAza2pLcGRiY2FzOEUxeHhKNHZRcjdFeHRxQ0h5ZjYzZHRFWWhMSTFqSnJmVU9BNnB5WnB4VGpYN2Z3RU5vT24wVlhQeXpqYURoWnlXLW5QbXNvWS1DSzd5VGVNM0dPcnkyQkE1NEJCRlROejRDaE0tSXR0aXFYakJyMVNQYkRyZw?oc=5",
    "ts": "Thu, 26 Nov 2026 11:16:29 GMT"
@@ -443,9 +443,9 @@
   },
   {
    "src": "gnews",
-   "title": "Watch How Canada May Be Winning Trump’s Trade War - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNzJ3STJlSnpxSTZLaWJfNFoxazBkSGpTUFhJMmd3d1JjUDNMZVNMUmRWRUxQYXZ4OU9uemhoSmNwQ1ZqYTZ0d2pnTUltY3g5aUZUSXBMZzZYYTdsbHAteDEyYnlMYTNMY1NfYW0xZGlUVkV3cURQd3dsZ3ppbDNfX3lqRjNuemVPTTZyTEsxVEotRk5sMzFtQ3V5UnkzY28?oc=5",
-   "ts": "Thu, 26 Nov 2026 22:04:18 GMT"
+   "title": "What's in a name? How a trade war became a war of words - CBS News",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZm96Sm9OU01jU2xKbmwwWTBLeTN1T19DWHhURm5DVndzcmwzNnVWUlJXVm5YX1RGR2VYMENhUjdZNEZPMEQ3emVmSndleUN5X1VYZWxheXpaamR3R2RDeF93TnByMVNVbGozRnk1YWtsS0pGTUdtUUJ0U19DN01WSTV3Y3dBWFBfeU44?oc=5",
+   "ts": "Sun, 29 Nov 2026 14:16:04 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump’s tariff fiasco could save free trade - PubAffairs Bruxelles",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU2VXSTBQMEhCU3RTZ1BPS0hfekNTei0tODdjM000eW56UTBOdHVLQVVMbmVjTnNScGY5WUQ1Y1AxaEtWeG1TdVB0UEZUYlJPVGRQX2FpSGdFVEcyNFFlYU4zOWxDYkFxWDdkbkxEQUV2dnFEMXIyQTFZY19XOE5saHNqZFRZNDdReTRoTnItTTF5UEVyVFNzd2VYSQ?oc=5",
-   "ts": "Fri, 27 Nov 2026 12:33:50 GMT"
+   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
+   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
   }
  ]
 }

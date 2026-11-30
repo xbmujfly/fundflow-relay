@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-30T14:30:35Z",
+ "ts": "2026-11-30T14:45:34Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -394,9 +395,9 @@
   },
   {
    "src": "gnews",
-   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
-   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
+   "title": "Why China's trade surplus turns out to benefit the world? - Global Times",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5TXM2TmtTY1NCeGJHeUNRdXVTZXFVOEh3NHprY240ZWRGOHpiV1hiS2plM3hZc1hwM1JscDM2SXBldWh6d3lSeTFTMkFHeXVoS3pBbzBDVTRoWXZxdzE0ZUxR?oc=5",
+   "ts": "Mon, 30 Nov 2026 07:30:00 GMT"
   },
   {
    "src": "gnews",
@@ -430,12 +431,6 @@
   },
   {
    "src": "gnews",
-   "title": "Why China's trade surplus turns out to benefit the world? - Global Times",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5TXM2TmtTY1NCeGJHeUNRdXVTZXFVOEh3NHprY240ZWRGOHpiV1hiS2plM3hZc1hwM1JscDM2SXBldWh6d3lSeTFTMkFHeXVoS3pBbzBDVTRoWXZxdzE0ZUxR?oc=5",
-   "ts": "Mon, 30 Nov 2026 07:30:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Levers of influence: Africa - Competing for markets - European Union Institute for Security Studies |",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNFp0cmtqUmMwZWsyak5WbF92R05wRk9hTXR4RURQTk9OWlRtZVY0U0c0VHhzVTI2U20yVlJObC01dzlQVzBiSUJkV1YtNnFINFdMN1lSUTYyQXhXbHNYYXpMaTFuU0FxR1RWQmRWV3JyNU5XNXRXWVg4eGlMN2NXbWdsWnZOSy1UdjFhZl9ISkpNSmM?oc=5",
    "ts": "Sun, 29 Nov 2026 17:38:32 GMT"
@@ -448,135 +443,21 @@
   },
   {
    "src": "gnews",
-   "title": "Bumpier U.S.-China Trade Is Coming - China-US Focus",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdEJNUURnenNwRV9MaTlCUFZOejU2T2xNeTRSTzlOaFBRLTNNcmhrbVdlSjZ6b1g4RDJnSXBuSlJFZ3dzeDdEc3ZlY21ES0lQZFYyWm9TWHBtTm1haUhKaFJnM1JDcjVmRVQyOU5tTmRHM1RzUnl3YXRmM3FVc0RIUzIybw?oc=5",
-   "ts": "Tue, 24 Nov 2026 13:02:14 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "PNG leader says he closed Taiwan office to win China’s UN backing - Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcGN2WGV6UGxLXzloWDJsb3BQR0JCUWl3eVRwOUN1SUFGbzR4a2R3dFR0Z0RyY1h6anZ6MDVTNVM0N1I1WW9NelBZQWpDeFh3bml6Wm1hUUxjQkpIcVhza1FMcFllUEJpV0JtaFIzX2dSSHFua19FbjZ3cW9wNVJxYVQydEdTaU5FWGo0OFFQekVlV1NTOTNHMTJYWDNjeURfRHJIcEVIOHVkd9IBrwFBVV95cUxPZVJZMmh1YXBHQkVYZDZZallfZ1BIZTdMOURzVGJrMWRtV3dxRG5zY003ckw5aUd2dVZfV0RpRnZpTS1kWkJrdlRfV2kwR29XcFI4MVZscWtCaktnLUZNdjlmbk92bjhwUXJCS0E2c3JnUmR0ems5YkFtUDRfMDRrWHQ2LWs3LTNFZ1NEZXdRdmJ2ZE5Jd2Nra2NvbVVxSmpoRDlkZWtKbnFmRFA3eDVn?oc=5",
    "ts": "Mon, 30 Nov 2026 05:01:50 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "Ex - Philippine leader Duterte faces ICC murder trial",
-   "url": "https://www.westhawaiitoday.com/2026/11/30/nation-world-news/ex-philippine-leader-duterte-faces-icc-murder-trial/",
-   "ts": "20261130T113000Z"
+   "src": "gnews",
+   "title": "Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTERyVW5SQ2FCNVJFTE1qd09TUWNCd3hzMFVCVVlCeDJ4MWdLR2l1bjFiLW8wLXZkaXlSMUZXX1ZMYmsyUFNMRlkwU1VGckEwdEpta1pyYVUzOXlrZGRua1FUbUhYRndVeGUzVXRkcWdUVW1qNEF4dDhVOHRzOVppX1hMdHBMbnhLTEw5RHR0X0s3Q2wwS3docU8wSTZ4QjJZTXVxQjBTOHNSdWZSa0JGeDNNWkxwVHIzUXpMTQ?oc=5",
+   "ts": "Mon, 30 Nov 2026 00:32:00 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "Spain Socialist prime minister toppled by conservative and far - right parties",
-   "url": "https://www.leighjournal.co.uk/news/national/26773007.spains-socialist-prime-minister-toppled-conservative-far-right-parties/",
-   "ts": "20261130T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Sitton : Dissecting Texas blue wave : Values or leadership ? ",
-   "url": "https://tylerpaper.com/2026/11/30/sitton-dissecting-texass-blue-wave-values-or-leadership/",
-   "ts": "20261130T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Fed Rise Bets Hit 95 % as Gold Jumps 2 . 4 % | Global Economy , Nov 30",
-   "url": "https://www.riotimesonline.com/global-economy-briefing-november-30-2026/",
-   "ts": "20261130T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Индия и США возобновили переговоры по масштабной торговой сделке",
-   "url": "https://www.bfm.ru/news/625390",
-   "ts": "20261130T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Трамп розцінив пропозицію Зеленського щодо припинення вогню як прогрес у перемовинах DSnews . ua",
-   "url": "https://www.dsnews.ua/ukr/world/tramp-rozciniv-propoziciyu-zelenskogo-shchodo-pripinennya-vognyu-yak-progres-u-peremovinah-30112026-472895",
-   "ts": "20261130T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  جنگ ہوئی تو امریکی معیشت کا دل نشانے پر ہوگا ، ایران کی امریکا کو بڑی دھمکی",
-   "url": "https://www.express.pk/story/2846960/iran-threatens-us-economic-targets-in-west-asia-if-washington-attacks-again-2846960",
-   "ts": "20261130T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Γιατί οι νέοι της Αλβανίας δεν θέλουν πλέον να φύγουν ; ",
-   "url": "https://www.voria.gr/article/giati-oi-neoi-tis-albanias-den-theloyn-pleon-na-fygoyn",
-   "ts": "20261130T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Spain election win for right cheered by Trump and allies in Europe",
-   "url": "https://www.nbcnews.com/world/spain/spain-election-win-right-trump-europe-pp-vox-sanchez-rcna611928",
-   "ts": "20261130T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "GOP faces  civil war  over MAGA movement future after midterm wipeout",
-   "url": "https://www.hawaiitribune-herald.com/2026/11/30/nation-world-news/gop-faces-civil-war-over-maga-movements-future-after-midterm-wipeout/",
-   "ts": "20261130T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Chancellor letter to millions to urge them to fix energy bills",
-   "url": "https://www.worcesternews.co.uk/news/26773706.chancellors-letter-millions-urge-fix-energy-bills/",
-   "ts": "20261130T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "טראמפ מזהיר : ישראל לא צריכה לתקוף באיראן לפני שתקום ממשלה יציבה | דיווח",
-   "url": "https://www.walla.co.il:443/news/world/383963791",
-   "ts": "20261130T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "News in brief for November 30 | Hawaii Tribune - Herald",
-   "url": "https://www.hawaiitribune-herald.com/2026/11/30/nation-world-news/news-in-brief-for-november-30/",
-   "ts": "20261130T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Miami - Dade commissioners consider creating new security unit after Sheriff cuts protection services",
-   "url": "https://www.wlrn.org/government-politics/2026-11-30/miami-dade-commissioners-consider-creating-new-security-unit-after-sheriff-cuts-protection-services",
-   "ts": "20261130T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Криві дзеркала : як і чому Європа підіграє кремлівському диктатору",
-   "url": "https://for-ua.com/article/1263537",
-   "ts": "20261130T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US judge to hear Fort Hood shooter Hasan argument for stay of execution",
-   "url": "https://www.straitstimes.com/world/us-judge-to-hear-fort-hood-shooter-hasans-argument-for-stay-of-execution",
-   "ts": "20261130T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Bursa ends at intraday high as late buying lifts banking , utility stocks",
-   "url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/bursa-ends-at-intraday-high-as-late-buying-lifts-banking-utility-stocks",
-   "ts": "20261130T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "قطاع غزة يشهد تصعيدا عسكريا بعد الموافقة الإسرائيلية على دخول قوة استقرار دولية",
-   "url": "https://www.shorouknews.com/news/view.aspx?cdate=30112026&id=f9096e21-cba7-42eb-967f-df0660b8b773",
-   "ts": "20261130T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ตลาดหุ้นยุโรปบวกต่อเนื่อง รับแรงหนุนหุ้นเทคฯ - ผลเลือกตั้งสเปน",
-   "url": "https://www.ryt9.com/s/iq/12860354",
-   "ts": "20261130T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "GOP faces  civil war  over MAGA movement future after midterm wipeout",
-   "url": "https://www.westhawaiitoday.com/2026/11/30/nation-world-news/gop-faces-civil-war-over-maga-movements-future-after-midterm-wipeout/",
-   "ts": "20261130T113000Z"
+   "src": "gnews",
+   "title": "Economist labels Trump ‘the biggest loser of any president’ as he shreds key trade policy - The Independent",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU1A2WEI5V01wUTVEel9FRTFkRG55MklaTHBZWTdvVHBsZG1EVjhiVUZaZFJBNVByWXRyeVA4TFQ5R0xJemlvQ25zZGEwSlQ4VVV1T2lFbHlVNHZFbFhEOFByZE5OX2MyeTl3VzU0d0RIUnRMOV9yQ1EzTVFOLWFfVWxsaVFVdjd6WVo5TF8xdnlBejRyaVhHMDZOdDFRcDEyWTFXbkdoSEdtNUM4ZUtfNXhmeU5YbGFrZEJXaVQtNA?oc=5",
+   "ts": "Fri, 27 Nov 2026 21:16:00 GMT"
   }
  ]
 }

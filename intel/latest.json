@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-30T11:16:00Z",
+ "ts": "2026-11-30T11:31:00Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -418,21 +419,21 @@
   },
   {
    "src": "gnews",
-   "title": "China Insight: 25 Years After WTO Accession, Fashion’s Next Chapter Is About Pricing Power - WWD",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWVpsQWN4eVktdEpZc2JIUTBCTXVBVXItaUd6bUlFbGJqbERMeDFtRkVoVXQxNkV2NTU0NnRkTTJsbzJBT3lVc3RIRkVSNlROWUJnMU41OXhTQUNVcmRqQlZfN3dUNUZtSUI3SllUV0FNOFBoSjBHYVBSZDZUTTRtanJ5R1M1V1pqMlZFS3ZYS2dUS3JGcUF0UzJYQlVTOGRtWFE?oc=5",
-   "ts": "Mon, 30 Nov 2026 10:01:08 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Why China's trade surplus turns out to benefit the world? - Global Times",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5TXM2TmtTY1NCeGJHeUNRdXVTZXFVOEh3NHprY240ZWRGOHpiV1hiS2plM3hZc1hwM1JscDM2SXBldWh6d3lSeTFTMkFHeXVoS3pBbzBDVTRoWXZxdzE0ZUxR?oc=5",
    "ts": "Mon, 30 Nov 2026 07:30:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump announces new trade tariffs: Which countries are affected? - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeEJUV292VEZ6TjdJalc2UkRBWGVDaUVVa1ZyMFZGbE5kakN2VTA2bnNuSUFsNVJSZE9jMTdnVDFEZExLbEhLcy1oTHRkbV9GYzdzV05vREFrNXM5RWRTS1lGdTZzMUhTQzRoQ2FqNW9oakZNT0l0R3RyTjZrMkZkeDlKVjFiaFB2a09wRWp4Q050eXNib1M1U3hLNndVQW12cE9KbFBtYWRyaGJj0gGyAUFVX3lxTE1zaEVXa2ZXOGhyOHJ1Yk1SSENISGhHZVpwekNrMGpkaENvVTNuT1lmN01ESWZSeUVCelJKbGlEV203eWRXLTdjRGU3Ny1vOG85OVBOSklDN1dPRWdpSHRrQ2JmWlNxR2FNYTF4V19mRjhPemsxcnJsZkJqU2haVkRoNzNkdFFRdkI5YzRRcVBVbV9VUzRmVFdPaThCQVNHTXdxaGFkVmJJLWNMOXRqZzN5UXc?oc=5",
-   "ts": "Wed, 25 Nov 2026 15:00:52 GMT"
+   "title": "China Insight: 25 Years After WTO Accession, Fashion’s Next Chapter Is About Pricing Power - WWD",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWVpsQWN4eVktdEpZc2JIUTBCTXVBVXItaUd6bUlFbGJqbERMeDFtRkVoVXQxNkV2NTU0NnRkTTJsbzJBT3lVc3RIRkVSNlROWUJnMU41OXhTQUNVcmRqQlZfN3dUNUZtSUI3SllUV0FNOFBoSjBHYVBSZDZUTTRtanJ5R1M1V1pqMlZFS3ZYS2dUS3JGcUF0UzJYQlVTOGRtWFE?oc=5",
+   "ts": "Mon, 30 Nov 2026 10:01:08 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "PNG leader says he closed Taiwan office to win China’s UN backing - Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcGN2WGV6UGxLXzloWDJsb3BQR0JCUWl3eVRwOUN1SUFGbzR4a2R3dFR0Z0RyY1h6anZ6MDVTNVM0N1I1WW9NelBZQWpDeFh3bml6Wm1hUUxjQkpIcVhza1FMcFllUEJpV0JtaFIzX2dSSHFua19FbjZ3cW9wNVJxYVQydEdTaU5FWGo0OFFQekVlV1NTOTNHMTJYWDNjeURfRHJIcEVIOHVkd9IBrwFBVV95cUxPZVJZMmh1YXBHQkVYZDZZallfZ1BIZTdMOURzVGJrMWRtV3dxRG5zY003ckw5aUd2dVZfV0RpRnZpTS1kWkJrdlRfV2kwR29XcFI4MVZscWtCaktnLUZNdjlmbk92bjhwUXJCS0E2c3JnUmR0ems5YkFtUDRfMDRrWHQ2LWs3LTNFZ1NEZXdRdmJ2ZE5Jd2Nra2NvbVVxSmpoRDlkZWtKbnFmRFA3eDVn?oc=5",
+   "ts": "Mon, 30 Nov 2026 05:01:50 GMT"
   },
   {
    "src": "gnews",
@@ -454,129 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
-   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "Си Дзинпин покани Ким Чен Ун в Китай",
-   "url": "https://www.focus-news.net/novini/mejdunarodni/Si-Dzinpin-pokani-Kim-Chen-Un-v-Kitai-3064361",
-   "ts": "20261130T064500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": " « آي صاغة »: كل تراجع للجنيه أمام الدولار بمقدار جنيه يرفع جرام الذهب 100 إلى 150 جنيها",
-   "url": "https://www.shorouknews.com/news/view.aspx?cdate=30112026&id=805028ac-6507-41f4-b1f5-7e9e89e2eebe",
-   "ts": "20261130T064500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Spain conservative party wins , but will need far - right to govern",
-   "url": "https://www.wyomingpublicmedia.org/2026-11-29/spains-conservative-party-wins-but-will-need-far-right-to-govern",
-   "ts": "20261130T064500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Poland aid to Ukraine if Russia invades",
-   "url": "https://polishforums.com/news/poland-aid-ukraine-russia-invades-part-89288/",
-   "ts": "20261130T064500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump administration faces lawsuit over changes to George Washington slavery exhibit",
-   "url": "https://www.canadianlawyermag.com/news/international/trump-administration-faces-lawsuit-over-changes-to-george-washington-slavery-exhibit/394982",
-   "ts": "20261130T064500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Spain conservative party wins , but will need far - right to govern",
-   "url": "https://www.wbaa.org/npr-news/2026-11-29/spains-conservative-party-wins-but-will-need-far-right-to-govern",
-   "ts": "20261130T064500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "When can you get the most out of your Social Security benefits ? A new law is designed to clear that up",
-   "url": "https://www.fox2detroit.com/news/when-can-you-get-most-out-your-social-security-benefits-new-law-is-designed-make-more-clear",
-   "ts": "20261130T064500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "A new law aims to help retirees decide when to claim Social Security benefits . Here what to know",
-   "url": "https://www.times-news.com/news/a-new-law-aims-to-help-retirees-decide-when-to-claim-social-security-benefits-heres/article_873a3f38-80c1-5012-8998-1956aef8b3f8.html",
-   "ts": "20261130T064500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Asian markets extend gains as tech firms build on recovery",
-   "url": "https://www.philstar.com/business/2026/11/30/2573679/asian-markets-extend-gains-tech-firms-build-recovery",
-   "ts": "20261130T064500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Оппозиция лидирует на досрочном голосовании в парламент Испании",
-   "url": "https://ria.ru/20261130/pobeda-2134777379.html",
-   "ts": "20261130T064500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ARKA Armenia Weekly : ключевые события недели : политика , экономика и рынки ( 23 – 29 ноября 2026 года ) ",
-   "url": "https://arka.am/news/analytics/arka-armenia-weekly-klyuchevye-sobytiya-nedeli-politika-ekonomika-i-rynki-23-29-noyabrya-2026-goda/",
-   "ts": "20261130T064500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "When can you get the most out of your Social Security benefits ? A new law is designed to clear that up",
-   "url": "https://www.fox32chicago.com/news/when-can-you-get-most-out-your-social-security-benefits-new-law-is-designed-make-more-clear",
-   "ts": "20261130T064500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Трамп про переговори – оцінив готовність України до припинення вогню | Новини України",
-   "url": "https://news.liga.net/ua/war/news/tramp-otsinyv-hotovnist-ukrainy-do-prypynennia-vohniu-po-nynishniy-linii-frontu",
-   "ts": "20261130T064500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "特朗普称SEC将强制企业使用SI 此前他曾炮轰AI不准确",
-   "url": "https://www.163.com/dy/article/LCVMADTH05198CJN.html",
-   "ts": "20261130T064500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Kim Jong Un to Visit China Soon ; Second Meeting with President Xi Jinping This Year",
-   "url": "https://www.khaskhabar.com/news/world-news/news-kim-jong-un-to-visit-china-soon-second-meeting-with-president-xi-jinping-this-year-news-hindi-1-864243-KKN.html",
-   "ts": "20261130T064500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Find all the latest news about China",
-   "url": "https://www.euronews.com/location/asia/china",
-   "ts": "20261130T064500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  Without Jensen , it wouldnt be the same : Trump praises Nvidia CEO , teases 2 new chips",
-   "url": "https://timesofindia.indiatimes.com/business/international-business/without-jensen-it-wouldnt-be-the-same-trump-praises-nvidia-ceo-teases-2-new-chips/articleshow/136283185.cms",
-   "ts": "20261130T064500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "巴基斯坦正式出兵沙特 ， 以色列 、 伊朗都怎么看 ？ ",
-   "url": "https://www.163.com/dy/article/LD03EHT10550A0OW.html",
-   "ts": "20261130T064500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "PM Modi and Trump have been true friends for years ; the President has once again acknowledged this without hesitation : Sergio Gor , Delhi News in Hindi",
-   "url": "https://www.khaskhabar.com/local/delhi-ncr/delhi-news/news-pm-modi-and-trump-have-been-true-friends-for-years-the-president-has-once-again-acknowledged-this-without-hesitation-sergio-gor-news-hindi-1-864233-KKN.html",
-   "ts": "20261130T064500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Spain conservative party wins , but will need far - right to govern",
-   "url": "https://www.kpcw.org/npr-news/2026-11-29/spains-conservative-party-wins-but-will-need-far-right-to-govern",
-   "ts": "20261130T064500Z"
+   "title": "Trump announces new trade tariffs: Which countries are affected? - Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeEJUV292VEZ6TjdJalc2UkRBWGVDaUVVa1ZyMFZGbE5kakN2VTA2bnNuSUFsNVJSZE9jMTdnVDFEZExLbEhLcy1oTHRkbV9GYzdzV05vREFrNXM5RWRTS1lGdTZzMUhTQzRoQ2FqNW9oakZNT0l0R3RyTjZrMkZkeDlKVjFiaFB2a09wRWp4Q050eXNib1M1U3hLNndVQW12cE9KbFBtYWRyaGJj0gGyAUFVX3lxTE1zaEVXa2ZXOGhyOHJ1Yk1SSENISGhHZVpwekNrMGpkaENvVTNuT1lmN01ESWZSeUVCelJKbGlEV203eWRXLTdjRGU3Ny1vOG85OVBOSklDN1dPRWdpSHRrQ2JmWlNxR2FNYTF4V19mRjhPemsxcnJsZkJqU2haVkRoNzNkdFFRdkI5YzRRcVBVbV9VUzRmVFdPaThCQVNHTXdxaGFkVmJJLWNMOXRqZzN5UXc?oc=5",
+   "ts": "Wed, 25 Nov 2026 15:00:52 GMT"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-30T14:45:34Z",
+ "ts": "2026-11-30T15:00:44Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
   }
  },
  "items": [
@@ -371,6 +371,12 @@
   },
   {
    "src": "gnews",
+   "title": "US Trade Team in India For Negotiations After New Trump Tariffs - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObFFKTlRNdDIwdjFqU1A5bVZKQlE0ZlV5ZXVxX3FONE9hWHNOS0dYYm5xLXRvTER1bTVjdHVtUW53Ri1zbUNWdTJDOVptWTNVTUczVDN4TWVKRHpFSVdIWHpVcWx0c3RpM0k4azI2ZVE5N0lSaGNOOGpyZWd6RDRDV0lKZ1dhYVdlbnI4aFRMM0R2MVBrd0NFNHlrTHkzWjB0S0wxcTBldnBzYy02UEZVcEVqaUU?oc=5",
+   "ts": "Mon, 30 Nov 2026 08:27:01 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump embraced Xi, then slapped new tariffs on China: What’s his game plan? - Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMXRrMjFFcHlmR0hqa0dhQ3UzLTlXZi1BdEphd1VMYVQ2Um1rMlp1bzVtNmFGcWNqdEZlZ3o0bTRLMEJoa3E5MTZRRkdITmhxQlpOM19QbnNhZ2RUZ1F1ZGdNSWdBVDk3SDRJQTc0ZHV4Z2ljU1ZRTUFUdm4zRmZiYmZoamtuYWt0cFRCWElNLVY2T2V1clVlVWdMLXltWThmZGtQZWJ2OElxd3BvTS1sSzl2Xy1ma2Zm0gG-AUFVX3lxTE05bWo1cEplMVQtNjlEaERCcXJpRU1YN3NocHEzWF9nVXUyMG1CNXhZbVR6Y215N1BQaXZ1dzZVWkRsc0lEV3p3ajZTUVRCVDdtNGR0TFVlU3NCOGFQdmhrX1FwOFdNY3RHaHAtb3hoTlcyLUt1eHRyenNZcVJDY053MDV1REFOZ1k5dDM3X0FtNWpkZ0daR2Q3QWZ2V054b2xQVnBfYVFNSDJ5ZUlHREdMLXZsazBTZXJCZ0FNV2c?oc=5",
    "ts": "Fri, 27 Nov 2026 12:56:54 GMT"
@@ -398,6 +404,12 @@
    "title": "Why China's trade surplus turns out to benefit the world? - Global Times",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5TXM2TmtTY1NCeGJHeUNRdXVTZXFVOEh3NHprY240ZWRGOHpiV1hiS2plM3hZc1hwM1JscDM2SXBldWh6d3lSeTFTMkFHeXVoS3pBbzBDVTRoWXZxdzE0ZUxR?oc=5",
    "ts": "Mon, 30 Nov 2026 07:30:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
+   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -431,33 +443,21 @@
   },
   {
    "src": "gnews",
+   "title": "Bumpier U.S.-China Trade Is Coming - China-US Focus",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdEJNUURnenNwRV9MaTlCUFZOejU2T2xNeTRSTzlOaFBRLTNNcmhrbVdlSjZ6b1g4RDJnSXBuSlJFZ3dzeDdEc3ZlY21ES0lQZFYyWm9TWHBtTm1haUhKaFJnM1JDcjVmRVQyOU5tTmRHM1RzUnl3YXRmM3FVc0RIUzIybw?oc=5",
+   "ts": "Tue, 24 Nov 2026 13:02:14 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Levers of influence: Africa - Competing for markets - European Union Institute for Security Studies |",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNFp0cmtqUmMwZWsyak5WbF92R05wRk9hTXR4RURQTk9OWlRtZVY0U0c0VHhzVTI2U20yVlJObC01dzlQVzBiSUJkV1YtNnFINFdMN1lSUTYyQXhXbHNYYXpMaTFuU0FxR1RWQmRWV3JyNU5XNXRXWVg4eGlMN2NXbWdsWnZOSy1UdjFhZl9ISkpNSmM?oc=5",
    "ts": "Sun, 29 Nov 2026 17:38:32 GMT"
   },
   {
    "src": "gnews",
-   "title": "Phones, cars and batteries: China is flexing its grip on the rare earth metals underpinning modern life - BBC",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZzc1S0RPNVJwN3VFNHlzbnB3NV9aN0VtdHk2STZ2S1FEdV9zNXJkeXRVNndGbHYxTmJQa1JDTHJhbjVPR0lINzJRYXlYSHJYVjZzY0ZxdXpRMk9uQVJYTFBBY2VGZlJkUHZLOXNnUjJucmZpUTNjcGdrVWNTR3k0OHJCQ1hjVE12NTdtQ1YxdVFXN2JyN0N2ZDY0WEU2b1JEOHREbmhEckd6dzdnTXNsdTZndHZxM2I0NEdFVl9ZallwQncxYk9fd0FNckJTcUlqVlZV?oc=5",
-   "ts": "Mon, 30 Nov 2026 10:00:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "PNG leader says he closed Taiwan office to win China’s UN backing - Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcGN2WGV6UGxLXzloWDJsb3BQR0JCUWl3eVRwOUN1SUFGbzR4a2R3dFR0Z0RyY1h6anZ6MDVTNVM0N1I1WW9NelBZQWpDeFh3bml6Wm1hUUxjQkpIcVhza1FMcFllUEJpV0JtaFIzX2dSSHFua19FbjZ3cW9wNVJxYVQydEdTaU5FWGo0OFFQekVlV1NTOTNHMTJYWDNjeURfRHJIcEVIOHVkd9IBrwFBVV95cUxPZVJZMmh1YXBHQkVYZDZZallfZ1BIZTdMOURzVGJrMWRtV3dxRG5zY003ckw5aUd2dVZfV0RpRnZpTS1kWkJrdlRfV2kwR29XcFI4MVZscWtCaktnLUZNdjlmbk92bjhwUXJCS0E2c3JnUmR0ems5YkFtUDRfMDRrWHQ2LWs3LTNFZ1NEZXdRdmJ2ZE5Jd2Nra2NvbVVxSmpoRDlkZWtKbnFmRFA3eDVn?oc=5",
    "ts": "Mon, 30 Nov 2026 05:01:50 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTERyVW5SQ2FCNVJFTE1qd09TUWNCd3hzMFVCVVlCeDJ4MWdLR2l1bjFiLW8wLXZkaXlSMUZXX1ZMYmsyUFNMRlkwU1VGckEwdEpta1pyYVUzOXlrZGRua1FUbUhYRndVeGUzVXRkcWdUVW1qNEF4dDhVOHRzOVppX1hMdHBMbnhLTEw5RHR0X0s3Q2wwS3docU8wSTZ4QjJZTXVxQjBTOHNSdWZSa0JGeDNNWkxwVHIzUXpMTQ?oc=5",
-   "ts": "Mon, 30 Nov 2026 00:32:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Economist labels Trump ‘the biggest loser of any president’ as he shreds key trade policy - The Independent",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU1A2WEI5V01wUTVEel9FRTFkRG55MklaTHBZWTdvVHBsZG1EVjhiVUZaZFJBNVByWXRyeVA4TFQ5R0xJemlvQ25zZGEwSlQ4VVV1T2lFbHlVNHZFbFhEOFByZE5OX2MyeTl3VzU0d0RIUnRMOV9yQ1EzTVFOLWFfVWxsaVFVdjd6WVo5TF8xdnlBejRyaVhHMDZOdDFRcDEyWTFXbkdoSEdtNUM4ZUtfNXhmeU5YbGFrZEJXaVQtNA?oc=5",
-   "ts": "Fri, 27 Nov 2026 21:16:00 GMT"
   }
  ]
 }

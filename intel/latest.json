@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-30T12:01:04Z",
+ "ts": "2026-11-30T12:16:00Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -353,6 +353,18 @@
   },
   {
    "src": "gnews",
+   "title": "The Trade War Is Back, and US Farmers Are Paying the Price - The Equation - Union of Concerned Scientists",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeEQteXozSzVuOTZ5VUI2TkxYcGxzOFpJWWMzdDI0VFFGZEVSOXhOUklQSGotMm5LazhpbXI1YVNzblh0N08zNWxDbEpWa3JHTFVsNTZTeEVrblM3N0JMVVZ0TXV6SlQ3M0pzdnhlOEwyTmhhdFJfQW1YU1hYTFhUbjQxT3gwNmxKZnQ4eE9HR1R0Z2ZiUnVEYWZqS3dYRUl2?oc=5",
+   "ts": "Mon, 30 Nov 2026 12:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "COMMENTARY: Why Trump’s Trade War May Benefit Canada in the Long Run - EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRHlMSnJ4MkN0YWlTbE9jdHZJWmVhbE84OXFaTzUySnNid0hIWVRFYVhyUXZNTFNtRDRuRjh5Y2IySnZRdkZER25PMVlGNUZqUzV2WTVkNlhKR2ZERGdiR093SUVjYlgzRTlVcE10WHdyTEROMEhDT2RZVkNJX010eTRvVVBiSXZfVEoxZzl0cVV4UFRCandfRlIzSnJOdw?oc=5",
+   "ts": "Mon, 30 Nov 2026 12:09:31 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "US Trade Team in India For Negotiations After New Trump Tariffs - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObFFKTlRNdDIwdjFqU1A5bVZKQlE0ZlV5ZXVxX3FONE9hWHNOS0dYYm5xLXRvTER1bTVjdHVtUW53Ri1zbUNWdTJDOVptWTNVTUczVDN4TWVKRHpFSVdIWHpVcWx0c3RpM0k4azI2ZVE5N0lSaGNOOGpyZWd6RDRDV0lKZ1dhYVdlbnI4aFRMM0R2MVBrd0NFNHlrTHkzWjB0S0wxcTBldnBzYy02UEZVcEVqaUU?oc=5",
    "ts": "Mon, 30 Nov 2026 08:27:01 GMT"
@@ -371,15 +383,15 @@
   },
   {
    "src": "gnews",
-   "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZbzhIWFYwcEhad1d4WFNZUUtySGpyUmtNMU1TSllBYldIemUyQk1qd01hZ3RSQ0VZLXRmTW91VUI2OTBHZVNnQ2d5a0Z3Tnp3OGFYV1NITmVmdHJoTnJreG1WWG42ay00WjJHUEd2Yzk3bVQya1dMSDV3NNIBgAFBVV95cUxOUUlMTjh3UTZYTExpZEM2QjA2bFNJYUFWU2Nfc3JEVEZHeF9YZFpNTEN5NVhOM21GRGNvSFNLVFFHbXQ4UTRTeVRaTHZod2F3cVdpbnVPVDBoMGtCZnhVT3A1Q05DVTdndnFLVzhxeUlvWWtHS1dvaE5XTHVLY1RXZw?oc=5",
-   "ts": "Mon, 30 Nov 2026 04:57:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Sri Lanka’s Trade Balance with China - The China-Global South Project",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43OWdid2pIZlQ1V1BQX1gweEswQWxqXzB6R0FaNll2czFQRnR4ajdwaHV0LUJnVjJHLUctSmZSTzM0OGdHVFZfeHFKdFJZd09lRUppamlHSjFvaVZVQzUxRG5tcWc2Y2JlSGc?oc=5",
    "ts": "Mon, 30 Nov 2026 11:50:33 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZbzhIWFYwcEhad1d4WFNZUUtySGpyUmtNMU1TSllBYldIemUyQk1qd01hZ3RSQ0VZLXRmTW91VUI2OTBHZVNnQ2d5a0Z3Tnp3OGFYV1NITmVmdHJoTnJreG1WWG42ay00WjJHUEd2Yzk3bVQya1dMSDV3NNIBgAFBVV95cUxOUUlMTjh3UTZYTExpZEM2QjA2bFNJYUFWU2Nfc3JEVEZHeF9YZFpNTEN5NVhOM21GRGNvSFNLVFFHbXQ4UTRTeVRaTHZod2F3cVdpbnVPVDBoMGtCZnhVT3A1Q05DVTdndnFLVzhxeUlvWWtHS1dvaE5XTHVLY1RXZw?oc=5",
+   "ts": "Mon, 30 Nov 2026 04:57:00 GMT"
   },
   {
    "src": "gnews",
@@ -401,15 +413,15 @@
   },
   {
    "src": "gnews",
-   "title": "Levers of influence: Africa - Competing for markets - European Union Institute for Security Studies |",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNFp0cmtqUmMwZWsyak5WbF92R05wRk9hTXR4RURQTk9OWlRtZVY0U0c0VHhzVTI2U20yVlJObC01dzlQVzBiSUJkV1YtNnFINFdMN1lSUTYyQXhXbHNYYXpMaTFuU0FxR1RWQmRWV3JyNU5XNXRXWVg4eGlMN2NXbWdsWnZOSy1UdjFhZl9ISkpNSmM?oc=5",
-   "ts": "Sun, 29 Nov 2026 17:38:32 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Hang Seng Tech surges as China’s national team steps in - StoneX",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTm04dU80d09penJ4OS01MXNNU1BkTWFuV2h5S2U3MVk0NFllZEpReVdhWE45aFVXQ1Z2dlVsWE5xZThPek5Db2cwbDhnTUtqRjlXOGJOV2tkcld3NlhLU1kyZnk1Y2tJUUtaZUR6dXVOdGhrZmp1bWN3WWpKcHh5cTFsMnNNWVI0c1ZkemkwWF9WakR0UV9NcUVybUcxQVdqLTNLd3d3?oc=5",
    "ts": "Mon, 30 Nov 2026 01:42:06 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Levers of influence: Africa - Competing for markets - European Union Institute for Security Studies |",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNFp0cmtqUmMwZWsyak5WbF92R05wRk9hTXR4RURQTk9OWlRtZVY0U0c0VHhzVTI2U20yVlJObC01dzlQVzBiSUJkV1YtNnFINFdMN1lSUTYyQXhXbHNYYXpMaTFuU0FxR1RWQmRWV3JyNU5XNXRXWVg4eGlMN2NXbWdsWnZOSy1UdjFhZl9ISkpNSmM?oc=5",
+   "ts": "Sun, 29 Nov 2026 17:38:32 GMT"
   },
   {
    "src": "gnews",
@@ -425,27 +437,9 @@
   },
   {
    "src": "gnews",
-   "title": "Why China's trade surplus turns out to benefit the world? - Global Times",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5TXM2TmtTY1NCeGJHeUNRdXVTZXFVOEh3NHprY240ZWRGOHpiV1hiS2plM3hZc1hwM1JscDM2SXBldWh6d3lSeTFTMkFHeXVoS3pBbzBDVTRoWXZxdzE0ZUxR?oc=5",
-   "ts": "Mon, 30 Nov 2026 07:30:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China Insight: 25 Years After WTO Accession, Fashion’s Next Chapter Is About Pricing Power - WWD",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWVpsQWN4eVktdEpZc2JIUTBCTXVBVXItaUd6bUlFbGJqbERMeDFtRkVoVXQxNkV2NTU0NnRkTTJsbzJBT3lVc3RIRkVSNlROWUJnMU41OXhTQUNVcmRqQlZfN3dUNUZtSUI3SllUV0FNOFBoSjBHYVBSZDZUTTRtanJ5R1M1V1pqMlZFS3ZYS2dUS3JGcUF0UzJYQlVTOGRtWFE?oc=5",
-   "ts": "Mon, 30 Nov 2026 10:01:08 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "PNG leader says he closed Taiwan office to win China’s UN backing - Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcGN2WGV6UGxLXzloWDJsb3BQR0JCUWl3eVRwOUN1SUFGbzR4a2R3dFR0Z0RyY1h6anZ6MDVTNVM0N1I1WW9NelBZQWpDeFh3bml6Wm1hUUxjQkpIcVhza1FMcFllUEJpV0JtaFIzX2dSSHFua19FbjZ3cW9wNVJxYVQydEdTaU5FWGo0OFFQekVlV1NTOTNHMTJYWDNjeURfRHJIcEVIOHVkd9IBrwFBVV95cUxPZVJZMmh1YXBHQkVYZDZZallfZ1BIZTdMOURzVGJrMWRtV3dxRG5zY003ckw5aUd2dVZfV0RpRnZpTS1kWkJrdlRfV2kwR29XcFI4MVZscWtCaktnLUZNdjlmbk92bjhwUXJCS0E2c3JnUmR0ems5YkFtUDRfMDRrWHQ2LWs3LTNFZ1NEZXdRdmJ2ZE5Jd2Nra2NvbVVxSmpoRDlkZWtKbnFmRFA3eDVn?oc=5",
    "ts": "Mon, 30 Nov 2026 05:01:50 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Why Trump’s Trade War May Benefit Canada in the Long Run - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUUpCVmZTdFlpRHVKQUMtR3VjUXRxUXprOFlFanpJa0xrY1FqRGVnMjlnOG00TkhVdmt1elBLUmJ5dUZGMVNnV0FsUlJnS3lHdlFkYWROWGktUjVTT19fZVV1NFp5eEhXdlU0NWtOLXpQakdnYXlyRXlMUWVwMTFFX0laeVl1MXNyaUJSU0VKaFdVcVpNTHVUWHB1T3RrTURDN3JmelRYTHR6cXc?oc=5",
-   "ts": "Thu, 26 Nov 2026 22:22:43 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +449,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump Resurrects the Trade War Against China: A Tariff and Chip Offensive That Also Hits Its Asian Allies - El Mundo America",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyT2lFMDBZNGZZZS1memo2NE9TLUFYUTJrd3MwN2ZBdkJNd3U0LVhqVm9XRm9PN2VUVVIta0xoci1nUF9STzJHWmlNUzdyZWVpdWhtYVQ0T1pPeUlza2gzM0Y4T1VyS0NaRWtwSnNCVFp6YXM1RUJQN2hfRHc3T1E?oc=5",
-   "ts": "Mon, 30 Nov 2026 10:07:53 GMT"
+   "title": "Why China's trade surplus turns out to benefit the world? - Global Times",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5TXM2TmtTY1NCeGJHeUNRdXVTZXFVOEh3NHprY240ZWRGOHpiV1hiS2plM3hZc1hwM1JscDM2SXBldWh6d3lSeTFTMkFHeXVoS3pBbzBDVTRoWXZxdzE0ZUxR?oc=5",
+   "ts": "Mon, 30 Nov 2026 07:30:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China Insight: 25 Years After WTO Accession, Fashion’s Next Chapter Is About Pricing Power - WWD",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWVpsQWN4eVktdEpZc2JIUTBCTXVBVXItaUd6bUlFbGJqbERMeDFtRkVoVXQxNkV2NTU0NnRkTTJsbzJBT3lVc3RIRkVSNlROWUJnMU41OXhTQUNVcmRqQlZfN3dUNUZtSUI3SllUV0FNOFBoSjBHYVBSZDZUTTRtanJ5R1M1V1pqMlZFS3ZYS2dUS3JGcUF0UzJYQlVTOGRtWFE?oc=5",
+   "ts": "Mon, 30 Nov 2026 10:01:08 GMT"
   }
  ]
 }

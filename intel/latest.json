@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-30T11:31:00Z",
+ "ts": "2026-11-30T11:46:07Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -383,15 +383,15 @@
   },
   {
    "src": "gnews",
-   "title": "Levers of influence: Africa - Competing for markets - European Union Institute for Security Studies |",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNFp0cmtqUmMwZWsyak5WbF92R05wRk9hTXR4RURQTk9OWlRtZVY0U0c0VHhzVTI2U20yVlJObC01dzlQVzBiSUJkV1YtNnFINFdMN1lSUTYyQXhXbHNYYXpMaTFuU0FxR1RWQmRWV3JyNU5XNXRXWVg4eGlMN2NXbWdsWnZOSy1UdjFhZl9ISkpNSmM?oc=5",
-   "ts": "Sun, 29 Nov 2026 17:38:32 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China-US trade progress eases tariff-related tensions - chinadailyhk",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qZlBGRk1xS3lBb2wtUlB3UVYzUVhQMHhSMThpdDVfSS1Ud3QwMnZQcTRJWHhWRFFKXzZnQ2NyUm15dGdRdzl6U0hpQkxqNHJFQWkxRHJTTUQ?oc=5",
    "ts": "Mon, 30 Nov 2026 09:10:29 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Levers of influence: Africa - Competing for markets - European Union Institute for Security Studies |",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNFp0cmtqUmMwZWsyak5WbF92R05wRk9hTXR4RURQTk9OWlRtZVY0U0c0VHhzVTI2U20yVlJObC01dzlQVzBiSUJkV1YtNnFINFdMN1lSUTYyQXhXbHNYYXpMaTFuU0FxR1RWQmRWV3JyNU5XNXRXWVg4eGlMN2NXbWdsWnZOSy1UdjFhZl9ISkpNSmM?oc=5",
+   "ts": "Sun, 29 Nov 2026 17:38:32 GMT"
   },
   {
    "src": "gnews",
@@ -401,21 +401,9 @@
   },
   {
    "src": "gnews",
-   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
-   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Phones, cars and batteries: China is flexing its grip on the rare earth metals underpinning modern life - BBC",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZzc1S0RPNVJwN3VFNHlzbnB3NV9aN0VtdHk2STZ2S1FEdV9zNXJkeXRVNndGbHYxTmJQa1JDTHJhbjVPR0lINzJRYXlYSHJYVjZzY0ZxdXpRMk9uQVJYTFBBY2VGZlJkUHZLOXNnUjJucmZpUTNjcGdrVWNTR3k0OHJCQ1hjVE12NTdtQ1YxdVFXN2JyN0N2ZDY0WEU2b1JEOHREbmhEckd6dzdnTXNsdTZndHZxM2I0NEdFVl9ZallwQncxYk9fd0FNckJTcUlqVlZV?oc=5",
    "ts": "Mon, 30 Nov 2026 10:00:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Bumpier U.S.-China Trade Is Coming - China-US Focus",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdEJNUURnenNwRV9MaTlCUFZOejU2T2xNeTRSTzlOaFBRLTNNcmhrbVdlSjZ6b1g4RDJnSXBuSlJFZ3dzeDdEc3ZlY21ES0lQZFYyWm9TWHBtTm1haUhKaFJnM1JDcjVmRVQyOU5tTmRHM1RzUnl3YXRmM3FVc0RIUzIybw?oc=5",
-   "ts": "Tue, 24 Nov 2026 13:02:14 GMT"
   },
   {
    "src": "gnews",
@@ -431,6 +419,24 @@
   },
   {
    "src": "gnews",
+   "title": "Trump Resurrects the Trade War Against China: A Tariff and Chip Offensive That Also Hits Its Asian Allies - El Mundo America",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyT2lFMDBZNGZZZS1memo2NE9TLUFYUTJrd3MwN2ZBdkJNd3U0LVhqVm9XRm9PN2VUVVIta0xoci1nUF9STzJHWmlNUzdyZWVpdWhtYVQ0T1pPeUlza2gzM0Y4T1VyS0NaRWtwSnNCVFp6YXM1RUJQN2hfRHc3T1E?oc=5",
+   "ts": "Mon, 30 Nov 2026 10:07:53 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Economist labels Trump ‘the biggest loser of any president’ as he shreds key trade policy - The Independent",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU1A2WEI5V01wUTVEel9FRTFkRG55MklaTHBZWTdvVHBsZG1EVjhiVUZaZFJBNVByWXRyeVA4TFQ5R0xJemlvQ25zZGEwSlQ4VVV1T2lFbHlVNHZFbFhEOFByZE5OX2MyeTl3VzU0d0RIUnRMOV9yQ1EzTVFOLWFfVWxsaVFVdjd6WVo5TF8xdnlBejRyaVhHMDZOdDFRcDEyWTFXbkdoSEdtNUM4ZUtfNXhmeU5YbGFrZEJXaVQtNA?oc=5",
+   "ts": "Fri, 27 Nov 2026 21:16:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump’s tariff fiasco could save free trade - PubAffairs Bruxelles",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU2VXSTBQMEhCU3RTZ1BPS0hfekNTei0tODdjM000eW56UTBOdHVLQVVMbmVjTnNScGY5WUQ1Y1AxaEtWeG1TdVB0UEZUYlJPVGRQX2FpSGdFVEcyNFFlYU4zOWxDYkFxWDdkbkxEQUV2dnFEMXIyQTFZY19XOE5saHNqZFRZNDdReTRoTnItTTF5UEVyVFNzd2VYSQ?oc=5",
+   "ts": "Fri, 27 Nov 2026 12:33:50 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "PNG leader says he closed Taiwan office to win China’s UN backing - Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcGN2WGV6UGxLXzloWDJsb3BQR0JCUWl3eVRwOUN1SUFGbzR4a2R3dFR0Z0RyY1h6anZ6MDVTNVM0N1I1WW9NelBZQWpDeFh3bml6Wm1hUUxjQkpIcVhza1FMcFllUEJpV0JtaFIzX2dSSHFua19FbjZ3cW9wNVJxYVQydEdTaU5FWGo0OFFQekVlV1NTOTNHMTJYWDNjeURfRHJIcEVIOHVkd9IBrwFBVV95cUxPZVJZMmh1YXBHQkVYZDZZallfZ1BIZTdMOURzVGJrMWRtV3dxRG5zY003ckw5aUd2dVZfV0RpRnZpTS1kWkJrdlRfV2kwR29XcFI4MVZscWtCaktnLUZNdjlmbk92bjhwUXJCS0E2c3JnUmR0ems5YkFtUDRfMDRrWHQ2LWs3LTNFZ1NEZXdRdmJ2ZE5Jd2Nra2NvbVVxSmpoRDlkZWtKbnFmRFA3eDVn?oc=5",
    "ts": "Mon, 30 Nov 2026 05:01:50 GMT"
@@ -440,12 +446,6 @@
    "title": "Why Trump’s Trade War May Benefit Canada in the Long Run - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUUpCVmZTdFlpRHVKQUMtR3VjUXRxUXprOFlFanpJa0xrY1FqRGVnMjlnOG00TkhVdmt1elBLUmJ5dUZGMVNnV0FsUlJnS3lHdlFkYWROWGktUjVTT19fZVV1NFp5eEhXdlU0NWtOLXpQakdnYXlyRXlMUWVwMTFFX0laeVl1MXNyaUJSU0VKaFdVcVpNTHVUWHB1T3RrTURDN3JmelRYTHR6cXc?oc=5",
    "ts": "Thu, 26 Nov 2026 22:22:43 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Is the US-China trade truce unravelling? Nvidia, rare earths, and the consequences for Europe - European Union Institute for Security Studies |",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR0JBTFRQT0FabnR2aG9IdGswaDg0bEtBakRRZkZMaDFEeXBMNFprVmJzMG9tSE5laHJjcXI3dFljSG5GR0lpTEhqVmt4SV9EcC1PdkdjSHgxNEVTQ2VLQzVjbFJPeTZLZmtGQWVnakVGQkpUNHpCb3RFUlE5WlIta1VJNVAwZDMyZ1lCZHBUMjV5aUU5OExSdWFSWnVaeXRadHJxWDc5SEtyd2x2WTJRVmRKaVI1cDcyd3FB?oc=5",
-   "ts": "Wed, 25 Nov 2026 12:00:00 GMT"
   },
   {
    "src": "gnews",

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-01T14:45:33Z",
+ "ts": "2026-12-01T15:00:38Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -358,6 +359,12 @@
   },
   {
    "src": "gnews",
+   "title": "United States Warns of Heightened Risks for American Businesses Operating in or Doing Business with China - U.S. Embassy in Singapore (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON01HOFhwalFYZ0pjanZZd1g4MXNqS0dCTWVheUNZS2UyTjNsb1pTcjduRF83UU9MY2tZdFBuUjBoaHk5aVpTbDF0ZHQzYjU0NllXLUdLMXVkRFJzNGhMTnFKUzlQQzR4QUpMNWt4ckNjX3VobFNVVy1MQTdHekQyazRUbHJGZF9YN2E0TDFWN3hvYlFhVTRnLXhDSVZ0bGxUT3FvNkd6OHQ3YUFXM2dkbFp1SG9kQVBZVkwzeWp6bWxvVU5oM0h0Y0dVZw?oc=5",
+   "ts": "Tue, 01 Dec 2026 05:57:42 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses - CNBC",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yNV9BMmRqWUMxV0ZaNFpYSDRvRENVQXEwQ05hdWlsYU4xRDJUYXNxaTl4SnkzTzExem5XMmktVHlWbUJUZFJuZTNIQWQ4aUVXV3NCQUc5WmdhamxBRGd4MWIwUVFhVl9Rbll5aHg4NlhQT3pZSFFxLTZR0gF_QVVfeXFMUFkxemxUYTU5d25XbFFzSVdyV0VKYzVQUXBHeWROMERsakl5dHNlT29VTlhqampXQWROMDFmZjZ6bTBzY2ZHMUR3MVJOLTczdWtiWkRCcFVpQ0V0cFVFREh2bzBUOHp4WldTYk9zaF9vNXBDanQxTG4tbWlFSDZJMA?oc=5",
    "ts": "Mon, 30 Nov 2026 22:02:52 GMT"
@@ -391,12 +398,6 @@
    "title": "Trump-Xi Summit: US Warning Puts Agricultural Trade With China in Focus - AgroLatam",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOXhfNGVCT1JSenNHOE9oQTU0SGZTMkF4YWhGaHRkdUVmNHhhaFNVRG1RQjU3RXkxS3JYWGUwSFhnR0l3MktXUWt0M2xiblhHVXVSQWlSWkhFNXI0M25EMDRQSFlfa1NtNXNCREpUeGM2R0NuVm9mWGJxTDNhRVZUMm1YOC0?oc=5",
    "ts": "Tue, 01 Dec 2026 12:34:20 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "United States Warns of Heightened Risks for American Businesses Operating in or Doing Business with China - U.S. Embassy in Singapore (.gov)",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON01HOFhwalFYZ0pjanZZd1g4MXNqS0dCTWVheUNZS2UyTjNsb1pTcjduRF83UU9MY2tZdFBuUjBoaHk5aVpTbDF0ZHQzYjU0NllXLUdLMXVkRFJzNGhMTnFKUzlQQzR4QUpMNWt4ckNjX3VobFNVVy1MQTdHekQyazRUbHJGZF9YN2E0TDFWN3hvYlFhVTRnLXhDSVZ0bGxUT3FvNkd6OHQ3YUFXM2dkbFp1SG9kQVBZVkwzeWp6bWxvVU5oM0h0Y0dVZw?oc=5",
-   "ts": "Tue, 01 Dec 2026 05:57:42 GMT"
   },
   {
    "src": "gnews",
@@ -450,133 +451,13 @@
    "src": "gnews",
    "title": "Beijing Thinks It Has Trump Handled. It’s About to Learn His Limits. - WSJ",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNE9MeDRLZXVqM1dqdDdLR1FPYnBSZWxlX2xQU2JxVmU1MDZUSzU2RHFEdmhCdHZiVUdrRjhmNEV2ZGVKeGlFQjRNZGNyQ1F0NWlzbkdNalZ2dnpCY3g2UHJlOEZzTXVfSnZlNVpJcE52WUJxWTFiOWJfNG15SEFGLWNQZTJFZW1LYjNFdGlBSUpWUXJYak90clpLY2pTa1l2RVNJVHVGZlp2UQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 11:56:51 GMT"
+   "ts": "Tue, 01 Dec 2026 11:55:00 GMT"
   },
   {
    "src": "gnews",
    "title": "Trump Administration Issues Blunt Warning About China Commercial Ties - WSJ",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWE5abTVQRDJUVDFhdTN0blprM1pNWXd0Vlg3X0ZuVDFOdm03ZzUzaDAybHRvVEU0SGlnTWVieXBsZDZiN1dBa0dKOGMxVWZiQnViTHd5eU5xWkM4b1FYRjlhMVRXU2JPT2tuY0F1LTIxS2E5MVhsSWNfLWt2VEI3MVhrNi1TNUxtTEZUdExfeGhJMjhRYVluUUE2Ym9iUFJZTjRnWXdVdGNZWV9sc2Uw?oc=5",
    "ts": "Mon, 30 Nov 2026 23:07:45 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "Netanyahu backed off from striking Iran this week after failing to get US support , officials say",
-   "url": "https://www.wxii12.com/article/netanyahu-strikes-iran-failed-us-support-officals-say/74574579",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "How the Trump administration is using a post - 9 / 11 counterterrorism tool at home",
-   "url": "https://www.wfdd.org/national/2026-12-01/how-the-trump-administration-is-using-a-post-9-11-counterterrorism-tool-at-home",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Octopus becomes first united kingdom energy firm to make change for pay as you go customers",
-   "url": "https://www.birminghammail.co.uk/news/cost-of-living/octopus-becomes-first-uk-energy-34989654",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
-   "url": "https://www.wxii12.com/article/kim-jong-un-beijing-first-state-visit-china-2026/74573538",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Nvidia CEO Jensen Huang week on Capitol Hill kicks off with closed - door hearing",
-   "url": "https://www.wcbe.org/npr-news/2026-12-01/nvidia-ceo-jensen-huangs-week-on-capitol-hill-kicks-off-with-closed-door-hearing",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US military kills 6 in strike on alleged drug boat in Caribbean Sea",
-   "url": "https://www.arabtimesonline.com/news/us-military-kills-6-in-strike-on-alleged-drug-boat-in-caribbean-sea/",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  돌반지 팔걸 그랬네  ⋯금 1돈 100만→58만원  폭락  왜 ? ",
-   "url": "http://inews24.com/view/2032684",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Arab News | North Korea Kim meets Xi on China state visit",
-   "url": "https://www.arabnews.com/world/north-koreas-kim-meets-xi-on-china-state-visit-3014690",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump speaks with Israeli opposition leader Gadi Eisenkot , and other Mideast news",
-   "url": "http://www.idahostatejournal.com/news/national/trump-speaks-with-israeli-opposition-leader-gadi-eisenkot-and-other-mideast-news/article_10c51b40-a12e-570a-aca5-51e6d78f7d84.html",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "What to expect from Kim first state visit to China",
-   "url": "https://www.enca.com/opinion/what-expect-kims-first-state-visit-china",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Зеленский последние новости : толку от этих переговоров ? Зеленский мечтает , что Дональд Трамп примет его на наивысшем уровне - БлокнотРУ - Новости СВО . СВО последние новости . СВО новости . Новости",
-   "url": "https://bloknot.ru/v-mire/tolku-ot-etih-peregovorov-zelenskij-mechtaet-chto-tramp-primet-ego-na-naivysshem-urovne-1552567.html",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "אאוץ ׳: כך כינה טראמפ את גדי איזנקוט",
-   "url": "https://www.srugim.co.il/101017566-%D7%90%D7%90%D7%95%D7%A5-%D7%9B%D7%9A-%D7%9B%D7%99%D7%A0%D7%94-%D7%98%D7%A8%D7%90%D7%9E%D7%A4-%D7%90%D7%AA-%D7%92%D7%93%D7%99-%D7%90%D7%99%D7%96%D7%A0%D7%A7%D7%95%D7%98",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Student - Loan Borrowers Have a Month to Get a Repayment Benefit",
-   "url": "https://www.businessinsider.com/student-loan-interest-rate-reduction-expires-repayment-benefit-autopay-borrowers-2026-12",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US Military Strike Destroys Suspected Drug Boat , Six Dead",
-   "url": "https://whnz.iheart.com/content/2026-12-01-us-military-strike-destroys-suspected-drug-boat-six-dead/",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "העברת הלפיד האמריקני : שיחת טראמפ - איזנקוט - והמשמעות האסטרטגית",
-   "url": "https://www.ynet.co.il/news/article/hjzhmz2j7x",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Donald Trump Remembers Longtime Friend Mike Love Following Beach Boys Singer Death at 85",
-   "url": "https://www.1045wjjk.com/2026/12/01/donald-trump-remembers-longtime-friend-mike-love-following-beach-boys-singers-death-at-85/",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Why Parents Arent Signing up for Trump Accounts",
-   "url": "https://www.businessinsider.com/trump-accounts-why-parents-arent-signing-up-policy-experts-2026-11",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "सोने - चांदी में गिरावट के बीच निवेश का मौका , टाटा म्यूचुअल फंड ने बताया कितना रखें निवेश का अनुपात",
-   "url": "https://hindi.business-standard.com/mutual-fund/news-in-hindi/gold-silver-prices-may-bottom-out-by-december-tata-mutual-fund-recommends-7030-allocation-id-17950532302/",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "美股盘前速递 ： 存储芯片板块多数上涨 ， SK海力士涨近2 %； 光通信股普涨 ， 博通 、 Lumentum涨超1 % ",
-   "url": "https://www.163.com/dy/article/LD38BG250519C6T9.html",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Christine Lagarde set to be named as chair of Davos organiser WEF",
-   "url": "https://www.aol.co.uk/articles/christine-lagarde-set-named-chair-110157000.html",
-   "ts": "20261201T113000Z"
   }
  ]
 }

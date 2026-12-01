@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-01T09:15:34Z",
+ "ts": "2026-12-01T09:30:34Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
   }
  },
  "items": [
@@ -421,7 +421,7 @@
    "src": "gnews",
    "title": "The Hottest Trade Is to Ship Tons of Copper From the U.S. to China - WSJ",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWxfUmhoLWZkeGVfM2llLUhfTEFoNVBVZnUyRHQ2UGF2MjVEZnNXa2hfSU5NNXd4cFhrVHpobmF1UW1JOWtqRlNJaHRFNW1mUXBZU0RBRG9zY2plME5Va2hrMUotTXB5ZHlxWHptdmxQeDFCWmJYLTZUV0JkaHVTeC10VVNReldMODNSbHlDc2dsTjdUV2JHT2tGcEQ2eE9OcjRwVWw4Yjh2NFd6ekxUTVlCVEphNW81blNRUS0ydw?oc=5",
-   "ts": "Mon, 30 Nov 2026 18:22:00 GMT"
+   "ts": "Mon, 30 Nov 2026 18:27:47 GMT"
   },
   {
    "src": "gnews",

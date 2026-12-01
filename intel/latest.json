@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-01T03:15:37Z",
+ "ts": "2026-12-01T03:30:35Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -377,15 +376,15 @@
   },
   {
    "src": "gnews",
-   "title": "Economic Coercion and the Problem of Adaptation - The SAIS Review of International Affairs",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUd3UDRoNHJ4Z0Y5Mzhrd1NScUt2bW8yejU3MjNkZ01hNDUzNjdiNGJTNXJkQTJTNHVCU2JDS3NLOTFFNDRGWV9oWldwb2lKaHZxVmxHU1gwMHpIaVFEN0pVSTctNkdfTjVxbFRPZnYwMWl2VTFZdUZQZDRTbzEtdWgxNGdydWc?oc=5",
-   "ts": "Tue, 01 Dec 2026 00:59:27 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Britain’s China Shock - Council on Foreign Relations",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3Yko5a0FYNDlKMUhqTU1TcF9mYTVvNkVPMVhXRkExb1ktcjRvVlBOc3B4M0tmT1o4cFZjWHRDQ0tLZVg1bVptdlJndmY4cEFWa1VIRkNibzRRSU5Xb1E?oc=5",
    "ts": "Mon, 30 Nov 2026 15:24:51 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Economic Coercion and the Problem of Adaptation - The SAIS Review of International Affairs",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUd3UDRoNHJ4Z0Y5Mzhrd1NScUt2bW8yejU3MjNkZ01hNDUzNjdiNGJTNXJkQTJTNHVCU2JDS3NLOTFFNDRGWV9oWldwb2lKaHZxVmxHU1gwMHpIaVFEN0pVSTctNkdfTjVxbFRPZnYwMWl2VTFZdUZQZDRTbzEtdWgxNGdydWc?oc=5",
+   "ts": "Tue, 01 Dec 2026 00:59:27 GMT"
   },
   {
    "src": "gnews",
@@ -407,15 +406,15 @@
   },
   {
    "src": "gnews",
-   "title": "US warns of ‘significant deterioration in China’s investment climate’ - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSTJKeVdTa2hqNWp4ZHVBTHR6MVZfVkd5U2wtNkpJZnhwMU1HSkNDZXRrOVdSWUM0cmxOT0tSNWowdnpkUldmbXZTMW5lUmlwNnlWNUlhQlNzZDBOMk5fZHh5NkFwN1d1enZVMldSczkxcElPbExESk4xazFrbXNUeEwwSGxPdHVKdkI4VmFwSkdyV2R6UzJNMUxCZnNRWXJUN3ZIUnlselROd0hYMXJhMtIBtgFBVV95cUxQdUl5LWsxdEVEUk9KVkQ1b0Y4bjFGTnJiTldkbkxMNjhZZ1lHNDhfblpLWkl1ZlN4dWF0OXFOdE9KLTEtS1p3Smx0RFhBVVN1OXlLRUZ2V3N2bEdkZ29MbF9OYWhKZHZuN1lqTUZlTVRGbWhPb1U4bXJubW5OaFNGcHJBVDhoVDhrT0s3MFNIYkJYWHpZQ2N1djFKRENRQ0RDd1NEa1BiZmRVOGZJN2xvV0JXZGM4Zw?oc=5",
-   "ts": "Mon, 30 Nov 2026 22:12:23 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "NEWS ALERT: U.S. Government Warns of Heightened China Business Risks: How to Protect Your Company - Harris Sliwoski LLP",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYWVBTm16aGRCT3ROOFhFejdCTGxQLWRQdjNWaWFNbFVtYWtFVWRJZ2l6b1lOYUNHOXExc3A0QllLRm5KVzhtNXl2S2gxbEl1SkI0cXQxemtSeFBFUkVmRUhOUU9aYkh0bk55a3ItdzdkbGRQalN0dFRjYWhrenRmaDlIR3o?oc=5",
    "ts": "Tue, 01 Dec 2026 01:34:53 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US warns of ‘significant deterioration in China’s investment climate’ - Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSTJKeVdTa2hqNWp4ZHVBTHR6MVZfVkd5U2wtNkpJZnhwMU1HSkNDZXRrOVdSWUM0cmxOT0tSNWowdnpkUldmbXZTMW5lUmlwNnlWNUlhQlNzZDBOMk5fZHh5NkFwN1d1enZVMldSczkxcElPbExESk4xazFrbXNUeEwwSGxPdHVKdkI4VmFwSkdyV2R6UzJNMUxCZnNRWXJUN3ZIUnlselROd0hYMXJhMtIBtgFBVV95cUxQdUl5LWsxdEVEUk9KVkQ1b0Y4bjFGTnJiTldkbkxMNjhZZ1lHNDhfblpLWkl1ZlN4dWF0OXFOdE9KLTEtS1p3Smx0RFhBVVN1OXlLRUZ2V3N2bEdkZ29MbF9OYWhKZHZuN1lqTUZlTVRGbWhPb1U4bXJubW5OaFNGcHJBVDhoVDhrT0s3MFNIYkJYWHpZQ2N1djFKRENRQ0RDd1NEa1BiZmRVOGZJN2xvV0JXZGM4Zw?oc=5",
+   "ts": "Mon, 30 Nov 2026 22:12:23 GMT"
   },
   {
    "src": "gnews",
@@ -458,6 +457,126 @@
    "title": "Trump Administration Issues Blunt Warning About China Commercial Ties - WSJ",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWE5abTVQRDJUVDFhdTN0blprM1pNWXd0Vlg3X0ZuVDFOdm03ZzUzaDAybHRvVEU0SGlnTWVieXBsZDZiN1dBa0dKOGMxVWZiQnViTHd5eU5xWkM4b1FYRjlhMVRXU2JPT2tuY0F1LTIxS2E5MVhsSWNfLWt2VEI3MVhrNi1TNUxtTEZUdExfeGhJMjhRYVluUUE2Ym9iUFJZTjRnWXdVdGNZWV9sc2Uw?oc=5",
    "ts": "Mon, 30 Nov 2026 23:07:00 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Nidal Hasan execution for killing 13 at Fort Hood in Texas paused by judge",
+   "url": "https://www.thecomet.net/news/national/26776416.nidal-hasans-execution-killing-13-fort-hood-texas-paused-judge/",
+   "ts": "20261201T023000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Vance , El - Sayed had a  polite  conversation at the Capitol after trading attacks in the midterms",
+   "url": "https://www.clickorlando.com/news/politics/2026/12/01/vance-el-sayed-had-a-polite-conversation-at-the-capitol-after-trading-attacks-in-the-midterms/",
+   "ts": "20261201T023000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Judge Halts Execution Of Nidal Hasan | WJBO Newsradio 1150 AM & 98 . 7 FM",
+   "url": "https://wjbo.iheart.com/content/2026-11-30-judge-halts-execution-of-nidal-hasan/",
+   "ts": "20261201T023000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "ICE otti kiinni suomalaisen Sannan – Yhdysvalloista tyly ilmoitus",
+   "url": "https://www.iltalehti.fi/ulkomaat/a/f943a121-cee1-4d9e-a26d-e5729c5fa6f0",
+   "ts": "20261201T023000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Nidal Hasan Execution Halted by Federal Judge Ahead of Thursday Date",
+   "url": "https://www.41nbc.com/nidal-hasan-execution-paused-federal-judge/",
+   "ts": "20261201T023000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Vance and El - Sayed had a  polite  conversation after campaign vitriol",
+   "url": "https://www.wgauradio.com/news/politics/vance-el-sayed-had/YYXAIQXCLUZCPHBNPCORZQQ5JM/",
+   "ts": "20261201T023000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Americans give low marks to country direction , Congress amid inflation worries",
+   "url": "https://abcnews4.com/news/nation-world/americans-give-low-marks-to-countrys-direction-congress-amid-inflation-worries",
+   "ts": "20261201T023000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/01/us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan",
+   "ts": "20261201T023000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump urges Israel to delay Iran strikes as Tehran warns of economic retaliation",
+   "url": "https://abcnews4.com/news/nation-world/trump-urges-israel-to-delay-iran-strikes-as-tehran-warns-of-economic-retaliation-netanyahu",
+   "ts": "20261201T023000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Take a Tour of the New Theodore Roosevelt Presidential Library",
+   "url": "https://www.theepochtimes.com/bright/take-a-tour-of-the-new-theodore-roosevelt-presidential-library-6131236",
+   "ts": "20261201T023000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Americans give low marks to country direction , Congress amid inflation worries",
+   "url": "https://cbs4local.com/news/nation-world/americans-give-low-marks-to-countrys-direction-congress-amid-inflation-worries",
+   "ts": "20261201T023000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "川普政府警告美企 ： 在華經營有六大風險",
+   "url": "https://www.epochtimes.com/b5/26/11/30/n14898419.htm",
+   "ts": "20261201T023000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump administration names RFK Jr . ally to lead FDA on temporary basis",
+   "url": "https://www.capitalgazette.com/2026/11/30/temporary-fda-commissioner/",
+   "ts": "20261201T023000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "RFK Jr . names Sara Brenner acting FDA chief , Vacirca to oversee drugs",
+   "url": "https://www.foxnews.com/politics/rfk-jr-names-acting-fda-chief-picks-oncologist-lead-drug-division-push-maha-agenda",
+   "ts": "20261201T023000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "North Korea Kim heads to China for first state visit",
+   "url": "https://www.theadvocate.com.au/story/9401208/north-koreas-kim-heads-to-china-for-first-state-visit/",
+   "ts": "20261201T023000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Nidal Hasan execution for killing 13 at Fort Hood in Texas paused by judge",
+   "url": "https://www.london-now.co.uk/news/national/26776416.nidal-hasans-execution-killing-13-fort-hood-texas-paused-judge/",
+   "ts": "20261201T023000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "NBA champion New York Knicks wont visit White House , reports say – NBC Chicago",
+   "url": "https://www.nbcchicago.com/nba/new-york-knicks-wont-visit-white-house/4022742/",
+   "ts": "20261201T023000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Judge halts Nidal Hasan execution as he seeks habeas review over court - martial rights",
+   "url": "https://local21news.com/news/nation-world/judge-halts-nidal-hasan-execution-as-he-seeks-habeas-review-over-court-martial-rights-fort-hood-for-leavenworth-kansas-mujahid-taliban-mass-shooting-crime",
+   "ts": "20261201T023000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Reports : Knicks will not visit White House during upcoming D . C . trip",
+   "url": "https://www.thefan1075.com/2026/11/30/reports-knicks-will-not-visit-white-house-during-upcoming-d-c-trip/",
+   "ts": "20261201T023000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Judge pauses Nidal Hasan execution this week for killing 13 at Fort Hood in Texas in 2009",
+   "url": "https://www.wandtv.com/2026/11/30/fort-hood-gunman-goes-court-last-minute-bid-stop-us-militarys-first-execution-decades/",
+   "ts": "20261201T023000Z"
   }
  ]
 }

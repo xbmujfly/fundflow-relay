@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-01T01:00:35Z",
+ "ts": "2026-12-01T01:15:35Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -389,6 +389,18 @@
   },
   {
    "src": "gnews",
+   "title": "Economic Coercion and the Problem of Adaptation - The SAIS Review of International Affairs",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUd3UDRoNHJ4Z0Y5Mzhrd1NScUt2bW8yejU3MjNkZ01hNDUzNjdiNGJTNXJkQTJTNHVCU2JDS3NLOTFFNDRGWV9oWldwb2lKaHZxVmxHU1gwMHpIaVFEN0pVSTctNkdfTjVxbFRPZnYwMWl2VTFZdUZQZDRTbzEtdWgxNGdydWc?oc=5",
+   "ts": "Tue, 01 Dec 2026 00:59:27 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump admin warns US companies about doing business with China amid Huang scandal - CNN",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13QUVqZDVCQmhsNTh0MjhmbU1iTkpFTURtQ2xiYU5RakpMMnJsRHFmd0RRRU1QQ1MzdWlrLVI4ajJWdVZDelV0bmhFNmh2QXJWaHVqWW8yWjhWbnd1NUczRDJDRm5xYXJxbkduR1g4ZV81czFjT2hV?oc=5",
+   "ts": "Mon, 30 Nov 2026 21:46:07 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump administration warns of new ‘significant’ risks to US businesses in China - The Hill",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlZ1NVVRVUxYRWF0UURlaEdZTlVmZlh2WHRHS0hyOERfajd5a29hX2NjZmxRT09zQUZvOGk1TGtxeW8xa0ZDNEJrQ3g3R1pQcGkzdEg0VVFYekF4ck1XVWtreDA2bDRoN1NIOEZDTHI5X3d5VUJWY3M2cDZYTkdOcVVIOXN2T2tCTXfSAY8BQVVfeXFMTUhJYUZ4VXg1Y3QyWHJrZG9PNG1UQ3ZnaFVtcFp0RVYzTTVsTXZGRENBNVBldnYyV2g3Z3YwOFZVM3BBQ2Fjak4tR0RNbTAwQ28yQlNUUHJ0VnhJcmF4ejRSUks3MmlVV0I2NUFmU0h3dXN0dmNKRzdQa2ZxQm4tc2tpZ1hiam1lcXBiRlNTLU0?oc=5",
    "ts": "Mon, 30 Nov 2026 23:56:00 GMT"
@@ -416,18 +428,6 @@
    "title": "EU backs Netherlands in fight over US curbs on ASML’s China business - South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUWNqLWM2ZEJ0TUNDWGdFYXR5cWQxbFpQZ1pVb0VoUVRncUt2dG82dVU5Rlg5azAzUmN1UXdZY3MteDNtWlVjaHVaY05WTGdDTjdtN1gtWnlLTE1GWThjX1BNZ1ZjWldXMlRuQnlFZUhlOWVjX0l3eVlERVJUcm9jajhOQ0J3Y2JNWGhLRWRZTExlbnpwd0tNSnhnUGRicXBzVDRYY2pJeVlVdGlfVUhwQ0xtcU1kVzdHdUV4eUpzeFI0NEU3VVR6UHVxQlJOTjVzQkVsNtIB1AFBVV95cUxNMmxPaEY1S3ZrRTBzT1cxLXpNdUE0VkhHQ3hLVGdJYWpCVmQyRW5pZjhMZFF0WUFCR0xCdWlpZE5tRnZ3ZlB0Y0l1SDhWWGJlUGFaT3J3NXR1MXdyYjBlZXJsZ3lxZDNsMUNFc0FIZDhER2pDOU41Vm9DaXhYMmlkbzh1cjYzTE10YV8tRldMaHRJeFJaQnVLai1tZzJvZUVDem14bl9XMWplZ3lKT1FaeDItNjd3VXFSbFNwWm52enk5WTdKT0VOdU1DM3RmekItWlhVZg?oc=5",
    "ts": "Mon, 30 Nov 2026 17:29:30 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump admin warns US companies about doing business with China amid Huang scandal - CNN",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13QUVqZDVCQmhsNTh0MjhmbU1iTkpFTURtQ2xiYU5RakpMMnJsRHFmd0RRRU1QQ1MzdWlrLVI4ajJWdVZDelV0bmhFNmh2QXJWaHVqWW8yWjhWbnd1NUczRDJDRm5xYXJxbkduR1g4ZV81czFjT2hV?oc=5",
-   "ts": "Mon, 30 Nov 2026 21:46:07 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US blasts China's business regulations while preparing new tariffs - Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9PX2t0ZlMtUlRhQ1hYc3pnNFp3a0p5R3FfczNNcFVnSVp3VEszelBxWXIzcUNrdGhmWEdv?oc=5",
-   "ts": "Mon, 30 Nov 2026 21:42:34 GMT"
   },
   {
    "src": "gnews",

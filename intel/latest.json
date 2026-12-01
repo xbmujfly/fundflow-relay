@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-01T09:30:34Z",
+ "ts": "2026-12-01T09:45:36Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -353,21 +352,15 @@
   },
   {
    "src": "gnews",
-   "title": "US issues advisory saying China is riskier for business - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5",
-   "ts": "Mon, 30 Nov 2026 22:32:24 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump administration warns US companies that China has gotten riskier - Politico",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2t5ZlFLc2dacGFzZHBkM0VlVG9fOEhUcmp4TmdYTGx1b2lDNlZGamN5bWQ5V09PTDljZnFFMUFhaE9UczJsZmZjVEFWNGVNdWJHWmdlaGJRc2xZd25nLU1uNkFEcDl3WklseFVMZ2V0aUcwQmJTbXNJdUZBR3RhX2lsT3NnRjcxcHlveA?oc=5",
    "ts": "Mon, 30 Nov 2026 22:59:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump administration warns of new ‘significant’ risks to US businesses in China - The Hill",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlZ1NVVRVUxYRWF0UURlaEdZTlVmZlh2WHRHS0hyOERfajd5a29hX2NjZmxRT09zQUZvOGk1TGtxeW8xa0ZDNEJrQ3g3R1pQcGkzdEg0VVFYekF4ck1XVWtreDA2bDRoN1NIOEZDTHI5X3d5VUJWY3M2cDZYTkdOcVVIOXN2T2tCTXfSAY8BQVVfeXFMTUhJYUZ4VXg1Y3QyWHJrZG9PNG1UQ3ZnaFVtcFp0RVYzTTVsTXZGRENBNVBldnYyV2g3Z3YwOFZVM3BBQ2Fjak4tR0RNbTAwQ28yQlNUUHJ0VnhJcmF4ejRSUks3MmlVV0I2NUFmU0h3dXN0dmNKRzdQa2ZxQm4tc2tpZ1hiam1lcXBiRlNTLU0?oc=5",
-   "ts": "Mon, 30 Nov 2026 23:56:00 GMT"
+   "title": "US issues advisory saying China is riskier for business - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5",
+   "ts": "Mon, 30 Nov 2026 20:08:00 GMT"
   },
   {
    "src": "gnews",
@@ -377,15 +370,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump administration issues new warning to U.S. companies about risks in China - PBS",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV2ZVVUd4LUtDRVBFV2J1N3MxVU9lX0tNVXFJcnBQM2lNZ1R2NFFvOUIxZS1zSnVhck92V25qQWY1dm1LSl8wLWFROTcxVlpXa2I2Nnc1LUtlZnIzMUdRYV9SaWs1RFU5NmxfdGJqSm50Q1Bpams3blF0MVNfdi1rUzdIV3BFY3QyYW84bmdIXzlsemhMa1dQNTBsc0REc2ZGVkR4ZGkxTzR0MndQb0FITHF0NnBfd9IBuwFBVV95cUxQaVJzNlktZUNYZW1paEpQOFduUFBicXBlUm1lVFlQSDI1MU1uWWpZbDVBdjFpZ3hibkFmandNNjFhQndUVDZHUGM5bjEyQ3ZIVU1pZ0RBRTNZZThyS2V0TFVnZEdRUy1CYk15MTQ3RnVFSEhnb0hmWUtrN3M5QlZSS1BGZEUzdDRtSi1WdVAxYi14R280c01NZGRZTnFKOWhTODNjMTkydDFjTnZkcWRucFk3TUJlSWR3VEhz?oc=5",
-   "ts": "Mon, 30 Nov 2026 21:07:46 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US Warns of Growing Risks for American Firms in China - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1RWX1VFX2t2UXZKNWVWZWpOeTNCR1BmdEJpRldxVW1NSkpoWGo4ZHlDZ1dlc0VRZGZRV1p5a29KTHpHbmRreVpMVUlRVHJGaml3Qm1tb0RTU0RiNkRyc3djLWROSFZSeFpxMzlDbVlUWElCTkFTb0tYZmRpekluNVBIbUVhSHRhNUU4TnVoQkR5NHpUQVR2Y2RPcWxJR3JSZnJIMkNiZ1kza3hLWnVZOTBybVkxdw?oc=5",
    "ts": "Tue, 01 Dec 2026 01:25:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump administration issues new warning to U.S. companies about risks in China - PBS",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV2ZVVUd4LUtDRVBFV2J1N3MxVU9lX0tNVXFJcnBQM2lNZ1R2NFFvOUIxZS1zSnVhck92V25qQWY1dm1LSl8wLWFROTcxVlpXa2I2Nnc1LUtlZnIzMUdRYV9SaWs1RFU5NmxfdGJqSm50Q1Bpams3blF0MVNfdi1rUzdIV3BFY3QyYW84bmdIXzlsemhMa1dQNTBsc0REc2ZGVkR4ZGkxTzR0MndQb0FITHF0NnBfd9IBuwFBVV95cUxQaVJzNlktZUNYZW1paEpQOFduUFBicXBlUm1lVFlQSDI1MU1uWWpZbDVBdjFpZ3hibkFmandNNjFhQndUVDZHUGM5bjEyQ3ZIVU1pZ0RBRTNZZThyS2V0TFVnZEdRUy1CYk15MTQ3RnVFSEhnb0hmWUtrN3M5QlZSS1BGZEUzdDRtSi1WdVAxYi14R280c01NZGRZTnFKOWhTODNjMTkydDFjTnZkcWRucFk3TUJlSWR3VEhz?oc=5",
+   "ts": "Mon, 30 Nov 2026 21:07:46 GMT"
   },
   {
    "src": "gnews",
@@ -395,15 +388,15 @@
   },
   {
    "src": "gnews",
-   "title": "Britain’s China Shock - Council on Foreign Relations",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3Yko5a0FYNDlKMUhqTU1TcF9mYTVvNkVPMVhXRkExb1ktcjRvVlBOc3B4M0tmT1o4cFZjWHRDQ0tLZVg1bVptdlJndmY4cEFWa1VIRkNibzRRSU5Xb1E?oc=5",
-   "ts": "Mon, 30 Nov 2026 15:24:51 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "New Tariff on Brazilian Aircraft, Higher Tariff on All Sugar Imports Under Consideration - Sandler, Travis & Rosenberg, P.A.",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaEZrNUNfQzdiTlJVbjBPRzlNSlppYXhkVHlqb1JKNlMxM1NySklKRzhLckp5ZlBxWjNCeUxxendIQ0VhNEphRGhqNzdlSmJROEswNjloUmdpM01KZHJ5cDdGSmY4NHNTOTJhbUhqd0h2d2xFbTJucjZudnV3Rkt5bTVJMjdNY3BTcjRvcTExMl8xYzZJek5PbTdrc180cFVkNC0yODlsMFc3ZlhwNFdhcXJOZzhvT1BCTTJHYklIeXU2bU5reWNMNk1zOVhtSlBOUkpVaklUOE9EM0p4SXBMX3dTUVF6Zkg3enllUUhyWWk?oc=5",
    "ts": "Mon, 30 Nov 2026 20:20:13 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Britain’s China Shock - Council on Foreign Relations",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3Yko5a0FYNDlKMUhqTU1TcF9mYTVvNkVPMVhXRkExb1ktcjRvVlBOc3B4M0tmT1o4cFZjWHRDQ0tLZVg1bVptdlJndmY4cEFWa1VIRkNibzRRSU5Xb1E?oc=5",
+   "ts": "Mon, 30 Nov 2026 15:24:51 GMT"
   },
   {
    "src": "gnews",
@@ -419,15 +412,21 @@
   },
   {
    "src": "gnews",
-   "title": "The Hottest Trade Is to Ship Tons of Copper From the U.S. to China - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWxfUmhoLWZkeGVfM2llLUhfTEFoNVBVZnUyRHQ2UGF2MjVEZnNXa2hfSU5NNXd4cFhrVHpobmF1UW1JOWtqRlNJaHRFNW1mUXBZU0RBRG9zY2plME5Va2hrMUotTXB5ZHlxWHptdmxQeDFCWmJYLTZUV0JkaHVTeC10VVNReldMODNSbHlDc2dsTjdUV2JHT2tGcEQ2eE9OcjRwVWw4Yjh2NFd6ekxUTVlCVEphNW81blNRUS0ydw?oc=5",
-   "ts": "Mon, 30 Nov 2026 18:27:47 GMT"
+   "title": "Trump Business Allies Are Barely Using ‘Super Intelligence’ Term In Official Capacity - Forbes",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZ05ZWWRsZVBVS2FkWm4wZXFnN3VSWXlrVDZ5ckIzOFFNMVVYdk9maF9pOXNzY21OUDRyOUkyT3hRaklDcmVOdnFyYlZzMmNjTk1MeklYODZkekdfZ0k1ZEM2NEFRbjl4RzNGX1NrMF8zMnk0djdhb2FMRkRyaXlnN2NXS21YRGFFMElUZGlabkhxTFpRV191LVdHY0x2UlZkaWFWZEpSRmVtSlI0dDlMaFhBRjc5TWtKeVFQak96YS1qamZXQVpMaWJuX25PanZaNUxVRWVWLU9VNDJac1F0dWhMRFdBMW5j?oc=5",
+   "ts": "Mon, 30 Nov 2026 21:04:19 GMT"
   },
   {
    "src": "gnews",
-   "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
-   "ts": "Tue, 01 Dec 2026 00:00:00 GMT"
+   "title": "US warns of ‘significant deterioration in China’s investment climate’ - Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSTJKeVdTa2hqNWp4ZHVBTHR6MVZfVkd5U2wtNkpJZnhwMU1HSkNDZXRrOVdSWUM0cmxOT0tSNWowdnpkUldmbXZTMW5lUmlwNnlWNUlhQlNzZDBOMk5fZHh5NkFwN1d1enZVMldSczkxcElPbExESk4xazFrbXNUeEwwSGxPdHVKdkI4VmFwSkdyV2R6UzJNMUxCZnNRWXJUN3ZIUnlselROd0hYMXJhMtIBtgFBVV95cUxQdUl5LWsxdEVEUk9KVkQ1b0Y4bjFGTnJiTldkbkxMNjhZZ1lHNDhfblpLWkl1ZlN4dWF0OXFOdE9KLTEtS1p3Smx0RFhBVVN1OXlLRUZ2V3N2bEdkZ29MbF9OYWhKZHZuN1lqTUZlTVRGbWhPb1U4bXJubW5OaFNGcHJBVDhoVDhrT0s3MFNIYkJYWHpZQ2N1djFKRENRQ0RDd1NEa1BiZmRVOGZJN2xvV0JXZGM4Zw?oc=5",
+   "ts": "Mon, 30 Nov 2026 22:12:23 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "The Hottest Trade Is to Ship Tons of Copper From the U.S. to China - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWxfUmhoLWZkeGVfM2llLUhfTEFoNVBVZnUyRHQ2UGF2MjVEZnNXa2hfSU5NNXd4cFhrVHpobmF1UW1JOWtqRlNJaHRFNW1mUXBZU0RBRG9zY2plME5Va2hrMUotTXB5ZHlxWHptdmxQeDFCWmJYLTZUV0JkaHVTeC10VVNReldMODNSbHlDc2dsTjdUV2JHT2tGcEQ2eE9OcjRwVWw4Yjh2NFd6ekxUTVlCVEphNW81blNRUS0ydw?oc=5",
+   "ts": "Mon, 30 Nov 2026 18:27:47 GMT"
   },
   {
    "src": "gnews",
@@ -443,9 +442,15 @@
   },
   {
    "src": "gnews",
+   "title": "Democrats Weigh Trump Tariff Clawback But Signal Some Will Stay - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWnpoT09wbnlVdmh3LVdkR3p1WTUySlNSM2FvanNrZDRVQ3JKMzk5Z08wS052Ujd2eUZsVEZrQW5vNGVMbHdPNk5qMnhRV0U0SnFOS010OXZneVlMZEFIVWVaRnRkWXBMTWp0NEdfRzg5aE5zaTNnMXZLWGk4a1RQZzdCeXNOdHhWTXdzcWtXOWhnTlVKRkx4aVJ3dG1xZnhZdEhiSnFJVUVWSjI2clk1amxEbFk?oc=5",
+   "ts": "Tue, 01 Dec 2026 05:01:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump Administration Issues Blunt Warning About China Commercial Ties - WSJ",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWE5abTVQRDJUVDFhdTN0blprM1pNWXd0Vlg3X0ZuVDFOdm03ZzUzaDAybHRvVEU0SGlnTWVieXBsZDZiN1dBa0dKOGMxVWZiQnViTHd5eU5xWkM4b1FYRjlhMVRXU2JPT2tuY0F1LTIxS2E5MVhsSWNfLWt2VEI3MVhrNi1TNUxtTEZUdExfeGhJMjhRYVluUUE2Ym9iUFJZTjRnWXdVdGNZWV9sc2Uw?oc=5",
-   "ts": "Mon, 30 Nov 2026 23:07:00 GMT"
+   "ts": "Mon, 30 Nov 2026 23:07:45 GMT"
   },
   {
    "src": "gnews",
@@ -454,10 +459,124 @@
    "ts": "Tue, 01 Dec 2026 03:03:00 GMT"
   },
   {
-   "src": "gnews",
-   "title": "Democrats Weigh Trump Tariff Clawback But Signal Some Will Stay - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWnpoT09wbnlVdmh3LVdkR3p1WTUySlNSM2FvanNrZDRVQ3JKMzk5Z08wS052Ujd2eUZsVEZrQW5vNGVMbHdPNk5qMnhRV0U0SnFOS010OXZneVlMZEFIVWVaRnRkWXBMTWp0NEdfRzg5aE5zaTNnMXZLWGk4a1RQZzdCeXNOdHhWTXdzcWtXOWhnTlVKRkx4aVJ3dG1xZnhZdEhiSnFJVUVWSjI2clk1amxEbFk?oc=5",
-   "ts": "Tue, 01 Dec 2026 05:01:00 GMT"
+   "src": "gdelt",
+   "title": "North Korean leader Kim Jong Un departs by",
+   "url": "http://www.japanherald.com/news/279476258/north-korean-leader-kim-jong-un-departs-by-private-train-for-china-visit-on-xi-jinping-invitation",
+   "ts": "20261201T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Primetime Preacher$ connects the dots on Christian nationalism",
+   "url": "https://baptistnews.com/article/primetime-preacher-connects-the-dots-on-christian-nationalism/",
+   "ts": "20261201T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Pardubické novinky - Domácí - Bude existovat evropská armáda ? ",
+   "url": "https://www.pardubickenovinky.cz/zpravy/zpravy/bude-existovat-evropska-armada/",
+   "ts": "20261201T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Kredi kartlarında yeni dönem : Faiz oranlarına indirim yapıldı",
+   "url": "https://www.tgrthaber.com/ekonomi/kredi-kartlarinda-yeni-donem-faiz-oranlarinda-indirim-yapildi-3374463",
+   "ts": "20261201T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Toyflation ? US holiday shoppers face rare price rises for playthings",
+   "url": "https://www.jamestownsun.com/news/national/toyflation-us-holiday-shoppers-face-rare-price-rises-for-playthings",
+   "ts": "20261201T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "सोने की कीमतों में 3 महीने में 20 % की गिरावट , क्या अभी खरीदें या करें इंतजार ? ",
+   "url": "https://www.livehindustan.com/business/gold-prices-have-fallen-by-20-in-3-months-should-you-buy-now-or-wait-201796105253290.html",
+   "ts": "20261201T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Fyring splittede Morten Bruun : Jeg var ikke egnet",
+   "url": "https://bold.dk/fodbold/stillinger/superligaen/nyheder/fyring-splittede-morten-bruun-jeg-var-ikke-egnet",
+   "ts": "20261201T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Supreme Court to review seizure of Alaska bush pilot airplane for flying beer to dry village",
+   "url": "https://www.stcatharinesstandard.ca/news/world/united-states/supreme-court-to-review-seizure-of-alaska-bush-pilot-s-airplane-for-flying-beer-to-dry-village/article_d2c22155-4368-5838-a997-ee27ac912b44.html",
+   "ts": "20261201T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "World Liberty crypto token plummets , investor losses hit $1 . 8 billion",
+   "url": "https://www.jamestownsun.com/news/national/world-liberty-crypto-token-plummets-investor-losses-hit-1-8-billion",
+   "ts": "20261201T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Recount confirms Massie defeats McCabe in Alaska House District 30 by three votes",
+   "url": "http://www.sitkasentinel.com/premium/stories/recount-confirms-massie-defeats-mccabe-in-alaska-house-district-30-by-three-votes,190003",
+   "ts": "20261201T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "ΗΠΑ : Εσωκομματικός πόλεμος στους Δημοκρατικούς για την ηγεσία της Γερουσίας – Στο στόχαστρο ο Τραμπ",
+   "url": "https://www.inewsgr.com/441/ipa-esokommatikos-polemos-stous-dimokratikous-gia-tin-igesia-tis-gerousias--sto-stochastro-o-trab.htm",
+   "ts": "20261201T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  트럼프 일가 , 엔비디아와 금전 이해관계 10여 건 얽혀  ",
+   "url": "https://ichannela.com/news/detail/000000562440.do",
+   "ts": "20261201T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "AP Joy Wonder Discovery SummaryBrief at 12 : 39 a . m . EST",
+   "url": "https://www.union-bulletin.com/news/national/ap-joy-wonder-discovery-summarybrief-at-12-39-a-m-est/article_aca7b0bc-9fd4-510a-b61a-ef971b4fe682.html",
+   "ts": "20261201T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Уфолог Бара : Военный США Дин утверждал , что страной управляют инопланетяне",
+   "url": "https://life.ru/p/belyy-dom-s-drugoy-planety-ufolog-vspomnil-slova-voennogo-o-prisheltsah-u",
+   "ts": "20261201T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots",
+   "url": "https://www.hindustantimes.com/world-news/estonia-closes-its-border-with-russia-after-officials-blame-moscow-for-sabotage-and-arson-plots-101796104585085.html",
+   "ts": "20261201T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Judge pauses firing squad execution for Fort Hood shooter Nidal Hasan",
+   "url": "https://ktvz.com/news/national-world/cnn-national/2026/11/30/judge-pauses-firing-squad-execution-for-fort-hood-shooter-nidal-hasan/",
+   "ts": "20261201T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Ro Khanna under pressure , disclosures claim he traded more stocks than any member of US Congress",
+   "url": "http://www.iraqsun.com/news/279476346/ro-khanna-under-pressure-disclosures-claim-he-traded-more-stocks-than-any-member-of-us-congress",
+   "ts": "20261201T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Schumer and Van Hollen are facing off in a vote to become Senate Democratic leader",
+   "url": "https://www.niagarafallsreview.ca/news/world/united-states/schumer-and-van-hollen-are-facing-off-in-a-vote-to-become-senate-democratic-leader/article_f70ef4d6-1881-5a42-85d4-2737a9f3fd9d.html",
+   "ts": "20261201T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump nominates Gohmert as US attorney in Texas",
+   "url": "https://baptistnews.com/article/trump-nominates-gohmert-as-us-attorney-in-texas/",
+   "ts": "20261201T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "China fab four are breaking stereotypes and giving snooker exciting new rhythm",
+   "url": "https://www.aol.co.uk/articles/china-fab-four-breaking-stereotypes-060015000.html",
+   "ts": "20261201T063000Z"
   }
  ]
 }

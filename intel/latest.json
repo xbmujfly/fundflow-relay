@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-01T12:30:33Z",
+ "ts": "2026-12-01T12:45:34Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -412,6 +413,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump admin warns US companies about doing business with China amid Huang scandal - CNN",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13QUVqZDVCQmhsNTh0MjhmbU1iTkpFTURtQ2xiYU5RakpMMnJsRHFmd0RRRU1QQ1MzdWlrLVI4ajJWdVZDelV0bmhFNmh2QXJWaHVqWW8yWjhWbnd1NUczRDJDRm5xYXJxbkduR1g4ZV81czFjT2hV?oc=5",
+   "ts": "Mon, 30 Nov 2026 21:46:07 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "The Hottest Trade Is to Ship Tons of Copper From the U.S. to China - WSJ",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWxfUmhoLWZkeGVfM2llLUhfTEFoNVBVZnUyRHQ2UGF2MjVEZnNXa2hfSU5NNXd4cFhrVHpobmF1UW1JOWtqRlNJaHRFNW1mUXBZU0RBRG9zY2plME5Va2hrMUotTXB5ZHlxWHptdmxQeDFCWmJYLTZUV0JkaHVTeC10VVNReldMODNSbHlDc2dsTjdUV2JHT2tGcEQ2eE9OcjRwVWw4Yjh2NFd6ekxUTVlCVEphNW81blNRUS0ydw?oc=5",
    "ts": "Mon, 30 Nov 2026 18:22:00 GMT"
@@ -430,15 +437,9 @@
   },
   {
    "src": "gnews",
-   "title": "Commerce group head downplays threat of trade war from latest Trump tariffs - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcXVQRWhZLTU3NHJOOWM2Ti04VEJGRjZzT0VKaWdjZDhYWEdfM3NDQmp2SHhldXVsUGY1TGwtUWJLZVh3V2xzeFBBRDRiempCV2Z2Rkl2dC04YUNUaWFmVWRzYVVQMUEwNldqT25JbndoQUhGS3JIclh6aTVQTFNFRjRqemJ0cGRtdjZYS3hQWnJRWXhkbkpKTGg5aUlHbS1WOVI4VUdvN2tKM0h3YzR3NktB?oc=5",
-   "ts": "Tue, 01 Dec 2026 10:59:23 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
-   "ts": "Tue, 01 Dec 2026 00:00:00 GMT"
+   "title": "North Korea currency weakening sharply as China trade recovers, Bank of Korea says - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelVHOGpoRUhqZWJob1BSS2Y5SUpjaE5YOGI3NFVFeU14MHJjUHFtZEZtZ2pXRlk2WjV4RDRNQkNJaGQ2NWNfd1lkRXhiajZaMk0zTWlUQkRKSkdHQlV0OExfaFozbUx1cVVjY2plbTlralh0S25lY000MUJzdHNqZUloY0kwMlI2dHpENmNnVnRSUEF1UjV1TWVieWVZMmhWbVdXQ0NOT1l4Nzd0R2plTVlfVWFtQ0drY21EczNmbGYtQQ?oc=5",
+   "ts": "Tue, 01 Dec 2026 03:03:00 GMT"
   },
   {
    "src": "gnews",
@@ -448,135 +449,15 @@
   },
   {
    "src": "gnews",
-   "title": "North Korea currency weakening sharply as China trade recovers, Bank of Korea says - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelVHOGpoRUhqZWJob1BSS2Y5SUpjaE5YOGI3NFVFeU14MHJjUHFtZEZtZ2pXRlk2WjV4RDRNQkNJaGQ2NWNfd1lkRXhiajZaMk0zTWlUQkRKSkdHQlV0OExfaFozbUx1cVVjY2plbTlralh0S25lY000MUJzdHNqZUloY0kwMlI2dHpENmNnVnRSUEF1UjV1TWVieWVZMmhWbVdXQ0NOT1l4Nzd0R2plTVlfVWFtQ0drY21EczNmbGYtQQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 03:03:00 GMT"
+   "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
+   "ts": "Tue, 01 Dec 2026 00:00:00 GMT"
   },
   {
    "src": "gnews",
    "title": "Trump Administration Issues Blunt Warning About China Commercial Ties - WSJ",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWE5abTVQRDJUVDFhdTN0blprM1pNWXd0Vlg3X0ZuVDFOdm03ZzUzaDAybHRvVEU0SGlnTWVieXBsZDZiN1dBa0dKOGMxVWZiQnViTHd5eU5xWkM4b1FYRjlhMVRXU2JPT2tuY0F1LTIxS2E5MVhsSWNfLWt2VEI3MVhrNi1TNUxtTEZUdExfeGhJMjhRYVluUUE2Ym9iUFJZTjRnWXdVdGNZWV9sc2Uw?oc=5",
    "ts": "Mon, 30 Nov 2026 23:07:00 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "Netanyahu backed off from striking Iran this week after failing to get US support , officials say",
-   "url": "https://www.wxii12.com/article/netanyahu-strikes-iran-failed-us-support-officals-say/74574579",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "How the Trump administration is using a post - 9 / 11 counterterrorism tool at home",
-   "url": "https://www.wfdd.org/national/2026-12-01/how-the-trump-administration-is-using-a-post-9-11-counterterrorism-tool-at-home",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Octopus becomes first united kingdom energy firm to make change for pay as you go customers",
-   "url": "https://www.birminghammail.co.uk/news/cost-of-living/octopus-becomes-first-uk-energy-34989654",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
-   "url": "https://www.wxii12.com/article/kim-jong-un-beijing-first-state-visit-china-2026/74573538",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Nvidia CEO Jensen Huang week on Capitol Hill kicks off with closed - door hearing",
-   "url": "https://www.wcbe.org/npr-news/2026-12-01/nvidia-ceo-jensen-huangs-week-on-capitol-hill-kicks-off-with-closed-door-hearing",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US military kills 6 in strike on alleged drug boat in Caribbean Sea",
-   "url": "https://www.arabtimesonline.com/news/us-military-kills-6-in-strike-on-alleged-drug-boat-in-caribbean-sea/",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  돌반지 팔걸 그랬네  ⋯금 1돈 100만→58만원  폭락  왜 ? ",
-   "url": "http://inews24.com/view/2032684",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Arab News | North Korea Kim meets Xi on China state visit",
-   "url": "https://www.arabnews.com/world/north-koreas-kim-meets-xi-on-china-state-visit-3014690",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump speaks with Israeli opposition leader Gadi Eisenkot , and other Mideast news",
-   "url": "http://www.idahostatejournal.com/news/national/trump-speaks-with-israeli-opposition-leader-gadi-eisenkot-and-other-mideast-news/article_10c51b40-a12e-570a-aca5-51e6d78f7d84.html",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "What to expect from Kim first state visit to China",
-   "url": "https://www.enca.com/opinion/what-expect-kims-first-state-visit-china",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Зеленский последние новости : толку от этих переговоров ? Зеленский мечтает , что Дональд Трамп примет его на наивысшем уровне - БлокнотРУ - Новости СВО . СВО последние новости . СВО новости . Новости",
-   "url": "https://bloknot.ru/v-mire/tolku-ot-etih-peregovorov-zelenskij-mechtaet-chto-tramp-primet-ego-na-naivysshem-urovne-1552567.html",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "אאוץ ׳: כך כינה טראמפ את גדי איזנקוט",
-   "url": "https://www.srugim.co.il/101017566-%D7%90%D7%90%D7%95%D7%A5-%D7%9B%D7%9A-%D7%9B%D7%99%D7%A0%D7%94-%D7%98%D7%A8%D7%90%D7%9E%D7%A4-%D7%90%D7%AA-%D7%92%D7%93%D7%99-%D7%90%D7%99%D7%96%D7%A0%D7%A7%D7%95%D7%98",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Student - Loan Borrowers Have a Month to Get a Repayment Benefit",
-   "url": "https://www.businessinsider.com/student-loan-interest-rate-reduction-expires-repayment-benefit-autopay-borrowers-2026-12",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US Military Strike Destroys Suspected Drug Boat , Six Dead",
-   "url": "https://whnz.iheart.com/content/2026-12-01-us-military-strike-destroys-suspected-drug-boat-six-dead/",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "העברת הלפיד האמריקני : שיחת טראמפ - איזנקוט - והמשמעות האסטרטגית",
-   "url": "https://www.ynet.co.il/news/article/hjzhmz2j7x",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Donald Trump Remembers Longtime Friend Mike Love Following Beach Boys Singer Death at 85",
-   "url": "https://www.1045wjjk.com/2026/12/01/donald-trump-remembers-longtime-friend-mike-love-following-beach-boys-singers-death-at-85/",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Why Parents Arent Signing up for Trump Accounts",
-   "url": "https://www.businessinsider.com/trump-accounts-why-parents-arent-signing-up-policy-experts-2026-11",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "सोने - चांदी में गिरावट के बीच निवेश का मौका , टाटा म्यूचुअल फंड ने बताया कितना रखें निवेश का अनुपात",
-   "url": "https://hindi.business-standard.com/mutual-fund/news-in-hindi/gold-silver-prices-may-bottom-out-by-december-tata-mutual-fund-recommends-7030-allocation-id-17950532302/",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "美股盘前速递 ： 存储芯片板块多数上涨 ， SK海力士涨近2 %； 光通信股普涨 ， 博通 、 Lumentum涨超1 % ",
-   "url": "https://www.163.com/dy/article/LD38BG250519C6T9.html",
-   "ts": "20261201T113000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Christine Lagarde set to be named as chair of Davos organiser WEF",
-   "url": "https://www.aol.co.uk/articles/christine-lagarde-set-named-chair-110157000.html",
-   "ts": "20261201T113000Z"
   }
  ]
 }

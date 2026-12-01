@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-01T06:15:34Z",
+ "ts": "2026-12-01T06:30:34Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -364,15 +365,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump administration warns of new ‘significant’ risks to US businesses in China - The Hill",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlZ1NVVRVUxYRWF0UURlaEdZTlVmZlh2WHRHS0hyOERfajd5a29hX2NjZmxRT09zQUZvOGk1TGtxeW8xa0ZDNEJrQ3g3R1pQcGkzdEg0VVFYekF4ck1XVWtreDA2bDRoN1NIOEZDTHI5X3d5VUJWY3M2cDZYTkdOcVVIOXN2T2tCTXfSAY8BQVVfeXFMTUhJYUZ4VXg1Y3QyWHJrZG9PNG1UQ3ZnaFVtcFp0RVYzTTVsTXZGRENBNVBldnYyV2g3Z3YwOFZVM3BBQ2Fjak4tR0RNbTAwQ28yQlNUUHJ0VnhJcmF4ejRSUks3MmlVV0I2NUFmU0h3dXN0dmNKRzdQa2ZxQm4tc2tpZ1hiam1lcXBiRlNTLU0?oc=5",
-   "ts": "Mon, 30 Nov 2026 23:56:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
    "ts": "Tue, 01 Dec 2026 00:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump administration warns of new ‘significant’ risks to US businesses in China - The Hill",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlZ1NVVRVUxYRWF0UURlaEdZTlVmZlh2WHRHS0hyOERfajd5a29hX2NjZmxRT09zQUZvOGk1TGtxeW8xa0ZDNEJrQ3g3R1pQcGkzdEg0VVFYekF4ck1XVWtreDA2bDRoN1NIOEZDTHI5X3d5VUJWY3M2cDZYTkdOcVVIOXN2T2tCTXfSAY8BQVVfeXFMTUhJYUZ4VXg1Y3QyWHJrZG9PNG1UQ3ZnaFVtcFp0RVYzTTVsTXZGRENBNVBldnYyV2g3Z3YwOFZVM3BBQ2Fjak4tR0RNbTAwQ28yQlNUUHJ0VnhJcmF4ejRSUks3MmlVV0I2NUFmU0h3dXN0dmNKRzdQa2ZxQm4tc2tpZ1hiam1lcXBiRlNTLU0?oc=5",
+   "ts": "Mon, 30 Nov 2026 23:56:00 GMT"
   },
   {
    "src": "gnews",
@@ -394,6 +395,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump admin warns US companies about doing business with China amid Huang scandal - CNN",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13QUVqZDVCQmhsNTh0MjhmbU1iTkpFTURtQ2xiYU5RakpMMnJsRHFmd0RRRU1QQ1MzdWlrLVI4ajJWdVZDelV0bmhFNmh2QXJWaHVqWW8yWjhWbnd1NUczRDJDRm5xYXJxbkduR1g4ZV81czFjT2hV?oc=5",
+   "ts": "Mon, 30 Nov 2026 21:46:07 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "NEWS ALERT: U.S. Government Warns of Heightened China Business Risks: How to Protect Your Company - Harris Sliwoski LLP",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYWVBTm16aGRCT3ROOFhFejdCTGxQLWRQdjNWaWFNbFVtYWtFVWRJZ2l6b1lOYUNHOXExc3A0QllLRm5KVzhtNXl2S2gxbEl1SkI0cXQxemtSeFBFUkVmRUhOUU9aYkh0bk55a3ItdzdkbGRQalN0dFRjYWhrenRmaDlIR3o?oc=5",
    "ts": "Tue, 01 Dec 2026 01:34:53 GMT"
@@ -409,12 +416,6 @@
    "title": "Trump Business Allies Are Barely Using ‘Super Intelligence’ Term In Official Capacity - Forbes",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZ05ZWWRsZVBVS2FkWm4wZXFnN3VSWXlrVDZ5ckIzOFFNMVVYdk9maF9pOXNzY21OUDRyOUkyT3hRaklDcmVOdnFyYlZzMmNjTk1MeklYODZkekdfZ0k1ZEM2NEFRbjl4RzNGX1NrMF8zMnk0djdhb2FMRkRyaXlnN2NXS21YRGFFMElUZGlabkhxTFpRV191LVdHY0x2UlZkaWFWZEpSRmVtSlI0dDlMaFhBRjc5TWtKeVFQak96YS1qamZXQVpMaWJuX25PanZaNUxVRWVWLU9VNDJac1F0dWhMRFdBMW5j?oc=5",
    "ts": "Mon, 30 Nov 2026 21:04:19 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump admin warns US companies about doing business with China amid Huang scandal - CNN",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13QUVqZDVCQmhsNTh0MjhmbU1iTkpFTURtQ2xiYU5RakpMMnJsRHFmd0RRRU1QQ1MzdWlrLVI4ajJWdVZDelV0bmhFNmh2QXJWaHVqWW8yWjhWbnd1NUczRDJDRm5xYXJxbkduR1g4ZV81czFjT2hV?oc=5",
-   "ts": "Mon, 30 Nov 2026 21:46:07 GMT"
   },
   {
    "src": "gnews",
@@ -457,126 +458,6 @@
    "title": "Trump Administration Issues Blunt Warning About China Commercial Ties - WSJ",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWE5abTVQRDJUVDFhdTN0blprM1pNWXd0Vlg3X0ZuVDFOdm03ZzUzaDAybHRvVEU0SGlnTWVieXBsZDZiN1dBa0dKOGMxVWZiQnViTHd5eU5xWkM4b1FYRjlhMVRXU2JPT2tuY0F1LTIxS2E5MVhsSWNfLWt2VEI3MVhrNi1TNUxtTEZUdExfeGhJMjhRYVluUUE2Ym9iUFJZTjRnWXdVdGNZWV9sc2Uw?oc=5",
    "ts": "Mon, 30 Nov 2026 23:07:00 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "  Not even there ! Maddow floored as Dems take one of California last MAGA strongholds",
-   "url": "https://www.rawstory.com/california-elections-2678578623/",
-   "ts": "20261201T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "عماد الدين أديب : ترامب أصبح عبئا على الحزب الجمهوري .. ويدخل 2027 بطة عرجاء",
-   "url": "https://www.shorouknews.com/news/view.aspx?cdate=01122026&id=a8182ec1-cbe4-4172-8809-5bd021c88f60",
-   "ts": "20261201T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "A convict wanted to buy the White House and Trump allies tried to sell it",
-   "url": "https://www.alternet.org/mar-a-lago-grifters/",
-   "ts": "20261201T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "엔비디아 , AI칩 위치 추적키로 … 美정치권 압박에 수출통제 강화",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=03060246645674256&mediaCodeNo=257",
-   "ts": "20261201T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Toyflation ? US holiday shoppers face rare price rises for playthings",
-   "url": "https://www.wctrib.com/news/national/toyflation-us-holiday-shoppers-face-rare-price-rises-for-playthings",
-   "ts": "20261201T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Americans give low marks to country direction , Congress amid inflation worries",
-   "url": "https://kval.com/news/nation-world/americans-give-low-marks-to-countrys-direction-congress-amid-inflation-worries",
-   "ts": "20261201T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump administration names RFK Jr . ally to lead FDA on temporary basis",
-   "url": "https://www.journal-advocate.com/2026/11/30/temporary-fda-commissioner/",
-   "ts": "20261201T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "North Korea Kim Jong Un heads to China for first state visit",
-   "url": "https://www.businesstimes.com.sg/international/north-koreas-kim-jong-un-heads-china-first-state-visit",
-   "ts": "20261201T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "George Conway lays out harrowing 2028 scenario for the GOP",
-   "url": "https://www.alternet.org/george-conway-2028/",
-   "ts": "20261201T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Americans give low marks to country direction , Congress amid inflation worries",
-   "url": "https://wgxa.tv/news/nation-world/americans-give-low-marks-to-countrys-direction-congress-amid-inflation-worries",
-   "ts": "20261201T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Sen . Chuck Schumer demands answers on Nvidia - Trump ties and chip probe ahead of Huang congressional testimony",
-   "url": "http://www.russiaherald.com/news/279476336/sen-chuck-schumer-demands-answers-on-nvidia-trump-ties-and-chip-probe-ahead-of-huang-congressional-testimony",
-   "ts": "20261201T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump urges Israel to not strike Iran until new government formed",
-   "url": "https://signalscv.com/2026/11/trump-urges-israel-to-not-strike-iran-until-new-government-formed/",
-   "ts": "20261201T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Вооруженный конфликт на Украине : динамика и риски военной эскалации ( Pravda , Словакия ) ",
-   "url": "https://inosmi.ru/20261201/ukraina-281471264.html",
-   "ts": "20261201T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump Administration Issues a Major Warning for Americans Operating in China",
-   "url": "https://pjmedia.com/sarah-anderson/2026/11/30/trump-administration-issues-a-major-warning-for-americans-operating-in-china-n4959884",
-   "ts": "20261201T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump administration names RFK Jr . ally to lead FDA on temporary basis",
-   "url": "https://www.orlandosentinel.com/2026/11/30/temporary-fda-commissioner/",
-   "ts": "20261201T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  It is a democracy ... but under lot of pressure : Despite India strong missive , US Rep Jayapal pushes human rights concerns",
-   "url": "http://www.russiaherald.com/news/279476156/it-is-a-democracybut-under-lot-of-pressure-despite-india-strong-missive-us-rep-jayapal-pushes-human-rights-concerns",
-   "ts": "20261201T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Ups and downs for Chairman Xi",
-   "url": "http://www.batonrougepost.com/news/279476155/ups-and-downs-for-chairman-xi",
-   "ts": "20261201T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "newsroomamerica . com",
-   "url": "https://newsroomamerica.com/?before=125976",
-   "ts": "20261201T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump  historically unique  self - destruction is really about punishing you",
-   "url": "https://www.alternet.org/alternet-exclusives/trump-self-destruction/",
-   "ts": "20261201T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Tageshoroskop für Dienstag , den 01 . 12 . 2026 : So starten Sie heute richtig durch ! ",
-   "url": "https://www.news.de/horoskope/855918952/tageshoroskop-heute-dienstag-den-01-12-2026-erfahren-sie-kostenlos-alles-ueber-liebe-arbeit-und-alltag-im-horoskop/1/",
-   "ts": "20261201T043000Z"
   }
  ]
 }

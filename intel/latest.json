@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-01T03:30:35Z",
+ "ts": "2026-12-01T03:45:34Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -358,6 +359,12 @@
   },
   {
    "src": "gnews",
+   "title": "US Warns on Rising Risks as China Rules Target Supply Chains - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1RWX1VFX2t2UXZKNWVWZWpOeTNCR1BmdEJpRldxVW1NSkpoWGo4ZHlDZ1dlc0VRZGZRV1p5a29KTHpHbmRreVpMVUlRVHJGaml3Qm1tb0RTU0RiNkRyc3djLWROSFZSeFpxMzlDbVlUWElCTkFTb0tYZmRpekluNVBIbUVhSHRhNUU4TnVoQkR5NHpUQVR2Y2RPcWxJR3JSZnJIMkNiZ1kza3hLWnVZOTBybVkxdw?oc=5",
+   "ts": "Tue, 01 Dec 2026 01:25:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump administration issues new warning to U.S. companies about risks in China - PBS",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV2ZVVUd4LUtDRVBFV2J1N3MxVU9lX0tNVXFJcnBQM2lNZ1R2NFFvOUIxZS1zSnVhck92V25qQWY1dm1LSl8wLWFROTcxVlpXa2I2Nnc1LUtlZnIzMUdRYV9SaWs1RFU5NmxfdGJqSm50Q1Bpams3blF0MVNfdi1rUzdIV3BFY3QyYW84bmdIXzlsemhMa1dQNTBsc0REc2ZGVkR4ZGkxTzR0MndQb0FITHF0NnBfd9IBuwFBVV95cUxQaVJzNlktZUNYZW1paEpQOFduUFBicXBlUm1lVFlQSDI1MU1uWWpZbDVBdjFpZ3hibkFmandNNjFhQndUVDZHUGM5bjEyQ3ZIVU1pZ0RBRTNZZThyS2V0TFVnZEdRUy1CYk15MTQ3RnVFSEhnb0hmWUtrN3M5QlZSS1BGZEUzdDRtSi1WdVAxYi14R280c01NZGRZTnFKOWhTODNjMTkydDFjTnZkcWRucFk3TUJlSWR3VEhz?oc=5",
    "ts": "Mon, 30 Nov 2026 21:07:46 GMT"
@@ -370,9 +377,9 @@
   },
   {
    "src": "gnews",
-   "title": "US Warns on Rising Risks as China Rules Target Supply Chains - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1RWX1VFX2t2UXZKNWVWZWpOeTNCR1BmdEJpRldxVW1NSkpoWGo4ZHlDZ1dlc0VRZGZRV1p5a29KTHpHbmRreVpMVUlRVHJGaml3Qm1tb0RTU0RiNkRyc3djLWROSFZSeFpxMzlDbVlUWElCTkFTb0tYZmRpekluNVBIbUVhSHRhNUU4TnVoQkR5NHpUQVR2Y2RPcWxJR3JSZnJIMkNiZ1kza3hLWnVZOTBybVkxdw?oc=5",
-   "ts": "Tue, 01 Dec 2026 01:25:00 GMT"
+   "title": "Trump administration warns of new ‘significant’ risks to US businesses in China - The Hill",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlZ1NVVRVUxYRWF0UURlaEdZTlVmZlh2WHRHS0hyOERfajd5a29hX2NjZmxRT09zQUZvOGk1TGtxeW8xa0ZDNEJrQ3g3R1pQcGkzdEg0VVFYekF4ck1XVWtreDA2bDRoN1NIOEZDTHI5X3d5VUJWY3M2cDZYTkdOcVVIOXN2T2tCTXfSAY8BQVVfeXFMTUhJYUZ4VXg1Y3QyWHJrZG9PNG1UQ3ZnaFVtcFp0RVYzTTVsTXZGRENBNVBldnYyV2g3Z3YwOFZVM3BBQ2Fjak4tR0RNbTAwQ28yQlNUUHJ0VnhJcmF4ejRSUks3MmlVV0I2NUFmU0h3dXN0dmNKRzdQa2ZxQm4tc2tpZ1hiam1lcXBiRlNTLU0?oc=5",
+   "ts": "Mon, 30 Nov 2026 23:56:00 GMT"
   },
   {
    "src": "gnews",
@@ -400,15 +407,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump admin warns US companies about doing business with China amid Huang scandal - CNN",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13QUVqZDVCQmhsNTh0MjhmbU1iTkpFTURtQ2xiYU5RakpMMnJsRHFmd0RRRU1QQ1MzdWlrLVI4ajJWdVZDelV0bmhFNmh2QXJWaHVqWW8yWjhWbnd1NUczRDJDRm5xYXJxbkduR1g4ZV81czFjT2hV?oc=5",
-   "ts": "Mon, 30 Nov 2026 21:46:07 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "NEWS ALERT: U.S. Government Warns of Heightened China Business Risks: How to Protect Your Company - Harris Sliwoski LLP",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYWVBTm16aGRCT3ROOFhFejdCTGxQLWRQdjNWaWFNbFVtYWtFVWRJZ2l6b1lOYUNHOXExc3A0QllLRm5KVzhtNXl2S2gxbEl1SkI0cXQxemtSeFBFUkVmRUhOUU9aYkh0bk55a3ItdzdkbGRQalN0dFRjYWhrenRmaDlIR3o?oc=5",
    "ts": "Tue, 01 Dec 2026 01:34:53 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump admin warns US companies about doing business with China amid Huang scandal - CNN",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13QUVqZDVCQmhsNTh0MjhmbU1iTkpFTURtQ2xiYU5RakpMMnJsRHFmd0RRRU1QQ1MzdWlrLVI4ajJWdVZDelV0bmhFNmh2QXJWaHVqWW8yWjhWbnd1NUczRDJDRm5xYXJxbkduR1g4ZV81czFjT2hV?oc=5",
+   "ts": "Mon, 30 Nov 2026 21:46:07 GMT"
   },
   {
    "src": "gnews",
@@ -418,27 +425,21 @@
   },
   {
    "src": "gnews",
-   "title": "Trump administration warns of new ‘significant’ risks to US businesses in China - The Hill",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlZ1NVVRVUxYRWF0UURlaEdZTlVmZlh2WHRHS0hyOERfajd5a29hX2NjZmxRT09zQUZvOGk1TGtxeW8xa0ZDNEJrQ3g3R1pQcGkzdEg0VVFYekF4ck1XVWtreDA2bDRoN1NIOEZDTHI5X3d5VUJWY3M2cDZYTkdOcVVIOXN2T2tCTXfSAY8BQVVfeXFMTUhJYUZ4VXg1Y3QyWHJrZG9PNG1UQ3ZnaFVtcFp0RVYzTTVsTXZGRENBNVBldnYyV2g3Z3YwOFZVM3BBQ2Fjak4tR0RNbTAwQ28yQlNUUHJ0VnhJcmF4ejRSUks3MmlVV0I2NUFmU0h3dXN0dmNKRzdQa2ZxQm4tc2tpZ1hiam1lcXBiRlNTLU0?oc=5",
-   "ts": "Mon, 30 Nov 2026 23:56:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "U.S. Issues China Business Advisory Warning of Heightened Risks Ahead of Trump‑Xi Summit - Forth.News",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZMUZ1NGxIbU5DU2tfMnBXZG1MbnV2R25Td1hHOUR4TXVuZXdDX2MwSGFHNnM2V2dNVlpQTlVfeFQ2OEx1QW1KeHg4akxwTHZVWURrUjAwZTZ3UUNnU2FGY2Rn?oc=5",
    "ts": "Mon, 30 Nov 2026 22:56:50 GMT"
   },
   {
    "src": "gnews",
-   "title": "EU backs Netherlands in fight over US curbs on ASML’s China business - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUWNqLWM2ZEJ0TUNDWGdFYXR5cWQxbFpQZ1pVb0VoUVRncUt2dG82dVU5Rlg5azAzUmN1UXdZY3MteDNtWlVjaHVaY05WTGdDTjdtN1gtWnlLTE1GWThjX1BNZ1ZjWldXMlRuQnlFZUhlOWVjX0l3eVlERVJUcm9jajhOQ0J3Y2JNWGhLRWRZTExlbnpwd0tNSnhnUGRicXBzVDRYY2pJeVlVdGlfVUhwQ0xtcU1kVzdHdUV4eUpzeFI0NEU3VVR6UHVxQlJOTjVzQkVsNtIB1AFBVV95cUxNMmxPaEY1S3ZrRTBzT1cxLXpNdUE0VkhHQ3hLVGdJYWpCVmQyRW5pZjhMZFF0WUFCR0xCdWlpZE5tRnZ3ZlB0Y0l1SDhWWGJlUGFaT3J3NXR1MXdyYjBlZXJsZ3lxZDNsMUNFc0FIZDhER2pDOU41Vm9DaXhYMmlkbzh1cjYzTE10YV8tRldMaHRJeFJaQnVLai1tZzJvZUVDem14bl9XMWplZ3lKT1FaeDItNjd3VXFSbFNwWm52enk5WTdKT0VOdU1DM3RmekItWlhVZg?oc=5",
-   "ts": "Mon, 30 Nov 2026 17:29:30 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "The Hottest Trade Is to Ship Tons of Copper From the U.S. to China - WSJ",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWxfUmhoLWZkeGVfM2llLUhfTEFoNVBVZnUyRHQ2UGF2MjVEZnNXa2hfSU5NNXd4cFhrVHpobmF1UW1JOWtqRlNJaHRFNW1mUXBZU0RBRG9zY2plME5Va2hrMUotTXB5ZHlxWHptdmxQeDFCWmJYLTZUV0JkaHVTeC10VVNReldMODNSbHlDc2dsTjdUV2JHT2tGcEQ2eE9OcjRwVWw4Yjh2NFd6ekxUTVlCVEphNW81blNRUS0ydw?oc=5",
    "ts": "Mon, 30 Nov 2026 18:22:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
+   "ts": "Tue, 01 Dec 2026 00:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -457,126 +458,6 @@
    "title": "Trump Administration Issues Blunt Warning About China Commercial Ties - WSJ",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWE5abTVQRDJUVDFhdTN0blprM1pNWXd0Vlg3X0ZuVDFOdm03ZzUzaDAybHRvVEU0SGlnTWVieXBsZDZiN1dBa0dKOGMxVWZiQnViTHd5eU5xWkM4b1FYRjlhMVRXU2JPT2tuY0F1LTIxS2E5MVhsSWNfLWt2VEI3MVhrNi1TNUxtTEZUdExfeGhJMjhRYVluUUE2Ym9iUFJZTjRnWXdVdGNZWV9sc2Uw?oc=5",
    "ts": "Mon, 30 Nov 2026 23:07:00 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "Nidal Hasan execution for killing 13 at Fort Hood in Texas paused by judge",
-   "url": "https://www.thecomet.net/news/national/26776416.nidal-hasans-execution-killing-13-fort-hood-texas-paused-judge/",
-   "ts": "20261201T023000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Vance , El - Sayed had a  polite  conversation at the Capitol after trading attacks in the midterms",
-   "url": "https://www.clickorlando.com/news/politics/2026/12/01/vance-el-sayed-had-a-polite-conversation-at-the-capitol-after-trading-attacks-in-the-midterms/",
-   "ts": "20261201T023000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Judge Halts Execution Of Nidal Hasan | WJBO Newsradio 1150 AM & 98 . 7 FM",
-   "url": "https://wjbo.iheart.com/content/2026-11-30-judge-halts-execution-of-nidal-hasan/",
-   "ts": "20261201T023000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ICE otti kiinni suomalaisen Sannan – Yhdysvalloista tyly ilmoitus",
-   "url": "https://www.iltalehti.fi/ulkomaat/a/f943a121-cee1-4d9e-a26d-e5729c5fa6f0",
-   "ts": "20261201T023000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Nidal Hasan Execution Halted by Federal Judge Ahead of Thursday Date",
-   "url": "https://www.41nbc.com/nidal-hasan-execution-paused-federal-judge/",
-   "ts": "20261201T023000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Vance and El - Sayed had a  polite  conversation after campaign vitriol",
-   "url": "https://www.wgauradio.com/news/politics/vance-el-sayed-had/YYXAIQXCLUZCPHBNPCORZQQ5JM/",
-   "ts": "20261201T023000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Americans give low marks to country direction , Congress amid inflation worries",
-   "url": "https://abcnews4.com/news/nation-world/americans-give-low-marks-to-countrys-direction-congress-amid-inflation-worries",
-   "ts": "20261201T023000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
-   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/01/us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan",
-   "ts": "20261201T023000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump urges Israel to delay Iran strikes as Tehran warns of economic retaliation",
-   "url": "https://abcnews4.com/news/nation-world/trump-urges-israel-to-delay-iran-strikes-as-tehran-warns-of-economic-retaliation-netanyahu",
-   "ts": "20261201T023000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Take a Tour of the New Theodore Roosevelt Presidential Library",
-   "url": "https://www.theepochtimes.com/bright/take-a-tour-of-the-new-theodore-roosevelt-presidential-library-6131236",
-   "ts": "20261201T023000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Americans give low marks to country direction , Congress amid inflation worries",
-   "url": "https://cbs4local.com/news/nation-world/americans-give-low-marks-to-countrys-direction-congress-amid-inflation-worries",
-   "ts": "20261201T023000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "川普政府警告美企 ： 在華經營有六大風險",
-   "url": "https://www.epochtimes.com/b5/26/11/30/n14898419.htm",
-   "ts": "20261201T023000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump administration names RFK Jr . ally to lead FDA on temporary basis",
-   "url": "https://www.capitalgazette.com/2026/11/30/temporary-fda-commissioner/",
-   "ts": "20261201T023000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "RFK Jr . names Sara Brenner acting FDA chief , Vacirca to oversee drugs",
-   "url": "https://www.foxnews.com/politics/rfk-jr-names-acting-fda-chief-picks-oncologist-lead-drug-division-push-maha-agenda",
-   "ts": "20261201T023000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "North Korea Kim heads to China for first state visit",
-   "url": "https://www.theadvocate.com.au/story/9401208/north-koreas-kim-heads-to-china-for-first-state-visit/",
-   "ts": "20261201T023000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Nidal Hasan execution for killing 13 at Fort Hood in Texas paused by judge",
-   "url": "https://www.london-now.co.uk/news/national/26776416.nidal-hasans-execution-killing-13-fort-hood-texas-paused-judge/",
-   "ts": "20261201T023000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "NBA champion New York Knicks wont visit White House , reports say – NBC Chicago",
-   "url": "https://www.nbcchicago.com/nba/new-york-knicks-wont-visit-white-house/4022742/",
-   "ts": "20261201T023000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Judge halts Nidal Hasan execution as he seeks habeas review over court - martial rights",
-   "url": "https://local21news.com/news/nation-world/judge-halts-nidal-hasan-execution-as-he-seeks-habeas-review-over-court-martial-rights-fort-hood-for-leavenworth-kansas-mujahid-taliban-mass-shooting-crime",
-   "ts": "20261201T023000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Reports : Knicks will not visit White House during upcoming D . C . trip",
-   "url": "https://www.thefan1075.com/2026/11/30/reports-knicks-will-not-visit-white-house-during-upcoming-d-c-trip/",
-   "ts": "20261201T023000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Judge pauses Nidal Hasan execution this week for killing 13 at Fort Hood in Texas in 2009",
-   "url": "https://www.wandtv.com/2026/11/30/fort-hood-gunman-goes-court-last-minute-bid-stop-us-militarys-first-execution-decades/",
-   "ts": "20261201T023000Z"
   }
  ]
 }

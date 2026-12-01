@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-01T08:45:38Z",
+ "ts": "2026-12-01T09:00:34Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -343,7 +343,7 @@
    "src": "gnews",
    "title": "New Tariffs Test U.S.-China Trade Truce - WSJ",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV2haQkF1ckpZLXlDNElLZ1FXNHBYMENtWHJoRXc0c0EzX1hGSl80RkJOZ3ZyN0NUZHhSVUJqWHNCS3czV29id2xGbVRyS3NRaldQa3hXR3hDQmRsaDZHYnQtUldsX0JqUkkzbnVrNHFhc25fT2xBakJESnhiRmxLWXFIeXRWWFlWWHMybA?oc=5",
-   "ts": "Mon, 30 Nov 2026 11:56:00 GMT"
+   "ts": "Mon, 30 Nov 2026 11:57:42 GMT"
   },
   {
    "src": "gnews",
@@ -389,9 +389,21 @@
   },
   {
    "src": "gnews",
+   "title": "Economic Coercion and the Problem of Adaptation - The SAIS Review of International Affairs",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUd3UDRoNHJ4Z0Y5Mzhrd1NScUt2bW8yejU3MjNkZ01hNDUzNjdiNGJTNXJkQTJTNHVCU2JDS3NLOTFFNDRGWV9oWldwb2lKaHZxVmxHU1gwMHpIaVFEN0pVSTctNkdfTjVxbFRPZnYwMWl2VTFZdUZQZDRTbzEtdWgxNGdydWc?oc=5",
+   "ts": "Tue, 01 Dec 2026 00:59:27 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Britain’s China Shock - Council on Foreign Relations",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3Yko5a0FYNDlKMUhqTU1TcF9mYTVvNkVPMVhXRkExb1ktcjRvVlBOc3B4M0tmT1o4cFZjWHRDQ0tLZVg1bVptdlJndmY4cEFWa1VIRkNibzRRSU5Xb1E?oc=5",
    "ts": "Mon, 30 Nov 2026 15:24:51 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "New Tariff on Brazilian Aircraft, Higher Tariff on All Sugar Imports Under Consideration - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaEZrNUNfQzdiTlJVbjBPRzlNSlppYXhkVHlqb1JKNlMxM1NySklKRzhLckp5ZlBxWjNCeUxxendIQ0VhNEphRGhqNzdlSmJROEswNjloUmdpM01KZHJ5cDdGSmY4NHNTOTJhbUhqd0h2d2xFbTJucjZudnV3Rkt5bTVJMjdNY3BTcjRvcTExMl8xYzZJek5PbTdrc180cFVkNC0yODlsMFc3ZlhwNFdhcXJOZzhvT1BCTTJHYklIeXU2bU5reWNMNk1zOVhtSlBOUkpVaklUOE9EM0p4SXBMX3dTUVF6Zkg3enllUUhyWWk?oc=5",
+   "ts": "Mon, 30 Nov 2026 20:20:13 GMT"
   },
   {
    "src": "gnews",
@@ -413,27 +425,15 @@
   },
   {
    "src": "gnews",
-   "title": "Economic Coercion and the Problem of Adaptation - The SAIS Review of International Affairs",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUd3UDRoNHJ4Z0Y5Mzhrd1NScUt2bW8yejU3MjNkZ01hNDUzNjdiNGJTNXJkQTJTNHVCU2JDS3NLOTFFNDRGWV9oWldwb2lKaHZxVmxHU1gwMHpIaVFEN0pVSTctNkdfTjVxbFRPZnYwMWl2VTFZdUZQZDRTbzEtdWgxNGdydWc?oc=5",
-   "ts": "Tue, 01 Dec 2026 00:59:27 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US warns of ‘significant deterioration in China’s investment climate’ - Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSTJKeVdTa2hqNWp4ZHVBTHR6MVZfVkd5U2wtNkpJZnhwMU1HSkNDZXRrOVdSWUM0cmxOT0tSNWowdnpkUldmbXZTMW5lUmlwNnlWNUlhQlNzZDBOMk5fZHh5NkFwN1d1enZVMldSczkxcElPbExESk4xazFrbXNUeEwwSGxPdHVKdkI4VmFwSkdyV2R6UzJNMUxCZnNRWXJUN3ZIUnlselROd0hYMXJhMtIBtgFBVV95cUxQdUl5LWsxdEVEUk9KVkQ1b0Y4bjFGTnJiTldkbkxMNjhZZ1lHNDhfblpLWkl1ZlN4dWF0OXFOdE9KLTEtS1p3Smx0RFhBVVN1OXlLRUZ2V3N2bEdkZ29MbF9OYWhKZHZuN1lqTUZlTVRGbWhPb1U4bXJubW5OaFNGcHJBVDhoVDhrT0s3MFNIYkJYWHpZQ2N1djFKRENRQ0RDd1NEa1BiZmRVOGZJN2xvV0JXZGM4Zw?oc=5",
    "ts": "Mon, 30 Nov 2026 22:12:23 GMT"
   },
   {
    "src": "gnews",
-   "title": "New Tariff on Brazilian Aircraft, Higher Tariff on All Sugar Imports Under Consideration - Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaEZrNUNfQzdiTlJVbjBPRzlNSlppYXhkVHlqb1JKNlMxM1NySklKRzhLckp5ZlBxWjNCeUxxendIQ0VhNEphRGhqNzdlSmJROEswNjloUmdpM01KZHJ5cDdGSmY4NHNTOTJhbUhqd0h2d2xFbTJucjZudnV3Rkt5bTVJMjdNY3BTcjRvcTExMl8xYzZJek5PbTdrc180cFVkNC0yODlsMFc3ZlhwNFdhcXJOZzhvT1BCTTJHYklIeXU2bU5reWNMNk1zOVhtSlBOUkpVaklUOE9EM0p4SXBMX3dTUVF6Zkg3enllUUhyWWk?oc=5",
-   "ts": "Mon, 30 Nov 2026 20:20:13 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "The Hottest Trade Is to Ship Tons of Copper From the U.S. to China - WSJ",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWxfUmhoLWZkeGVfM2llLUhfTEFoNVBVZnUyRHQ2UGF2MjVEZnNXa2hfSU5NNXd4cFhrVHpobmF1UW1JOWtqRlNJaHRFNW1mUXBZU0RBRG9zY2plME5Va2hrMUotTXB5ZHlxWHptdmxQeDFCWmJYLTZUV0JkaHVTeC10VVNReldMODNSbHlDc2dsTjdUV2JHT2tGcEQ2eE9OcjRwVWw4Yjh2NFd6ekxUTVlCVEphNW81blNRUS0ydw?oc=5",
-   "ts": "Mon, 30 Nov 2026 18:27:47 GMT"
+   "ts": "Mon, 30 Nov 2026 18:22:00 GMT"
   },
   {
    "src": "gnews",
@@ -457,7 +457,7 @@
    "src": "gnews",
    "title": "Trump Administration Issues Blunt Warning About China Commercial Ties - WSJ",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWE5abTVQRDJUVDFhdTN0blprM1pNWXd0Vlg3X0ZuVDFOdm03ZzUzaDAybHRvVEU0SGlnTWVieXBsZDZiN1dBa0dKOGMxVWZiQnViTHd5eU5xWkM4b1FYRjlhMVRXU2JPT2tuY0F1LTIxS2E5MVhsSWNfLWt2VEI3MVhrNi1TNUxtTEZUdExfeGhJMjhRYVluUUE2Ym9iUFJZTjRnWXdVdGNZWV9sc2Uw?oc=5",
-   "ts": "Mon, 30 Nov 2026 23:07:45 GMT"
+   "ts": "Mon, 30 Nov 2026 23:07:00 GMT"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-01T12:45:34Z",
+ "ts": "2026-12-01T13:00:37Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -347,6 +347,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump administration warns US companies that China has gotten riskier - Politico",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2t5ZlFLc2dacGFzZHBkM0VlVG9fOEhUcmp4TmdYTGx1b2lDNlZGamN5bWQ5V09PTDljZnFFMUFhaE9UczJsZmZjVEFWNGVNdWJHWmdlaGJRc2xZd25nLU1uNkFEcDl3WklseFVMZ2V0aUcwQmJTbXNJdUZBR3RhX2lsT3NnRjcxcHlveA?oc=5",
+   "ts": "Mon, 30 Nov 2026 22:59:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses - CNBC",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yNV9BMmRqWUMxV0ZaNFpYSDRvRENVQXEwQ05hdWlsYU4xRDJUYXNxaTl4SnkzTzExem5XMmktVHlWbUJUZFJuZTNIQWQ4aUVXV3NCQUc5WmdhamxBRGd4MWIwUVFhVl9Rbll5aHg4NlhQT3pZSFFxLTZR0gF_QVVfeXFMUFkxemxUYTU5d25XbFFzSVdyV0VKYzVQUXBHeWROMERsakl5dHNlT29VTlhqampXQWROMDFmZjZ6bTBzY2ZHMUR3MVJOLTczdWtiWkRCcFVpQ0V0cFVFREh2bzBUOHp4WldTYk9zaF9vNXBDanQxTG4tbWlFSDZJMA?oc=5",
    "ts": "Mon, 30 Nov 2026 22:02:52 GMT"
@@ -356,12 +362,6 @@
    "title": "New Tariffs Test U.S.-China Trade Truce - WSJ",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV2haQkF1ckpZLXlDNElLZ1FXNHBYMENtWHJoRXc0c0EzX1hGSl80RkJOZ3ZyN0NUZHhSVUJqWHNCS3czV29id2xGbVRyS3NRaldQa3hXR3hDQmRsaDZHYnQtUldsX0JqUkkzbnVrNHFhc25fT2xBakJESnhiRmxLWXFIeXRWWFlWWHMybA?oc=5",
    "ts": "Mon, 30 Nov 2026 11:56:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump administration warns US companies that China has gotten riskier - Politico",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2t5ZlFLc2dacGFzZHBkM0VlVG9fOEhUcmp4TmdYTGx1b2lDNlZGamN5bWQ5V09PTDljZnFFMUFhaE9UczJsZmZjVEFWNGVNdWJHWmdlaGJRc2xZd25nLU1uNkFEcDl3WklseFVMZ2V0aUcwQmJTbXNJdUZBR3RhX2lsT3NnRjcxcHlveA?oc=5",
-   "ts": "Mon, 30 Nov 2026 22:59:00 GMT"
   },
   {
    "src": "gnews",
@@ -383,15 +383,21 @@
   },
   {
    "src": "gnews",
-   "title": "EU quotas on hybrid cars come into force following China trade deal - Euronews.com",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ1lCQkpLb0paY0NoR0RNVWloeFNjSGFNS3Z0U3kyY2JqZ0dOT0xGdGdobGE0ajJubzl2Qk1fM1Y4eDhrQ2FLUHZ1dFRUcDJCNDdYS2RKZ25iNzJyRC03NVRjTGFQTHZic3RaSXhTV2QxeGxWVmpEWXkxT2UzNlIxeVJVWkpPNE5FSHI3alRKM1JJV1BRWm5fbkIwU2Y0dXFnalZKRUZn?oc=5",
-   "ts": "Tue, 01 Dec 2026 10:41:46 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "United States Warns of Heightened Risks for American Businesses Operating in or Doing Business with China - U.S. Embassy in Singapore (.gov)",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON01HOFhwalFYZ0pjanZZd1g4MXNqS0dCTWVheUNZS2UyTjNsb1pTcjduRF83UU9MY2tZdFBuUjBoaHk5aVpTbDF0ZHQzYjU0NllXLUdLMXVkRFJzNGhMTnFKUzlQQzR4QUpMNWt4ckNjX3VobFNVVy1MQTdHekQyazRUbHJGZF9YN2E0TDFWN3hvYlFhVTRnLXhDSVZ0bGxUT3FvNkd6OHQ3YUFXM2dkbFp1SG9kQVBZVkwzeWp6bWxvVU5oM0h0Y0dVZw?oc=5",
    "ts": "Tue, 01 Dec 2026 05:57:42 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump-Xi Summit: US Warning Puts Agricultural Trade With China in Focus - AgroLatam",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOXhfNGVCT1JSenNHOE9oQTU0SGZTMkF4YWhGaHRkdUVmNHhhaFNVRG1RQjU3RXkxS3JYWGUwSFhnR0l3MktXUWt0M2xiblhHVXVSQWlSWkhFNXI0M25EMDRQSFlfa1NtNXNCREpUeGM2R0NuVm9mWGJxTDNhRVZUMm1YOC0?oc=5",
+   "ts": "Tue, 01 Dec 2026 12:34:20 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "EU quotas on hybrid cars come into force following China trade deal - Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ1lCQkpLb0paY0NoR0RNVWloeFNjSGFNS3Z0U3kyY2JqZ0dOT0xGdGdobGE0ajJubzl2Qk1fM1Y4eDhrQ2FLUHZ1dFRUcDJCNDdYS2RKZ25iNzJyRC03NVRjTGFQTHZic3RaSXhTV2QxeGxWVmpEWXkxT2UzNlIxeVJVWkpPNE5FSHI3alRKM1JJV1BRWm5fbkIwU2Y0dXFnalZKRUZn?oc=5",
+   "ts": "Tue, 01 Dec 2026 10:41:46 GMT"
   },
   {
    "src": "gnews",
@@ -401,27 +407,9 @@
   },
   {
    "src": "gnews",
-   "title": "NEWS ALERT: U.S. Government Warns of Heightened China Business Risks: How to Protect Your Company - Harris Sliwoski LLP",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYWVBTm16aGRCT3ROOFhFejdCTGxQLWRQdjNWaWFNbFVtYWtFVWRJZ2l6b1lOYUNHOXExc3A0QllLRm5KVzhtNXl2S2gxbEl1SkI0cXQxemtSeFBFUkVmRUhOUU9aYkh0bk55a3ItdzdkbGRQalN0dFRjYWhrenRmaDlIR3o?oc=5",
-   "ts": "Tue, 01 Dec 2026 01:34:53 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump’s threats have united Canada like never before, former prime ministers say - ABC News - Breaking News, Latest News and Videos",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSXM0STF2RXdKaXl5Z3c1ZHdXUjBReGdUWUVVUm9Tc2dZYUtPY3pXeWM5S0xFaGRWM05wSE4tVU45dDVaLWZ3Q09hM1BkT2NTaF8tVGJKVmhuUWhuSzJ2U09XbFJBN3B6b3FkYjhzTUhVeFZiLW9Va0JwZzllUHc3TzNhaGVkNzlfeENvLTZScnZaWmNWYmE5bzJR0gGfAUFVX3lxTFA1WUExbWhBVFBfMWplNHZoNEZTOURHcFNhYlBIZDlWMWQ2YlZSdFo0T25DTy1WY01EN2lsSV9rS0NveWlRdWdTTnE4enNTV3c0bGFBNGs1cFBfMW9yYkRhekNTUXVUWWJHS0QtYWRJNU9ZemI5cjFsYmwwVVdEcXd0M1JPMmRocjRBeUJDSzNSSzdabVNHZEtocExCSjdzaw?oc=5",
    "ts": "Tue, 01 Dec 2026 04:37:14 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump admin warns US companies about doing business with China amid Huang scandal - CNN",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13QUVqZDVCQmhsNTh0MjhmbU1iTkpFTURtQ2xiYU5RakpMMnJsRHFmd0RRRU1QQ1MzdWlrLVI4ajJWdVZDelV0bmhFNmh2QXJWaHVqWW8yWjhWbnd1NUczRDJDRm5xYXJxbkduR1g4ZV81czFjT2hV?oc=5",
-   "ts": "Mon, 30 Nov 2026 21:46:07 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "The Hottest Trade Is to Ship Tons of Copper From the U.S. to China - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWxfUmhoLWZkeGVfM2llLUhfTEFoNVBVZnUyRHQ2UGF2MjVEZnNXa2hfSU5NNXd4cFhrVHpobmF1UW1JOWtqRlNJaHRFNW1mUXBZU0RBRG9zY2plME5Va2hrMUotTXB5ZHlxWHptdmxQeDFCWmJYLTZUV0JkaHVTeC10VVNReldMODNSbHlDc2dsTjdUV2JHT2tGcEQ2eE9OcjRwVWw4Yjh2NFd6ekxUTVlCVEphNW81blNRUS0ydw?oc=5",
-   "ts": "Mon, 30 Nov 2026 18:22:00 GMT"
   },
   {
    "src": "gnews",
@@ -431,27 +419,39 @@
   },
   {
    "src": "gnews",
-   "title": "Republicans have tried not to break with Trump on trade. It's getting harder. - Politico",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wbHN0WlIzUUhBTEhOZDlmcGF5UUtPNmpTZHNPZUpWaTgwWEdiWjBNZnRjcTcwU2hQMzloTVRNY3I4UFg5VzY3STdHdjFLZExjRnpvNGp6MVhqRVNTS1VmOTU5TFdScHhGNkVZWGFkbXZmOVBJWGYtZFFLT3JtWXc?oc=5",
-   "ts": "Sat, 28 Nov 2026 19:00:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "North Korea currency weakening sharply as China trade recovers, Bank of Korea says - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelVHOGpoRUhqZWJob1BSS2Y5SUpjaE5YOGI3NFVFeU14MHJjUHFtZEZtZ2pXRlk2WjV4RDRNQkNJaGQ2NWNfd1lkRXhiajZaMk0zTWlUQkRKSkdHQlV0OExfaFozbUx1cVVjY2plbTlralh0S25lY000MUJzdHNqZUloY0kwMlI2dHpENmNnVnRSUEF1UjV1TWVieWVZMmhWbVdXQ0NOT1l4Nzd0R2plTVlfVWFtQ0drY21EczNmbGYtQQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 03:03:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Copper Trade Flow Flips to China From U.S. - WSJ",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcXVKWi1DXzNBS2lyQnJBMFRCS0lrQVZtTndVMkRLajNHVEwwSmQza3dtQmd0VEhOUlV1cnFNZy05VDZNbzFUYjB2QV9mRi14bXNkTnhFUXB5YU10VTBFbDFZR0VOOWM3ZzVQTEpPRGthM0dESGg2djhJVmFoZVNKUEdkbXdoS1lNUEE5WlhFbXQ?oc=5",
    "ts": "Tue, 01 Dec 2026 12:10:00 GMT"
   },
   {
    "src": "gnews",
+   "title": "Republicans have tried not to break with Trump on trade. It's getting harder. - Politico",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wbHN0WlIzUUhBTEhOZDlmcGF5UUtPNmpTZHNPZUpWaTgwWEdiWjBNZnRjcTcwU2hQMzloTVRNY3I4UFg5VzY3STdHdjFLZExjRnpvNGp6MVhqRVNTS1VmOTU5TFdScHhGNkVZWGFkbXZmOVBJWGYtZFFLT3JtWXc?oc=5",
+   "ts": "Sat, 28 Nov 2026 19:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump's latest FTC commissioner pick faces senate hearing - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOUZReWhOSEdnazV4dlNlMFJfUmtIRlBoTjBod3JvcEh4Z0dSRC13TTJUaW9VYlN5YmxaRDRoWWV2UEQ2WVIwTXNNSW5WSXEwTFN3bTdtdV94cDdNRy0zcGF6M0w0MUNFak9MVC1hMGk1cEMydGtDNHJyV2t5REdnWXFycGlHVEtxbUp0RzByNElzMmduc0lOYjVqNnhHTzFrVHFCUFFNMHFRN3ZkUnc?oc=5",
+   "ts": "Tue, 01 Dec 2026 11:39:56 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "The Hottest Trade Is to Ship Tons of Copper From the U.S. to China - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWxfUmhoLWZkeGVfM2llLUhfTEFoNVBVZnUyRHQ2UGF2MjVEZnNXa2hfSU5NNXd4cFhrVHpobmF1UW1JOWtqRlNJaHRFNW1mUXBZU0RBRG9zY2plME5Va2hrMUotTXB5ZHlxWHptdmxQeDFCWmJYLTZUV0JkaHVTeC10VVNReldMODNSbHlDc2dsTjdUV2JHT2tGcEQ2eE9OcjRwVWw4Yjh2NFd6ekxUTVlCVEphNW81blNRUS0ydw?oc=5",
+   "ts": "Mon, 30 Nov 2026 18:22:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
    "ts": "Tue, 01 Dec 2026 00:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Beijing Thinks It Has Trump Handled. It’s About to Learn His Limits. - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNE9MeDRLZXVqM1dqdDdLR1FPYnBSZWxlX2xQU2JxVmU1MDZUSzU2RHFEdmhCdHZiVUdrRjhmNEV2ZGVKeGlFQjRNZGNyQ1F0NWlzbkdNalZ2dnpCY3g2UHJlOEZzTXVfSnZlNVpJcE52WUJxWTFiOWJfNG15SEFGLWNQZTJFZW1LYjNFdGlBSUpWUXJYak90clpLY2pTa1l2RVNJVHVGZlp2UQ?oc=5",
+   "ts": "Tue, 01 Dec 2026 11:55:00 GMT"
   },
   {
    "src": "gnews",

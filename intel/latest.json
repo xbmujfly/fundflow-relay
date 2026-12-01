@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-30T23:45:32Z",
+ "ts": "2026-12-01T00:00:35Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -406,9 +407,9 @@
   },
   {
    "src": "gnews",
-   "title": "The Trade War Is Back, and US Farmers Are Paying the Price - The Equation - Union of Concerned Scientists",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeEQteXozSzVuOTZ5VUI2TkxYcGxzOFpJWWMzdDI0VFFGZEVSOXhOUklQSGotMm5LazhpbXI1YVNzblh0N08zNWxDbEpWa3JHTFVsNTZTeEVrblM3N0JMVVZ0TXV6SlQ3M0pzdnhlOEwyTmhhdFJfQW1YU1hYTFhUbjQxT3gwNmxKZnQ4eE9HR1R0Z2ZiUnVEYWZqS3dYRUl2?oc=5",
-   "ts": "Mon, 30 Nov 2026 12:00:00 GMT"
+   "title": "US blasts China's business regulations while preparing new tariffs - Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9PX2t0ZlMtUlRhQ1hYc3pnNFp3a0p5R3FfczNNcFVnSVp3VEszelBxWXIzcUNrdGhmWEdv?oc=5",
+   "ts": "Mon, 30 Nov 2026 21:42:34 GMT"
   },
   {
    "src": "gnews",
@@ -424,21 +425,15 @@
   },
   {
    "src": "gnews",
+   "title": "The Trade War Is Back, and US Farmers Are Paying the Price - The Equation - Union of Concerned Scientists",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeEQteXozSzVuOTZ5VUI2TkxYcGxzOFpJWWMzdDI0VFFGZEVSOXhOUklQSGotMm5LazhpbXI1YVNzblh0N08zNWxDbEpWa3JHTFVsNTZTeEVrblM3N0JMVVZ0TXV6SlQ3M0pzdnhlOEwyTmhhdFJfQW1YU1hYTFhUbjQxT3gwNmxKZnQ4eE9HR1R0Z2ZiUnVEYWZqS3dYRUl2?oc=5",
+   "ts": "Mon, 30 Nov 2026 12:00:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China’s envoy to Brazil denies ‘China shock’ as Brasilia steps up trade defences - South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOVQxVWh3ZS1LV1FVcGpXUUR5ZngtbHZkaVh0MGR5bDlHbUJFWHM4UVFyN0NzMWhDOTJZR1dia01hcmhwODVkQUp2SEdGS1p1WDEtbXo2NGNlN01nREJsY3loY2N0aDRCaWhMOWJ5VnhpUUtKejlVTmFVN0hBWWtBUllHMnNSRC14SHN4cldmeno4bjFiUXduSGJMN3g2QmVhVnJ2bko3emtLWE5NT1BfT1I5Mnc3RENUSXlXSUgtVdIBvwFBVV95cUxOTWszQ0xzSEhEOWZKcXloTlBmODlxNmhOSHdUTy16VjllZU5OcnhzVmM2d0oybEFhMy02VGc1ZFRSTXFSZktMSU4waEo1MUdNZmRHaEZCU0FEQU9Va0NyZ242WW1LbnBOU0ZNN25SUFdTeXIyVU5BQ0toS1NHdlQyZnVDdndiQjB5VDJGdTJWWEJGU2NnV3Y4ZHdKOFo4VmtvMUZGVzMyZ29JWlZsUEY0dTBycE9XLWhHZHhsRGVoYw?oc=5",
    "ts": "Mon, 30 Nov 2026 21:45:37 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump administration warns US companies of rising business risks in China - WBFF",
-   "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOQl9Dd09udFZYZDU5N2hsRUFKYi1UUFJTeXJrMTZ4TEYyM1J5cGdrSnVHSFo5TkFPVzhvbkwxVlI0dEhnZTVCdlpUNGpVcjJyS3luN2lDN0dVQkJCUlZxQzZtOFhGU0kyY25yVTNOVjZMRm1KTzEtTW1vRGVBY05xRHZ6Zl9IekE1NERBakh4ZVlLZGVCVkd3Z3FTdkRfRGhiSkVPcUh5ODVvTkxIQzFGby1FTjBCT2hKTXNfS19ubVYyYkFJRDlYbEpoYUlzMndPRTJCNm03R0pRcFhTcEFPY3RnQUNGNU8zMjJVNi1Jc0IzTFlFTFBaRFBLdmlXV1VVczZfUDFKM1VNYl9mVkZrTHA5T18xVTl4Y1VHOHlCWE9ReUxad3RLR2h2dzRNTFlvV1ZlTUVVd1JlUTJWQ2ZwX3hkQVlQOW00R080WUNMVEVDRUFBOUY0U0puS2FXZEM2dnh5UndYVnVzOGxqSElicjIwYU5tZlk3NGZfSVlUdjROZ1FUdVVMMktwWUE4b1ZHZGZTWnMyUThndTdKYnlnTmlR?oc=5",
-   "ts": "Mon, 30 Nov 2026 20:58:40 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US blasts China's business regulations while preparing new tariffs - Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9PX2t0ZlMtUlRhQ1hYc3pnNFp3a0p5R3FfczNNcFVnSVp3VEszelBxWXIzcUNrdGhmWEdv?oc=5",
-   "ts": "Mon, 30 Nov 2026 21:42:34 GMT"
   },
   {
    "src": "gnews",
@@ -459,124 +454,10 @@
    "ts": "Sat, 28 Nov 2026 19:00:00 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "EPE y Litoral Gas : qué alivio llega en diciembre y por qué el subsidio no cubre toda la factura",
-   "url": "https://www.rosario3.com/ecos365/noticias/epe-y-litoral-gas-que-alivio-llega-en-diciembre-y-por-que-el-subsidio-no-cubre-toda-la-factura-20261130-0009.html",
-   "ts": "20261130T223000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Knicks Reportedly Decline White House Visit | Newsradio 600 KOGO",
-   "url": "https://kogo.iheart.com/content/2026-11-30-knicks-reportedly-decline-white-house-visit/",
-   "ts": "20261130T223000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "White House issues new warning to US companies doing business in China",
-   "url": "https://www.thenewsherald.com/2026/11/30/white-house-new-warning-business-china-risks/",
-   "ts": "20261130T223000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  산타랠리  의 배신⋯최근 15년간 연말 코스피 상승은 7번뿐 [ 2027 증시 회복의 길 ] ",
-   "url": "https://www.etoday.co.kr/news/view/2654845",
-   "ts": "20261130T223000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "White House holiday decor unveiled , complete with a hologram tree",
-   "url": "https://www.wyff4.com/article/white-house-melania-trump-holiday-decorations-2026/74568089",
-   "ts": "20261130T223000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "China is riskier for American business : new US advisory",
-   "url": "https://www.singletonargus.com.au/story/9400977/china-is-riskier-for-american-business-new-us-advisory/",
-   "ts": "20261130T223000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Washington new tariff wall : How should Bangladesh respond ? | The Daily Star | US Section 301 Tariffs : What Bangladesh Exporters Need to Know",
-   "url": "https://www.thedailystar.net/slow-reads/geopolitical-insights/news/washingtons-new-tariff-wall-how-should-bangladesh-respond-4336991",
-   "ts": "20261130T223000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "China access to American AI chips scrutinized after Nvidia scandal",
-   "url": "https://www.fortmorgantimes.com/2026/11/30/nvidia-scandal-china-american-microchips/",
-   "ts": "20261130T223000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Congress wants to know whether Nvidia secrets , advanced chips reached China",
-   "url": "https://local21news.com/news/nation-world/congress-wants-to-know-whether-nvidias-secrets-advanced-chips-reached-china",
-   "ts": "20261130T223000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Paulo Pimenta afirma que nova proposta de ajuste fiscal deve ser debatida em reunião no Planalto",
-   "url": "https://www.brasil247.com/economia/paulo-pimenta-afirma-que-nova-proposta-de-ajuste-fiscal-deve-ser-debatida-em-reuniao-no-planalto/",
-   "ts": "20261130T223000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Democrats Seek to Ban Congress , President From Betting in Prediction Markets",
-   "url": "https://truthout.org/articles/democrats-seek-to-ban-congress-president-from-betting-in-prediction-markets/",
-   "ts": "20261130T223000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Republican attack dogs target Democrats over Supreme Court plans",
-   "url": "https://wpde.com/news/nation-world/republican-gop-attack-dogs-target-democrats-over-supreme-court-plans-president-trump-conservatives-liberals-rrt",
-   "ts": "20261130T223000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Wall Street ends up , led by rebounding Alphabet , other AI stocks",
-   "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/wall-street-ends-led-rebounding-alphabet-other-ai-stocks",
-   "ts": "20261130T223000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Dell Urges Activation Of Unclaimed Trump Accounts",
-   "url": "https://1430kasi.iheart.com/content/2026-11-30-dell-urges-activation-of-unclaimed-trump-accounts/",
-   "ts": "20261130T223000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "More gains for tech stocks send Wall Street to its first 2 - day winning streak in 3 weeks",
-   "url": "http://www.goskagit.com/news/world/more-gains-for-tech-stocks-send-wall-street-to-its-first-2-day-winning-streak/article_1f3ccd86-8152-5795-bfb2-c3c9543d27c6.html",
-   "ts": "20261130T223000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Voters agreed to pay more taxes to fund childcare . Can leaders deliver ? ",
-   "url": "https://www.fortmorgantimes.com/2026/11/30/midterm-elections-childcare/",
-   "ts": "20261130T223000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Columbus mayoral candidate receives death threats , hires security after launching campaign",
-   "url": "https://www.wosu.org/politics-government/2026-11-30/columbus-mayoral-candidate-receives-death-threats-hires-security-after-launching-campaign",
-   "ts": "20261130T223000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "White House issues new warning to US companies doing business in China",
-   "url": "https://www.lowellsun.com/2026/11/30/white-house-new-warning-business-china-risks/",
-   "ts": "20261130T223000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Blindness hasnt stopped incoming West Covina mayor relentless vision  to do what right  – San Gabriel Valley Tribune",
-   "url": "https://www.sgvtribune.com/2026/11/30/blindness-hasnt-stopped-incoming-west-covina-mayors-relentless-vision-to-do-whats-right/",
-   "ts": "20261130T223000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  美 밴스 부통령 , 부끄러운 줄 알라  이스라엘 지지자들 원색 비난 이유는",
-   "url": "https://biz.heraldcorp.com/article/10954525",
-   "ts": "20261130T223000Z"
+   "src": "gnews",
+   "title": "Trump Administration Issues Blunt Warning About China Commercial Ties - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWE5abTVQRDJUVDFhdTN0blprM1pNWXd0Vlg3X0ZuVDFOdm03ZzUzaDAybHRvVEU0SGlnTWVieXBsZDZiN1dBa0dKOGMxVWZiQnViTHd5eU5xWkM4b1FYRjlhMVRXU2JPT2tuY0F1LTIxS2E5MVhsSWNfLWt2VEI3MVhrNi1TNUxtTEZUdExfeGhJMjhRYVluUUE2Ym9iUFJZTjRnWXdVdGNZWV9sc2Uw?oc=5",
+   "ts": "Mon, 30 Nov 2026 23:07:00 GMT"
   }
  ]
 }

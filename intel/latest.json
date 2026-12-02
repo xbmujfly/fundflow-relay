@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T04:00:26Z",
+ "ts": "2026-12-02T04:15:23Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -418,15 +419,15 @@
   },
   {
    "src": "gnews",
-   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
-   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
+   "title": "Armenia pitches new Trump trade route to Iran as 'opportunity' amid war: 'They trust us' - Fox News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVTVkaGkxMDkydk9faUlJVEp3TTc5RlhaUUdjeU14U2NYdWN6a2xHMjUtZTJNdVVHMU55OHJmQ3E4bEVzRHRfU0dRc19KX1R1ZkdvSkYxSUNnM0IzSkhOT09ZeFBucC0tSGR2WVB0eFdoN203MmpZNUV3OHhHY09zTWxiR2Vfc2lCOWxJSDhQMjdVbEROM3RvS2RuUHJ2RTdHOTlWa9IBqgFBVV95cUxQbElTdW5neW96QV9xTFBsNGI1bmdKZ0I2LXNFd1NoQW40Y1JTczczSkpBRzR0TUpGLUhVemxwTkdUVmpsbnFsYTR0c3htRms1OVlkd0ExLVhUOVZYcS1tbjRURC1iVU0weTJrMnZENndyNGExQjQ1cFRlMmhCQ0lENnlHSHgzZUlGbEp1dV9xWDg5dVo5RWFoQUFQNHY0eFBPS1lPVFZfNktjZw?oc=5",
+   "ts": "Wed, 02 Dec 2026 00:16:54 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump-Xi Summit: US Warning Puts Agricultural Trade With China in Focus - AgroLatam",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOXhfNGVCT1JSenNHOE9oQTU0SGZTMkF4YWhGaHRkdUVmNHhhaFNVRG1RQjU3RXkxS3JYWGUwSFhnR0l3MktXUWt0M2xiblhHVXVSQWlSWkhFNXI0M25EMDRQSFlfa1NtNXNCREpUeGM2R0NuVm9mWGJxTDNhRVZUMm1YOC0?oc=5",
-   "ts": "Tue, 01 Dec 2026 12:34:20 GMT"
+   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
+   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -457,126 +458,6 @@
    "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
    "ts": "Tue, 01 Dec 2026 00:42:35 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "US Coast Guard ramps up presence in Puerto Rico as Caribbean drug operations face scrutiny",
-   "url": "https://www.wral.com/news/ap/80e34-us-coast-guard-ramps-up-presence-in-puerto-rico-as-drug-operations-in-the-caribbean-face-scrutiny/",
-   "ts": "20261202T033000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "FAA leader explains how faulty technology in Arkansas disrupted air traffic",
-   "url": "https://www.koaa.com/us-news/faa-leader-explains-how-faulty-technology-in-arkansas-disrupted-air-traffic-across-the-us",
-   "ts": "20261202T033000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Momen Akhir Tahun , Segini Harga BYD Atto 1 Bekas dan Baru per Desember 2026",
-   "url": "https://otosia.liputan6.com/otosia/read/8346547/momen-akhir-tahun-segini-harga-byd-atto-1-bekas-dan-baru-per-desember-2026",
-   "ts": "20261202T033000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "NC Governor Josh Stein marks 2 years in office , here his candid thoughts on data centers , education and Helene aid",
-   "url": "https://abc11.com/post/nc-governor-josh-stein-marks-2-years-office-heres-candid-thoughts-data-centers-education-helene-aid/20108126/",
-   "ts": "20261202T033000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US Secretary of State Rubio says possible Nvidia chips diversion should be probed",
-   "url": "http://www.kenyastar.com/news/279478287/us-secretary-of-state-rubio-says-possible-nvidia-chips-diversion-should-be-probed",
-   "ts": "20261202T033000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
-   "url": "https://www.wxxinews.org/npr-news/2026-12-01/bill-allowing-epstein-survivors-to-sue-the-justice-department-passes-in-the-house",
-   "ts": "20261202T033000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Tuesday Final Word",
-   "url": "https://hotair.com/ed-morrissey/2026/12/01/tuesdays-final-word-n3821503",
-   "ts": "20261202T033000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Whoopi , Behar  Pissed Off  by Joe Biden Accuser :  He a Toucher , That What He Like ! ",
-   "url": "https://newsbusters.org/blogs/nb/kristine-marsh/2019/04/01/whoopi-behar-pissed-joe-biden-accuser-hes-toucher-thats-what-hes",
-   "ts": "20261202T033000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "SCOTUS will weigh whether AR - 15 bans violate the Second Amendment",
-   "url": "https://reason.com/2026/12/01/here-are-the-issues-scotus-will-consider-when-it-weighs-the-constitutionality-of-ar-15-bans/",
-   "ts": "20261202T033000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "What parents should know about Trump Accounts and Elon Musk SpaceX stock pledge",
-   "url": "https://nebraska.tv/news/nation-world/what-parents-should-know-about-trump-accounts-and-elon-musks-spacex-stock-pledge",
-   "ts": "20261202T033000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Warren Buffett Beat the Market Over Six Decades . The Plan He Wrote for His Wife Was One Sentence . Here What It Does for a 65 - Year - Old With $500 , 000 . ",
-   "url": "https://247wallst.com/investing/2026/12/01/warren-buffett-beat-the-market-over-six-decades-the-plan-he-wrote-for-his-wife-was-one-sentence-heres-what-it-does-for-a-65-year-old-with-500000/",
-   "ts": "20261202T033000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "10 Best Alcohol Stocks to Buy for 2027 - Insider Monkey",
-   "url": "https://www.insidermonkey.com/news/10-best-alcohol-stocks-to-buy-for-2027-1872890/",
-   "ts": "20261202T033000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Judge tosses Trump admin effort to silence fellow jurist",
-   "url": "https://www.alternet.org/trump-judge-sues-fired/",
-   "ts": "20261202T033000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Porcicultores aplazan bloqueos por crisis e importaciones de cerdo",
-   "url": "https://www.am.com.mx/economia/2026/12/01/aplazan-porcicultores-protestas-esperan-respuesta-de-gobierno-ante-perdidas-en-granjas-1872809.html",
-   "ts": "20261202T033000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "China Tests Space - Based Weapon Capable Of Attacking Satellites , Pentagon Confirms Amid Rising US - China Military Rivalry",
-   "url": "https://www.freepressjournal.in/tech/china-tests-space-based-weapon-capable-of-attacking-satellites-pentagon-confirms-amid-rising-us-china-military-rivalry",
-   "ts": "20261202T033000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Legendary investor Warren Buffett dies",
-   "url": "https://www.kazu.org/npr-news/2026-12-01/legendary-investor-warren-buffett-dies",
-   "ts": "20261202T033000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump backs Iraqi PM disarmament , anti - smuggling efforts",
-   "url": "http://www.kenyastar.com/news/279478341/trump-backs-iraqi-pm-disarmament-anti-smuggling-efforts",
-   "ts": "20261202T033000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Israel Eisenkot nears government deal that could oust Netanyahu – Ya Libnan",
-   "url": "https://yalibnan.com/2026/12/02/israels-eisenkot-nears-government-deal-that-could-oust-netanyahu/",
-   "ts": "20261202T033000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Vance tells Republicans to  stop licking our wound after losses and to address economic insecurity",
-   "url": "https://www.journal-news.net/news/politics_and_government/vance-tells-republicans-to-stop-licking-our-wounds-after-losses-and-to-address-economic-insecurity/article_f8770b2d-352d-5e64-b851-8039754238fa.html",
-   "ts": "20261202T033000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Rep Ilhan Omar predicts Trump  low quality  DC monuments will fall over",
-   "url": "https://www.foxnews.com/politics/ilhan-omar-predicts-trumps-low-quality-renovation-projects-demolish-themselves",
-   "ts": "20261202T033000Z"
   }
  ]
 }

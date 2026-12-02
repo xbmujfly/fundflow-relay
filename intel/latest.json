@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T01:45:32Z",
+ "ts": "2026-12-02T02:00:25Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -365,15 +364,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump, the trade deficit and AI: goods imports hit a record $365 billion as his pet policy ruins his hatred of free trade - Fortune",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40bEIyeWpfZGlQZFpOaXpiMnNPd1hlRWJVSFVjNUZac0NQeHpVZks3dmI5M19reGx2M0NKcnFNcmY4djNnQU5RNjg5YVgwd2lmWHdKRG96XzhvQjMxbnZVMHVCZ1JPS0U1Z3BlZlBlSUlLSFNrTU1zaGRR?oc=5",
-   "ts": "Tue, 01 Dec 2026 19:29:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump's new tariffs aim to prise global trade from China's grip - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaUdXQjZTRVJvNzVESnNzMlpfZmxhTEgweFZsUHRZRTVLa29xcENmUjJaUUNjWExsaVNTREJqNlNwSFZzNXFuRUFqSlpRam4tZkZHWXEwZXQ5VlhPVFJzcmNnZEw5a3N2ZVBndnpnNzhiN1Y1NkRtU1M5WE05UmRFcGMzUVk0NXYyRTVpM05MOUhISDhmb3BPTERXcmNHWE9zc2dR?oc=5",
    "ts": "Thu, 26 Nov 2026 13:04:29 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump, the trade deficit and AI: goods imports hit a record $365 billion as his pet policy ruins his hatred of free trade - Fortune",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40bEIyeWpfZGlQZFpOaXpiMnNPd1hlRWJVSFVjNUZac0NQeHpVZks3dmI5M19reGx2M0NKcnFNcmY4djNnQU5RNjg5YVgwd2lmWHdKRG96XzhvQjMxbnZVMHVCZ1JPS0U1Z3BlZlBlSUlLSFNrTU1zaGRR?oc=5",
+   "ts": "Tue, 01 Dec 2026 19:29:00 GMT"
   },
   {
    "src": "gnews",
@@ -458,6 +457,126 @@
    "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
    "ts": "Tue, 01 Dec 2026 00:00:00 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump says Schumer  deserve Senate majority leader reelection :  He did a good job  ",
+   "url": "https://abc23.com/news/nation-world/trump-says-schumer-deserves-senate-majority-leader-reelection-he-did-a-good-job-chris-van-hollen-democrats-rrt",
+   "ts": "20261202T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US House passes landmark energy permitting bill",
+   "url": "https://wiky.com/2026/12/01/us-house-passes-landmark-energy-permitting-bill/",
+   "ts": "20261202T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Health - 1540 WADK Newport",
+   "url": "https://wadk.com/health-news/ae521326105f796259dac34b860073a3",
+   "ts": "20261202T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "NYC expands HIV testing as Trump makes $2 . 9B in cuts",
+   "url": "https://www.out.com/nyc-world-aids-day-initiatives",
+   "ts": "20261202T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Fairfax County officials push back on Trump threat to  clean up  county",
+   "url": "https://www.fox5dc.com/news/fairfax-county-officials-push-back-trump-threat-clean-up-county",
+   "ts": "20261202T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Vance lays out early 2028 pitch , signaling path beyond Trump",
+   "url": "https://wiky.com/2026/12/01/vance-lays-out-early-2028-pitch-signaling-path-beyond-trump/",
+   "ts": "20261202T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Geminid meteor shower and a Super Cold Moon : Astronomical events for December",
+   "url": "https://www.wlky.com/article/december-astronomical-events-geminid-meteor-shower-super-cold-moon/74581346",
+   "ts": "20261202T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Savannah Chrisley Confirms 2nd Wedding Will Be at Mar - a - Lago",
+   "url": "https://www.usmagazine.com/celebrity-news/news/savannah-chrisley-confirms-2nd-wedding-will-be-at-mar-a-lago/",
+   "ts": "20261202T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "newsroomamerica . com",
+   "url": "https://newsroomamerica.com/?before=126310",
+   "ts": "20261202T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Committee rubber - stamps parking levy ,  calling for help  fee",
+   "url": "https://torontosun.com/news/local-news/executive-committee-parking-levy-911-fee",
+   "ts": "20261202T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Ticker : Lawmakers grill Nvidia chief",
+   "url": "https://www.bostonherald.com/2026/12/01/ticker-lawmakers-grill-nvidia-chief/",
+   "ts": "20261202T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "JD Vance Blames GOP Congressmen for Ignoring Trump on Healthcare :  We Got Killed Anyways  ",
+   "url": "https://2paragraphs.com/2026/12/jd-vance-blames-gop-congressmen-for-ignoring-trump-on-healthcare-we-got-killed-anyways/",
+   "ts": "20261202T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US Commerce Secretary Howard Lutnick faces Senate subpoena threat over Nvidia - China chip exports after skipping hearing",
+   "url": "http://www.shanghainews.net/news/279478311/us-commerce-secretary-howard-lutnick-faces-senate-subpoena-threat-over-nvidia-china-chip-exports-after-skipping-hearing",
+   "ts": "20261202T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "The White House Wants a Stake in NVIDIA",
+   "url": "https://wcbm.com/national-headline/the-white-house-wants-a-stake-in-nvidia/",
+   "ts": "20261202T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "House passes bill to speed up permitting reviews for energy | News",
+   "url": "https://www.winknews.com/news/house-passes-bill-to-speed-up-permitting-reviews-for-energy-and-infrastructure-projects/article_0855f439-2fee-4ef8-90c6-6eb81022b51a.html",
+   "ts": "20261202T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump : US to Provide F - 35 Fighter Jets to Türkiye",
+   "url": "http://www.bgnes.com/politics/trump-us-to-provide-f-35-fighter-jets-to-t-rkiye",
+   "ts": "20261202T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Court rules against deep - sea mining lease near Mariana Islands",
+   "url": "https://www.hawaiipublicradio.org/2026-12-01/court-rules-against-deep-sea-mining-lease-near-mariana-islands",
+   "ts": "20261202T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "U . S . stocks close higher as AI rally extends into December - Xinhua",
+   "url": "https://english.news.cn/20261202/1a11ce1d94a9415b9220284b23925317/c.html",
+   "ts": "20261202T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Opinion : Why the annual Ig Nobel Prize ceremony is now in Europe",
+   "url": "https://thebulletin.org/premium/2026-11/opinion-why-the-annual-ig-nobel-prize-ceremony-is-now-in-europe/",
+   "ts": "20261202T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "巴菲特逝世享年96岁 ： 执掌伯克希尔六十年 ， 年复合回报近20 % ",
+   "url": "https://original.ifeng.com/c/8yWHeXGz8kK",
+   "ts": "20261202T003000Z"
   }
  ]
 }

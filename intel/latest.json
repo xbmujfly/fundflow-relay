@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T12:15:20Z",
+ "ts": "2026-12-02T12:30:30Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -389,12 +389,6 @@
   },
   {
    "src": "gnews",
-   "title": "Trump, the trade deficit and AI: goods imports hit a record $365 billion as his pet policy ruins his hatred of free trade - Fortune",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40bEIyeWpfZGlQZFpOaXpiMnNPd1hlRWJVSFVjNUZac0NQeHpVZks3dmI5M19reGx2M0NKcnFNcmY4djNnQU5RNjg5YVgwd2lmWHdKRG96XzhvQjMxbnZVMHVCZ1JPS0U1Z3BlZlBlSUlLSFNrTU1zaGRR?oc=5",
-   "ts": "Tue, 01 Dec 2026 19:29:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses - CNBC",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yNV9BMmRqWUMxV0ZaNFpYSDRvRENVQXEwQ05hdWlsYU4xRDJUYXNxaTl4SnkzTzExem5XMmktVHlWbUJUZFJuZTNIQWQ4aUVXV3NCQUc5WmdhamxBRGd4MWIwUVFhVl9Rbll5aHg4NlhQT3pZSFFxLTZR0gF_QVVfeXFMUFkxemxUYTU5d25XbFFzSVdyV0VKYzVQUXBHeWROMERsakl5dHNlT29VTlhqampXQWROMDFmZjZ6bTBzY2ZHMUR3MVJOLTczdWtiWkRCcFVpQ0V0cFVFREh2bzBUOHp4WldTYk9zaF9vNXBDanQxTG4tbWlFSDZJMA?oc=5",
    "ts": "Mon, 30 Nov 2026 22:02:52 GMT"
@@ -404,6 +398,12 @@
    "title": "US Warns of Growing Risks for American Firms in China - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1RWX1VFX2t2UXZKNWVWZWpOeTNCR1BmdEJpRldxVW1NSkpoWGo4ZHlDZ1dlc0VRZGZRV1p5a29KTHpHbmRreVpMVUlRVHJGaml3Qm1tb0RTU0RiNkRyc3djLWROSFZSeFpxMzlDbVlUWElCTkFTb0tYZmRpekluNVBIbUVhSHRhNUU4TnVoQkR5NHpUQVR2Y2RPcWxJR3JSZnJIMkNiZ1kza3hLWnVZOTBybVkxdw?oc=5",
    "ts": "Tue, 01 Dec 2026 01:25:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump, the trade deficit and AI: goods imports hit a record $365 billion as his pet policy ruins his hatred of free trade - Fortune",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40bEIyeWpfZGlQZFpOaXpiMnNPd1hlRWJVSFVjNUZac0NQeHpVZks3dmI5M19reGx2M0NKcnFNcmY4djNnQU5RNjg5YVgwd2lmWHdKRG96XzhvQjMxbnZVMHVCZ1JPS0U1Z3BlZlBlSUlLSFNrTU1zaGRR?oc=5",
+   "ts": "Tue, 01 Dec 2026 19:29:00 GMT"
   },
   {
    "src": "gnews",

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T11:31:29Z",
+ "ts": "2026-12-02T11:45:27Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -34,9 +34,8 @@
    "err": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -339,6 +338,126 @@
    "title": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity rel",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
    "ts": "Thu, 8 Oct 2026 20:30:00 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Nvidia Jensen Huang wraps marathon 12 - hour interview , but leaves lawmakers frustrated",
+   "url": "https://www.12news.com/article/news/nation-world/nvidia-jensen-huang-questioning-capitol-hill/507-a90be86e-1d82-4b37-bcb4-4ac8ddfd3bc3",
+   "ts": "20261202T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Free parking boost for shoppers visiting Lancashire town this December",
+   "url": "https://www.lancashiretelegraph.co.uk/news/26779310.free-parking-boost-shoppers-visiting-lancashire-town-december/",
+   "ts": "20261202T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "North Korea Kim tells Xi ties with China are  first strategic task  – Chennaionline",
+   "url": "https://www.chennaionline.com/news/north-koreas-kim-tells-xi-ties-with-china-are-first-strategic-task/",
+   "ts": "20261202T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  Ставки слишком высоки , - Кушнер сделал заявление о переговорах по Украине",
+   "url": "https://www.dialog.ua/world/stavki-slishkom-vysoki-kushner-sdelal-zayavlenie-o-peregovorakh-po-ukraine.html",
+   "ts": "20261202T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "The trillion - dollar man and Nvidia succession void",
+   "url": "https://www.businesstimes.com.sg/opinion-features/trillion-dollar-man-and-nvidias-succession-void",
+   "ts": "20261202T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Παραγουάη : Η πρώην πρώτη κυρία Οκάμπος συλλαμβάνεται",
+   "url": "https://sofokleousin.gr/epikairotita/diethni/paragouai-i-proin-proti-kyria-okampos-syllamvanetai",
+   "ts": "20261202T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Η Ελλάδα εξοπλίζεται , ο Ερντογάν διεκδικεί τα F - 35 – Ο Τραμπ ανοίγει παράθυρο ευκαιρίας πριν αλλάξουν οι συσχετισμοί στο Κογκρέσο και αναδιαμορφωθούν οι ισορροπίες στο Αιγαίο",
+   "url": "https://newpost.gr/eidiseis/i-ellada-exoplizetai-o-erntogan-diekdikei-ta-f-35-o-tramp-anoigei-parathyro-eykairias-prin-allaxoyn-oi-syschetismoi-sto-kogkreso-kai-anadiamorfothoyn-oi-isorropies-sto-aigaio/",
+   "ts": "20261202T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "젠슨 황 내연녀 연관 기업서 엔비디아 칩 탑재 서버 400대 발견",
+   "url": "https://biz.heraldcorp.com/article/10956909",
+   "ts": "20261202T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Singapore needs American voices in its fight against US tariffs",
+   "url": "https://www.businesstimes.com.sg/opinion-features/singapore-needs-american-voices-its-fight-against-us-tariffs",
+   "ts": "20261202T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US Halts Pursuit of Deal with Iran , Trump Says – Chennaionline",
+   "url": "https://www.chennaionline.com/news/us-halts-pursuit-of-deal-with-iran-trump-says/",
+   "ts": "20261202T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US media widely cover Azerbaijani President Ilham Aliyev Washington visit",
+   "url": "https://www.trend.az/azerbaijan/4252985.html",
+   "ts": "20261202T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "以色列  不倒翁  内塔尼亚胡 ， 这次要倒了 | 京酿馆 _ 新浪科技 _ 新浪网",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-02/doc-inkatmfe6943461.shtml",
+   "ts": "20261202T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "House Approves Bill Allowing Epstein Victims To Sue DOJ",
+   "url": "https://jetradio1400.iheart.com/content/2026-12-02-house-approves-bill-allowing-epstein-victims-to-sue-doj/",
+   "ts": "20261202T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Ισραήλ : Ο Τραμπ « αδειάζει » Νετανιάχου και ανοίγει τον δρόμο στον Άιζενκοτ - Το παρασκήνιο",
+   "url": "https://cyprusnews.eu/vima-kosmos/israil-o-trab-adeiazei-netaniachou-kai-anoigei-ton-dromo-ston-aizenkot-to-paraskinio/",
+   "ts": "20261202T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  Украине и России предстоит принять непростые решения , - Уиткофф",
+   "url": "https://www.dialog.ua/world/ukraine-i-rossii-predstoit-prinyat-neprostye-resheniya-uitkoff.html",
+   "ts": "20261202T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Για « εσκεμμένη εθελοτυφλία » και « αναξιοπιστία » καταγγέλλεται ο Τζένσεν Χουάνγκ από το Κογκρέσο",
+   "url": "https://www.naftemporiki.gr/techscience/2197343/gia-eskemmeni-ethelotyflia-kai-anaxiopistia-kataggelletai-o-tzensen-choyangk-apo-to-kogkreso/",
+   "ts": "20261202T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Akaryakıtta tabela değişiyor ! Gece yarısı yansıyacak : Bir zam bir indirim",
+   "url": "https://ekonomi.haber7.com/ekonomi/haber/3681520-akaryakitta-tabela-degisiyor-gece-yarisi-yansiyacak-bir-zam-bir-indirim",
+   "ts": "20261202T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Yuan slips against dollar as US - China bond yield gap widens , hits 4 - year high against currency basket",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/yuan-slips-against-dollar-as-us-china-bond-yield-gap-widens-hits-4-year-high-against-currency-basket/articleshow/136360965.cms",
+   "ts": "20261202T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "NVIDIA Huang Defends Permitted China Chip Sales as Lawmakers Scrutinize Export Controls",
+   "url": "https://econotimes.com/NVIDIA-s-Huang-Defends-Permitted-China-Chip-Sales-as-Lawmakers-Scrutinize-Export-Controls-1782448",
+   "ts": "20261202T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Anwar : Google US$15b investment reflects confidence in TNB ability to ensure reliable power supply",
+   "url": "https://www.asiaone.com:443/malaysia/anwar-googles-us15b-investment-reflects-confidence-tnbs-ability-ensure-reliable-power",
+   "ts": "20261202T063000Z"
   }
  ]
 }

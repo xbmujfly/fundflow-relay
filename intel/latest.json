@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T06:30:27Z",
+ "ts": "2026-12-02T06:45:25Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -359,6 +358,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump's new tariffs aim to prise global trade from China's grip - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaUdXQjZTRVJvNzVESnNzMlpfZmxhTEgweFZsUHRZRTVLa29xcENmUjJaUUNjWExsaVNTREJqNlNwSFZzNXFuRUFqSlpRam4tZkZHWXEwZXQ5VlhPVFJzcmNnZEw5a3N2ZVBndnpnNzhiN1Y1NkRtU1M5WE05UmRFcGMzUVk0NXYyRTVpM05MOUhISDhmb3BPTERXcmNHWE9zc2dR?oc=5",
+   "ts": "Thu, 26 Nov 2026 13:04:29 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "US Takes Rare Step of Warning Companies on China Business Climate - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUmVaeGFwVF80S0pfRHhkOVhaSXZuN3pyaW5ZR0dCbC1KVDE1Z2JwTDhiRnBLU3lrY2RVWkNoTHJoZnpUZmhqcTZKQ1ozTXpLeVdpR3RzMzhyZkN0Wkk2bHFUOGZtMlB5WUwxOUJGYlhQWWtwWURpX1B2Y2xRU09leGdWOA?oc=5",
    "ts": "Tue, 01 Dec 2026 12:00:01 GMT"
@@ -389,21 +394,21 @@
   },
   {
    "src": "gnews",
-   "title": "Trump's trade hit fails to stop Africa's largest economy as South Africa and Nigeria both return to growth - Business Insider Africa",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNWNidlJYaHNOVTdsT0xCWjVuTkVaZC1QNEhqWkVZY0N6LUYweW5TT09JVXVaS0E2RVNUN1pCQUV3NjhYeTR3R1BxMFh3T19yS2xLSU9pMHVFOTdYMVVqRThtdnM3VVdfNWphQVVJMDZjbktLODdOdV9tV0g1SnRVa1RoZjBYQ1ZXUzY5b09INi1NTERrSHgxeGU5YmZqSVpfOEJfUHZhM2tzRFAxZk5HY21MNzlSTm1rLVlPS1Z2R1Nidkc1b1NZeHZoeFhaVWNDSllkOF9oX20?oc=5",
-   "ts": "Tue, 01 Dec 2026 14:59:39 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Armenia pitches new Trump trade route to Iran as 'opportunity' amid war: 'They trust us' - Fox News",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVTVkaGkxMDkydk9faUlJVEp3TTc5RlhaUUdjeU14U2NYdWN6a2xHMjUtZTJNdVVHMU55OHJmQ3E4bEVzRHRfU0dRc19KX1R1ZkdvSkYxSUNnM0IzSkhOT09ZeFBucC0tSGR2WVB0eFdoN203MmpZNUV3OHhHY09zTWxiR2Vfc2lCOWxJSDhQMjdVbEROM3RvS2RuUHJ2RTdHOTlWa9IBqgFBVV95cUxQbElTdW5neW96QV9xTFBsNGI1bmdKZ0I2LXNFd1NoQW40Y1JTczczSkpBRzR0TUpGLUhVemxwTkdUVmpsbnFsYTR0c3htRms1OVlkd0ExLVhUOVZYcS1tbjRURC1iVU0weTJrMnZENndyNGExQjQ1cFRlMmhCQ0lENnlHSHgzZUlGbEp1dV9xWDg5dVo5RWFoQUFQNHY0eFBPS1lPVFZfNktjZw?oc=5",
    "ts": "Wed, 02 Dec 2026 00:16:54 GMT"
   },
   {
    "src": "gnews",
-   "title": "Busy bridge traffic shows importance of Chinese trade to North Korea - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN1pCb0daSDhvMjNGNnNnY0w4WGotYWU1YTk2UEJ2WFMtWlFHWXo2dzZtYmc4WjdwYVVaZ0F0U0xKWml5alpBbkJGLTZEcTIwLXBWWFlfSVFpTk9TUFNkVDVXNm05R1ljaW15REVQWHpPUjFMMVpjeXl0U3BRZ2tQdTV0YXJtTlJHcWkxcHJqajNlWjFaTHgzT3BMdTgzeDlMMG1LeFE5ODgxQldZR1M1UmNkcw?oc=5",
-   "ts": "Wed, 02 Dec 2026 04:07:00 GMT"
+   "title": "Trump's trade hit fails to stop Africa's largest economy as South Africa and Nigeria both return to growth - Business Insider Africa",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNWNidlJYaHNOVTdsT0xCWjVuTkVaZC1QNEhqWkVZY0N6LUYweW5TT09JVXVaS0E2RVNUN1pCQUV3NjhYeTR3R1BxMFh3T19yS2xLSU9pMHVFOTdYMVVqRThtdnM3VVdfNWphQVVJMDZjbktLODdOdV9tV0g1SnRVa1RoZjBYQ1ZXUzY5b09INi1NTERrSHgxeGU5YmZqSVpfOEJfUHZhM2tzRFAxZk5HY21MNzlSTm1rLVlPS1Z2R1Nidkc1b1NZeHZoeFhaVWNDSllkOF9oX20?oc=5",
+   "ts": "Tue, 01 Dec 2026 14:59:39 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
+   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -419,33 +424,21 @@
   },
   {
    "src": "gnews",
-   "title": "Xi Signals Closer Ties With Kim Amid North Korea’s Tilt Toward Russia - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOalh3MDY5OU9Felk4bzQzX3JSZ0ZpV0FKblpqVjJoYnNsR0d6Q0xqdjhKRWMzY3FieTdjMWdkemxrYmdWUHBOZmZ0bzl3R3VNYmQxT0hLZ2Exc0t0a1NXLWhrNjhwTXhySHV6c25obHU1MTk4YlJzaHJMTXlQTzhwdzR1NzVKTjBTUUNWNkdRNjA?oc=5",
-   "ts": "Tue, 01 Dec 2026 17:05:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump meets with Xi and Putin - KRWG Public Media",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUnRPZ0tGNE9KN2hhcVZHZzlTSGVQOEVfc0NOV1NZNFR1cko0U3FyT0ZuTkhhdndJWnZ1c2IzcXByVUVNVENwbWhzMEhha0tNbWl2TUNOczRPRWxEZi1QZERJaHdmblFIaURuYjhGYlJJLUgwNzNieWJLaTVsVmJwaXlMbHE?oc=5",
-   "ts": "Tue, 01 Dec 2026 17:45:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Copper Trade Flow Flips to China From U.S. - WSJ",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcXVKWi1DXzNBS2lyQnJBMFRCS0lrQVZtTndVMkRLajNHVEwwSmQza3dtQmd0VEhOUlV1cnFNZy05VDZNbzFUYjB2QV9mRi14bXNkTnhFUXB5YU10VTBFbDFZR0VOOWM3ZzVQTEpPRGthM0dESGg2djhJVmFoZVNKUEdkbXdoS1lNUEE5WlhFbXQ?oc=5",
    "ts": "Tue, 01 Dec 2026 12:10:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "US Warns of Growing Risks for American Firms in China - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1RWX1VFX2t2UXZKNWVWZWpOeTNCR1BmdEJpRldxVW1NSkpoWGo4ZHlDZ1dlc0VRZGZRV1p5a29KTHpHbmRreVpMVUlRVHJGaml3Qm1tb0RTU0RiNkRyc3djLWROSFZSeFpxMzlDbVlUWElCTkFTb0tYZmRpekluNVBIbUVhSHRhNUU4TnVoQkR5NHpUQVR2Y2RPcWxJR3JSZnJIMkNiZ1kza3hLWnVZOTBybVkxdw?oc=5",
-   "ts": "Tue, 01 Dec 2026 01:25:00 GMT"
+   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
+   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "US issues advisory saying China is riskier for business - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5",
-   "ts": "Mon, 30 Nov 2026 20:08:00 GMT"
+   "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
+   "ts": "Tue, 01 Dec 2026 00:42:35 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +448,135 @@
   },
   {
    "src": "gnews",
-   "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
-   "ts": "Tue, 01 Dec 2026 00:42:35 GMT"
+   "title": "US issues advisory saying China is riskier for business - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5",
+   "ts": "Mon, 30 Nov 2026 20:08:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Busy bridge traffic shows importance of Chinese trade to North Korea - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN1pCb0daSDhvMjNGNnNnY0w4WGotYWU1YTk2UEJ2WFMtWlFHWXo2dzZtYmc4WjdwYVVaZ0F0U0xKWml5alpBbkJGLTZEcTIwLXBWWFlfSVFpTk9TUFNkVDVXNm05R1ljaW15REVQWHpPUjFMMVpjeXl0U3BRZ2tQdTV0YXJtTlJHcWkxcHJqajNlWjFaTHgzT3BMdTgzeDlMMG1LeFE5ODgxQldZR1M1UmNkcw?oc=5",
+   "ts": "Wed, 02 Dec 2026 04:07:00 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "What parents should know about Trump Accounts and Elon Musk SpaceX stock pledge",
+   "url": "https://myfox28columbus.com/news/nation-world/what-parents-should-know-about-trump-accounts-and-elon-musks-spacex-stock-pledge",
+   "ts": "20261202T053000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "How NPR journalism sparked real - world impact in 2026",
+   "url": "https://www.ijpr.org/npr-news/2026-12-01/how-nprs-journalism-sparked-real-world-impact-in-2026",
+   "ts": "20261202T053000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Russia , Pakistan call for preventing use of Afghan territory for terrorism | Ariana News",
+   "url": "https://www.ariananews.af/russia-pakistan-call-for-preventing-use-of-afghan-territory-for-terrorism/",
+   "ts": "20261202T053000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Congress Sends Landmark Permitting Reform to Trump Desk",
+   "url": "https://www.miragenews.com/congress-sends-landmark-permitting-reform-to-1786991/",
+   "ts": "20261202T053000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Expert predicts Nidal Hasan wont be executed under the Trump admin",
+   "url": "https://kcby.com/news/nation-world/expert-predicts-nidal-hasan-wont-be-executed-under-the-trump-admin-death-row-military-president",
+   "ts": "20261202T053000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Jon Ossoff Abstains from Senate Vote : What It Means for Possible 2028 Run",
+   "url": "https://www.newsweek.com/jon-ossoff-senate-majority-leader-vote-2028-candidate-12784674",
+   "ts": "20261202T053000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Northeastern to build AI computing facility in collaboration with Nvidia",
+   "url": "https://huntnewsnu.com/95464/primary-homepage/northeastern-to-build-ai-computing-facility-in-collaboration-with-nvidia/",
+   "ts": "20261202T053000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump and Hegseth comments could help the Fort Hood shooter avoid execution | National",
+   "url": "https://www.dailygazette.com/ade/ap/national/trump-and-hegseth-s-comments-could-help-the-fort-hood-shooter-avoid-execution/article_017b3007-a0b6-5b87-a8bd-0e6a54f3cbad.html",
+   "ts": "20261202T053000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "安全议题当筹码 ， 以色列组阁僵局牵动中东安全红线",
+   "url": "http://news.china.com.cn/2026-12/02/content_118797743.shtml",
+   "ts": "20261202T053000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Ro Khanna says JD Vance urged Nvidia board to reinstate Jensen Huang",
+   "url": "https://www.aol.com/articles/ro-khanna-says-jd-vance-033353000.html",
+   "ts": "20261202T053000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "特朗普突然对伊朗释放强硬信号 ： 美国已不寻求达成协议 若伊朗领导层更迭也可以接受 _ 汇市观察 _ 外汇 _ 中金在线",
+   "url": "http://forex.cnfol.com/jingjiyaowen/20261202/32437278.shtml",
+   "ts": "20261202T053000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump administration reposts USAID site , uploads 2 , 000+ pages on disinformation work",
+   "url": "https://foxrochester.com/news/nation-world/trump-administration-reposts-usaid-site-uploads-2000-pages-on-disinformation-work-state-department",
+   "ts": "20261202T053000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "GOP Senate chair floats subpoena after Lutnick backs out of appearance on Nvidia , China chip exports",
+   "url": "http://www.bozemandailychronicle.com/wire/business/gop-senate-chair-floats-subpoena-after-lutnick-backs-out-of-appearance-on-nvidia-china-chip/article_82fba9f5-a896-5d07-ada0-29c71eef5d1d.html",
+   "ts": "20261202T053000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Progressive Charlestown : Tribal elders speak out against Sen . Whitehouse bill to fast track permitting",
+   "url": "https://www.progressive-charlestown.com/2026/12/tribal-elders-speak-out-against-sen.html",
+   "ts": "20261202T053000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "The BBC could learn from the success of its Sussex station",
+   "url": "https://www.theargus.co.uk/news/26779354.bbc-learn-success-sussex-station/",
+   "ts": "20261202T053000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "黄仁勋接受超8小时质询 特朗普 ： 应该让他回到正事上",
+   "url": "http://news.china.com.cn/2026-12/02/content_118797737.shtml",
+   "ts": "20261202T053000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "House Approves Bill Allowing Epstein Victims To Sue DOJ",
+   "url": "https://wercfm.iheart.com/content/2026-12-02-house-approves-bill-allowing-epstein-victims-to-sue-doj/",
+   "ts": "20261202T053000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Second Epstein Files Transparency Bill Passes House , Awaits Vote In Senate",
+   "url": "https://www.eurasiareview.com/02122026-second-epstein-files-transparency-bill-passes-house-awaits-vote-in-senate/",
+   "ts": "20261202T053000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "美国政坛突传重磅 ！ 商务部长拒绝国会听证 ， 参议员放话 ： 将强制传唤 ！_ 汇市观察 _ 外汇 _ 中金在线",
+   "url": "http://forex.cnfol.com/jingjiyaowen/20261202/32437366.shtml",
+   "ts": "20261202T053000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Nvidia Jensen Huang criticised by US House Republicans after marathon interview",
+   "url": "https://www.businesstimes.com.sg/international/global/us-lawmakers-say-nvidias-jensen-huang-was-evasive-after-denying-sharing-secrets",
+   "ts": "20261202T053000Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T15:00:33Z",
+ "ts": "2026-12-02T15:15:20Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -377,21 +377,27 @@
   },
   {
    "src": "gnews",
-   "title": "Tariff-ied! – Tariff Stacking: Managing Multiple Duties and Mitigating Import Costs - JD Supra",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWWdkelJTT29nZmVENlpyQ1lwZ0QtdEc4MEY3SU5oUW5BX0RYTUtBbFk5emUtMld1Vzd6Y3BINllVMWItOEhwaGhYcVJYODI0QU5hZG5rcnZIemF0dlhsYlo2OEVKSnJNeWVCYnZCdlJIelU5NXl2Z1lOVUVGVzk4M3pYRDc?oc=5",
-   "ts": "Wed, 02 Dec 2026 14:28:05 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Chad Bown: The Trade War Won't End When Trump Leaves Office｜International｜2026-12-02｜web only - 天下雜誌",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54M3pWeTVwS2t2UVowZUpKSDlST0JNLURGeWhGd1ZaamxHY2NwOTFYLTFGZXBxRExIcHdITTFtUmFVY0QzcnRaSnhHaFhHdW85MWlfRFhiNkNtUEV4SFFFRlNzZ1JJVXM?oc=5",
    "ts": "Wed, 02 Dec 2026 09:03:47 GMT"
   },
   {
    "src": "gnews",
+   "title": "Tariff-ied! – Tariff Stacking: Managing Multiple Duties and Mitigating Import Costs - JD Supra",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWWdkelJTT29nZmVENlpyQ1lwZ0QtdEc4MEY3SU5oUW5BX0RYTUtBbFk5emUtMld1Vzd6Y3BINllVMWItOEhwaGhYcVJYODI0QU5hZG5rcnZIemF0dlhsYlo2OEVKSnJNeWVCYnZCdlJIelU5NXl2Z1lOVUVGVzk4M3pYRDc?oc=5",
+   "ts": "Wed, 02 Dec 2026 14:28:05 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses - CNBC",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yNV9BMmRqWUMxV0ZaNFpYSDRvRENVQXEwQ05hdWlsYU4xRDJUYXNxaTl4SnkzTzExem5XMmktVHlWbUJUZFJuZTNIQWQ4aUVXV3NCQUc5WmdhamxBRGd4MWIwUVFhVl9Rbll5aHg4NlhQT3pZSFFxLTZR0gF_QVVfeXFMUFkxemxUYTU5d25XbFFzSVdyV0VKYzVQUXBHeWROMERsakl5dHNlT29VTlhqampXQWROMDFmZjZ6bTBzY2ZHMUR3MVJOLTczdWtiWkRCcFVpQ0V0cFVFREh2bzBUOHp4WldTYk9zaF9vNXBDanQxTG4tbWlFSDZJMA?oc=5",
    "ts": "Mon, 30 Nov 2026 22:02:52 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Xi’s robot curbs show Trump that China has cards to play - The Japan Times",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNWJpN05obG9nbC1iVHNWUkY0TklvUkV1dm1iR0k4b09WYkhrQ1FkVktBRWlGSDJMYS1qLUlJR1F1ZUhrTGFNWDJ0S0gzZnpLM2VZSDVlX1VvaDgzUUpTcXhpdFk0VnNsSm9Vdl9yeVdwS1k2bGducFV1dUFWclpLdUs4SUYxSW9K?oc=5",
+   "ts": "Wed, 02 Dec 2026 05:24:00 GMT"
   },
   {
    "src": "gnews",
@@ -407,15 +413,15 @@
   },
   {
    "src": "gnews",
-   "title": "Xi’s robot curbs show Trump that China has cards to play - The Japan Times",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNWJpN05obG9nbC1iVHNWUkY0TklvUkV1dm1iR0k4b09WYkhrQ1FkVktBRWlGSDJMYS1qLUlJR1F1ZUhrTGFNWDJ0S0gzZnpLM2VZSDVlX1VvaDgzUUpTcXhpdFk0VnNsSm9Vdl9yeVdwS1k2bGducFV1dUFWclpLdUs4SUYxSW9K?oc=5",
-   "ts": "Wed, 02 Dec 2026 05:24:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US issues advisory saying China is riskier for business - Reuters",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5",
    "ts": "Mon, 30 Nov 2026 20:08:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
+   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -431,15 +437,9 @@
   },
   {
    "src": "gnews",
-   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
-   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "The Hottest Trade Is to Ship Tons of Copper From the U.S. to China - WSJ",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWxfUmhoLWZkeGVfM2llLUhfTEFoNVBVZnUyRHQ2UGF2MjVEZnNXa2hfSU5NNXd4cFhrVHpobmF1UW1JOWtqRlNJaHRFNW1mUXBZU0RBRG9zY2plME5Va2hrMUotTXB5ZHlxWHptdmxQeDFCWmJYLTZUV0JkaHVTeC10VVNReldMODNSbHlDc2dsTjdUV2JHT2tGcEQ2eE9OcjRwVWw4Yjh2NFd6ekxUTVlCVEphNW81blNRUS0ydw?oc=5",
-   "ts": "Mon, 30 Nov 2026 18:22:00 GMT"
+   "ts": "Mon, 30 Nov 2026 18:27:47 GMT"
   },
   {
    "src": "gnews",
@@ -457,7 +457,7 @@
    "src": "gnews",
    "title": "Copper Trade Flow Flips to China From U.S. - WSJ",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcXVKWi1DXzNBS2lyQnJBMFRCS0lrQVZtTndVMkRLajNHVEwwSmQza3dtQmd0VEhOUlV1cnFNZy05VDZNbzFUYjB2QV9mRi14bXNkTnhFUXB5YU10VTBFbDFZR0VOOWM3ZzVQTEpPRGthM0dESGg2djhJVmFoZVNKUEdkbXdoS1lNUEE5WlhFbXQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 12:13:06 GMT"
+   "ts": "Tue, 01 Dec 2026 12:10:00 GMT"
   }
  ]
 }

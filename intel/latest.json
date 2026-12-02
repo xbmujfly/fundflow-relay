@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T15:45:26Z",
+ "ts": "2026-12-02T23:00:20Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -166,6 +167,18 @@
   },
   {
    "src": "ustr",
+   "title": "American Farmers, Manufacturers, and Producers Praise the Trump Administration’s Proposed Tariff Action to Chart a More Sustainable Course for the World Economy",
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-manufacturers-and-producers-praise-trump-administrations-proposed-tariff-action",
+   "ts": "Wed, 02 Dec 2026 16:41:19 +0000"
+  },
+  {
+   "src": "ustr",
+   "title": "American Farmers and Businesses Applaud President Trump’s Proposed Modifications to the Section 301 Action Regarding Brazil’s Unreasonable Acts, Polices, and Practices",
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-and-businesses-applaud-president-trumps-proposed-modifications-section-301-action",
+   "ts": "Wed, 02 Dec 2026 16:26:19 +0000"
+  },
+  {
+   "src": "ustr",
    "title": "Iraq",
    "url": "https://ustr.gov/countries-regions/europe-middle-east/middle-east-and-north-africa/iraq",
    "ts": "Tue, 01 Dec 2026 19:43:56 +0000"
@@ -205,18 +218,6 @@
    "title": "Readout of First Meeting of the Agricultural Working Group Under the Framework of the U.S.-China Board of Trade",
    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/readout-first-meeting-agricultural-working-group-under-framework-us-china-board-trade",
    "ts": "Wed, 25 Nov 2026 18:09:43 +0000"
-  },
-  {
-   "src": "ustr",
-   "title": "USTR Invites Public Comment on Proposed Modifications of the Section 301 Action Regarding Brazil’s Unreasonable Acts, Policies, and Practices",
-   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable",
-   "ts": "Wed, 25 Nov 2026 11:40:40 +0000"
-  },
-  {
-   "src": "ustr",
-   "title": "USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
-   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
-   "ts": "Wed, 25 Nov 2026 11:19:59 +0000"
   },
   {
    "src": "fed",
@@ -346,21 +347,51 @@
   },
   {
    "src": "gnews",
+   "title": "Feds Issue Warning on Doing Business with China - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1dMVzJWUG9NakV5VFQ2UEdyWUF3N0ZleTNGeUFzOHlCMUdlQTVKVVUyMF9xMmRhVThnSWJpTHEzcmxiTFdMbG1xWnU0R202NDllSnhIdUxuRldmNEZmNGVpS3g0SWdRd3UtZjl0cVljdHVVM09CQ09ocGxxeTlDNVU0bGM2aXpSOVdTRk1ZSU1TOTN2c1lvNDNUZmxlYUVLbHkwRzg5clhIcGVDcG1lTzFEVVM0TjNBMXBj?oc=5",
+   "ts": "Wed, 02 Dec 2026 20:18:45 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant - The New York Times",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWnE3UGRkdGhTOTc4dnNDbTNfS2k5TFBmNjdxWXBySmF1OVB3UVNJcFRPSUcxNktDb2hBa0JhMllWcVBjeHFJdjVtcG1XVUdtQTRucTdNQUNKc2ZxSHJzNHg2MFZKVzJETTByYXlSdDN1NnA3NktxT3JUODBYd3pfMEQ0eVpKSWZpb095eUJqTkt4V2M?oc=5",
-   "ts": "Wed, 02 Dec 2026 10:03:05 GMT"
+   "ts": "Wed, 02 Dec 2026 16:28:19 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump administration warns US companies that China has gotten riskier - Politico",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2t5ZlFLc2dacGFzZHBkM0VlVG9fOEhUcmp4TmdYTGx1b2lDNlZGamN5bWQ5V09PTDljZnFFMUFhaE9UczJsZmZjVEFWNGVNdWJHWmdlaGJRc2xZd25nLU1uNkFEcDl3WklseFVMZ2V0aUcwQmJTbXNJdUZBR3RhX2lsT3NnRjcxcHlveA?oc=5",
-   "ts": "Mon, 30 Nov 2026 22:59:00 GMT"
+   "title": "A deal to soften Trump's tariffs could come soon, says Carney's diplomat in Washington - CBC",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT2d6RFE0aW1KVGFpbVJwREk1M2VzN3RNOXJMLXhqeWNTd2NiaURjTV92MjFyTGJ3SzlBTjd4elhSMmZYMi1odFNvU2VUZ1A2cXE5SnZTREhBcnBlR0JWZ2hGTzBZU2xxRVdPc0doYnJrQjBTSWZmc2JGVkVHSEJRNHJn?oc=5",
+   "ts": "Wed, 02 Dec 2026 20:43:49 GMT"
   },
   {
    "src": "gnews",
-   "title": "Spillovers of the US-China Trade War - National Bureau of Economic Research | NBER",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRXhtN1dkTGlJb1NNV19RTEJBTnpOcS03ZW1GaG9DZ0pJRGp3bURuTWZ1RVZtQnVsaUtPVlR2MXBmYUR3TlBBX2hieXBvMUo1UWJ2eTh1YW5KcjlIbVVHaERCYjJEeXM4clJZbjNuTUh1QQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 13:06:56 GMT"
+   "title": "Hot Topics in International Trade - December 2026 - The Two Faces of China – The Xi Economy, Economic Malaise and the Tech Race to the Top - JD Supra",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd29td1RQNTlad2wwTE1vV3dZazV6UnMwRjBVdk1uRUlXckRpNGYyVWE1Y00zZUFUeG9WRFJ6YTdsVEMxV3B4dUFKbDM3TzU1NzEyNkFvMnNRU1g0Z3RHcVZ5d3NITzRQTnl4MnYzcmhjZ0hMU3dSR25RcHBaOHZJU3NB?oc=5",
+   "ts": "Wed, 02 Dec 2026 20:49:58 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US Copper Imports Plunge as Trade Flows Shift Toward China - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX1pTYzNHRE9EdGtsTi1LU3NZTGJtWW5ES1hodWNWQXZMWmxNYXJSSWx0bzJyUnAzRVlMb19nRWxaVFlTbm04aDI0MmtVMzBSbTNIUmpvRktVaGo4aHhlLU1TNFQ2bkVRS2drWHZySm5YMzFfSXpER0JfQ1dUZ1FBZXVvQXZDMU9vTVlOM0NwUTltY2Z3ZEtrNVR0dWMwYU5hTmFtWVREeTh5akRZNl9F?oc=5",
+   "ts": "Wed, 02 Dec 2026 18:39:05 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US and Mexico closing in on interim trade deal - Politico",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVm94c2JrOWkyR2dOOTRieHZ0YWhRa3RlYVh4OFBFT2cxaUQxMnZpamQ5aFhTUzhnNWhJTG94RmtLd19COFVrdWJ5b2xpNGI5RE02RmtOTnY3WVpVR3J1NkFhME82X2NxcldJdXU1dURQcjIxWEJHZlAwN01WUEQwZXB0UFpJQ0ZEVHNZYTBWSlR1aFZ2VEdYQ3lpdjdJQQ?oc=5",
+   "ts": "Wed, 02 Dec 2026 15:26:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China’s Exports in 2026: Customs Data, Key Trends for Businesses - China Briefing",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmlhSVFIQS1jNDVjaFpvT3BJbnZBTkJSQnlMbHhZS1dkTTd0dWl1amdlR014dkxiWWVEZzFSVkFYTGpScE82dTBZWUU0eDBOV2ZUR3pXLTFGdHhkTUkzdk1RcjhhX0liRHlrRE9kYnZJYW11TXQ1N0tVRlBYNHA0RnlBSmsxbzA3dnRQbjVZUWZpNTVfODU0a21XVE45SmQzVk9seHJDaWJNV0ZFME40?oc=5",
+   "ts": "Wed, 02 Dec 2026 18:31:55 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump Just Targeted 14 Trading Partners With New Tariffs. Getting Rid of Them May Be Harder Than Wall Street Thinks. - 24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWldBUjBGblhvVEc1NXlLMlNQd1BsRDl6VEtJdkx3bEF6R3BVX2kySEVmdHVvT283UFlSZUZjSU5FVDBkbm5YYmU4N2Z3bU9Nc0RaMFZIZmRuQ0ctZ21RZHFyTGd2X2hKN3gzb3ktdkFEd1l1NWdkZ2k4ZldvaUFzdjRfODc4YU1TZXN3UWFVMkd6LUZRNW9oVDF6MUZqTFRjYTVFX3Nlaktacm0yb3VfajNXNWItSEt5Q25rTXhfVGhydlhITTY3Z1hUMU5ielBwR0s4SUx1T1dJNl83UHlGOXMySVpJeTVYQ1BJeEJFUQ?oc=5",
+   "ts": "Wed, 02 Dec 2026 16:36:00 GMT"
   },
   {
    "src": "gnews",
@@ -370,15 +401,9 @@
   },
   {
    "src": "gnews",
-   "title": "Chad Bown: The Trade War Won't End When Trump Leaves Office｜International｜2026-12-02｜web only - 天下雜誌",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54M3pWeTVwS2t2UVowZUpKSDlST0JNLURGeWhGd1ZaamxHY2NwOTFYLTFGZXBxRExIcHdITTFtUmFVY0QzcnRaSnhHaFhHdW85MWlfRFhiNkNtUEV4SFFFRlNzZ1JJVXM?oc=5",
-   "ts": "Wed, 02 Dec 2026 09:03:47 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Tariff-ied! – Tariff Stacking: Managing Multiple Duties and Mitigating Import Costs - JD Supra",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWWdkelJTT29nZmVENlpyQ1lwZ0QtdEc4MEY3SU5oUW5BX0RYTUtBbFk5emUtMld1Vzd6Y3BINllVMWItOEhwaGhYcVJYODI0QU5hZG5rcnZIemF0dlhsYlo2OEVKSnJNeWVCYnZCdlJIelU5NXl2Z1lOVUVGVzk4M3pYRDc?oc=5",
-   "ts": "Wed, 02 Dec 2026 14:28:05 GMT"
+   "title": "Trump Just Targeted 14 Trading Partners With New Tariffs. Getting Rid of Them May Be Harder Than Wall Street Thinks. - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUE4tZERnNHlEX2hzRjZ5dkxobHlxS2N2ZEpkNksxYXZzZDFDMEUwNmhzQVhrMGpHUkxDa3FJSnVrc0xGbWRNYTRNdGRfdEVPQ292QUgzRWIwYXlrMTRpWlVMSUpsNjV4QU5ERy0zLThhTVhsYkMyWkVsdnZWV0NOUnoydDh5TTJqNTdsSXB4ekxqcHZ0ZXZ4RnBJbw?oc=5",
+   "ts": "Wed, 02 Dec 2026 16:36:07 GMT"
   },
   {
    "src": "gnews",
@@ -388,15 +413,9 @@
   },
   {
    "src": "gnews",
-   "title": "Xi’s robot curbs show Trump that China has cards to play - The Japan Times",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNWJpN05obG9nbC1iVHNWUkY0TklvUkV1dm1iR0k4b09WYkhrQ1FkVktBRWlGSDJMYS1qLUlJR1F1ZUhrTGFNWDJ0S0gzZnpLM2VZSDVlX1VvaDgzUUpTcXhpdFk0VnNsSm9Vdl9yeVdwS1k2bGducFV1dUFWclpLdUs4SUYxSW9K?oc=5",
-   "ts": "Wed, 02 Dec 2026 05:24:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US Warns of Growing Risks for American Firms in China - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1RWX1VFX2t2UXZKNWVWZWpOeTNCR1BmdEJpRldxVW1NSkpoWGo4ZHlDZ1dlc0VRZGZRV1p5a29KTHpHbmRreVpMVUlRVHJGaml3Qm1tb0RTU0RiNkRyc3djLWROSFZSeFpxMzlDbVlUWElCTkFTb0tYZmRpekluNVBIbUVhSHRhNUU4TnVoQkR5NHpUQVR2Y2RPcWxJR3JSZnJIMkNiZ1kza3hLWnVZOTBybVkxdw?oc=5",
-   "ts": "Tue, 01 Dec 2026 01:25:00 GMT"
+   "title": "Chad Bown: The Trade War Won't End When Trump Leaves Office｜International｜2026-12-02｜web only - 天下雜誌",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54M3pWeTVwS2t2UVowZUpKSDlST0JNLURGeWhGd1ZaamxHY2NwOTFYLTFGZXBxRExIcHdITTFtUmFVY0QzcnRaSnhHaFhHdW85MWlfRFhiNkNtUEV4SFFFRlNzZ1JJVXM?oc=5",
+   "ts": "Wed, 02 Dec 2026 09:03:47 GMT"
   },
   {
    "src": "gnews",
@@ -406,51 +425,27 @@
   },
   {
    "src": "gnews",
-   "title": "First Thing Today | U.S.-China trade tensions on the rise - Pro Farmer",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRHVndTFhWkFucHB4T25iVjVPNXhIUXhxZTE0a0RPX1pKQzAzbllJMmlyQlloaUtXM0VvZE5tR2k4ZjI0OE52YW5oTTVTel8zdXF1U0t3R1ZveGFnX2dNYWtHVGdoODBRZjh5MW5rYmJqQ2lTamxMVXNtQ2I0MVJNTXBiZHA0dGxIalowYkZQLTBVZlktNzJ2Vkt0azQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 17:14:14 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
-   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China consults businesses on impact of EU CBAM on trade - GMK Center",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNUxfOHBYMm4zcE1zc1hFRC1YTFYzUFNJMFRyQVgxbkwzOElxVnFzVEYtd3VXVGVOR2hmeVRXclFBZkE0cWtVdWU5OE5NNjFUTHNmZFlEMExrTmg3MV81Q2s3czRCbF9hRmplcTdxWGtaOV9iWHhlTmExV3EzckplMWFTbzd1Zkh0YVRR0gGQAUFVX3lxTE9qdWc0QVlEeFE4eFRZSjhlNEYwdHRrcy1hUEttTUNFYW1VSGJON0pZZmk4Tm96Y3k4QWFjYnNsT0t1cXNYb1psRkM1bjVMYjNmTDJJUk9WcC1KNnBhMzB3M1VGS2hXRk1Tc0c5SjVtWGhiQkhsX2todGFBQ3FqTjdhOUI2ZllEUVl5UXo1M3dhMg?oc=5",
-   "ts": "Wed, 02 Dec 2026 13:19:20 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China Criticizes U.S. Warning On Business Risks In The Country - Forbes",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXNrU3JhUURsU2M1eEJZU1Q1dmJ1bE54SzhhWmp5SDdBeUdvTlA0Y1VVak53WElIWmdIUmdqM2s0T1IxNXhydk1iRWg0R3l4a1QxQjZ6dXIzbjBNeEcwTm1kb25WVXpEeHhrQ1I1NTNuRy1ZOFdacU9wWnRXWGs3U2lTQW5VZU8xb19FREJmc01oTU94WGR1QWZGRGtEWUV3ZFZrdmtaZFpIcy1Qbi11MjNadw?oc=5",
-   "ts": "Wed, 02 Dec 2026 14:57:14 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump, the trade deficit and AI: goods imports hit a record $365 billion as his pet policy ruins his hatred of free trade - Fortune",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40bEIyeWpfZGlQZFpOaXpiMnNPd1hlRWJVSFVjNUZac0NQeHpVZks3dmI5M19reGx2M0NKcnFNcmY4djNnQU5RNjg5YVgwd2lmWHdKRG96XzhvQjMxbnZVMHVCZ1JPS0U1Z3BlZlBlSUlLSFNrTU1zaGRR?oc=5",
-   "ts": "Tue, 01 Dec 2026 19:29:00 GMT"
+   "title": "Canada Eyes Trade Deal With Trump Within Two Weeks - Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxY2RnTzRVUnhVdUFsRmlVMExHeENpZ2k5Y1FlT3ZDME5JZ3g0LXRKazk3SlVTRVZBUXpIQzYtNWtXal95VnBsaERibWNWQzBfSGRzMlhwZnFxWkhMbmRrSkU1RjNlWk96NW40bjl6Uk5wTXp4SnBmelNxSTI5UWc?oc=5",
+   "ts": "Wed, 02 Dec 2026 22:37:00 GMT"
   },
   {
    "src": "gnews",
    "title": "The Hottest Trade Is to Ship Tons of Copper From the U.S. to China - WSJ",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWxfUmhoLWZkeGVfM2llLUhfTEFoNVBVZnUyRHQ2UGF2MjVEZnNXa2hfSU5NNXd4cFhrVHpobmF1UW1JOWtqRlNJaHRFNW1mUXBZU0RBRG9zY2plME5Va2hrMUotTXB5ZHlxWHptdmxQeDFCWmJYLTZUV0JkaHVTeC10VVNReldMODNSbHlDc2dsTjdUV2JHT2tGcEQ2eE9OcjRwVWw4Yjh2NFd6ekxUTVlCVEphNW81blNRUS0ydw?oc=5",
-   "ts": "Mon, 30 Nov 2026 18:27:47 GMT"
+   "ts": "Mon, 30 Nov 2026 18:22:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
-   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
+   "title": "Trump administration warns US companies that China has gotten riskier - Politico",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2t5ZlFLc2dacGFzZHBkM0VlVG9fOEhUcmp4TmdYTGx1b2lDNlZGamN5bWQ5V09PTDljZnFFMUFhaE9UczJsZmZjVEFWNGVNdWJHWmdlaGJRc2xZd25nLU1uNkFEcDl3WklseFVMZ2V0aUcwQmJTbXNJdUZBR3RhX2lsT3NnRjcxcHlveA?oc=5",
+   "ts": "Mon, 30 Nov 2026 22:59:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
-   "ts": "Tue, 01 Dec 2026 00:42:35 GMT"
+   "title": "US Warns of Growing Risks for American Firms in China - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1RWX1VFX2t2UXZKNWVWZWpOeTNCR1BmdEJpRldxVW1NSkpoWGo4ZHlDZ1dlc0VRZGZRV1p5a29KTHpHbmRreVpMVUlRVHJGaml3Qm1tb0RTU0RiNkRyc3djLWROSFZSeFpxMzlDbVlUWElCTkFTb0tYZmRpekluNVBIbUVhSHRhNUU4TnVoQkR5NHpUQVR2Y2RPcWxJR3JSZnJIMkNiZ1kza3hLWnVZOTBybVkxdw?oc=5",
+   "ts": "Tue, 01 Dec 2026 01:25:00 GMT"
   },
   {
    "src": "gnews",
@@ -459,124 +454,10 @@
    "ts": "Tue, 01 Dec 2026 12:10:00 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "Nvidia Jensen Huang wraps marathon 12 - hour interview , but leaves lawmakers frustrated",
-   "url": "https://www.12news.com/article/news/nation-world/nvidia-jensen-huang-questioning-capitol-hill/507-a90be86e-1d82-4b37-bcb4-4ac8ddfd3bc3",
-   "ts": "20261202T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Free parking boost for shoppers visiting Lancashire town this December",
-   "url": "https://www.lancashiretelegraph.co.uk/news/26779310.free-parking-boost-shoppers-visiting-lancashire-town-december/",
-   "ts": "20261202T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "North Korea Kim tells Xi ties with China are  first strategic task  – Chennaionline",
-   "url": "https://www.chennaionline.com/news/north-koreas-kim-tells-xi-ties-with-china-are-first-strategic-task/",
-   "ts": "20261202T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  Ставки слишком высоки , - Кушнер сделал заявление о переговорах по Украине",
-   "url": "https://www.dialog.ua/world/stavki-slishkom-vysoki-kushner-sdelal-zayavlenie-o-peregovorakh-po-ukraine.html",
-   "ts": "20261202T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "The trillion - dollar man and Nvidia succession void",
-   "url": "https://www.businesstimes.com.sg/opinion-features/trillion-dollar-man-and-nvidias-succession-void",
-   "ts": "20261202T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Παραγουάη : Η πρώην πρώτη κυρία Οκάμπος συλλαμβάνεται",
-   "url": "https://sofokleousin.gr/epikairotita/diethni/paragouai-i-proin-proti-kyria-okampos-syllamvanetai",
-   "ts": "20261202T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Η Ελλάδα εξοπλίζεται , ο Ερντογάν διεκδικεί τα F - 35 – Ο Τραμπ ανοίγει παράθυρο ευκαιρίας πριν αλλάξουν οι συσχετισμοί στο Κογκρέσο και αναδιαμορφωθούν οι ισορροπίες στο Αιγαίο",
-   "url": "https://newpost.gr/eidiseis/i-ellada-exoplizetai-o-erntogan-diekdikei-ta-f-35-o-tramp-anoigei-parathyro-eykairias-prin-allaxoyn-oi-syschetismoi-sto-kogkreso-kai-anadiamorfothoyn-oi-isorropies-sto-aigaio/",
-   "ts": "20261202T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "젠슨 황 내연녀 연관 기업서 엔비디아 칩 탑재 서버 400대 발견",
-   "url": "https://biz.heraldcorp.com/article/10956909",
-   "ts": "20261202T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Singapore needs American voices in its fight against US tariffs",
-   "url": "https://www.businesstimes.com.sg/opinion-features/singapore-needs-american-voices-its-fight-against-us-tariffs",
-   "ts": "20261202T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US Halts Pursuit of Deal with Iran , Trump Says – Chennaionline",
-   "url": "https://www.chennaionline.com/news/us-halts-pursuit-of-deal-with-iran-trump-says/",
-   "ts": "20261202T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US media widely cover Azerbaijani President Ilham Aliyev Washington visit",
-   "url": "https://www.trend.az/azerbaijan/4252985.html",
-   "ts": "20261202T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "以色列  不倒翁  内塔尼亚胡 ， 这次要倒了 | 京酿馆 _ 新浪科技 _ 新浪网",
-   "url": "https://finance.sina.com.cn/tech/roll/2026-12-02/doc-inkatmfe6943461.shtml",
-   "ts": "20261202T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "House Approves Bill Allowing Epstein Victims To Sue DOJ",
-   "url": "https://jetradio1400.iheart.com/content/2026-12-02-house-approves-bill-allowing-epstein-victims-to-sue-doj/",
-   "ts": "20261202T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Ισραήλ : Ο Τραμπ « αδειάζει » Νετανιάχου και ανοίγει τον δρόμο στον Άιζενκοτ - Το παρασκήνιο",
-   "url": "https://cyprusnews.eu/vima-kosmos/israil-o-trab-adeiazei-netaniachou-kai-anoigei-ton-dromo-ston-aizenkot-to-paraskinio/",
-   "ts": "20261202T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  Украине и России предстоит принять непростые решения , - Уиткофф",
-   "url": "https://www.dialog.ua/world/ukraine-i-rossii-predstoit-prinyat-neprostye-resheniya-uitkoff.html",
-   "ts": "20261202T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Για « εσκεμμένη εθελοτυφλία » και « αναξιοπιστία » καταγγέλλεται ο Τζένσεν Χουάνγκ από το Κογκρέσο",
-   "url": "https://www.naftemporiki.gr/techscience/2197343/gia-eskemmeni-ethelotyflia-kai-anaxiopistia-kataggelletai-o-tzensen-choyangk-apo-to-kogkreso/",
-   "ts": "20261202T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Akaryakıtta tabela değişiyor ! Gece yarısı yansıyacak : Bir zam bir indirim",
-   "url": "https://ekonomi.haber7.com/ekonomi/haber/3681520-akaryakitta-tabela-degisiyor-gece-yarisi-yansiyacak-bir-zam-bir-indirim",
-   "ts": "20261202T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Yuan slips against dollar as US - China bond yield gap widens , hits 4 - year high against currency basket",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/yuan-slips-against-dollar-as-us-china-bond-yield-gap-widens-hits-4-year-high-against-currency-basket/articleshow/136360965.cms",
-   "ts": "20261202T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "NVIDIA Huang Defends Permitted China Chip Sales as Lawmakers Scrutinize Export Controls",
-   "url": "https://econotimes.com/NVIDIA-s-Huang-Defends-Permitted-China-Chip-Sales-as-Lawmakers-Scrutinize-Export-Controls-1782448",
-   "ts": "20261202T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Anwar : Google US$15b investment reflects confidence in TNB ability to ensure reliable power supply",
-   "url": "https://www.asiaone.com:443/malaysia/anwar-googles-us15b-investment-reflects-confidence-tnbs-ability-ensure-reliable-power",
-   "ts": "20261202T063000Z"
+   "src": "gnews",
+   "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
+   "ts": "Tue, 01 Dec 2026 00:42:35 GMT"
   }
  ]
 }

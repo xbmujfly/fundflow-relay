@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T14:30:23Z",
+ "ts": "2026-12-02T14:45:30Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -346,6 +346,12 @@
   },
   {
    "src": "gnews",
+   "title": "At Yeutter event, VanGrasstek explains historical factors shaping U.S.-China trade relations - IANR News",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWW0tV2ZpbEZzeHo0U1NfMXp3VVI3bFpNYS0zeGhpQUZjdUpIRXFsQ2d5NTVGNW1LbmRMNlUzUmdLNTFoUnUyQWxZNGVXLUtJR3Z3Q010Ukk4Ymx1ZnlCNzBTZG1xaGhSczhLalFnSnJraXlCSEpDZnFTUVJUZFVIV2JXcTkzaE5DOXVYZHUtak53a0dTXzVyOTZXVUVhZzV4ekN3MlY3N0lMS1NzaXAwd3ZfUUJIa3U3T3V0LWNnWQ?oc=5",
+   "ts": "Tue, 01 Dec 2026 17:38:01 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China's role in the world trading system: An assessment on the 25th anniversary of China joining the WTO - Peterson Institute for International Economics",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFg5dVBnalpZcFNRdEEyTG94cExIRnlURENKRHVVM3ZHTW5QN21RWTlVY2RObEJOdlJkQkdncWQ3aVBjM1pFaFpkclNGRVlGXzVKZ24yWGdXT29ZOUlmR2RXVkpZZHQxRkhHdlBPZW5aY24yT2lGRWtxdFpyN1lxdUhjMmN5V2toanduUmJra1FtdzBPMjNoMGUyWURxb3VGa1czd0ZvU3U1TTJub3ZEYnpPQks1MlFG?oc=5",
    "ts": "Tue, 01 Dec 2026 16:08:57 GMT"
@@ -364,9 +370,9 @@
   },
   {
    "src": "gnews",
-   "title": "Chad Bown: The Trade War Won't End When Trump Leaves Office｜International｜2026-12-02｜web only - 天下雜誌",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54M3pWeTVwS2t2UVowZUpKSDlST0JNLURGeWhGd1ZaamxHY2NwOTFYLTFGZXBxRExIcHdITTFtUmFVY0QzcnRaSnhHaFhHdW85MWlfRFhiNkNtUEV4SFFFRlNzZ1JJVXM?oc=5",
-   "ts": "Wed, 02 Dec 2026 09:03:47 GMT"
+   "title": "Spillovers of the US-China Trade War - National Bureau of Economic Research | NBER",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRXhtN1dkTGlJb1NNV19RTEJBTnpOcS03ZW1GaG9DZ0pJRGp3bURuTWZ1RVZtQnVsaUtPVlR2MXBmYUR3TlBBX2hieXBvMUo1UWJ2eTh1YW5KcjlIbVVHaERCYjJEeXM4clJZbjNuTUh1QQ?oc=5",
+   "ts": "Tue, 01 Dec 2026 13:06:56 GMT"
   },
   {
    "src": "gnews",
@@ -376,21 +382,27 @@
   },
   {
    "src": "gnews",
+   "title": "Chad Bown: The Trade War Won't End When Trump Leaves Office｜International｜2026-12-02｜web only - 天下雜誌",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54M3pWeTVwS2t2UVowZUpKSDlST0JNLURGeWhGd1ZaamxHY2NwOTFYLTFGZXBxRExIcHdITTFtUmFVY0QzcnRaSnhHaFhHdW85MWlfRFhiNkNtUEV4SFFFRlNzZ1JJVXM?oc=5",
+   "ts": "Wed, 02 Dec 2026 09:03:47 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses - CNBC",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yNV9BMmRqWUMxV0ZaNFpYSDRvRENVQXEwQ05hdWlsYU4xRDJUYXNxaTl4SnkzTzExem5XMmktVHlWbUJUZFJuZTNIQWQ4aUVXV3NCQUc5WmdhamxBRGd4MWIwUVFhVl9Rbll5aHg4NlhQT3pZSFFxLTZR0gF_QVVfeXFMUFkxemxUYTU5d25XbFFzSVdyV0VKYzVQUXBHeWROMERsakl5dHNlT29VTlhqampXQWROMDFmZjZ6bTBzY2ZHMUR3MVJOLTczdWtiWkRCcFVpQ0V0cFVFREh2bzBUOHp4WldTYk9zaF9vNXBDanQxTG4tbWlFSDZJMA?oc=5",
    "ts": "Mon, 30 Nov 2026 22:02:52 GMT"
   },
   {
    "src": "gnews",
-   "title": "First Thing Today | U.S.-China trade tensions on the rise - Pro Farmer",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRHVndTFhWkFucHB4T25iVjVPNXhIUXhxZTE0a0RPX1pKQzAzbllJMmlyQlloaUtXM0VvZE5tR2k4ZjI0OE52YW5oTTVTel8zdXF1U0t3R1ZveGFnX2dNYWtHVGdoODBRZjh5MW5rYmJqQ2lTamxMVXNtQ2I0MVJNTXBiZHA0dGxIalowYkZQLTBVZlktNzJ2Vkt0azQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 17:14:14 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US Warns of Growing Risks for American Firms in China - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1RWX1VFX2t2UXZKNWVWZWpOeTNCR1BmdEJpRldxVW1NSkpoWGo4ZHlDZ1dlc0VRZGZRV1p5a29KTHpHbmRreVpMVUlRVHJGaml3Qm1tb0RTU0RiNkRyc3djLWROSFZSeFpxMzlDbVlUWElCTkFTb0tYZmRpekluNVBIbUVhSHRhNUU4TnVoQkR5NHpUQVR2Y2RPcWxJR3JSZnJIMkNiZ1kza3hLWnVZOTBybVkxdw?oc=5",
    "ts": "Tue, 01 Dec 2026 01:25:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "First Thing Today | U.S.-China trade tensions on the rise - Pro Farmer",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRHVndTFhWkFucHB4T25iVjVPNXhIUXhxZTE0a0RPX1pKQzAzbllJMmlyQlloaUtXM0VvZE5tR2k4ZjI0OE52YW5oTTVTel8zdXF1U0t3R1ZveGFnX2dNYWtHVGdoODBRZjh5MW5rYmJqQ2lTamxMVXNtQ2I0MVJNTXBiZHA0dGxIalowYkZQLTBVZlktNzJ2Vkt0azQ?oc=5",
+   "ts": "Tue, 01 Dec 2026 17:14:14 GMT"
   },
   {
    "src": "gnews",
@@ -424,21 +436,9 @@
   },
   {
    "src": "gnews",
-   "title": "China’s trade in Central Asia - AsiaNews",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY2tfSmRxOWZJT2NBM0JyWlJqYTM5UzJFZDc0SFB0anFCdk1DQ1RiUkRqUnU0MFFBTTY5Ri1CQmt5c1ZrdExOQTczOUtRYjVGSzk4M1AtTU1SRW92b3VfdWotTENHcEs2SDQyV3hmeWRWU1JYa0RmNlVuMHViOVp4TUs1Mm5IbGs?oc=5",
-   "ts": "Wed, 02 Dec 2026 10:37:14 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "The trade-offs of changing occupational licensing requirements - Federal Reserve Bank of Minneapolis",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa05Bc3lCR01RZUdka25OczVMVzBSa0tiaFlFeVg0NEVaNWFXVHU2cVljWlhRZE5Qbmc0TTlJUTBTVndaU0tIMGZGSE84UUh1VG5XWDFCYVEyWFJrZWZhZVk3TGdtcVlPMXhOSjRSMXluUVBWUUJ4LTVvN1ZRa0tfaWFlSDVSLTJaWDBhQVYzVlgzSlNRelFEWTFYYVc5SmJFbzVMb1hCdnFLQQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 20:25:04 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China Criticizes U.S. Warning On Business Risks In Country - Forbes",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXNrU3JhUURsU2M1eEJZU1Q1dmJ1bE54SzhhWmp5SDdBeUdvTlA0Y1VVak53WElIWmdIUmdqM2s0T1IxNXhydk1iRWg0R3l4a1QxQjZ6dXIzbjBNeEcwTm1kb25WVXpEeHhrQ1I1NTNuRy1ZOFdacU9wWnRXWGs3U2lTQW5VZU8xb19FREJmc01oTU94WGR1QWZGRGtEWUV3ZFZrdmtaZFpIcy1Qbi11MjNadw?oc=5",
-   "ts": "Wed, 02 Dec 2026 13:36:55 GMT"
+   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
+   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -448,9 +448,9 @@
   },
   {
    "src": "gnews",
-   "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
-   "ts": "Tue, 01 Dec 2026 00:42:35 GMT"
+   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
+   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
   },
   {
    "src": "gnews",

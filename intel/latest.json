@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T01:30:24Z",
+ "ts": "2026-12-02T01:45:32Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -371,6 +371,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump's new tariffs aim to prise global trade from China's grip - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaUdXQjZTRVJvNzVESnNzMlpfZmxhTEgweFZsUHRZRTVLa29xcENmUjJaUUNjWExsaVNTREJqNlNwSFZzNXFuRUFqSlpRam4tZkZHWXEwZXQ5VlhPVFJzcmNnZEw5a3N2ZVBndnpnNzhiN1Y1NkRtU1M5WE05UmRFcGMzUVk0NXYyRTVpM05MOUhISDhmb3BPTERXcmNHWE9zc2dR?oc=5",
+   "ts": "Thu, 26 Nov 2026 13:04:29 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump administration warns US companies that China has gotten riskier - Politico",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2t5ZlFLc2dacGFzZHBkM0VlVG9fOEhUcmp4TmdYTGx1b2lDNlZGamN5bWQ5V09PTDljZnFFMUFhaE9UczJsZmZjVEFWNGVNdWJHWmdlaGJRc2xZd25nLU1uNkFEcDl3WklseFVMZ2V0aUcwQmJTbXNJdUZBR3RhX2lsT3NnRjcxcHlveA?oc=5",
    "ts": "Mon, 30 Nov 2026 22:59:00 GMT"
@@ -395,15 +401,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump administration issues warning about dangers of doing business in China - The Washington Post",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV2FxTWp6bEU1ZXE0MzczSUJkdWJjVjVacHBoOTlzZnRTV0NtTl9SLXd2dndDeTY3ZDB2Zkh2LWxuNks2ODlwWVl2blBhRVI5Y0plbHlYZjBLTWNKaE5vbk9mbE8za0dheDNxUnlJNXhNRkRzbm83VjNaRzlVdHYzTmlvUzNWOXJRcWYta3NOcjB5dzJveDlGYTBpUnREcUkzeDRNNHRsc2hzY09wZHJPUXZSTEVYMnUtXy0xRU12X2lFMGNVVDNSSDRWTQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 07:53:43 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses - CNBC",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yNV9BMmRqWUMxV0ZaNFpYSDRvRENVQXEwQ05hdWlsYU4xRDJUYXNxaTl4SnkzTzExem5XMmktVHlWbUJUZFJuZTNIQWQ4aUVXV3NCQUc5WmdhamxBRGd4MWIwUVFhVl9Rbll5aHg4NlhQT3pZSFFxLTZR0gF_QVVfeXFMUFkxemxUYTU5d25XbFFzSVdyV0VKYzVQUXBHeWROMERsakl5dHNlT29VTlhqampXQWROMDFmZjZ6bTBzY2ZHMUR3MVJOLTczdWtiWkRCcFVpQ0V0cFVFREh2bzBUOHp4WldTYk9zaF9vNXBDanQxTG4tbWlFSDZJMA?oc=5",
    "ts": "Mon, 30 Nov 2026 22:02:52 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump administration issues warning about dangers of doing business in China - The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV2FxTWp6bEU1ZXE0MzczSUJkdWJjVjVacHBoOTlzZnRTV0NtTl9SLXd2dndDeTY3ZDB2Zkh2LWxuNks2ODlwWVl2blBhRVI5Y0plbHlYZjBLTWNKaE5vbk9mbE8za0dheDNxUnlJNXhNRkRzbm83VjNaRzlVdHYzTmlvUzNWOXJRcWYta3NOcjB5dzJveDlGYTBpUnREcUkzeDRNNHRsc2hzY09wZHJPUXZSTEVYMnUtXy0xRU12X2lFMGNVVDNSSDRWTQ?oc=5",
+   "ts": "Tue, 01 Dec 2026 07:53:43 GMT"
   },
   {
    "src": "gnews",
@@ -431,15 +437,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump meets with Xi and Putin - KRWG Public Media",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUnRPZ0tGNE9KN2hhcVZHZzlTSGVQOEVfc0NOV1NZNFR1cko0U3FyT0ZuTkhhdndJWnZ1c2IzcXByVUVNVENwbWhzMEhha0tNbWl2TUNOczRPRWxEZi1QZERJaHdmblFIaURuYjhGYlJJLUgwNzNieWJLaTVsVmJwaXlMbHE?oc=5",
-   "ts": "Tue, 01 Dec 2026 17:45:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Copper Trade Flow Flips to China From U.S. - WSJ",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcXVKWi1DXzNBS2lyQnJBMFRCS0lrQVZtTndVMkRLajNHVEwwSmQza3dtQmd0VEhOUlV1cnFNZy05VDZNbzFUYjB2QV9mRi14bXNkTnhFUXB5YU10VTBFbDFZR0VOOWM3ZzVQTEpPRGthM0dESGg2djhJVmFoZVNKUEdkbXdoS1lNUEE5WlhFbXQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 12:10:00 GMT"
+   "ts": "Tue, 01 Dec 2026 12:13:06 GMT"
   },
   {
    "src": "gnews",

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T23:00:20Z",
+ "ts": "2026-12-02T23:15:20Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -341,6 +341,12 @@
   },
   {
    "src": "gnews",
+   "title": "Canada taking Trump's threat of new tariffs seriously, negotiator says - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTE1NTXA5SWczTWNnUTRfdGFkZ05zYWQ2bmtMTjlYTlQ4TUY5VHpsWk92blFacFFlN3hVQ0gwVXNnQTNlU2ROWFUycTNHbUJ5bjJnTHQ3R2ZyQUpKZmRIa2lDSmY4SDhmSmc1d19VMkFxeEw0ZXljRm5kd21teE1ZWG1OQlFDM1NwZDJ6QWRjOHc3WVZ1djN5Nm95TncwVHNHOEc2S2N4MDRrY1BsVndESnBvNHpiRzV0Zmc?oc=5",
+   "ts": "Wed, 02 Dec 2026 23:00:47 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "New Tariffs Test U.S.-China Trade Truce - WSJ",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV2haQkF1ckpZLXlDNElLZ1FXNHBYMENtWHJoRXc0c0EzX1hGSl80RkJOZ3ZyN0NUZHhSVUJqWHNCS3czV29id2xGbVRyS3NRaldQa3hXR3hDQmRsaDZHYnQtUldsX0JqUkkzbnVrNHFhc25fT2xBakJESnhiRmxLWXFIeXRWWFlWWHMybA?oc=5",
    "ts": "Mon, 30 Nov 2026 11:56:00 GMT"
@@ -350,12 +356,6 @@
    "title": "Feds Issue Warning on Doing Business with China - Sandler, Travis & Rosenberg, P.A.",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1dMVzJWUG9NakV5VFQ2UEdyWUF3N0ZleTNGeUFzOHlCMUdlQTVKVVUyMF9xMmRhVThnSWJpTHEzcmxiTFdMbG1xWnU0R202NDllSnhIdUxuRldmNEZmNGVpS3g0SWdRd3UtZjl0cVljdHVVM09CQ09ocGxxeTlDNVU0bGM2aXpSOVdTRk1ZSU1TOTN2c1lvNDNUZmxlYUVLbHkwRzg5clhIcGVDcG1lTzFEVVM0TjNBMXBj?oc=5",
    "ts": "Wed, 02 Dec 2026 20:18:45 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWnE3UGRkdGhTOTc4dnNDbTNfS2k5TFBmNjdxWXBySmF1OVB3UVNJcFRPSUcxNktDb2hBa0JhMllWcVBjeHFJdjVtcG1XVUdtQTRucTdNQUNKc2ZxSHJzNHg2MFZKVzJETTByYXlSdDN1NnA3NktxT3JUODBYd3pfMEQ0eVpKSWZpb095eUJqTkt4V2M?oc=5",
-   "ts": "Wed, 02 Dec 2026 16:28:19 GMT"
   },
   {
    "src": "gnews",
@@ -383,21 +383,27 @@
   },
   {
    "src": "gnews",
+   "title": "Canada Eyes Trade Deal With Trump Within Two Weeks - Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxY2RnTzRVUnhVdUFsRmlVMExHeENpZ2k5Y1FlT3ZDME5JZ3g0LXRKazk3SlVTRVZBUXpIQzYtNWtXal95VnBsaERibWNWQzBfSGRzMlhwZnFxWkhMbmRrSkU1RjNlWk96NW40bjl6Uk5wTXp4SnBmelNxSTI5UWc?oc=5",
+   "ts": "Wed, 02 Dec 2026 22:37:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China’s Exports in 2026: Customs Data, Key Trends for Businesses - China Briefing",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmlhSVFIQS1jNDVjaFpvT3BJbnZBTkJSQnlMbHhZS1dkTTd0dWl1amdlR014dkxiWWVEZzFSVkFYTGpScE82dTBZWUU0eDBOV2ZUR3pXLTFGdHhkTUkzdk1RcjhhX0liRHlrRE9kYnZJYW11TXQ1N0tVRlBYNHA0RnlBSmsxbzA3dnRQbjVZUWZpNTVfODU0a21XVE45SmQzVk9seHJDaWJNV0ZFME40?oc=5",
    "ts": "Wed, 02 Dec 2026 18:31:55 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump Just Targeted 14 Trading Partners With New Tariffs. Getting Rid of Them May Be Harder Than Wall Street Thinks. - 24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWldBUjBGblhvVEc1NXlLMlNQd1BsRDl6VEtJdkx3bEF6R3BVX2kySEVmdHVvT283UFlSZUZjSU5FVDBkbm5YYmU4N2Z3bU9Nc0RaMFZIZmRuQ0ctZ21RZHFyTGd2X2hKN3gzb3ktdkFEd1l1NWdkZ2k4ZldvaUFzdjRfODc4YU1TZXN3UWFVMkd6LUZRNW9oVDF6MUZqTFRjYTVFX3Nlaktacm0yb3VfajNXNWItSEt5Q25rTXhfVGhydlhITTY3Z1hUMU5ielBwR0s4SUx1T1dJNl83UHlGOXMySVpJeTVYQ1BJeEJFUQ?oc=5",
-   "ts": "Wed, 02 Dec 2026 16:36:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China's role in the world trading system: An assessment on the 25th anniversary of China joining the WTO - Peterson Institute for International Economics",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFg5dVBnalpZcFNRdEEyTG94cExIRnlURENKRHVVM3ZHTW5QN21RWTlVY2RObEJOdlJkQkdncWQ3aVBjM1pFaFpkclNGRVlGXzVKZ24yWGdXT29ZOUlmR2RXVkpZZHQxRkhHdlBPZW5aY24yT2lGRWtxdFpyN1lxdUhjMmN5V2toanduUmJra1FtdzBPMjNoMGUyWURxb3VGa1czd0ZvU3U1TTJub3ZEYnpPQks1MlFG?oc=5",
    "ts": "Tue, 01 Dec 2026 16:08:57 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump Just Targeted 14 Trading Partners With New Tariffs. Getting Rid of Them May Be Harder Than Wall Street Thinks. - 24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWldBUjBGblhvVEc1NXlLMlNQd1BsRDl6VEtJdkx3bEF6R3BVX2kySEVmdHVvT283UFlSZUZjSU5FVDBkbm5YYmU4N2Z3bU9Nc0RaMFZIZmRuQ0ctZ21RZHFyTGd2X2hKN3gzb3ktdkFEd1l1NWdkZ2k4ZldvaUFzdjRfODc4YU1TZXN3UWFVMkd6LUZRNW9oVDF6MUZqTFRjYTVFX3Nlaktacm0yb3VfajNXNWItSEt5Q25rTXhfVGhydlhITTY3Z1hUMU5ielBwR0s4SUx1T1dJNl83UHlGOXMySVpJeTVYQ1BJeEJFUQ?oc=5",
+   "ts": "Wed, 02 Dec 2026 16:36:00 GMT"
   },
   {
    "src": "gnews",
@@ -419,18 +425,6 @@
   },
   {
    "src": "gnews",
-   "title": "US issues advisory saying China is riskier for business - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5",
-   "ts": "Mon, 30 Nov 2026 20:08:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Canada Eyes Trade Deal With Trump Within Two Weeks - Newsweek",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxY2RnTzRVUnhVdUFsRmlVMExHeENpZ2k5Y1FlT3ZDME5JZ3g0LXRKazk3SlVTRVZBUXpIQzYtNWtXal95VnBsaERibWNWQzBfSGRzMlhwZnFxWkhMbmRrSkU1RjNlWk96NW40bjl6Uk5wTXp4SnBmelNxSTI5UWc?oc=5",
-   "ts": "Wed, 02 Dec 2026 22:37:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "The Hottest Trade Is to Ship Tons of Copper From the U.S. to China - WSJ",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWxfUmhoLWZkeGVfM2llLUhfTEFoNVBVZnUyRHQ2UGF2MjVEZnNXa2hfSU5NNXd4cFhrVHpobmF1UW1JOWtqRlNJaHRFNW1mUXBZU0RBRG9zY2plME5Va2hrMUotTXB5ZHlxWHptdmxQeDFCWmJYLTZUV0JkaHVTeC10VVNReldMODNSbHlDc2dsTjdUV2JHT2tGcEQ2eE9OcjRwVWw4Yjh2NFd6ekxUTVlCVEphNW81blNRUS0ydw?oc=5",
    "ts": "Mon, 30 Nov 2026 18:22:00 GMT"
@@ -446,6 +440,12 @@
    "title": "US Warns of Growing Risks for American Firms in China - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1RWX1VFX2t2UXZKNWVWZWpOeTNCR1BmdEJpRldxVW1NSkpoWGo4ZHlDZ1dlc0VRZGZRV1p5a29KTHpHbmRreVpMVUlRVHJGaml3Qm1tb0RTU0RiNkRyc3djLWROSFZSeFpxMzlDbVlUWElCTkFTb0tYZmRpekluNVBIbUVhSHRhNUU4TnVoQkR5NHpUQVR2Y2RPcWxJR3JSZnJIMkNiZ1kza3hLWnVZOTBybVkxdw?oc=5",
    "ts": "Tue, 01 Dec 2026 01:25:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US issues advisory saying China is riskier for business - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5",
+   "ts": "Mon, 30 Nov 2026 20:08:00 GMT"
   },
   {
    "src": "gnews",

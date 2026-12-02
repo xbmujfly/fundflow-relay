@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T12:00:28Z",
+ "ts": "2026-12-02T12:15:20Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -365,15 +365,15 @@
   },
   {
    "src": "gnews",
-   "title": "Steve Chapman: How Donald Trump’s tariffs vindicated free trade - Chicago Tribune",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOXzRuckRXOWZ3NUMzMzZ1OVpYNm1qWUp4Z0hRbTRaT2FoN2lhVGZTVDQzZFE0NzZqanhMNTR3UUZQUWtSWlJsMHBVTGNRVjdQMF9lUi1ieHVuRFA0ODlSZnJObHc2S3FSSUJsS05fclJfRHowMURYZEVoNkF5TE1iUDBQN0JDLUk2MlJJTHZsQ3V0SnM?oc=5",
-   "ts": "Wed, 02 Dec 2026 11:00:57 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump administration warns US companies that China has gotten riskier - Politico",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2t5ZlFLc2dacGFzZHBkM0VlVG9fOEhUcmp4TmdYTGx1b2lDNlZGamN5bWQ5V09PTDljZnFFMUFhaE9UczJsZmZjVEFWNGVNdWJHWmdlaGJRc2xZd25nLU1uNkFEcDl3WklseFVMZ2V0aUcwQmJTbXNJdUZBR3RhX2lsT3NnRjcxcHlveA?oc=5",
    "ts": "Mon, 30 Nov 2026 22:59:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Steve Chapman: How Donald Trump’s tariffs vindicated free trade - Chicago Tribune",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOXzRuckRXOWZ3NUMzMzZ1OVpYNm1qWUp4Z0hRbTRaT2FoN2lhVGZTVDQzZFE0NzZqanhMNTR3UUZQUWtSWlJsMHBVTGNRVjdQMF9lUi1ieHVuRFA0ODlSZnJObHc2S3FSSUJsS05fclJfRHowMURYZEVoNkF5TE1iUDBQN0JDLUk2MlJJTHZsQ3V0SnM?oc=5",
+   "ts": "Wed, 02 Dec 2026 11:00:57 GMT"
   },
   {
    "src": "gnews",
@@ -457,7 +457,7 @@
    "src": "gnews",
    "title": "Copper Trade Flow Flips to China From U.S. - WSJ",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcXVKWi1DXzNBS2lyQnJBMFRCS0lrQVZtTndVMkRLajNHVEwwSmQza3dtQmd0VEhOUlV1cnFNZy05VDZNbzFUYjB2QV9mRi14bXNkTnhFUXB5YU10VTBFbDFZR0VOOWM3ZzVQTEpPRGthM0dESGg2djhJVmFoZVNKUEdkbXdoS1lNUEE5WlhFbXQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 12:10:00 GMT"
+   "ts": "Tue, 01 Dec 2026 12:13:06 GMT"
   }
  ]
 }

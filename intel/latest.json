@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T02:30:29Z",
+ "ts": "2026-12-02T02:45:23Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -458,6 +457,126 @@
    "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
    "ts": "Tue, 01 Dec 2026 00:42:35 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Legendary investor Warren Buffett dies",
+   "url": "https://www.ksmu.org/2026-12-01/legendary-investor-warren-buffett-dies",
+   "ts": "20261202T021500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Nvidia Jensen Huang to appear for questioning on Capitol Hill as probes begin – MACAU DAILY TIMES 澳門每日時報",
+   "url": "https://macaudailytimes.com.mo/nvidias-jensen-huang-to-appear-for-questioning-on-capitol-hill-as-probes-begin.html",
+   "ts": "20261202T021500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump and Hegseth comments could help the Fort Hood shooter avoid execution | National news coverage",
+   "url": "http://www.thegazette.com/news/national/trump-and-hegseth-s-comments-could-help-the-fort-hood-shooter-avoid-execution/article_9d913cf5-3cd9-5761-9e17-93ff6bcb75b1.html",
+   "ts": "20261202T021500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "トランプ氏 、 イスラエルの元軍参謀長と電話協議 政権交代念頭か",
+   "url": "https://mainichi.jp/articles/20261202/k00/00m/030/036000c",
+   "ts": "20261202T021500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Daily World Briefing , Dec . 2",
+   "url": "http://www.calcuttanews.net/news/279478329/daily-world-briefing-dec-2",
+   "ts": "20261202T021500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump says Turkiye will give up Russian defence systems and get F - 35s - Grenada Chronicle – Daily Grenada And Caribbean News",
+   "url": "https://grenadachronicle.com/trump-says-turkiye-will-give-up-russian-defence-systems-and-get-f-35s/",
+   "ts": "20261202T021500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Letters for Wednesday , December 2 , 2026",
+   "url": "https://www.dailygazette.com/hv360/opinion/letters-for-wednesday-december-2-2026/article_efdb8e71-edbb-4bd9-9950-98b031684178.html",
+   "ts": "20261202T021500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Stephen A . Smith Knicks / Trump Advice : Sell Out , See What You Can Get",
+   "url": "https://bleedingcool.com/tv/stephen-a-smiths-knicks-trump-advice-sell-out-see-what-you-can-get/",
+   "ts": "20261202T021500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "TSE capacita a medios de comunicación y partidos políticos para una distribución equitativa del tiempo y espacio para propaganda electoral",
+   "url": "https://www.tse.org.gt/comunicacion/noticias/tse-capacita-a-medios-de-comunicacion-y-partidos-politicos-para-una-distribucion-equitativa-del-tiempo-y-espacio-para-propaganda-electoral",
+   "ts": "20261202T021500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Урегулирование на Украине : США передадут России документ , разработка концепции совместно с Европой , детальные переговоры с Москвой , Трамп о России и Европе",
+   "url": "https://lenta.ru/news/2026/12/02/long-vse-govoryat-pravilnye-slova-kushner-poobeschal-chto-ssha-v-blizhayshee-vremya-peredadut-rossii-dokument-po-ukraine/",
+   "ts": "20261202T021500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Warren Buffett , stock market genius and one of the world richest men , dies at 96 | National News",
+   "url": "https://hanfordsentinel.com/news/national/warren-buffett-stock-market-genius-and-one-of-the-world-s-richest-men-dies-at/article_43dab575-2e13-5362-81ce-b09d5316f11b.html",
+   "ts": "20261202T021500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Hosting Kim for first state visit , Xi urges deeper China - North Korea ties",
+   "url": "https://www.asiaone.com:443/china/hosting-kim-first-state-visit-xi-urges-deeper-china-north-korea-ties",
+   "ts": "20261202T021500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "SCOTUS To Hear Arguments On AR - 15 Bans | NewsTalk 600 KCOL",
+   "url": "https://600kcol.iheart.com/content/2026-12-01-scotus-to-hear-arguments-on-ar-15-bans/",
+   "ts": "20261202T021500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "O STJ e a construo do futuro - 01 / 12 / 2026 - Opinião",
+   "url": "https://www1.folha.uol.com.br/opiniao/2026/12/o-stj-e-a-construcao-do-futuro.shtml",
+   "ts": "20261202T021500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Warren Buffett ,  Oracle  to generations of investors , dies at 96",
+   "url": "https://vancouversun.com:443/news/warren-buffett-oracle-to-generations-of-investors-dies-at-96/wcm/b9a0e275-8c1c-43c9-837b-6281e2157c3e",
+   "ts": "20261202T021500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "젠슨 황 , 국가안보 위협 부인  기밀정보 안 줬다  ",
+   "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290425&PAGE_CD=N0002&CMPT_CD=M0112",
+   "ts": "20261202T021500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US Secretary of State Rubio says possible Nvidia chips diversion should be probed",
+   "url": "http://www.newyorktelegraph.com/news/279478287/us-secretary-of-state-rubio-says-possible-nvidia-chips-diversion-should-be-probed",
+   "ts": "20261202T021500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "House passes bill to speed up permitting reviews for energy and infrastructure projects",
+   "url": "https://www.13wmaz.com/article/news/nation-world/house-passes-bill-speed-up-permitting-reviews-energy-infrastructure-projects/507-82579aa9-3b4b-4a61-84ea-0fd2a1070ef5",
+   "ts": "20261202T021500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Jensen Huang Testifies in Congress as Nvidia Hosts GTC D . C . Conference",
+   "url": "https://foreignpolicy.com/2026/12/01/jensen-huang-testifies-congress-nvidia-gtc-dc-trump/",
+   "ts": "20261202T021500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "As  Tariff Man  becomes  Mr Veto , Trump tariffs are here to stay",
+   "url": "https://www.brisbanetimes.com.au/business/markets/as-tariff-man-becomes-mr-veto-trump-s-tariffs-are-here-to-stay-20261202-p61j0s.html",
+   "ts": "20261202T021500Z"
   }
  ]
 }

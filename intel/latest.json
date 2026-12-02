@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T11:00:31Z",
+ "ts": "2026-12-02T11:15:25Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -377,21 +377,27 @@
   },
   {
    "src": "gnews",
+   "title": "Steve Chapman: How Donald Trump’s tariffs vindicated free trade - Chicago Tribune",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOXzRuckRXOWZ3NUMzMzZ1OVpYNm1qWUp4Z0hRbTRaT2FoN2lhVGZTVDQzZFE0NzZqanhMNTR3UUZQUWtSWlJsMHBVTGNRVjdQMF9lUi1ieHVuRFA0ODlSZnJObHc2S3FSSUJsS05fclJfRHowMURYZEVoNkF5TE1iUDBQN0JDLUk2MlJJTHZsQ3V0SnM?oc=5",
+   "ts": "Wed, 02 Dec 2026 11:00:57 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump, the trade deficit and AI: goods imports hit a record $365 billion as his pet policy ruins his hatred of free trade - Fortune",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40bEIyeWpfZGlQZFpOaXpiMnNPd1hlRWJVSFVjNUZac0NQeHpVZks3dmI5M19reGx2M0NKcnFNcmY4djNnQU5RNjg5YVgwd2lmWHdKRG96XzhvQjMxbnZVMHVCZ1JPS0U1Z3BlZlBlSUlLSFNrTU1zaGRR?oc=5",
    "ts": "Tue, 01 Dec 2026 19:29:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "Economist: ambiguity expected in U.S.-China ag trade negotiations - Brownfield Ag News",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWlBmbTMydmRQMVJhZE80OXBfMkhmT1R3UkJmR1ZlTWZpRDhta19RRjFCaFlFbnNDUEFIN01zMWdUSWZDcVpUanNlRG9qQXgxOFFQM24tRWUtR0tTYUdmcXhNYU9sSUEyeGtFUVYyNGUzR3NZYnZzeERJRGxsSDRBOW5Qd0V4Y3hFM1FKbkZWb1ZsT1J3QlVpOUZWdEdkdGc?oc=5",
-   "ts": "Tue, 01 Dec 2026 21:47:59 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses - CNBC",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yNV9BMmRqWUMxV0ZaNFpYSDRvRENVQXEwQ05hdWlsYU4xRDJUYXNxaTl4SnkzTzExem5XMmktVHlWbUJUZFJuZTNIQWQ4aUVXV3NCQUc5WmdhamxBRGd4MWIwUVFhVl9Rbll5aHg4NlhQT3pZSFFxLTZR0gF_QVVfeXFMUFkxemxUYTU5d25XbFFzSVdyV0VKYzVQUXBHeWROMERsakl5dHNlT29VTlhqampXQWROMDFmZjZ6bTBzY2ZHMUR3MVJOLTczdWtiWkRCcFVpQ0V0cFVFREh2bzBUOHp4WldTYk9zaF9vNXBDanQxTG4tbWlFSDZJMA?oc=5",
    "ts": "Mon, 30 Nov 2026 22:02:52 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Economist: ambiguity expected in U.S.-China ag trade negotiations - Brownfield Ag News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWlBmbTMydmRQMVJhZE80OXBfMkhmT1R3UkJmR1ZlTWZpRDhta19RRjFCaFlFbnNDUEFIN01zMWdUSWZDcVpUanNlRG9qQXgxOFFQM24tRWUtR0tTYUdmcXhNYU9sSUEyeGtFUVYyNGUzR3NZYnZzeERJRGxsSDRBOW5Qd0V4Y3hFM1FKbkZWb1ZsT1J3QlVpOUZWdEdkdGc?oc=5",
+   "ts": "Tue, 01 Dec 2026 21:47:59 GMT"
   },
   {
    "src": "gnews",
@@ -404,12 +410,6 @@
    "title": "US issues advisory saying China is riskier for business - Reuters",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5",
    "ts": "Mon, 30 Nov 2026 20:08:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
-   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -443,12 +443,6 @@
   },
   {
    "src": "gnews",
-   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
-   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
    "ts": "Tue, 01 Dec 2026 00:42:35 GMT"
@@ -458,6 +452,12 @@
    "title": "The Hottest Trade Is to Ship Tons of Copper From the U.S. to China - WSJ",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWxfUmhoLWZkeGVfM2llLUhfTEFoNVBVZnUyRHQ2UGF2MjVEZnNXa2hfSU5NNXd4cFhrVHpobmF1UW1JOWtqRlNJaHRFNW1mUXBZU0RBRG9zY2plME5Va2hrMUotTXB5ZHlxWHptdmxQeDFCWmJYLTZUV0JkaHVTeC10VVNReldMODNSbHlDc2dsTjdUV2JHT2tGcEQ2eE9OcjRwVWw4Yjh2NFd6ekxUTVlCVEphNW81blNRUS0ydw?oc=5",
    "ts": "Mon, 30 Nov 2026 18:22:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Beijing Thinks It Has Trump Handled. It’s About to Learn His Limits. - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNE9MeDRLZXVqM1dqdDdLR1FPYnBSZWxlX2xQU2JxVmU1MDZUSzU2RHFEdmhCdHZiVUdrRjhmNEV2ZGVKeGlFQjRNZGNyQ1F0NWlzbkdNalZ2dnpCY3g2UHJlOEZzTXVfSnZlNVpJcE52WUJxWTFiOWJfNG15SEFGLWNQZTJFZW1LYjNFdGlBSUpWUXJYak90clpLY2pTa1l2RVNJVHVGZlp2UQ?oc=5",
+   "ts": "Tue, 01 Dec 2026 11:56:51 GMT"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T00:15:20Z",
+ "ts": "2026-12-03T00:30:20Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -341,12 +340,6 @@
   },
   {
    "src": "gnews",
-   "title": "Canada taking Trump's threat of new tariffs seriously, negotiator says - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTE1NTXA5SWczTWNnUTRfdGFkZ05zYWQ2bmtMTjlYTlQ4TUY5VHpsWk92blFacFFlN3hVQ0gwVXNnQTNlU2ROWFUycTNHbUJ5bjJnTHQ3R2ZyQUpKZmRIa2lDSmY4SDhmSmc1d19VMkFxeEw0ZXljRm5kd21teE1ZWG1OQlFDM1NwZDJ6QWRjOHc3WVZ1djN5Nm95TncwVHNHOEc2S2N4MDRrY1BsVndESnBvNHpiRzV0Zmc?oc=5",
-   "ts": "Wed, 02 Dec 2026 23:00:47 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "New Tariffs Test U.S.-China Trade Truce - WSJ",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV2haQkF1ckpZLXlDNElLZ1FXNHBYMENtWHJoRXc0c0EzX1hGSl80RkJOZ3ZyN0NUZHhSVUJqWHNCS3czV29id2xGbVRyS3NRaldQa3hXR3hDQmRsaDZHYnQtUldsX0JqUkkzbnVrNHFhc25fT2xBakJESnhiRmxLWXFIeXRWWFlWWHMybA?oc=5",
    "ts": "Mon, 30 Nov 2026 11:56:00 GMT"
@@ -368,12 +361,6 @@
    "title": "Canada Eyes Trade Deal With Trump Within Two Weeks - Newsweek",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxY2RnTzRVUnhVdUFsRmlVMExHeENpZ2k5Y1FlT3ZDME5JZ3g0LXRKazk3SlVTRVZBUXpIQzYtNWtXal95VnBsaERibWNWQzBfSGRzMlhwZnFxWkhMbmRrSkU1RjNlWk96NW40bjl6Uk5wTXp4SnBmelNxSTI5UWc?oc=5",
    "ts": "Wed, 02 Dec 2026 22:37:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "At Yeutter event, VanGrasstek explains historical factors shaping U.S.-China trade relations - IANR News",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWW0tV2ZpbEZzeHo0U1NfMXp3VVI3bFpNYS0zeGhpQUZjdUpIRXFsQ2d5NTVGNW1LbmRMNlUzUmdLNTFoUnUyQWxZNGVXLUtJR3Z3Q010Ukk4Ymx1ZnlCNzBTZG1xaGhSczhLalFnSnJraXlCSEpDZnFTUVJUZFVIV2JXcTkzaE5DOXVYZHUtak53a0dTXzVyOTZXVUVhZzV4ekN3MlY3N0lMS1NzaXAwd3ZfUUJIa3U3T3V0LWNnWQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 17:38:01 GMT"
   },
   {
    "src": "gnews",
@@ -401,21 +388,9 @@
   },
   {
    "src": "gnews",
-   "title": "Spillovers of the US-China Trade War - National Bureau of Economic Research | NBER",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRXhtN1dkTGlJb1NNV19RTEJBTnpOcS03ZW1GaG9DZ0pJRGp3bURuTWZ1RVZtQnVsaUtPVlR2MXBmYUR3TlBBX2hieXBvMUo1UWJ2eTh1YW5KcjlIbVVHaERCYjJEeXM4clJZbjNuTUh1QQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 13:06:56 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China's role in the world trading system: An assessment on the 25th anniversary of China joining the WTO - Peterson Institute for International Economics",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFg5dVBnalpZcFNRdEEyTG94cExIRnlURENKRHVVM3ZHTW5QN21RWTlVY2RObEJOdlJkQkdncWQ3aVBjM1pFaFpkclNGRVlGXzVKZ24yWGdXT29ZOUlmR2RXVkpZZHQxRkhHdlBPZW5aY24yT2lGRWtxdFpyN1lxdUhjMmN5V2toanduUmJra1FtdzBPMjNoMGUyWURxb3VGa1czd0ZvU3U1TTJub3ZEYnpPQks1MlFG?oc=5",
    "ts": "Tue, 01 Dec 2026 16:08:57 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump Just Targeted 14 Trading Partners With New Tariffs. Getting Rid of Them May Be Harder Than Wall Street Thinks. - 24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWldBUjBGblhvVEc1NXlLMlNQd1BsRDl6VEtJdkx3bEF6R3BVX2kySEVmdHVvT283UFlSZUZjSU5FVDBkbm5YYmU4N2Z3bU9Nc0RaMFZIZmRuQ0ctZ21RZHFyTGd2X2hKN3gzb3ktdkFEd1l1NWdkZ2k4ZldvaUFzdjRfODc4YU1TZXN3UWFVMkd6LUZRNW9oVDF6MUZqTFRjYTVFX3Nlaktacm0yb3VfajNXNWItSEt5Q25rTXhfVGhydlhITTY3Z1hUMU5ielBwR0s4SUx1T1dJNl83UHlGOXMySVpJeTVYQ1BJeEJFUQ?oc=5",
-   "ts": "Wed, 02 Dec 2026 16:36:00 GMT"
   },
   {
    "src": "gnews",
@@ -425,9 +400,39 @@
   },
   {
    "src": "gnews",
+   "title": "Trump Just Targeted 14 Trading Partners With New Tariffs. Getting Rid of Them May Be Harder Than Wall Street Thinks. - 24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWldBUjBGblhvVEc1NXlLMlNQd1BsRDl6VEtJdkx3bEF6R3BVX2kySEVmdHVvT283UFlSZUZjSU5FVDBkbm5YYmU4N2Z3bU9Nc0RaMFZIZmRuQ0ctZ21RZHFyTGd2X2hKN3gzb3ktdkFEd1l1NWdkZ2k4ZldvaUFzdjRfODc4YU1TZXN3UWFVMkd6LUZRNW9oVDF6MUZqTFRjYTVFX3Nlaktacm0yb3VfajNXNWItSEt5Q25rTXhfVGhydlhITTY3Z1hUMU5ielBwR0s4SUx1T1dJNl83UHlGOXMySVpJeTVYQ1BJeEJFUQ?oc=5",
+   "ts": "Wed, 02 Dec 2026 16:36:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump Just Targeted 14 Trading Partners With New Tariffs. Getting Rid of Them May Be Harder Than Wall Street Thinks. - Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUE4tZERnNHlEX2hzRjZ5dkxobHlxS2N2ZEpkNksxYXZzZDFDMEUwNmhzQVhrMGpHUkxDa3FJSnVrc0xGbWRNYTRNdGRfdEVPQ292QUgzRWIwYXlrMTRpWlVMSUpsNjV4QU5ERy0zLThhTVhsYkMyWkVsdnZWV0NOUnoydDh5TTJqNTdsSXB4ekxqcHZ0ZXZ4RnBJbw?oc=5",
    "ts": "Wed, 02 Dec 2026 16:36:07 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US issues advisory saying China is riskier for business - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5",
+   "ts": "Mon, 30 Nov 2026 20:08:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Chad Bown: The Trade War Won't End When Trump Leaves Office｜International｜2026-12-02｜web only - 天下雜誌",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54M3pWeTVwS2t2UVowZUpKSDlST0JNLURGeWhGd1ZaamxHY2NwOTFYLTFGZXBxRExIcHdITTFtUmFVY0QzcnRaSnhHaFhHdW85MWlfRFhiNkNtUEV4SFFFRlNzZ1JJVXM?oc=5",
+   "ts": "Wed, 02 Dec 2026 09:03:47 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Sheep producers ask trade commissioner for four years of tariff relief to rebuild U.S. flocks - Tri-State Livestock News",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQenBqT090SFhJWEhEaV9KVkhTMmszcHJQTGNKQzBQS0RnLTBkVmQ0bnlqdFFZTEJ3OC1QQ3JWR1RDanIwV1pHMFhVcUZKWFdkMDI3dEV2V2lvMFhwWWlkdkx2czZoNmYzTE92WjdLbS1XYUZCVmE2QU9jZ3ZmZzUwQmhjY2hRR0R1cE44OVpnSGR2X1BKMkVWOGpxWlNCbGMxYXc4WVYyeGZjOS1pUTR2bFVwVXZ0S29ncmNj?oc=5",
+   "ts": "Wed, 02 Dec 2026 21:17:05 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "United States Warns of Heightened Risks for American Businesses Operating in or Doing Business with China - U.S. Embassy in Singapore (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON01HOFhwalFYZ0pjanZZd1g4MXNqS0dCTWVheUNZS2UyTjNsb1pTcjduRF83UU9MY2tZdFBuUjBoaHk5aVpTbDF0ZHQzYjU0NllXLUdLMXVkRFJzNGhMTnFKUzlQQzR4QUpMNWt4ckNjX3VobFNVVy1MQTdHekQyazRUbHJGZF9YN2E0TDFWN3hvYlFhVTRnLXhDSVZ0bGxUT3FvNkd6OHQ3YUFXM2dkbFp1SG9kQVBZVkwzeWp6bWxvVU5oM0h0Y0dVZw?oc=5",
+   "ts": "Tue, 01 Dec 2026 05:57:42 GMT"
   },
   {
    "src": "gnews",
@@ -443,21 +448,135 @@
   },
   {
    "src": "gnews",
-   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
-   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "The Hottest Trade Is to Ship Tons of Copper From the U.S. to China - WSJ",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWxfUmhoLWZkeGVfM2llLUhfTEFoNVBVZnUyRHQ2UGF2MjVEZnNXa2hfSU5NNXd4cFhrVHpobmF1UW1JOWtqRlNJaHRFNW1mUXBZU0RBRG9zY2plME5Va2hrMUotTXB5ZHlxWHptdmxQeDFCWmJYLTZUV0JkaHVTeC10VVNReldMODNSbHlDc2dsTjdUV2JHT2tGcEQ2eE9OcjRwVWw4Yjh2NFd6ekxUTVlCVEphNW81blNRUS0ydw?oc=5",
    "ts": "Mon, 30 Nov 2026 18:22:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "US issues advisory saying China is riskier for business - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5",
-   "ts": "Mon, 30 Nov 2026 20:08:00 GMT"
+   "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
+   "ts": "Tue, 01 Dec 2026 00:42:35 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Eisenkot and Netanyahu trade accusations as clock ticks on forming a new government in Israel – KTBB News , Weather , Talk",
+   "url": "https://ktbb.com/post/?p=1566103",
+   "ts": "20261202T233000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "McCaul Calls Chip Sales To China Borderline Treason",
+   "url": "https://590kqnt.iheart.com/content/2026-12-02-mccaul-calls-chip-sales-to-china-borderline-treason/",
+   "ts": "20261202T233000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump Administration Defines Ultra - Processed Food , Rolls Out Updated School Meal Guidelines",
+   "url": "https://993thebuzz.iheart.com/content/2026-12-02-trump-administration-defines-ultra-processed-food-rolls-out-updated-school-meal-guidelines/",
+   "ts": "20261202T233000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Judge : Fort Hood gunman firing squad execution can proceed",
+   "url": "https://jcpost.com/posts/3119801a-a6cc-4a1d-8917-b829aa710060",
+   "ts": "20261202T233000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Fort Hood gunman Nidal Hasan execution by firing squad can proceed , US appeals court rules",
+   "url": "https://www.clickorlando.com/news/national/2026/12/02/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules/",
+   "ts": "20261202T233000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "U . S . appeals court allows execution of Fort Hood shooter to proceed",
+   "url": "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
+   "ts": "20261202T233000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Study : Immigrant households average $13K in welfare , 76 % more than native - born",
+   "url": "https://www.hometownregister.com/news/national/study-immigrant-households-average-13k-in-welfare-76-more-than-native-born/article_8624e55a-e3cc-559e-9244-39d4e447d8b8.html",
+   "ts": "20261202T233000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US appeals court allows Fort Hood gunman Nidal Hasan execution to proceed , reversing judge order",
+   "url": "https://www.wcnc.com/article/news/nation-world/us-appeals-court-allows-fort-hood-gunman-nidal-hasans-execution-to-proceed/507-91ee70ea-a7a5-410c-bbfb-72eba48634b9",
+   "ts": "20261202T233000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "El - Sayed Comments After Mosques Go Up in Flames in Texas :  Hateful  ",
+   "url": "https://www.newsweek.com/el-sayed-comments-after-mosques-go-up-in-flames-in-texas-hateful-12785427",
+   "ts": "20261202T233000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump Administration Defines Ultra - Processed Food , Rolls Out Updated School Meal Guidelines",
+   "url": "https://hallelujahfm.iheart.com/content/2026-12-02-trump-administration-defines-ultra-processed-food-rolls-out-updated-school-meal-guidelines/",
+   "ts": "20261202T233000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Extremism , antisemitism , far - right , white supremacists | Homeland Security Newswire",
+   "url": "https://www.homelandsecuritynewswire.com/dr20261202-zio-what-you-need-to-know",
+   "ts": "20261202T233000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Nvidia Huang faces widening inquiry as livid legislators demand answers",
+   "url": "https://www.eveningnews24.co.uk/news/national/26784262.nvidias-huang-faces-widening-inquiry-livid-legislators-demand-answers/",
+   "ts": "20261202T233000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Liberals RAGE at Trump promise to  clean up  Virginia county after report about illegal alien murderers",
+   "url": "https://www.theblaze.com/news/trump-threat-fairfax-county-illegal",
+   "ts": "20261202T233000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US appeals court allows execution of Fort Hood shooter to proceed",
+   "url": "https://www.abc.net.au/news/2026-12-03/fort-hood-execution-nidal-hasan-us-appeals-court-approves/107455278",
+   "ts": "20261202T233000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Fort Hood gunman Nidal Hasan execution by firing squad can proceed , US appeals court rules",
+   "url": "https://www.mainlinemedianews.com/2026/12/02/fort-hood-shooting-execution-appeals-court/",
+   "ts": "20261202T233000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Several migrants deported by US to Central African Republic injured in building fire – KTBB News , Weather , Talk",
+   "url": "https://ktbb.com/post/?p=1566031",
+   "ts": "20261202T233000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Appeals court lifts Fort Hood shooter Nidal Hasan execution stay",
+   "url": "https://www.kmbc.com/article/federal-appeals-court-overturns-stay-of-execution-for-fort-hood-shooter-nidal-hasan/74593608",
+   "ts": "20261202T233000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Nvidia Huang faces widening inquiry as livid legislators demand answers",
+   "url": "https://www.bracknellnews.co.uk/news/national/26784262.nvidias-huang-faces-widening-inquiry-livid-legislators-demand-answers/",
+   "ts": "20261202T233000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Fort Hood gunman Nidal Hasan execution by firing squad can proceed , US appeals court rules",
+   "url": "https://abc11.com/story/fort-hood-gunman-nidal-hasans-execution-firing-squad-can-proceed-us-appeals-court-rules/20111609/",
+   "ts": "20261202T233000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Senate unanimously approves Epstein Files Transparency Act II",
+   "url": "https://www.kcci.com/article/senate-unanimously-approves-epstein-files-transparency-act-ii/74592767",
+   "ts": "20261202T233000Z"
   }
  ]
 }

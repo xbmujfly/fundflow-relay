@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T12:30:20Z",
+ "ts": "2026-12-03T12:45:31Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -353,6 +353,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump Team Revs Up Messaging to Sell Unpopular Tariffs - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tLWZ3NEt5TFFYT0NHYTd1NEtiTDJvN2Z3MnZMeXZZNGl5RnBwUTJpaEdLZUUzaVQ0RUVxTzBaVFVzYk9nTEVGMFlzVHF2Q2JkSWp4akdxRnZRX2FIMk9xYVNuaHB4TFBLMFJBS1k3NzViRGk0bWQxa05FNA?oc=5",
+   "ts": "Thu, 03 Dec 2026 12:05:17 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Feds Issue Warning on Doing Business with China - Sandler, Travis & Rosenberg, P.A.",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1dMVzJWUG9NakV5VFQ2UEdyWUF3N0ZleTNGeUFzOHlCMUdlQTVKVVUyMF9xMmRhVThnSWJpTHEzcmxiTFdMbG1xWnU0R202NDllSnhIdUxuRldmNEZmNGVpS3g0SWdRd3UtZjl0cVljdHVVM09CQ09ocGxxeTlDNVU0bGM2aXpSOVdTRk1ZSU1TOTN2c1lvNDNUZmxlYUVLbHkwRzg5clhIcGVDcG1lTzFEVVM0TjNBMXBj?oc=5",
    "ts": "Wed, 02 Dec 2026 20:18:45 GMT"
@@ -413,12 +419,6 @@
   },
   {
    "src": "gnews",
-   "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
-   "ts": "Tue, 01 Dec 2026 00:42:35 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China’s Exports in 2026: What the Latest Customs Data Reveal for Businesses - China Briefing",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmlhSVFIQS1jNDVjaFpvT3BJbnZBTkJSQnlMbHhZS1dkTTd0dWl1amdlR014dkxiWWVEZzFSVkFYTGpScE82dTBZWUU0eDBOV2ZUR3pXLTFGdHhkTUkzdk1RcjhhX0liRHlrRE9kYnZJYW11TXQ1N0tVRlBYNHA0RnlBSmsxbzA3dnRQbjVZUWZpNTVfODU0a21XVE45SmQzVk9seHJDaWJNV0ZFME40?oc=5",
    "ts": "Wed, 02 Dec 2026 18:31:55 GMT"
@@ -443,9 +443,9 @@
   },
   {
    "src": "gnews",
-   "title": "US Copper Imports Plunge as Trade Flows Shift Toward China - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX1pTYzNHRE9EdGtsTi1LU3NZTGJtWW5ES1hodWNWQXZMWmxNYXJSSWx0bzJyUnAzRVlMb19nRWxaVFlTbm04aDI0MmtVMzBSbTNIUmpvRktVaGo4aHhlLU1TNFQ2bkVRS2drWHZySm5YMzFfSXpER0JfQ1dUZ1FBZXVvQXZDMU9vTVlOM0NwUTltY2Z3ZEtrNVR0dWMwYU5hTmFtWVREeTh5akRZNl9F?oc=5",
-   "ts": "Wed, 02 Dec 2026 18:39:05 GMT"
+   "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
+   "ts": "Tue, 01 Dec 2026 00:42:35 GMT"
   },
   {
    "src": "gnews",

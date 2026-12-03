@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T06:15:23Z",
+ "ts": "2026-12-03T06:30:25Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -383,27 +382,21 @@
   },
   {
    "src": "gnews",
-   "title": "US issues advisory saying China is riskier for business - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5",
-   "ts": "Mon, 30 Nov 2026 20:08:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump Just Targeted 14 Trading Partners With New Tariffs. Getting Rid of Them May Be Harder Than Wall Street Thinks. - 24/7 Wall St.",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWldBUjBGblhvVEc1NXlLMlNQd1BsRDl6VEtJdkx3bEF6R3BVX2kySEVmdHVvT283UFlSZUZjSU5FVDBkbm5YYmU4N2Z3bU9Nc0RaMFZIZmRuQ0ctZ21RZHFyTGd2X2hKN3gzb3ktdkFEd1l1NWdkZ2k4ZldvaUFzdjRfODc4YU1TZXN3UWFVMkd6LUZRNW9oVDF6MUZqTFRjYTVFX3Nlaktacm0yb3VfajNXNWItSEt5Q25rTXhfVGhydlhITTY3Z1hUMU5ielBwR0s4SUx1T1dJNl83UHlGOXMySVpJeTVYQ1BJeEJFUQ?oc=5",
    "ts": "Wed, 02 Dec 2026 16:36:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump Just Targeted 14 Trading Partners With New Tariffs. Getting Rid of Them May Be Harder Than Wall Street Thinks. - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUE4tZERnNHlEX2hzRjZ5dkxobHlxS2N2ZEpkNksxYXZzZDFDMEUwNmhzQVhrMGpHUkxDa3FJSnVrc0xGbWRNYTRNdGRfdEVPQ292QUgzRWIwYXlrMTRpWlVMSUpsNjV4QU5ERy0zLThhTVhsYkMyWkVsdnZWV0NOUnoydDh5TTJqNTdsSXB4ekxqcHZ0ZXZ4RnBJbw?oc=5",
-   "ts": "Wed, 02 Dec 2026 16:36:07 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "United States Warns of Heightened Risks for American Businesses Operating in or Doing Business with China - U.S. Embassy in Singapore (.gov)",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON01HOFhwalFYZ0pjanZZd1g4MXNqS0dCTWVheUNZS2UyTjNsb1pTcjduRF83UU9MY2tZdFBuUjBoaHk5aVpTbDF0ZHQzYjU0NllXLUdLMXVkRFJzNGhMTnFKUzlQQzR4QUpMNWt4ckNjX3VobFNVVy1MQTdHekQyazRUbHJGZF9YN2E0TDFWN3hvYlFhVTRnLXhDSVZ0bGxUT3FvNkd6OHQ3YUFXM2dkbFp1SG9kQVBZVkwzeWp6bWxvVU5oM0h0Y0dVZw?oc=5",
    "ts": "Tue, 01 Dec 2026 05:57:42 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump Just Targeted 14 Trading Partners With New Tariffs. Getting Rid of Them May Be Harder Than Wall Street Thinks. - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUE4tZERnNHlEX2hzRjZ5dkxobHlxS2N2ZEpkNksxYXZzZDFDMEUwNmhzQVhrMGpHUkxDa3FJSnVrc0xGbWRNYTRNdGRfdEVPQ292QUgzRWIwYXlrMTRpWlVMSUpsNjV4QU5ERy0zLThhTVhsYkMyWkVsdnZWV0NOUnoydDh5TTJqNTdsSXB4ekxqcHZ0ZXZ4RnBJbw?oc=5",
+   "ts": "Wed, 02 Dec 2026 16:36:07 GMT"
   },
   {
    "src": "gnews",
@@ -428,6 +421,12 @@
    "title": "Sheep producers ask trade commissioner for four years of tariff relief to rebuild U.S. flocks - Tri-State Livestock News",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQenBqT090SFhJWEhEaV9KVkhTMmszcHJQTGNKQzBQS0RnLTBkVmQ0bnlqdFFZTEJ3OC1QQ3JWR1RDanIwV1pHMFhVcUZKWFdkMDI3dEV2V2lvMFhwWWlkdkx2czZoNmYzTE92WjdLbS1XYUZCVmE2QU9jZ3ZmZzUwQmhjY2hRR0R1cE44OVpnSGR2X1BKMkVWOGpxWlNCbGMxYXc4WVYyeGZjOS1pUTR2bFVwVXZ0S29ncmNj?oc=5",
    "ts": "Wed, 02 Dec 2026 21:17:05 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "EU quotas on hybrid cars come into force following China trade deal - Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ1lCQkpLb0paY0NoR0RNVWloeFNjSGFNS3Z0U3kyY2JqZ0dOT0xGdGdobGE0ajJubzl2Qk1fM1Y4eDhrQ2FLUHZ1dFRUcDJCNDdYS2RKZ25iNzJyRC03NVRjTGFQTHZic3RaSXhTV2QxeGxWVmpEWXkxT2UzNlIxeVJVWkpPNE5FSHI3alRKM1JJV1BRWm5fbkIwU2Y0dXFnalZKRUZn?oc=5",
+   "ts": "Tue, 01 Dec 2026 10:41:46 GMT"
   },
   {
    "src": "gnews",
@@ -458,6 +457,126 @@
    "title": "US Takes Rare Step of Warning Companies on China Business Climate - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUmVaeGFwVF80S0pfRHhkOVhaSXZuN3pyaW5ZR0dCbC1KVDE1Z2JwTDhiRnBLU3lrY2RVWkNoTHJoZnpUZmhqcTZKQ1ozTXpLeVdpR3RzMzhyZkN0Wkk2bHFUOGZtMlB5WUwxOUJGYlhQWWtwWURpX1B2Y2xRU09leGdWOA?oc=5",
    "ts": "Tue, 01 Dec 2026 12:00:01 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Макрона и Мерца поставили перед фактом : Европа получила ответ о переговорах",
+   "url": "https://aif.ru/politics/world/makrona-i-merca-postavili-pered-faktom-evropa-poluchila-otvet-o-peregovorah",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Appeals Court Rules On Fort Hood Terrorist Nidal Hasan Stay Of Execution",
+   "url": "https://whoradio.iheart.com/content/2026-12-02-appeals-court-rules-on-fort-hood-terrorist-nidal-hasans-stay-of-execution/",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "NYT : США в войне с Ираном потеряли 69 дронов стоимостью более $20 млн каждый :: Новости дня / ВЗГЛЯД",
+   "url": "https://vz.ru/news/2026/12/3/1483835.html",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Fort Hood gunman execution by firing squad can proceed , US appeals court rules",
+   "url": "https://www.ludlowadvertiser.co.uk/news/national/26784330.fort-hood-gunmans-execution-firing-squad-can-proceed-us-appeals-court-rules/",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "In Supreme Court gun case arguments , no slam dunk for either side",
+   "url": "https://www.houstonpublicmedia.org/npr/2026/12/02/nx-s1-6061846/in-supreme-court-gun-case-arguments-no-slam-dunk-for-either-side/",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "FORT HOOD SHOOTER : Appeals court clears way for Nidal Hasan execution by firing squad",
+   "url": "https://wgxa.tv/news/nation-world/fort-hood-shooter-appeals-court-clears-way-for-nidal-hasans-execution-by-firing-squad-death-penalty-united-states-army-military-pete-hegseth-president-donald-trump",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US appeals court allows execution of Fort Hood shooter to proceed",
+   "url": "https://dunyanews.tv/en/World/986170-us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Appeals Court Rules On Fort Hood Terrorist Nidal Hasan Stay Of Execution",
+   "url": "https://twincitiesnewstalk.iheart.com/content/2026-12-02-appeals-court-rules-on-fort-hood-terrorist-nidal-hasans-stay-of-execution/",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "FORT HOOD SHOOTER : Appeals court clears way for Nidal Hasan execution by firing squad",
+   "url": "https://nbcmontana.com/news/nation-world/fort-hood-shooter-appeals-court-clears-way-for-nidal-hasans-execution-by-firing-squad-death-penalty-united-states-army-military-pete-hegseth-president-donald-trump",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "북중회담서 빠진  비핵화 … 靑  中에 우려 계속 제기  ",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=02896246645674912&mediaCodeNo=257",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Jio shares : $2 3 bn annual revenue potential from Accenture JV , say analysts ; targets",
+   "url": "https://www.businesstoday.in/markets/stocks/story/jio-platforms-shares-2-3-bn-annual-revenue-potential-from-accenture-jv-say-analysts-targets-570882-2026-12-03",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Execution of Fort Hood shooter to proceed as scheduled : US appeals court",
+   "url": "https://www.airforcetimes.com/news/pentagon-congress/2026/12/02/execution-of-fort-hood-shooter-to-proceed-as-scheduled-us-appeals-court/",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "В Госдепе США пообещали помочь России и Украине преодолеть разногласия",
+   "url": "https://www.vesti.ru/ns/v-gosdepe-ssha-poobeshchali-pomoch-rossii-i-ukraine-preodolet-raznoglasiya",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump administration invokes executive privilege to avoid turning over Qatari Air Force One memo",
+   "url": "https://www.troyrecord.com/2026/12/02/trump-qatari-air-force-one/",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump calls Sen . Chuck Schumer to congratulate him on his reelection as Democratic leader",
+   "url": "https://www.chicoer.com/2026/12/02/trump-schumer/",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "美参议员称AI构成  国家紧急状态 ， 国家安全局促加快升级加密技术|密码学|桑德斯",
+   "url": "https://www.163.com/dy/article/LD7I1M1J0514R9P4.html",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Fort Hood gunman execution by firing squad can proceed , appeals court rules",
+   "url": "https://www.fox13now.com/us-news/fort-hood-shooter-nidal-hasans-execution-can-proceed-judges-rule-as-government-wins-appeal",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump Administration Defines Ultra - Processed Food , Rolls Out Updated School Meal Guidelines",
+   "url": "https://1061thetwister.iheart.com/content/2026-12-02-trump-administration-defines-ultra-processed-food-rolls-out-updated-school-meal-guidelines/",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "In Supreme Court gun case arguments , no slam dunk for either side",
+   "url": "https://www.wbaa.org/npr-news/2026-12-02/in-supreme-court-gun-case-arguments-no-slam-dunk-for-either-side",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "JPML Asked to Centralize Airline Price Fixing Class Actions",
+   "url": "https://www.harrismartin.com/publications/27/MDL/articles/108344/jpml-asked-to-centralize-airline-price-fixing-class-actions/",
+   "ts": "20261203T033000Z"
   }
  ]
 }

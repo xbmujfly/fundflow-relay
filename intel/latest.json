@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T10:15:18Z",
+ "ts": "2026-12-03T10:30:22Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -29,9 +29,8 @@
    "err": "HTTPError: HTTP Error 403: Forbidden"
   },
   "gnews": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 25
   },
   "gdelt": {
    "ok": false,
@@ -339,6 +338,126 @@
    "title": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity rel",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
    "ts": "Thu, 8 Oct 2026 20:30:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "New Tariffs Test U.S.-China Trade Truce - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV2haQkF1ckpZLXlDNElLZ1FXNHBYMENtWHJoRXc0c0EzX1hGSl80RkJOZ3ZyN0NUZHhSVUJqWHNCS3czV29id2xGbVRyS3NRaldQa3hXR3hDQmRsaDZHYnQtUldsX0JqUkkzbnVrNHFhc25fT2xBakJESnhiRmxLWXFIeXRWWFlWWHMybA?oc=5",
+   "ts": "Mon, 30 Nov 2026 11:56:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Feds Issue Warning on Doing Business with China - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1dMVzJWUG9NakV5VFQ2UEdyWUF3N0ZleTNGeUFzOHlCMUdlQTVKVVUyMF9xMmRhVThnSWJpTHEzcmxiTFdMbG1xWnU0R202NDllSnhIdUxuRldmNEZmNGVpS3g0SWdRd3UtZjl0cVljdHVVM09CQ09ocGxxeTlDNVU0bGM2aXpSOVdTRk1ZSU1TOTN2c1lvNDNUZmxlYUVLbHkwRzg5clhIcGVDcG1lTzFEVVM0TjNBMXBj?oc=5",
+   "ts": "Wed, 02 Dec 2026 20:18:45 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China's role in the world trading system: An assessment on the 25th anniversary of China joining the WTO - Peterson Institute for International Economics",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFg5dVBnalpZcFNRdEEyTG94cExIRnlURENKRHVVM3ZHTW5QN21RWTlVY2RObEJOdlJkQkdncWQ3aVBjM1pFaFpkclNGRVlGXzVKZ24yWGdXT29ZOUlmR2RXVkpZZHQxRkhHdlBPZW5aY24yT2lGRWtxdFpyN1lxdUhjMmN5V2toanduUmJra1FtdzBPMjNoMGUyWURxb3VGa1czd0ZvU3U1TTJub3ZEYnpPQks1MlFG?oc=5",
+   "ts": "Tue, 01 Dec 2026 16:08:57 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump’s Trade Actions Will Keep Manufacturing Jobs in America | Opinion - Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa2l6SmZnblNyV0lKeVg4d0UyeFNKUWdveFVjeHVhVTliSGxid1BseU56dWxaWDZRUExKamZHYXFiVG5LYVRVaThEQ0twODU5ak1TYlJMRFJmbEdBVEMyUmhqWlB6VXdhYkh1ZHNMbGs5SDd5QkZ3cFFEOVlvQnA3SHJxTDBhMmRaV2l6cUVCTnpFQTFhN3lOVS1vTlJ5aTA1RFRjVg?oc=5",
+   "ts": "Thu, 03 Dec 2026 10:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Hot Topics in International Trade - December 2026 - The Two Faces of China – The Xi Economy, Economic Malaise and the Tech Race to the Top - JD Supra",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd29td1RQNTlad2wwTE1vV3dZazV6UnMwRjBVdk1uRUlXckRpNGYyVWE1Y00zZUFUeG9WRFJ6YTdsVEMxV3B4dUFKbDM3TzU1NzEyNkFvMnNRU1g0Z3RHcVZ5d3NITzRQTnl4MnYzcmhjZ0hMU3dSR25RcHBaOHZJU3NB?oc=5",
+   "ts": "Thu, 03 Dec 2026 02:28:23 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump administration warns US companies that China has gotten riskier - Politico",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2t5ZlFLc2dacGFzZHBkM0VlVG9fOEhUcmp4TmdYTGx1b2lDNlZGamN5bWQ5V09PTDljZnFFMUFhaE9UczJsZmZjVEFWNGVNdWJHWmdlaGJRc2xZd25nLU1uNkFEcDl3WklseFVMZ2V0aUcwQmJTbXNJdUZBR3RhX2lsT3NnRjcxcHlveA?oc=5",
+   "ts": "Mon, 30 Nov 2026 22:59:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yNV9BMmRqWUMxV0ZaNFpYSDRvRENVQXEwQ05hdWlsYU4xRDJUYXNxaTl4SnkzTzExem5XMmktVHlWbUJUZFJuZTNIQWQ4aUVXV3NCQUc5WmdhamxBRGd4MWIwUVFhVl9Rbll5aHg4NlhQT3pZSFFxLTZR0gF_QVVfeXFMUFkxemxUYTU5d25XbFFzSVdyV0VKYzVQUXBHeWROMERsakl5dHNlT29VTlhqampXQWROMDFmZjZ6bTBzY2ZHMUR3MVJOLTczdWtiWkRCcFVpQ0V0cFVFREh2bzBUOHp4WldTYk9zaF9vNXBDanQxTG4tbWlFSDZJMA?oc=5",
+   "ts": "Mon, 30 Nov 2026 22:02:52 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China’s Exports in 2026: What the Latest Customs Data Reveal for Businesses - China Briefing",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmlhSVFIQS1jNDVjaFpvT3BJbnZBTkJSQnlMbHhZS1dkTTd0dWl1amdlR014dkxiWWVEZzFSVkFYTGpScE82dTBZWUU0eDBOV2ZUR3pXLTFGdHhkTUkzdk1RcjhhX0liRHlrRE9kYnZJYW11TXQ1N0tVRlBYNHA0RnlBSmsxbzA3dnRQbjVZUWZpNTVfODU0a21XVE45SmQzVk9seHJDaWJNV0ZFME40?oc=5",
+   "ts": "Wed, 02 Dec 2026 18:31:55 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US Copper Imports Plunge as Trade Flows Shift Toward China - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX1pTYzNHRE9EdGtsTi1LU3NZTGJtWW5ES1hodWNWQXZMWmxNYXJSSWx0bzJyUnAzRVlMb19nRWxaVFlTbm04aDI0MmtVMzBSbTNIUmpvRktVaGo4aHhlLU1TNFQ2bkVRS2drWHZySm5YMzFfSXpER0JfQ1dUZ1FBZXVvQXZDMU9vTVlOM0NwUTltY2Z3ZEtrNVR0dWMwYU5hTmFtWVREeTh5akRZNl9F?oc=5",
+   "ts": "Wed, 02 Dec 2026 18:39:05 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China and the EU risk an ‘industrial policy arms race’. How can they avoid it? - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0ZMTmtpcmxJUS0zWEYzcG03ZnVsWVRNeThwS0VnVHo1QW9BaTM1bnpqdUpSZnl5LWF2Uk42MGF1a3hqOVFTWGNscHFCZnBpNS00LU9ITTByR0hzZ2lqUEJBQnU1WU0zVHdSSVQ4ZkdZd0ZQY3BoVEJSckEweXhHRlh2cmdUa1ZBQUM4am8xQkJsMHNhZU03emp0MjRuNHZWNHE4aGdHdkFkdmR6MkdWZTZjMXhfNDN6bWRHN2V4ZDAtajVOenfSAcYBQVVfeXFMTjF1aTZSc2lIUGxsZjNVVm9hTzB6eWx3QWJZY0hBbHRuYk9mTFpnZ0xQZEVxRTZMbEJSQVNuVEtTRTgxRTdEZEVZMUxNNHo4TGV2YmFOcXpoV0pMbDdXQnZ1dkxSM0U1WFRSZkVfRTQ3VTgybml3U3ExRzBqMVVMdGdDejlZVjRVdWVTSENySnRuclBGMi16aHVWQW1jRHd6UTlHd3ZQWVhXUVg5aDByU0xrTktWd0ZLMkZiYnRqbW56ZktiVnVR?oc=5",
+   "ts": "Thu, 03 Dec 2026 07:00:16 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "United States Warns of Heightened Risks for American Businesses Operating in or Doing Business with China - U.S. Embassy in Singapore (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON01HOFhwalFYZ0pjanZZd1g4MXNqS0dCTWVheUNZS2UyTjNsb1pTcjduRF83UU9MY2tZdFBuUjBoaHk5aVpTbDF0ZHQzYjU0NllXLUdLMXVkRFJzNGhMTnFKUzlQQzR4QUpMNWt4ckNjX3VobFNVVy1MQTdHekQyazRUbHJGZF9YN2E0TDFWN3hvYlFhVTRnLXhDSVZ0bGxUT3FvNkd6OHQ3YUFXM2dkbFp1SG9kQVBZVkwzeWp6bWxvVU5oM0h0Y0dVZw?oc=5",
+   "ts": "Tue, 01 Dec 2026 05:57:42 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "First Thing Today | U.S.-China trade tensions on the rise - Pro Farmer",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRHVndTFhWkFucHB4T25iVjVPNXhIUXhxZTE0a0RPX1pKQzAzbllJMmlyQlloaUtXM0VvZE5tR2k4ZjI0OE52YW5oTTVTel8zdXF1U0t3R1ZveGFnX2dNYWtHVGdoODBRZjh5MW5rYmJqQ2lTamxMVXNtQ2I0MVJNTXBiZHA0dGxIalowYkZQLTBVZlktNzJ2Vkt0azQ?oc=5",
+   "ts": "Tue, 01 Dec 2026 17:14:14 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Bargaining With a Giant: Lessons from Canada’s Trade Fight with the United States - The SAIS Review of International Affairs",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSFNrZ2FSTUpFZmpNM01DdzEyNmJ5S1hLNXlVbWJkSXpjdkphc3k3LU1RTjAzNC1VMW5KN0dZVTNqRnJWYjB3ZXN0ZERPVEd2X21INnNuRkR4cEJjNDd2bDVDRzREdzZJdHhxV015YVlYXzhsdHRwUHV6S0hEbUc1cEJPZG9qMXJVWDNIekc1TFduNnMzQlNyNEJUaUZxOGpBODBwVlZneGd1dFJ0TjQ4d3Fn?oc=5",
+   "ts": "Tue, 01 Dec 2026 04:34:59 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Kazakhstan Seeks Deeper Trade and Transport Ties With China, Proposes Regional Logistics Strategy - The Astana Times",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLVEyTjdqeWg1REVFLUdjbElLMThqSlNZVW5zOFd5S0tCTC1DQ0tZS2xFeE1VZ2M4V2UtaHExQzdielUwZ1ZZMUgzU1N4TnQtU0k2ZGVLdEpFam0tVXFHSW95aFdwMUVscmNLYjlYczcxcDN1ZUNhb3dTc3duWmhmQ1I1S2NyTkFzbkxKWjRwZFJZS0FXeGlNNWIwUFBjQkNFc2M5QUhKR2RwSEVFLWFFY0N2NS1YZ1VkLXJQbjh0Yk1yeThDYWhlUA?oc=5",
+   "ts": "Thu, 03 Dec 2026 08:37:31 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Copper Trade Flow Flips to China From U.S. - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcXVKWi1DXzNBS2lyQnJBMFRCS0lrQVZtTndVMkRLajNHVEwwSmQza3dtQmd0VEhOUlV1cnFNZy05VDZNbzFUYjB2QV9mRi14bXNkTnhFUXB5YU10VTBFbDFZR0VOOWM3ZzVQTEpPRGthM0dESGg2djhJVmFoZVNKUEdkbXdoS1lNUEE5WlhFbXQ?oc=5",
+   "ts": "Tue, 01 Dec 2026 12:10:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Canada may one day thank Trump, envoy says - Politico",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWDhsRGV4cEFjd3FoUVNlMVhMSFhjekhteXpmcGRBZnh4cUd6TjMtYnFheS1VWnpBdnRUWmNkOGdZckxqSjFyd3pTZnJkSHEwOEtrb2FNMkdLMVNVUGNNNFItdTRxY0p0LVZYbTZtSU9pcm1qb3JMd3FGbjZvOEg5ME95LVNFOHBXTTc1Z0FZSTVvS1N2Q2c?oc=5",
+   "ts": "Wed, 02 Dec 2026 20:39:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
+   "ts": "Tue, 01 Dec 2026 00:42:35 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "The Hottest Trade Is to Ship Tons of Copper From the U.S. to China - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWxfUmhoLWZkeGVfM2llLUhfTEFoNVBVZnUyRHQ2UGF2MjVEZnNXa2hfSU5NNXd4cFhrVHpobmF1UW1JOWtqRlNJaHRFNW1mUXBZU0RBRG9zY2plME5Va2hrMUotTXB5ZHlxWHptdmxQeDFCWmJYLTZUV0JkaHVTeC10VVNReldMODNSbHlDc2dsTjdUV2JHT2tGcEQ2eE9OcjRwVWw4Yjh2NFd6ekxUTVlCVEphNW81blNRUS0ydw?oc=5",
+   "ts": "Mon, 30 Nov 2026 18:22:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US Warns of Growing Risks for American Firms in China - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1RWX1VFX2t2UXZKNWVWZWpOeTNCR1BmdEJpRldxVW1NSkpoWGo4ZHlDZ1dlc0VRZGZRV1p5a29KTHpHbmRreVpMVUlRVHJGaml3Qm1tb0RTU0RiNkRyc3djLWROSFZSeFpxMzlDbVlUWElCTkFTb0tYZmRpekluNVBIbUVhSHRhNUU4TnVoQkR5NHpUQVR2Y2RPcWxJR3JSZnJIMkNiZ1kza3hLWnVZOTBybVkxdw?oc=5",
+   "ts": "Tue, 01 Dec 2026 01:25:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US Takes Rare Step of Warning Companies on China Business Climate - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUmVaeGFwVF80S0pfRHhkOVhaSXZuN3pyaW5ZR0dCbC1KVDE1Z2JwTDhiRnBLU3lrY2RVWkNoTHJoZnpUZmhqcTZKQ1ozTXpLeVdpR3RzMzhyZkN0Wkk2bHFUOGZtMlB5WUwxOUJGYlhQWWtwWURpX1B2Y2xRU09leGdWOA?oc=5",
+   "ts": "Tue, 01 Dec 2026 12:00:01 GMT"
   }
  ]
 }

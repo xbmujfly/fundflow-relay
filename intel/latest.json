@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T00:30:20Z",
+ "ts": "2026-12-03T00:45:20Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -376,15 +377,15 @@
   },
   {
    "src": "gnews",
-   "title": "US and Mexico closing in on interim trade deal - Politico",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVm94c2JrOWkyR2dOOTRieHZ0YWhRa3RlYVh4OFBFT2cxaUQxMnZpamQ5aFhTUzhnNWhJTG94RmtLd19COFVrdWJ5b2xpNGI5RE02RmtOTnY3WVpVR3J1NkFhME82X2NxcldJdXU1dURQcjIxWEJHZlAwN01WUEQwZXB0UFpJQ0ZEVHNZYTBWSlR1aFZ2VEdYQ3lpdjdJQQ?oc=5",
-   "ts": "Wed, 02 Dec 2026 15:26:00 GMT"
+   "title": "China’s Exports in 2026: What the Latest Customs Data Reveal for Businesses - China Briefing",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmlhSVFIQS1jNDVjaFpvT3BJbnZBTkJSQnlMbHhZS1dkTTd0dWl1amdlR014dkxiWWVEZzFSVkFYTGpScE82dTBZWUU0eDBOV2ZUR3pXLTFGdHhkTUkzdk1RcjhhX0liRHlrRE9kYnZJYW11TXQ1N0tVRlBYNHA0RnlBSmsxbzA3dnRQbjVZUWZpNTVfODU0a21XVE45SmQzVk9seHJDaWJNV0ZFME40?oc=5",
+   "ts": "Wed, 02 Dec 2026 18:31:55 GMT"
   },
   {
    "src": "gnews",
-   "title": "China’s Exports in 2026: Customs Data, Key Trends for Businesses - China Briefing",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmlhSVFIQS1jNDVjaFpvT3BJbnZBTkJSQnlMbHhZS1dkTTd0dWl1amdlR014dkxiWWVEZzFSVkFYTGpScE82dTBZWUU0eDBOV2ZUR3pXLTFGdHhkTUkzdk1RcjhhX0liRHlrRE9kYnZJYW11TXQ1N0tVRlBYNHA0RnlBSmsxbzA3dnRQbjVZUWZpNTVfODU0a21XVE45SmQzVk9seHJDaWJNV0ZFME40?oc=5",
-   "ts": "Wed, 02 Dec 2026 18:31:55 GMT"
+   "title": "Trump administration warns US companies that China has gotten riskier - Politico",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2t5ZlFLc2dacGFzZHBkM0VlVG9fOEhUcmp4TmdYTGx1b2lDNlZGamN5bWQ5V09PTDljZnFFMUFhaE9UczJsZmZjVEFWNGVNdWJHWmdlaGJRc2xZd25nLU1uNkFEcDl3WklseFVMZ2V0aUcwQmJTbXNJdUZBR3RhX2lsT3NnRjcxcHlveA?oc=5",
+   "ts": "Mon, 30 Nov 2026 22:59:00 GMT"
   },
   {
    "src": "gnews",
@@ -430,15 +431,15 @@
   },
   {
    "src": "gnews",
-   "title": "United States Warns of Heightened Risks for American Businesses Operating in or Doing Business with China - U.S. Embassy in Singapore (.gov)",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON01HOFhwalFYZ0pjanZZd1g4MXNqS0dCTWVheUNZS2UyTjNsb1pTcjduRF83UU9MY2tZdFBuUjBoaHk5aVpTbDF0ZHQzYjU0NllXLUdLMXVkRFJzNGhMTnFKUzlQQzR4QUpMNWt4ckNjX3VobFNVVy1MQTdHekQyazRUbHJGZF9YN2E0TDFWN3hvYlFhVTRnLXhDSVZ0bGxUT3FvNkd6OHQ3YUFXM2dkbFp1SG9kQVBZVkwzeWp6bWxvVU5oM0h0Y0dVZw?oc=5",
-   "ts": "Tue, 01 Dec 2026 05:57:42 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Copper Trade Flow Flips to China From U.S. - WSJ",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcXVKWi1DXzNBS2lyQnJBMFRCS0lrQVZtTndVMkRLajNHVEwwSmQza3dtQmd0VEhOUlV1cnFNZy05VDZNbzFUYjB2QV9mRi14bXNkTnhFUXB5YU10VTBFbDFZR0VOOWM3ZzVQTEpPRGthM0dESGg2djhJVmFoZVNKUEdkbXdoS1lNUEE5WlhFbXQ?oc=5",
    "ts": "Tue, 01 Dec 2026 12:10:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US and Mexico closing in on interim trade deal - Politico",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVm94c2JrOWkyR2dOOTRieHZ0YWhRa3RlYVh4OFBFT2cxaUQxMnZpamQ5aFhTUzhnNWhJTG94RmtLd19COFVrdWJ5b2xpNGI5RE02RmtOTnY3WVpVR3J1NkFhME82X2NxcldJdXU1dURQcjIxWEJHZlAwN01WUEQwZXB0UFpJQ0ZEVHNZYTBWSlR1aFZ2VEdYQ3lpdjdJQQ?oc=5",
+   "ts": "Wed, 02 Dec 2026 15:26:00 GMT"
   },
   {
    "src": "gnews",
@@ -457,126 +458,6 @@
    "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
    "ts": "Tue, 01 Dec 2026 00:42:35 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "Eisenkot and Netanyahu trade accusations as clock ticks on forming a new government in Israel – KTBB News , Weather , Talk",
-   "url": "https://ktbb.com/post/?p=1566103",
-   "ts": "20261202T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "McCaul Calls Chip Sales To China Borderline Treason",
-   "url": "https://590kqnt.iheart.com/content/2026-12-02-mccaul-calls-chip-sales-to-china-borderline-treason/",
-   "ts": "20261202T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump Administration Defines Ultra - Processed Food , Rolls Out Updated School Meal Guidelines",
-   "url": "https://993thebuzz.iheart.com/content/2026-12-02-trump-administration-defines-ultra-processed-food-rolls-out-updated-school-meal-guidelines/",
-   "ts": "20261202T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Judge : Fort Hood gunman firing squad execution can proceed",
-   "url": "https://jcpost.com/posts/3119801a-a6cc-4a1d-8917-b829aa710060",
-   "ts": "20261202T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Fort Hood gunman Nidal Hasan execution by firing squad can proceed , US appeals court rules",
-   "url": "https://www.clickorlando.com/news/national/2026/12/02/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules/",
-   "ts": "20261202T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "U . S . appeals court allows execution of Fort Hood shooter to proceed",
-   "url": "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
-   "ts": "20261202T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Study : Immigrant households average $13K in welfare , 76 % more than native - born",
-   "url": "https://www.hometownregister.com/news/national/study-immigrant-households-average-13k-in-welfare-76-more-than-native-born/article_8624e55a-e3cc-559e-9244-39d4e447d8b8.html",
-   "ts": "20261202T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US appeals court allows Fort Hood gunman Nidal Hasan execution to proceed , reversing judge order",
-   "url": "https://www.wcnc.com/article/news/nation-world/us-appeals-court-allows-fort-hood-gunman-nidal-hasans-execution-to-proceed/507-91ee70ea-a7a5-410c-bbfb-72eba48634b9",
-   "ts": "20261202T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "El - Sayed Comments After Mosques Go Up in Flames in Texas :  Hateful  ",
-   "url": "https://www.newsweek.com/el-sayed-comments-after-mosques-go-up-in-flames-in-texas-hateful-12785427",
-   "ts": "20261202T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump Administration Defines Ultra - Processed Food , Rolls Out Updated School Meal Guidelines",
-   "url": "https://hallelujahfm.iheart.com/content/2026-12-02-trump-administration-defines-ultra-processed-food-rolls-out-updated-school-meal-guidelines/",
-   "ts": "20261202T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Extremism , antisemitism , far - right , white supremacists | Homeland Security Newswire",
-   "url": "https://www.homelandsecuritynewswire.com/dr20261202-zio-what-you-need-to-know",
-   "ts": "20261202T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Nvidia Huang faces widening inquiry as livid legislators demand answers",
-   "url": "https://www.eveningnews24.co.uk/news/national/26784262.nvidias-huang-faces-widening-inquiry-livid-legislators-demand-answers/",
-   "ts": "20261202T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Liberals RAGE at Trump promise to  clean up  Virginia county after report about illegal alien murderers",
-   "url": "https://www.theblaze.com/news/trump-threat-fairfax-county-illegal",
-   "ts": "20261202T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US appeals court allows execution of Fort Hood shooter to proceed",
-   "url": "https://www.abc.net.au/news/2026-12-03/fort-hood-execution-nidal-hasan-us-appeals-court-approves/107455278",
-   "ts": "20261202T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Fort Hood gunman Nidal Hasan execution by firing squad can proceed , US appeals court rules",
-   "url": "https://www.mainlinemedianews.com/2026/12/02/fort-hood-shooting-execution-appeals-court/",
-   "ts": "20261202T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Several migrants deported by US to Central African Republic injured in building fire – KTBB News , Weather , Talk",
-   "url": "https://ktbb.com/post/?p=1566031",
-   "ts": "20261202T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Appeals court lifts Fort Hood shooter Nidal Hasan execution stay",
-   "url": "https://www.kmbc.com/article/federal-appeals-court-overturns-stay-of-execution-for-fort-hood-shooter-nidal-hasan/74593608",
-   "ts": "20261202T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Nvidia Huang faces widening inquiry as livid legislators demand answers",
-   "url": "https://www.bracknellnews.co.uk/news/national/26784262.nvidias-huang-faces-widening-inquiry-livid-legislators-demand-answers/",
-   "ts": "20261202T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Fort Hood gunman Nidal Hasan execution by firing squad can proceed , US appeals court rules",
-   "url": "https://abc11.com/story/fort-hood-gunman-nidal-hasans-execution-firing-squad-can-proceed-us-appeals-court-rules/20111609/",
-   "ts": "20261202T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Senate unanimously approves Epstein Files Transparency Act II",
-   "url": "https://www.kcci.com/article/senate-unanimously-approves-epstein-files-transparency-act-ii/74592767",
-   "ts": "20261202T233000Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T11:00:23Z",
+ "ts": "2026-12-03T11:15:19Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -359,12 +359,6 @@
   },
   {
    "src": "gnews",
-   "title": "At Yeutter event, VanGrasstek explains historical factors shaping U.S.-China trade relations - IANR News",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWW0tV2ZpbEZzeHo0U1NfMXp3VVI3bFpNYS0zeGhpQUZjdUpIRXFsQ2d5NTVGNW1LbmRMNlUzUmdLNTFoUnUyQWxZNGVXLUtJR3Z3Q010Ukk4Ymx1ZnlCNzBTZG1xaGhSczhLalFnSnJraXlCSEpDZnFTUVJUZFVIV2JXcTkzaE5DOXVYZHUtak53a0dTXzVyOTZXVUVhZzV4ekN3MlY3N0lMS1NzaXAwd3ZfUUJIa3U3T3V0LWNnWQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 17:38:01 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Hot Topics in International Trade - December 2026 - The Two Faces of China – The Xi Economy, Economic Malaise and the Tech Race to the Top - JD Supra",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd29td1RQNTlad2wwTE1vV3dZazV6UnMwRjBVdk1uRUlXckRpNGYyVWE1Y00zZUFUeG9WRFJ6YTdsVEMxV3B4dUFKbDM3TzU1NzEyNkFvMnNRU1g0Z3RHcVZ5d3NITzRQTnl4MnYzcmhjZ0hMU3dSR25RcHBaOHZJU3NB?oc=5",
    "ts": "Thu, 03 Dec 2026 02:28:23 GMT"
@@ -383,21 +377,9 @@
   },
   {
    "src": "gnews",
-   "title": "Spillovers of the US-China Trade War - National Bureau of Economic Research | NBER",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRXhtN1dkTGlJb1NNV19RTEJBTnpOcS03ZW1GaG9DZ0pJRGp3bURuTWZ1RVZtQnVsaUtPVlR2MXBmYUR3TlBBX2hieXBvMUo1UWJ2eTh1YW5KcjlIbVVHaERCYjJEeXM4clJZbjNuTUh1QQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 13:06:56 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses - CNBC",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yNV9BMmRqWUMxV0ZaNFpYSDRvRENVQXEwQ05hdWlsYU4xRDJUYXNxaTl4SnkzTzExem5XMmktVHlWbUJUZFJuZTNIQWQ4aUVXV3NCQUc5WmdhamxBRGd4MWIwUVFhVl9Rbll5aHg4NlhQT3pZSFFxLTZR0gF_QVVfeXFMUFkxemxUYTU5d25XbFFzSVdyV0VKYzVQUXBHeWROMERsakl5dHNlT29VTlhqampXQWROMDFmZjZ6bTBzY2ZHMUR3MVJOLTczdWtiWkRCcFVpQ0V0cFVFREh2bzBUOHp4WldTYk9zaF9vNXBDanQxTG4tbWlFSDZJMA?oc=5",
    "ts": "Mon, 30 Nov 2026 22:02:52 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
-   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -413,15 +395,33 @@
   },
   {
    "src": "gnews",
-   "title": "China and the EU risk an ‘industrial policy arms race’. How can they avoid it? - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0ZMTmtpcmxJUS0zWEYzcG03ZnVsWVRNeThwS0VnVHo1QW9BaTM1bnpqdUpSZnl5LWF2Uk42MGF1a3hqOVFTWGNscHFCZnBpNS00LU9ITTByR0hzZ2lqUEJBQnU1WU0zVHdSSVQ4ZkdZd0ZQY3BoVEJSckEweXhHRlh2cmdUa1ZBQUM4am8xQkJsMHNhZU03emp0MjRuNHZWNHE4aGdHdkFkdmR6MkdWZTZjMXhfNDN6bWRHN2V4ZDAtajVOenfSAcYBQVVfeXFMTjF1aTZSc2lIUGxsZjNVVm9hTzB6eWx3QWJZY0hBbHRuYk9mTFpnZ0xQZEVxRTZMbEJSQVNuVEtTRTgxRTdEZEVZMUxNNHo4TGV2YmFOcXpoV0pMbDdXQnZ1dkxSM0U1WFRSZkVfRTQ3VTgybml3U3ExRzBqMVVMdGdDejlZVjRVdWVTSENySnRuclBGMi16aHVWQW1jRHd6UTlHd3ZQWVhXUVg5aDByU0xrTktWd0ZLMkZiYnRqbW56ZktiVnVR?oc=5",
-   "ts": "Thu, 03 Dec 2026 07:00:16 GMT"
+   "title": "US issues advisory saying China is riskier for business - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5",
+   "ts": "Tue, 01 Dec 2026 09:26:43 GMT"
   },
   {
    "src": "gnews",
    "title": "United States Warns of Heightened Risks for American Businesses Operating in or Doing Business with China - U.S. Embassy in Singapore (.gov)",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON01HOFhwalFYZ0pjanZZd1g4MXNqS0dCTWVheUNZS2UyTjNsb1pTcjduRF83UU9MY2tZdFBuUjBoaHk5aVpTbDF0ZHQzYjU0NllXLUdLMXVkRFJzNGhMTnFKUzlQQzR4QUpMNWt4ckNjX3VobFNVVy1MQTdHekQyazRUbHJGZF9YN2E0TDFWN3hvYlFhVTRnLXhDSVZ0bGxUT3FvNkd6OHQ3YUFXM2dkbFp1SG9kQVBZVkwzeWp6bWxvVU5oM0h0Y0dVZw?oc=5",
    "ts": "Tue, 01 Dec 2026 05:57:42 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China and the EU risk an ‘industrial policy arms race’. How can they avoid it? - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0ZMTmtpcmxJUS0zWEYzcG03ZnVsWVRNeThwS0VnVHo1QW9BaTM1bnpqdUpSZnl5LWF2Uk42MGF1a3hqOVFTWGNscHFCZnBpNS00LU9ITTByR0hzZ2lqUEJBQnU1WU0zVHdSSVQ4ZkdZd0ZQY3BoVEJSckEweXhHRlh2cmdUa1ZBQUM4am8xQkJsMHNhZU03emp0MjRuNHZWNHE4aGdHdkFkdmR6MkdWZTZjMXhfNDN6bWRHN2V4ZDAtajVOenfSAcYBQVVfeXFMTjF1aTZSc2lIUGxsZjNVVm9hTzB6eWx3QWJZY0hBbHRuYk9mTFpnZ0xQZEVxRTZMbEJSQVNuVEtTRTgxRTdEZEVZMUxNNHo4TGV2YmFOcXpoV0pMbDdXQnZ1dkxSM0U1WFRSZkVfRTQ3VTgybml3U3ExRzBqMVVMdGdDejlZVjRVdWVTSENySnRuclBGMi16aHVWQW1jRHd6UTlHd3ZQWVhXUVg5aDByU0xrTktWd0ZLMkZiYnRqbW56ZktiVnVR?oc=5",
+   "ts": "Thu, 03 Dec 2026 07:00:16 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "First Thing Today | U.S.-China trade tensions on the rise - Pro Farmer",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRHVndTFhWkFucHB4T25iVjVPNXhIUXhxZTE0a0RPX1pKQzAzbllJMmlyQlloaUtXM0VvZE5tR2k4ZjI0OE52YW5oTTVTel8zdXF1U0t3R1ZveGFnX2dNYWtHVGdoODBRZjh5MW5rYmJqQ2lTamxMVXNtQ2I0MVJNTXBiZHA0dGxIalowYkZQLTBVZlktNzJ2Vkt0azQ?oc=5",
+   "ts": "Tue, 01 Dec 2026 17:14:14 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US issues rare warning over risks of doing business in China - BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XRkwwX3BmMGlNcFNLSjVQWGQ3LThnSkJXendTRFZTR2tfcTFpX2gtRXFwTmhNNG1meDFocmhkT01aQkY5WlRCWWdab1dseFFtSUVHUEo3U1hHajQ?oc=5",
+   "ts": "Tue, 01 Dec 2026 01:55:03 GMT"
   },
   {
    "src": "gnews",
@@ -434,12 +434,6 @@
    "title": "Canada may one day thank Trump, envoy says - Politico",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWDhsRGV4cEFjd3FoUVNlMVhMSFhjekhteXpmcGRBZnh4cUd6TjMtYnFheS1VWnpBdnRUWmNkOGdZckxqSjFyd3pTZnJkSHEwOEtrb2FNMkdLMVNVUGNNNFItdTRxY0p0LVZYbTZtSU9pcm1qb3JMd3FGbjZvOEg5ME95LVNFOHBXTTc1Z0FZSTVvS1N2Q2c?oc=5",
    "ts": "Wed, 02 Dec 2026 20:39:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
-   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -458,6 +452,12 @@
    "title": "US Warns of Growing Risks for American Firms in China - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1RWX1VFX2t2UXZKNWVWZWpOeTNCR1BmdEJpRldxVW1NSkpoWGo4ZHlDZ1dlc0VRZGZRV1p5a29KTHpHbmRreVpMVUlRVHJGaml3Qm1tb0RTU0RiNkRyc3djLWROSFZSeFpxMzlDbVlUWElCTkFTb0tYZmRpekluNVBIbUVhSHRhNUU4TnVoQkR5NHpUQVR2Y2RPcWxJR3JSZnJIMkNiZ1kza3hLWnVZOTBybVkxdw?oc=5",
    "ts": "Tue, 01 Dec 2026 01:25:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US Takes Rare Step of Warning Companies on China Business Climate - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUmVaeGFwVF80S0pfRHhkOVhaSXZuN3pyaW5ZR0dCbC1KVDE1Z2JwTDhiRnBLU3lrY2RVWkNoTHJoZnpUZmhqcTZKQ1ozTXpLeVdpR3RzMzhyZkN0Wkk2bHFUOGZtMlB5WUwxOUJGYlhQWWtwWURpX1B2Y2xRU09leGdWOA?oc=5",
+   "ts": "Tue, 01 Dec 2026 12:00:01 GMT"
   }
  ]
 }

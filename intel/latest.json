@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T07:15:20Z",
+ "ts": "2026-12-03T07:30:19Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -353,21 +352,21 @@
   },
   {
    "src": "gnews",
-   "title": "China's role in the world trading system: An assessment on the 25th anniversary of China joining the WTO - Peterson Institute for International Economics",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFg5dVBnalpZcFNRdEEyTG94cExIRnlURENKRHVVM3ZHTW5QN21RWTlVY2RObEJOdlJkQkdncWQ3aVBjM1pFaFpkclNGRVlGXzVKZ24yWGdXT29ZOUlmR2RXVkpZZHQxRkhHdlBPZW5aY24yT2lGRWtxdFpyN1lxdUhjMmN5V2toanduUmJra1FtdzBPMjNoMGUyWURxb3VGa1czd0ZvU3U1TTJub3ZEYnpPQks1MlFG?oc=5",
-   "ts": "Tue, 01 Dec 2026 16:08:57 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Hot Topics in International Trade - December 2026 - The Two Faces of China – The Xi Economy, Economic Malaise and the Tech Race to the Top - JD Supra",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd29td1RQNTlad2wwTE1vV3dZazV6UnMwRjBVdk1uRUlXckRpNGYyVWE1Y00zZUFUeG9WRFJ6YTdsVEMxV3B4dUFKbDM3TzU1NzEyNkFvMnNRU1g0Z3RHcVZ5d3NITzRQTnl4MnYzcmhjZ0hMU3dSR25RcHBaOHZJU3NB?oc=5",
    "ts": "Thu, 03 Dec 2026 02:28:23 GMT"
   },
   {
    "src": "gnews",
-   "title": "Canada taking Trump's threat of new tariffs seriously, negotiator says - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTE1NTXA5SWczTWNnUTRfdGFkZ05zYWQ2bmtMTjlYTlQ4TUY5VHpsWk92blFacFFlN3hVQ0gwVXNnQTNlU2ROWFUycTNHbUJ5bjJnTHQ3R2ZyQUpKZmRIa2lDSmY4SDhmSmc1d19VMkFxeEw0ZXljRm5kd21teE1ZWG1OQlFDM1NwZDJ6QWRjOHc3WVZ1djN5Nm95TncwVHNHOEc2S2N4MDRrY1BsVndESnBvNHpiRzV0Zmc?oc=5",
-   "ts": "Wed, 02 Dec 2026 15:26:00 GMT"
+   "title": "China's role in the world trading system: An assessment on the 25th anniversary of China joining the WTO - Peterson Institute for International Economics",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFg5dVBnalpZcFNRdEEyTG94cExIRnlURENKRHVVM3ZHTW5QN21RWTlVY2RObEJOdlJkQkdncWQ3aVBjM1pFaFpkclNGRVlGXzVKZ24yWGdXT29ZOUlmR2RXVkpZZHQxRkhHdlBPZW5aY24yT2lGRWtxdFpyN1lxdUhjMmN5V2toanduUmJra1FtdzBPMjNoMGUyWURxb3VGa1czd0ZvU3U1TTJub3ZEYnpPQks1MlFG?oc=5",
+   "ts": "Tue, 01 Dec 2026 16:08:57 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China’s Exports in 2026: What the Latest Customs Data Reveal for Businesses - China Briefing",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmlhSVFIQS1jNDVjaFpvT3BJbnZBTkJSQnlMbHhZS1dkTTd0dWl1amdlR014dkxiWWVEZzFSVkFYTGpScE82dTBZWUU0eDBOV2ZUR3pXLTFGdHhkTUkzdk1RcjhhX0liRHlrRE9kYnZJYW11TXQ1N0tVRlBYNHA0RnlBSmsxbzA3dnRQbjVZUWZpNTVfODU0a21XVE45SmQzVk9seHJDaWJNV0ZFME40?oc=5",
+   "ts": "Wed, 02 Dec 2026 18:31:55 GMT"
   },
   {
    "src": "gnews",
@@ -383,21 +382,9 @@
   },
   {
    "src": "gnews",
-   "title": "China’s Exports in 2026: What the Latest Customs Data Reveal for Businesses - China Briefing",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmlhSVFIQS1jNDVjaFpvT3BJbnZBTkJSQnlMbHhZS1dkTTd0dWl1amdlR014dkxiWWVEZzFSVkFYTGpScE82dTBZWUU0eDBOV2ZUR3pXLTFGdHhkTUkzdk1RcjhhX0liRHlrRE9kYnZJYW11TXQ1N0tVRlBYNHA0RnlBSmsxbzA3dnRQbjVZUWZpNTVfODU0a21XVE45SmQzVk9seHJDaWJNV0ZFME40?oc=5",
-   "ts": "Wed, 02 Dec 2026 18:31:55 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "First Thing Today | U.S.-China trade tensions on the rise - Pro Farmer",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRHVndTFhWkFucHB4T25iVjVPNXhIUXhxZTE0a0RPX1pKQzAzbllJMmlyQlloaUtXM0VvZE5tR2k4ZjI0OE52YW5oTTVTel8zdXF1U0t3R1ZveGFnX2dNYWtHVGdoODBRZjh5MW5rYmJqQ2lTamxMVXNtQ2I0MVJNTXBiZHA0dGxIalowYkZQLTBVZlktNzJ2Vkt0azQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 17:14:14 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Bargaining With a Giant: Lessons from Canada’s Trade Fight with the United States - The SAIS Review of International Affairs",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSFNrZ2FSTUpFZmpNM01DdzEyNmJ5S1hLNXlVbWJkSXpjdkphc3k3LU1RTjAzNC1VMW5KN0dZVTNqRnJWYjB3ZXN0ZERPVEd2X21INnNuRkR4cEJjNDd2bDVDRzREdzZJdHhxV015YVlYXzhsdHRwUHV6S0hEbUc1cEJPZG9qMXJVWDNIekc1TFduNnMzQlNyNEJUaUZxOGpBODBwVlZneGd1dFJ0TjQ4d3Fn?oc=5",
-   "ts": "Tue, 01 Dec 2026 04:34:59 GMT"
+   "title": "US issues advisory saying China is riskier for business - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5",
+   "ts": "Mon, 30 Nov 2026 20:08:00 GMT"
   },
   {
    "src": "gnews",
@@ -413,9 +400,39 @@
   },
   {
    "src": "gnews",
-   "title": "Sheep producers ask trade commissioner for four years of tariff relief to rebuild U.S. flocks - Tri-State Livestock News",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQenBqT090SFhJWEhEaV9KVkhTMmszcHJQTGNKQzBQS0RnLTBkVmQ0bnlqdFFZTEJ3OC1QQ3JWR1RDanIwV1pHMFhVcUZKWFdkMDI3dEV2V2lvMFhwWWlkdkx2czZoNmYzTE92WjdLbS1XYUZCVmE2QU9jZ3ZmZzUwQmhjY2hRR0R1cE44OVpnSGR2X1BKMkVWOGpxWlNCbGMxYXc4WVYyeGZjOS1pUTR2bFVwVXZ0S29ncmNj?oc=5",
-   "ts": "Wed, 02 Dec 2026 21:17:05 GMT"
+   "title": "First Thing Today | U.S.-China trade tensions on the rise - Pro Farmer",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRHVndTFhWkFucHB4T25iVjVPNXhIUXhxZTE0a0RPX1pKQzAzbllJMmlyQlloaUtXM0VvZE5tR2k4ZjI0OE52YW5oTTVTel8zdXF1U0t3R1ZveGFnX2dNYWtHVGdoODBRZjh5MW5rYmJqQ2lTamxMVXNtQ2I0MVJNTXBiZHA0dGxIalowYkZQLTBVZlktNzJ2Vkt0azQ?oc=5",
+   "ts": "Tue, 01 Dec 2026 17:14:14 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump Just Targeted 14 Trading Partners With New Tariffs. Getting Rid of Them May Be Harder Than Wall Street Thinks. - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUE4tZERnNHlEX2hzRjZ5dkxobHlxS2N2ZEpkNksxYXZzZDFDMEUwNmhzQVhrMGpHUkxDa3FJSnVrc0xGbWRNYTRNdGRfdEVPQ292QUgzRWIwYXlrMTRpWlVMSUpsNjV4QU5ERy0zLThhTVhsYkMyWkVsdnZWV0NOUnoydDh5TTJqNTdsSXB4ekxqcHZ0ZXZ4RnBJbw?oc=5",
+   "ts": "Wed, 02 Dec 2026 16:36:07 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China and the EU risk an ‘industrial policy arms race’. How can they avoid it? - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0ZMTmtpcmxJUS0zWEYzcG03ZnVsWVRNeThwS0VnVHo1QW9BaTM1bnpqdUpSZnl5LWF2Uk42MGF1a3hqOVFTWGNscHFCZnBpNS00LU9ITTByR0hzZ2lqUEJBQnU1WU0zVHdSSVQ4ZkdZd0ZQY3BoVEJSckEweXhHRlh2cmdUa1ZBQUM4am8xQkJsMHNhZU03emp0MjRuNHZWNHE4aGdHdkFkdmR6MkdWZTZjMXhfNDN6bWRHN2V4ZDAtajVOenfSAcYBQVVfeXFMTjF1aTZSc2lIUGxsZjNVVm9hTzB6eWx3QWJZY0hBbHRuYk9mTFpnZ0xQZEVxRTZMbEJSQVNuVEtTRTgxRTdEZEVZMUxNNHo4TGV2YmFOcXpoV0pMbDdXQnZ1dkxSM0U1WFRSZkVfRTQ3VTgybml3U3ExRzBqMVVMdGdDejlZVjRVdWVTSENySnRuclBGMi16aHVWQW1jRHd6UTlHd3ZQWVhXUVg5aDByU0xrTktWd0ZLMkZiYnRqbW56ZktiVnVR?oc=5",
+   "ts": "Thu, 03 Dec 2026 07:00:16 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US issues rare warning over risks of doing business in China - BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XRkwwX3BmMGlNcFNLSjVQWGQ3LThnSkJXendTRFZTR2tfcTFpX2gtRXFwTmhNNG1meDFocmhkT01aQkY5WlRCWWdab1dseFFtSUVHUEo3U1hHajQ?oc=5",
+   "ts": "Tue, 01 Dec 2026 01:55:03 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Bargaining With a Giant: Lessons from Canada’s Trade Fight with the United States - The SAIS Review of International Affairs",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSFNrZ2FSTUpFZmpNM01DdzEyNmJ5S1hLNXlVbWJkSXpjdkphc3k3LU1RTjAzNC1VMW5KN0dZVTNqRnJWYjB3ZXN0ZERPVEd2X21INnNuRkR4cEJjNDd2bDVDRzREdzZJdHhxV015YVlYXzhsdHRwUHV6S0hEbUc1cEJPZG9qMXJVWDNIekc1TFduNnMzQlNyNEJUaUZxOGpBODBwVlZneGd1dFJ0TjQ4d3Fn?oc=5",
+   "ts": "Tue, 01 Dec 2026 04:34:59 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "EU quotas on hybrid cars come into force following China trade deal - Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ1lCQkpLb0paY0NoR0RNVWloeFNjSGFNS3Z0U3kyY2JqZ0dOT0xGdGdobGE0ajJubzl2Qk1fM1Y4eDhrQ2FLUHZ1dFRUcDJCNDdYS2RKZ25iNzJyRC03NVRjTGFQTHZic3RaSXhTV2QxeGxWVmpEWXkxT2UzNlIxeVJVWkpPNE5FSHI3alRKM1JJV1BRWm5fbkIwU2Y0dXFnalZKRUZn?oc=5",
+   "ts": "Tue, 01 Dec 2026 10:41:46 GMT"
   },
   {
    "src": "gnews",
@@ -425,9 +442,9 @@
   },
   {
    "src": "gnews",
-   "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
-   "ts": "Tue, 01 Dec 2026 00:42:35 GMT"
+   "title": "US Warns of Growing Risks for American Firms in China - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1RWX1VFX2t2UXZKNWVWZWpOeTNCR1BmdEJpRldxVW1NSkpoWGo4ZHlDZ1dlc0VRZGZRV1p5a29KTHpHbmRreVpMVUlRVHJGaml3Qm1tb0RTU0RiNkRyc3djLWROSFZSeFpxMzlDbVlUWElCTkFTb0tYZmRpekluNVBIbUVhSHRhNUU4TnVoQkR5NHpUQVR2Y2RPcWxJR3JSZnJIMkNiZ1kza3hLWnVZOTBybVkxdw?oc=5",
+   "ts": "Tue, 01 Dec 2026 01:25:00 GMT"
   },
   {
    "src": "gnews",
@@ -437,27 +454,129 @@
   },
   {
    "src": "gnews",
-   "title": "US Warns of Growing Risks for American Firms in China - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1RWX1VFX2t2UXZKNWVWZWpOeTNCR1BmdEJpRldxVW1NSkpoWGo4ZHlDZ1dlc0VRZGZRV1p5a29KTHpHbmRreVpMVUlRVHJGaml3Qm1tb0RTU0RiNkRyc3djLWROSFZSeFpxMzlDbVlUWElCTkFTb0tYZmRpekluNVBIbUVhSHRhNUU4TnVoQkR5NHpUQVR2Y2RPcWxJR3JSZnJIMkNiZ1kza3hLWnVZOTBybVkxdw?oc=5",
-   "ts": "Tue, 01 Dec 2026 01:25:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Beijing Thinks It Has Trump Handled. It’s About to Learn His Limits. - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNE9MeDRLZXVqM1dqdDdLR1FPYnBSZWxlX2xQU2JxVmU1MDZUSzU2RHFEdmhCdHZiVUdrRjhmNEV2ZGVKeGlFQjRNZGNyQ1F0NWlzbkdNalZ2dnpCY3g2UHJlOEZzTXVfSnZlNVpJcE52WUJxWTFiOWJfNG15SEFGLWNQZTJFZW1LYjNFdGlBSUpWUXJYak90clpLY2pTa1l2RVNJVHVGZlp2UQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 11:55:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US Takes Rare Step of Warning Companies on China Business Climate - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUmVaeGFwVF80S0pfRHhkOVhaSXZuN3pyaW5ZR0dCbC1KVDE1Z2JwTDhiRnBLU3lrY2RVWkNoTHJoZnpUZmhqcTZKQ1ozTXpLeVdpR3RzMzhyZkN0Wkk2bHFUOGZtMlB5WUwxOUJGYlhQWWtwWURpX1B2Y2xRU09leGdWOA?oc=5",
    "ts": "Tue, 01 Dec 2026 12:00:01 GMT"
   },
   {
-   "src": "gnews",
-   "title": "Trump Administration Issues Blunt Warning About China Commercial Ties - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWE5abTVQRDJUVDFhdTN0blprM1pNWXd0Vlg3X0ZuVDFOdm03ZzUzaDAybHRvVEU0SGlnTWVieXBsZDZiN1dBa0dKOGMxVWZiQnViTHd5eU5xWkM4b1FYRjlhMVRXU2JPT2tuY0F1LTIxS2E5MVhsSWNfLWt2VEI3MVhrNi1TNUxtTEZUdExfeGhJMjhRYVluUUE2Ym9iUFJZTjRnWXdVdGNZWV9sc2Uw?oc=5",
-   "ts": "Mon, 30 Nov 2026 23:07:00 GMT"
+   "src": "gdelt",
+   "title": "Макрона и Мерца поставили перед фактом : Европа получила ответ о переговорах",
+   "url": "https://aif.ru/politics/world/makrona-i-merca-postavili-pered-faktom-evropa-poluchila-otvet-o-peregovorah",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Appeals Court Rules On Fort Hood Terrorist Nidal Hasan Stay Of Execution",
+   "url": "https://whoradio.iheart.com/content/2026-12-02-appeals-court-rules-on-fort-hood-terrorist-nidal-hasans-stay-of-execution/",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "NYT : США в войне с Ираном потеряли 69 дронов стоимостью более $20 млн каждый :: Новости дня / ВЗГЛЯД",
+   "url": "https://vz.ru/news/2026/12/3/1483835.html",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Fort Hood gunman execution by firing squad can proceed , US appeals court rules",
+   "url": "https://www.ludlowadvertiser.co.uk/news/national/26784330.fort-hood-gunmans-execution-firing-squad-can-proceed-us-appeals-court-rules/",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "In Supreme Court gun case arguments , no slam dunk for either side",
+   "url": "https://www.houstonpublicmedia.org/npr/2026/12/02/nx-s1-6061846/in-supreme-court-gun-case-arguments-no-slam-dunk-for-either-side/",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "FORT HOOD SHOOTER : Appeals court clears way for Nidal Hasan execution by firing squad",
+   "url": "https://wgxa.tv/news/nation-world/fort-hood-shooter-appeals-court-clears-way-for-nidal-hasans-execution-by-firing-squad-death-penalty-united-states-army-military-pete-hegseth-president-donald-trump",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US appeals court allows execution of Fort Hood shooter to proceed",
+   "url": "https://dunyanews.tv/en/World/986170-us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Appeals Court Rules On Fort Hood Terrorist Nidal Hasan Stay Of Execution",
+   "url": "https://twincitiesnewstalk.iheart.com/content/2026-12-02-appeals-court-rules-on-fort-hood-terrorist-nidal-hasans-stay-of-execution/",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "FORT HOOD SHOOTER : Appeals court clears way for Nidal Hasan execution by firing squad",
+   "url": "https://nbcmontana.com/news/nation-world/fort-hood-shooter-appeals-court-clears-way-for-nidal-hasans-execution-by-firing-squad-death-penalty-united-states-army-military-pete-hegseth-president-donald-trump",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "북중회담서 빠진  비핵화 … 靑  中에 우려 계속 제기  ",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=02896246645674912&mediaCodeNo=257",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Jio shares : $2 3 bn annual revenue potential from Accenture JV , say analysts ; targets",
+   "url": "https://www.businesstoday.in/markets/stocks/story/jio-platforms-shares-2-3-bn-annual-revenue-potential-from-accenture-jv-say-analysts-targets-570882-2026-12-03",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Execution of Fort Hood shooter to proceed as scheduled : US appeals court",
+   "url": "https://www.airforcetimes.com/news/pentagon-congress/2026/12/02/execution-of-fort-hood-shooter-to-proceed-as-scheduled-us-appeals-court/",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "В Госдепе США пообещали помочь России и Украине преодолеть разногласия",
+   "url": "https://www.vesti.ru/ns/v-gosdepe-ssha-poobeshchali-pomoch-rossii-i-ukraine-preodolet-raznoglasiya",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump administration invokes executive privilege to avoid turning over Qatari Air Force One memo",
+   "url": "https://www.troyrecord.com/2026/12/02/trump-qatari-air-force-one/",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump calls Sen . Chuck Schumer to congratulate him on his reelection as Democratic leader",
+   "url": "https://www.chicoer.com/2026/12/02/trump-schumer/",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "美参议员称AI构成  国家紧急状态 ， 国家安全局促加快升级加密技术|密码学|桑德斯",
+   "url": "https://www.163.com/dy/article/LD7I1M1J0514R9P4.html",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Fort Hood gunman execution by firing squad can proceed , appeals court rules",
+   "url": "https://www.fox13now.com/us-news/fort-hood-shooter-nidal-hasans-execution-can-proceed-judges-rule-as-government-wins-appeal",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump Administration Defines Ultra - Processed Food , Rolls Out Updated School Meal Guidelines",
+   "url": "https://1061thetwister.iheart.com/content/2026-12-02-trump-administration-defines-ultra-processed-food-rolls-out-updated-school-meal-guidelines/",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "In Supreme Court gun case arguments , no slam dunk for either side",
+   "url": "https://www.wbaa.org/npr-news/2026-12-02/in-supreme-court-gun-case-arguments-no-slam-dunk-for-either-side",
+   "ts": "20261203T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "JPML Asked to Centralize Airline Price Fixing Class Actions",
+   "url": "https://www.harrismartin.com/publications/27/MDL/articles/108344/jpml-asked-to-centralize-airline-price-fixing-class-actions/",
+   "ts": "20261203T033000Z"
   }
  ]
 }

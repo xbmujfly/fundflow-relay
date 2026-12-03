@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T14:00:24Z",
+ "ts": "2026-12-03T14:15:20Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -359,6 +359,12 @@
   },
   {
    "src": "gnews",
+   "title": "Is America Inventing a Chinese Threat to Hide Its Own Decline? | Clash Report - Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE03S0wxQy1aeHJzS1ZsMUZXeEpTT1Z0a2c2Zl92S1BrNFhvT1dKQlVuTEhoc3RwN1JPWVN3?oc=5",
+   "ts": "Thu, 03 Dec 2026 13:07:08 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China's role in the world trading system: An assessment on the 25th anniversary of China joining the WTO - Peterson Institute for International Economics",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFg5dVBnalpZcFNRdEEyTG94cExIRnlURENKRHVVM3ZHTW5QN21RWTlVY2RObEJOdlJkQkdncWQ3aVBjM1pFaFpkclNGRVlGXzVKZ24yWGdXT29ZOUlmR2RXVkpZZHQxRkhHdlBPZW5aY24yT2lGRWtxdFpyN1lxdUhjMmN5V2toanduUmJra1FtdzBPMjNoMGUyWURxb3VGa1czd0ZvU3U1TTJub3ZEYnpPQks1MlFG?oc=5",
    "ts": "Tue, 01 Dec 2026 16:08:57 GMT"
@@ -440,12 +446,6 @@
    "title": "Canada may one day thank Trump, envoy says - Politico",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWDhsRGV4cEFjd3FoUVNlMVhMSFhjekhteXpmcGRBZnh4cUd6TjMtYnFheS1VWnpBdnRUWmNkOGdZckxqSjFyd3pTZnJkSHEwOEtrb2FNMkdLMVNVUGNNNFItdTRxY0p0LVZYbTZtSU9pcm1qb3JMd3FGbjZvOEg5ME95LVNFOHBXTTc1Z0FZSTVvS1N2Q2c?oc=5",
    "ts": "Wed, 02 Dec 2026 20:39:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US issues advisory saying China is riskier for business - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5",
-   "ts": "Tue, 01 Dec 2026 09:26:43 GMT"
   },
   {
    "src": "gnews",

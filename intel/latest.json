@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T23:15:17Z",
+ "ts": "2026-12-03T23:30:19Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -431,15 +431,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump Team Revs Up Messaging to Sell Unpopular Tariffs - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tLWZ3NEt5TFFYT0NHYTd1NEtiTDJvN2Z3MnZMeXZZNGl5RnBwUTJpaEdLZUUzaVQ0RUVxTzBaVFVzYk9nTEVGMFlzVHF2Q2JkSWp4akdxRnZRX2FIMk9xYVNuaHB4TFBLMFJBS1k3NzViRGk0bWQxa05FNA?oc=5",
-   "ts": "Thu, 03 Dec 2026 12:05:17 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Copper Trade Flow Flips to China From U.S. - WSJ",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcXVKWi1DXzNBS2lyQnJBMFRCS0lrQVZtTndVMkRLajNHVEwwSmQza3dtQmd0VEhOUlV1cnFNZy05VDZNbzFUYjB2QV9mRi14bXNkTnhFUXB5YU10VTBFbDFZR0VOOWM3ZzVQTEpPRGthM0dESGg2djhJVmFoZVNKUEdkbXdoS1lNUEE5WlhFbXQ?oc=5",
    "ts": "Tue, 01 Dec 2026 12:10:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump Team Revs Up Messaging to Sell Unpopular Tariffs - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tLWZ3NEt5TFFYT0NHYTd1NEtiTDJvN2Z3MnZMeXZZNGl5RnBwUTJpaEdLZUUzaVQ0RUVxTzBaVFVzYk9nTEVGMFlzVHF2Q2JkSWp4akdxRnZRX2FIMk9xYVNuaHB4TFBLMFJBS1k3NzViRGk0bWQxa05FNA?oc=5",
+   "ts": "Thu, 03 Dec 2026 12:05:17 GMT"
   },
   {
    "src": "gnews",

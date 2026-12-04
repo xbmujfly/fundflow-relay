@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T05:30:22Z",
+ "ts": "2026-12-04T05:45:19Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -382,15 +383,15 @@
   },
   {
    "src": "gnews",
-   "title": "Spillovers of the US-China Trade War - National Bureau of Economic Research | NBER",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRXhtN1dkTGlJb1NNV19RTEJBTnpOcS03ZW1GaG9DZ0pJRGp3bURuTWZ1RVZtQnVsaUtPVlR2MXBmYUR3TlBBX2hieXBvMUo1UWJ2eTh1YW5KcjlIbVVHaERCYjJEeXM4clJZbjNuTUh1QQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 13:06:56 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Foreign Ministry Spokesperson Mao Ning’s Regular Press Conference on December 3, 2026 - 中华人民共和国外交部",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MMDlFcEtkekJkQVExU1BndWZ1M0ZkNlJkRXNjZDZMSTNuNXowTFdaS2lkY1ZLR00tSmtHOXB0TEdOVVY5WEdhaVhVY2x3RHIxNkQ1dXhjanBRNDVmc1RFVVlzVTFYVVBiWFBVTGU5RF9qUWI5N2tN?oc=5",
    "ts": "Thu, 03 Dec 2026 11:03:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Spillovers of the US-China Trade War - National Bureau of Economic Research | NBER",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRXhtN1dkTGlJb1NNV19RTEJBTnpOcS03ZW1GaG9DZ0pJRGp3bURuTWZ1RVZtQnVsaUtPVlR2MXBmYUR3TlBBX2hieXBvMUo1UWJ2eTh1YW5KcjlIbVVHaERCYjJEeXM4clJZbjNuTUh1QQ?oc=5",
+   "ts": "Tue, 01 Dec 2026 13:06:56 GMT"
   },
   {
    "src": "gnews",
@@ -400,9 +401,21 @@
   },
   {
    "src": "gnews",
+   "title": "Trump’s Trade Actions Will Keep Manufacturing Jobs in America | Opinion - Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa2l6SmZnblNyV0lKeVg4d0UyeFNKUWdveFVjeHVhVTliSGxid1BseU56dWxaWDZRUExKamZHYXFiVG5LYVRVaThEQ0twODU5ak1TYlJMRFJmbEdBVEMyUmhqWlB6VXdhYkh1ZHNMbGs5SDd5QkZ3cFFEOVlvQnA3SHJxTDBhMmRaV2l6cUVCTnpFQTFhN3lOVS1vTlJ5aTA1RFRjVg?oc=5",
+   "ts": "Thu, 03 Dec 2026 10:00:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump’s Expired Tariffs Face Lawsuit for $31 Billion in Refunds - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOblJzLVk4LS1yTEdkUmVpZ0NmZUllMnBLdnZYdmRmZUkzcnhrWXk1TWVoU3ZVS1FZUDNnWWVjazB5YmNydTczcktOVkQyZ1MzVFBkYmpWck5GOHlRdGdaLXdrOHBPZGhhcndWU2pRWk1vM3AyMVRDY0ItTEw4dlFkSGRMV2s5WGxqVGI2ZjJKUzF1aVRvZnhZN1JnalpUUnFQank2bU1RVnRCZnF6MFcxcWhGcw?oc=5",
    "ts": "Thu, 03 Dec 2026 22:07:41 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "U.S. importers face a no-win China situation thanks to new rules—and Americans could pay the price - Fortune",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV0FiQWwzVk5CUFJPQ2wwYVlHSjdMSUpyY1FDam1CSnU5QUtOU3Z6MUVXek9jR3hnQjhWSjVDb0FaekFGQXNYV1piNXdaVVNXMU1WOTBSVjduTkw5cmtDVk8ySWRRRzlMNmdzRmRFOXQ5eXNnMTZIVXNiRTBHdDBYZ0pZLTBpZ091WFF3aHNRbHRidzVtZXpDbHRCbjVtQldubGNPcU9Zb283bEc5aHdzdmFlZ0JiMlc5M2NFTw?oc=5",
+   "ts": "Thu, 03 Dec 2026 18:57:00 GMT"
   },
   {
    "src": "gnews",
@@ -415,18 +428,6 @@
    "title": "Europe prepared for Trump’s next trade attack. It actually came from Congress. - POLITICO.eu",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43YmJNaHJIZDNxc1YzbXExbGc1dVFSZDZVXzVCQXhXaU5Wb2Q2Ql9wWFgwQ0p3VEdIUDc1cEN3aVhDcnpGRzg0SzY4RU9yYk10VzZ6VTFSd09adEtWU28yRkwyS0ROellXeUd1aVVhclcxUGQ0dEE?oc=5",
    "ts": "Thu, 03 Dec 2026 19:08:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "U.S. importers face a no-win China situation thanks to new rules—and Americans could pay the price - Fortune",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV0FiQWwzVk5CUFJPQ2wwYVlHSjdMSUpyY1FDam1CSnU5QUtOU3Z6MUVXek9jR3hnQjhWSjVDb0FaekFGQXNYV1piNXdaVVNXMU1WOTBSVjduTkw5cmtDVk8ySWRRRzlMNmdzRmRFOXQ5eXNnMTZIVXNiRTBHdDBYZ0pZLTBpZ091WFF3aHNRbHRidzVtZXpDbHRCbjVtQldubGNPcU9Zb283bEc5aHdzdmFlZ0JiMlc5M2NFTw?oc=5",
-   "ts": "Thu, 03 Dec 2026 18:57:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump’s Trade Actions Will Keep Manufacturing Jobs in America | Opinion - Newsweek",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa2l6SmZnblNyV0lKeVg4d0UyeFNKUWdveFVjeHVhVTliSGxid1BseU56dWxaWDZRUExKamZHYXFiVG5LYVRVaThEQ0twODU5ak1TYlJMRFJmbEdBVEMyUmhqWlB6VXdhYkh1ZHNMbGs5SDd5QkZ3cFFEOVlvQnA3SHJxTDBhMmRaV2l6cUVCTnpFQTFhN3lOVS1vTlJ5aTA1RFRjVg?oc=5",
-   "ts": "Thu, 03 Dec 2026 10:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -457,126 +458,6 @@
    "title": "Trump Team Revs Up Messaging to Sell Unpopular Tariffs - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tLWZ3NEt5TFFYT0NHYTd1NEtiTDJvN2Z3MnZMeXZZNGl5RnBwUTJpaEdLZUUzaVQ0RUVxTzBaVFVzYk9nTEVGMFlzVHF2Q2JkSWp4akdxRnZRX2FIMk9xYVNuaHB4TFBLMFJBS1k3NzViRGk0bWQxa05FNA?oc=5",
    "ts": "Thu, 03 Dec 2026 12:05:17 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "Nvidia CEO says he never reported affair that raised Chinese spying concerns",
-   "url": "https://www.defenseone.com/business/2026/12/nvidia-ceo-says-he-never-reported-affair-raised-chinese-spying-concerns/417561/",
-   "ts": "20261204T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  Not about the gotcha moment : Political commentator breaks down Nvidia CEO testimony",
-   "url": "https://abc7amarillo.com/news/nation-world/not-about-the-gotcha-moments-political-commentator-breaks-down-nvidia-ceo-testimony-china-evidence",
-   "ts": "20261204T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump signs bill to speed up permitting for energy projects , promising $1 . 5T in investment",
-   "url": "http://www.wyomingnews.com/news/from_the_wire/trump-signs-bill-to-speed-up-permitting-for-energy-projects-promising-1-5t-in-investment/article_30fb4c4d-7602-51ac-9247-c52ae1949424.html",
-   "ts": "20261204T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "موقع بكرا - رجل رائع اتصل لإلقاء التحية .. ترامب يطالب بخفض الفائدة والأسواق تراهن على رفعها",
-   "url": "https://bokra.net/Article-1609084",
-   "ts": "20261204T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "BNK부산은행 , 윤리경영대상 수상",
-   "url": "https://www.newspim.com/news/view/20261204000493",
-   "ts": "20261204T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trumps light the National Christmas Tree , celebrating a Washington , D . C . holiday tradition",
-   "url": "https://www.wnep.com/article/news/nation-world/national-christmas-tree-lighting-holiday-tradition-washington/507-18df929a-fb82-4c64-a58c-4e00170c44f8",
-   "ts": "20261204T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  이노시뮬레이션 , 4분기 실적 반등  - ARC리서치",
-   "url": "https://www.newspim.com/news/view/20261204000534",
-   "ts": "20261204T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  야구 지루해  시큰둥했던 비틀스 , MLB 역사 곳곳에 깊은 발자취",
-   "url": "https://www.newspim.com/news/view/20261204000519",
-   "ts": "20261204T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Dietitian backs school lunch reform but sees challenges ahead for districts",
-   "url": "https://local21news.com/news/nation-world/dietitian-backs-healthier-school-meals-plan-but-sees-challenging-rollout-for-districts",
-   "ts": "20261204T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Jensen Huang Senate hearing : Nvidia boss grilled over affair with suspected Chinese spy and national security risks",
-   "url": "https://www.watoday.com.au/world/north-america/what-was-the-first-clue-sherlock-huang-stretches-credulity-as-he-plays-the-naive-nerd-20261204-p61jqu.html",
-   "ts": "20261204T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  수출 1조달러  금자탑 … 무역인 1000명 한자리에",
-   "url": "https://www.newspim.com/news/view/20261204000548",
-   "ts": "20261204T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "DHS cracking down on those with  illegal  CDL : More than 5 , 000 arrests",
-   "url": "https://news4sanantonio.com/news/nation-world/dhs-cracking-down-on-those-with-illegal-cdls-more-than-5000-arrests-markwayne-mullin",
-   "ts": "20261204T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "서울2호선지선 김포연장 - 6호선 남양주연장 등 수도권 철도 5차 철도망 포함",
-   "url": "https://www.newspim.com/news/view/20261204000386",
-   "ts": "20261204T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "创业板指跌1 . 72 % 白酒板块走强 化工股跌幅居前 _ 东方财富网",
-   "url": "https://finance.eastmoney.com/a/202612043947525455.html",
-   "ts": "20261204T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "President and First Lady Hold National Christmas Tree Lighting Ceremony",
-   "url": "https://redstate.com/nick-arama/2026/12/03/president-and-first-lady-hold-national-christmas-tree-lighting-ceremony-n2210095",
-   "ts": "20261204T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "삼성전자  2000억불 수출의 탑 … SK하이닉스 강진수 금탑훈장",
-   "url": "https://www.newspim.com/news/view/20261204000518",
-   "ts": "20261204T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "An urgent open letter to Marco Rubio * WorldNetDaily * by Scott Lively",
-   "url": "https://www.wnd.com/2026/12/urgent-open-letter-marco-rubio/",
-   "ts": "20261204T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "삼성전자 , 사상 첫 2000억 달러 수출의 탑 … SK하이닉스 700억 달러",
-   "url": "https://www.newspim.com/news/view/20261204000400",
-   "ts": "20261204T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "PGA가 전한 867일 만의 타이거샷 … 우즈 진짜 복귀 이제 시작  ",
-   "url": "https://www.newspim.com/news/view/20261204000410",
-   "ts": "20261204T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  어벤져스 : 둠스데이 , 예매 하루 만에 24만 5000장 … 예매율 1위",
-   "url": "https://www.newspim.com/news/view/20261204000131",
-   "ts": "20261204T043000Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T15:45:21Z",
+ "ts": "2026-12-04T23:00:20Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -221,20 +221,26 @@
   },
   {
    "src": "fed",
+   "title": "Federal Reserve Board announces approval of application by First Bancorp",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+   "ts": "Fri, 4 Dec 2026 21:30:00 GMT"
+  },
+  {
+   "src": "fed",
    "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastruc",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
    "ts": "Tue, 1 Dec 2026 21:00:00 GMT"
   },
   {
    "src": "fed",
-   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
    "ts": "Wed, 25 Nov 2026 20:00:00 GMT"
   },
   {
    "src": "fed",
-   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
    "ts": "Wed, 25 Nov 2026 20:00:00 GMT"
   },
   {
@@ -334,22 +340,16 @@
    "ts": "Fri, 9 Oct 2026 14:00:00 GMT"
   },
   {
-   "src": "fed",
-   "title": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity rel",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
-   "ts": "Thu, 8 Oct 2026 20:30:00 GMT"
+   "src": "gnews",
+   "title": "Agricultural Trade News: China, Canada, Pork, Poultry, Fruit, Duck Products - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaGdGdThwRmZ5Mmt2MW9vYTJZbWJXUGU5aUdjNnpQaExLVmI5WlRMM0toOXVHTkpfSV9Wekl6bUJMMTVNSnl0RDczWHRIME5qLW96bnZMdW53aWtCc3dHYjRyM3Z3bHpHS0xUcldpczMtVUNQTHVUTFhVMVkxdWhtYXhBYlBNd1FLeXFWLWVfekR2Qmh4alpUYmNJeVlkRG9JXzJ0NTkxYTdtMERicm9oQ2RUaXVYM2RHdmFuYjhMZUg2WTBwWEs4NEo0WVJ2M2VPTHRKTVNkMWU?oc=5",
+   "ts": "Fri, 04 Dec 2026 20:56:23 GMT"
   },
   {
    "src": "gnews",
-   "title": "Europe prepared for Trump’s next trade attack. It actually came from Congress. - Politico",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNWJLVmZILTY0TlVCelpZaTgtaWhCRXRTVVMyVHY5OXNNN1FMTk0zMTNpVVBLR00zMzVNRVBuamNyakstQmhhU3lSZm1WVlJWVGQxbFVsTktkcW1JZl9RWlN4M0ctTnZONUdQM2RKc0MxcFVCWHNSUVd5ZEJkbGY0SFVoNkNkUFlHbzZqZVVfbF94N3hBMjI2M1hsN1M3by0xQ2ZvcjdhOVE1ZGlsdHpSNlpEVW9OSXoyZVZiWGJfUk1GREE?oc=5",
-   "ts": "Fri, 04 Dec 2026 09:45:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Free Trade Was Supposed to Transform China. How It Changed Us Instead. - Barron's",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1amVWN3NIdm5BTy1PRjlmMURhNnZ2am5xZnBoSFhfelJha3ZzZ1JFX3ROYmhjcTJuVlU1RjZTU3FXNnhkUUJwbUJSS2FZY1I0a21WN2w1TklaLS0ySEFneFFIb2FxY1lGVDR6VTdDSVFybXU3bkJVUg?oc=5",
-   "ts": "Fri, 04 Dec 2026 14:37:00 GMT"
+   "title": "Warnock, Trump trade words over Nvidia CEO Jensen Huang's Senate committee hearing - CBS News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYzJfMzFFOXRiUUhrUTNSVGZCY2V3NUlnX0FpRENTeUpMN1FRZWhLeFI3WUVFcjBPLXMtZnFWLWNDOFZDZVdpSmJBUWVRWWJLbm43WjNhSS00RG5JT05jT216OVBGamdIWkVSc1NCX3ROYlFGalZpUlAwZktZbEM0UnNwSU9zYVZUSWw5b01YcW1SQkluaks5S0JfVXl2bnAzSGJQVWFTMXJyYnJmMVlJZ05vclZYUFBvTHc?oc=5",
+   "ts": "Fri, 04 Dec 2026 19:17:47 GMT"
   },
   {
    "src": "gnews",
@@ -359,21 +359,21 @@
   },
   {
    "src": "gnews",
+   "title": "China-Iran Trade Reroutes Through Central Asia As Border Congestion Mounts - Radio Free Europe/Radio Liberty",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnBBZ0Ywcm9tclBaZmRNWjNKcWRvU0Y0al9HZ0w1M0JrYU9NZnh4V2NPWjBpWno5V0Y1bWpDUE9RWm9xS3MwUTRCb3FubjZpVHlkbm05MmlNeUE1bmp4S29iNWxoVndVeVRuM0dZemsyT0Z2MGxFOVBfTUdJZXpaNDM0VGJLY0RiTUJRb2JWSGVvYWdhcHlwaXNzVdIBngFBVV95cUxPN1ZwNEhxQkIyX2RFUGkzZHYxajJ3cWYzaEFvWDY3TUR2UW9UeW01V1RxM29wc0xHTVVLM3Fad3hBSnBUNlc4ekNUc01qMy0tYVRGMjMzSFY0cnhDcDdWQzJ5Zld1X2wxY29VeWkzc2huQXNPb2hkbHNFR05kYlBIWWVZTXZBUWpKazFGM0ZjZDNXQkt6N2l5X0lXQjlpdw?oc=5",
+   "ts": "Fri, 04 Dec 2026 15:40:41 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Free Trade Was Supposed to Transform China. How It Changed Us Instead. - Barron's",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1amVWN3NIdm5BTy1PRjlmMURhNnZ2am5xZnBoSFhfelJha3ZzZ1JFX3ROYmhjcTJuVlU1RjZTU3FXNnhkUUJwbUJSS2FZY1I0a21WN2w1TklaLS0ySEFneFFIb2FxY1lGVDR6VTdDSVFybXU3bkJVUg?oc=5",
+   "ts": "Fri, 04 Dec 2026 14:37:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China is defying the laws of economics to manufacture ever more - The Economist",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ0Fqb2NORmFzXy1KRGtSaDJqSDcxdTN2REJIOG43Y2ZCM19rMFZvY1lNeHBNMWhlRGRxZWNnVGdJODExWmw4TFNjdndGc05tNUJUMUxfTXlBZDlpNWNjN2lwbDd3YVZMbEJBRC12bmNHRDZJWVF6Mkh5VGhoQTlkcFNEWXo1NlFPMzVhTlJrVHJNU2RPTkppU0FSTkZ4dkhIRm5xblg1UDE5d1F3ZE14UzJ2aEEwek8yTDVRVHRn?oc=5",
    "ts": "Fri, 04 Dec 2026 11:44:15 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "U.S.-China trade truce will likely be extended despite growing tensions: Economist - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGZjNDg0b1FIY0c2cjFkQm1rTEJlTmFOWFZEZWxNQzJDdklmeDd0Y3kwLTBveWNrbVlHSGdGZjJhNXplZlgtYUZUWVZQWDNubkVkYW10TTdCVnRRWEczcTh3eXBDZHp3S18tajhCdlZYb0ZWLXU5cWhuOUFhUXFGalNJc1A1dC1UV29BLWZ2TXF1MzRSck00aGpPeEtwWkgwSEIzOHlzZ1RKRVROa1VRb3loV2V4X3VrRGp2QVpNWUg2QQ?oc=5",
-   "ts": "Fri, 04 Dec 2026 03:27:52 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China Pushes Back Against Trade Surplus Criticism, Citing Industrial Strength and Yuan Gains - The China-Global South Project",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdWJUWmx5VUV1ZjNXMmw5S25yY2luVWlMc2tvdUdGWTNsN3VYbGVFbnlXSy1pQWctRVN5akQ0Z3p5aFI2Y3lVc21UX3VCWWhSTkJBSExUXzVKYXpSek5GcWNNOXBOQVpJeHZyRVZBQWhIa29LVWtDazBtS1V6d3habTJhWnF5eDBOcm5ENmFSYzVHUjhyakE?oc=5",
-   "ts": "Fri, 04 Dec 2026 11:25:05 GMT"
   },
   {
    "src": "gnews",
@@ -383,33 +383,21 @@
   },
   {
    "src": "gnews",
-   "title": "North Korea’s 20-fold pay rise for state workers sends prices soaring - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdmlNUktzaUlkdGt1bl9sSHZwdzdERVRTcVhaWHZtbzJvOUJ0MlVOT2M3ZDNlVGJMQXFwM2dDczRRYkxEUUh5WGVvbnJnNzFwVnh2V2ZacTBsNm5mRUVqXzRDZjFzUTg3anRjeWY2Unk1ZFNQUTZ4M25xYTVKWC1STnF5QldMVGdpbDU3eldYUzA0ZWVCOEVENjROOWl5bTZqTEUxbUtGUm9pVnpIekJjcHdkUDlsdVoxZWx30gG7AUFVX3lxTFAtREtFREpWSkp1bGI0cU9LLXVCQ0VGRk91YWtIVjk5TGZ1R1A5TjYyaDF2al9rZU9iNnpaZEUyYkN5aHFRbktPNER5M2dzVndHbHowLVBGWkJMa2FIa2o2ejFWdVBQS1c3TFlfLTFqZ3NKZTVyOVFpa3VLUThubWtVS0N6ZWQ0MzZlbzdSaTM1UW1PUWdQcnRIM0RuTTJEWmRmN25BamR2VW92R0k3a2dnSmd1bFg0T2ZJcUU?oc=5",
-   "ts": "Fri, 04 Dec 2026 02:00:23 GMT"
+   "title": "China Pushes Back Against Trade Surplus Criticism, Citing Industrial Strength and Yuan Gains - The China-Global South Project",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdWJUWmx5VUV1ZjNXMmw5S25yY2luVWlMc2tvdUdGWTNsN3VYbGVFbnlXSy1pQWctRVN5akQ0Z3p5aFI2Y3lVc21UX3VCWWhSTkJBSExUXzVKYXpSek5GcWNNOXBOQVpJeHZyRVZBQWhIa29LVWtDazBtS1V6d3habTJhWnF5eDBOcm5ENmFSYzVHUjhyakE?oc=5",
+   "ts": "Fri, 04 Dec 2026 11:25:05 GMT"
   },
   {
    "src": "gnews",
-   "title": "Tariff Guillotine is Sharpened Again - China-US Focus",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcEVhZFUtSGRocmItemFnOVVWNExCM1RiVmJETEdsSVdhRGVxdnJISE1pR0J5LUtYNHNvNG1CTTEwWUx5SVgtaDVBV0lTaEcyQ3hzV2taZFphSGFYcXN1WjBpOHl2Umt2Sk40QkRBRmJuM0x1Mkl0OGxOa3J5Q25HTjlhc2pXSnB3?oc=5",
-   "ts": "Fri, 04 Dec 2026 02:18:32 GMT"
+   "title": "U.S.-China trade truce will likely be extended despite growing tensions: Economist - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGZjNDg0b1FIY0c2cjFkQm1rTEJlTmFOWFZEZWxNQzJDdklmeDd0Y3kwLTBveWNrbVlHSGdGZjJhNXplZlgtYUZUWVZQWDNubkVkYW10TTdCVnRRWEczcTh3eXBDZHp3S18tajhCdlZYb0ZWLXU5cWhuOUFhUXFGalNJc1A1dC1UV29BLWZ2TXF1MzRSck00aGpPeEtwWkgwSEIzOHlzZ1RKRVROa1VRb3loV2V4X3VrRGp2QVpNWUg2QQ?oc=5",
+   "ts": "Fri, 04 Dec 2026 03:27:52 GMT"
   },
   {
    "src": "gnews",
-   "title": "China Business Law Journal Names Partner Lesli Ligorner to 2026 Visionaries A-List - Morgan Lewis",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVXF0T2JhandDWDN3TFJkc2o0V2JTVkNOXzVxN2RsZGFpeHNSOFBOUmhmTm9KWFZsdUJfNllENTNkTmdNQl96U3hMS0k5X1FnQ2t1S2JSSEl3V09DbVJSM2pVYWhqcFlDc0FpdkJ3dXlISDF0RE40SE9uOHJnZEFxY1F2aFBZRlVqTUhCRzlaRGk4R0ozYVZKM3pSVVVpa2Yzb1ZGR215eGUzUUFPTngyNlJvbHlqZw?oc=5",
-   "ts": "Fri, 04 Dec 2026 01:46:45 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Beijing opposes politicizing trade, technology issues after Nvidia CEO says China poses threat to US national security - Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMEdLdWo2TUtLU0l5YjlOSExQZ2RSVDlhM0VQdUp3bWIzLXFVU2hjTTVLY0M5dmxGQzl6RXEtb3FWWS1hejhGR3ByRTNFR3pGRW5INi1DSGhZcnhxQ19Oemh6T3Vsb1d6bkREbUQwX3RNTzg4aWVGNFpWRk5feUpfeGQ2NGlPbGI5X2hKREZzRG9kekhkQ2U3WWZZWVZCUUdMWUE5TFhmQWJ6dG9JdW00V0NWdEVLdjVDTmo2RnVaTkF5ZjZFZ2NZVEo0bUU4QmpUU08yZ2U2TjduYUJvQ3JxZzNXdXZZbVZtTDlFdkp4RXRPNUpPM1E?oc=5",
-   "ts": "Fri, 04 Dec 2026 13:02:33 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Why Haven’t We Had a Global Trade War? - Paul Krugman | Substack",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41bDVYWkZiNThWTzR5c2UwT0dTQjY1czdtdERDb2h6NEttYzRyZGdham9VUWx0Wm1odGlWSDhRZjdsbnBBWUJ2blg2ZUJEWWUzQWlEUi1OLWlheXJJMHN1cFpxWndsTzczSW92MEpCVGJEbGZLY3c?oc=5",
-   "ts": "Thu, 03 Dec 2026 11:33:17 GMT"
+   "title": "China Business Warning, Lawmakers Push Chip Controls, and USTR Charts Tariff Course - The US-China Business Council",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0tRUzh0Vm1HSlF2YTR0T1RpaE53cmEwOGFwQkZJZ19PLUdFWS1DRHVtanozUG13cTBlOGtOQjJraGZTTjZTV2MyNGwtcUloeWRLcFhLMDdnQ1d5SmZFREs1cWc5bVo3T1pNOFhfQmI3VHppY3J5WWx6TTBoNXE0S1BVd0RDODhmNXRnWGlSZnFaMVExTHBnem5LRi0teEhTQy1NQUdSelZkTUFzYW5sTUlQSkkzZw?oc=5",
+   "ts": "Fri, 04 Dec 2026 16:02:37 GMT"
   },
   {
    "src": "gnews",
@@ -419,45 +407,57 @@
   },
   {
    "src": "gnews",
-   "title": "Feds Issue Warning on Doing Business with China - Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1dMVzJWUG9NakV5VFQ2UEdyWUF3N0ZleTNGeUFzOHlCMUdlQTVKVVUyMF9xMmRhVThnSWJpTHEzcmxiTFdMbG1xWnU0R202NDllSnhIdUxuRldmNEZmNGVpS3g0SWdRd3UtZjl0cVljdHVVM09CQ09ocGxxeTlDNVU0bGM2aXpSOVdTRk1ZSU1TOTN2c1lvNDNUZmxlYUVLbHkwRzg5clhIcGVDcG1lTzFEVVM0TjNBMXBj?oc=5",
-   "ts": "Wed, 02 Dec 2026 20:18:45 GMT"
+   "title": "North Korea’s 20-fold pay rise for state workers sends prices soaring - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdmlNUktzaUlkdGt1bl9sSHZwdzdERVRTcVhaWHZtbzJvOUJ0MlVOT2M3ZDNlVGJMQXFwM2dDczRRYkxEUUh5WGVvbnJnNzFwVnh2V2ZacTBsNm5mRUVqXzRDZjFzUTg3anRjeWY2Unk1ZFNQUTZ4M25xYTVKWC1STnF5QldMVGdpbDU3eldYUzA0ZWVCOEVENjROOWl5bTZqTEUxbUtGUm9pVnpIekJjcHdkUDlsdVoxZWx30gG7AUFVX3lxTFAtREtFREpWSkp1bGI0cU9LLXVCQ0VGRk91YWtIVjk5TGZ1R1A5TjYyaDF2al9rZU9iNnpaZEUyYkN5aHFRbktPNER5M2dzVndHbHowLVBGWkJMa2FIa2o2ejFWdVBQS1c3TFlfLTFqZ3NKZTVyOVFpa3VLUThubWtVS0N6ZWQ0MzZlbzdSaTM1UW1PUWdQcnRIM0RuTTJEWmRmN25BamR2VW92R0k3a2dnSmd1bFg0T2ZJcUU?oc=5",
+   "ts": "Fri, 04 Dec 2026 02:00:23 GMT"
   },
   {
    "src": "gnews",
-   "title": "China Monthly Tax Brief: November 2026 - China Briefing",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fYTVUWFg3Umx0OU5DZFBBbURQMUUtSnl4UC1TeFBWM2xDVXl6RzhPMF9YQ19qWU4wRldfUjgtYld3eXJiRHhSQ2t5YTlUckNaTTlqOU4wVmlEY1NVZy1EZDR3MjdtQkdJT3ZaWUZPMUdxV1NRMkp0Ui0zLVg1b2M?oc=5",
-   "ts": "Fri, 04 Dec 2026 15:09:34 GMT"
+   "title": "Spillovers of the US-China Trade War - National Bureau of Economic Research | NBER",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRXhtN1dkTGlJb1NNV19RTEJBTnpOcS03ZW1GaG9DZ0pJRGp3bURuTWZ1RVZtQnVsaUtPVlR2MXBmYUR3TlBBX2hieXBvMUo1UWJ2eTh1YW5KcjlIbVVHaERCYjJEeXM4clJZbjNuTUh1QQ?oc=5",
+   "ts": "Tue, 01 Dec 2026 13:06:56 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump Team Revs Up Messaging to Sell Unpopular Tariffs - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tLWZ3NEt5TFFYT0NHYTd1NEtiTDJvN2Z3MnZMeXZZNGl5RnBwUTJpaEdLZUUzaVQ0RUVxTzBaVFVzYk9nTEVGMFlzVHF2Q2JkSWp4akdxRnZRX2FIMk9xYVNuaHB4TFBLMFJBS1k3NzViRGk0bWQxa05FNA?oc=5",
-   "ts": "Thu, 03 Dec 2026 12:05:17 GMT"
+   "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWnE3UGRkdGhTOTc4dnNDbTNfS2k5TFBmNjdxWXBySmF1OVB3UVNJcFRPSUcxNktDb2hBa0JhMllWcVBjeHFJdjVtcG1XVUdtQTRucTdNQUNKc2ZxSHJzNHg2MFZKVzJETTByYXlSdDN1NnA3NktxT3JUODBYd3pfMEQ0eVpKSWZpb095eUJqTkt4V2M?oc=5",
+   "ts": "Wed, 02 Dec 2026 10:03:05 GMT"
   },
   {
    "src": "gnews",
-   "title": "China-Africa: Beijing increasingly attractive to young African migrants, study shows - BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3dlM0S1BGRDZwYlp5bGNVN1RCTHNpbkhIUUtzREJhSndmMW9PR0RfZnZlRWtPWVVWYnMzQzl5N2hNN3BtMEJFRkd2UG1vYXJXZFNrWElyejRCNW8?oc=5",
-   "ts": "Fri, 04 Dec 2026 09:59:28 GMT"
+   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
+   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "Copper Trade Flow Flips to China From U.S. - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcXVKWi1DXzNBS2lyQnJBMFRCS0lrQVZtTndVMkRLajNHVEwwSmQza3dtQmd0VEhOUlV1cnFNZy05VDZNbzFUYjB2QV9mRi14bXNkTnhFUXB5YU10VTBFbDFZR0VOOWM3ZzVQTEpPRGthM0dESGg2djhJVmFoZVNKUEdkbXdoS1lNUEE5WlhFbXQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 12:10:00 GMT"
+   "title": "Why Haven’t We Had a Global Trade War? - Paul Krugman | Substack",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41bDVYWkZiNThWTzR5c2UwT0dTQjY1czdtdERDb2h6NEttYzRyZGdham9VUWx0Wm1odGlWSDhRZjdsbnBBWUJ2blg2ZUJEWWUzQWlEUi1OLWlheXJJMHN1cFpxWndsTzczSW92MEpCVGJEbGZLY3c?oc=5",
+   "ts": "Thu, 03 Dec 2026 11:33:17 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Indonesia trade deal a possible back door to Canada for China EVs, industry warns - Automotive News",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZF82YmY3Zm01VHdwaF84ekJlMTJYVFdma1BjZ2FsaGtMWThsR2x3SUcxR3ZCd29yZHB5Qmdkd2dQWjdQZWFSaUJiaXNKalVLMWQ1Tkh3V2dJLThKc21IVV9idHVGVjQ5RkJSejcyN0IyQmFkdDdvMHlaZFAzalFsSWpzOFA4c2g4UlZSNld2MDFhdGM?oc=5",
+   "ts": "Fri, 04 Dec 2026 17:54:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US-China trade tension mounts as trade and port-fee truce hangs on Miami meeting of G20 - TradeWinds News",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdXlfVEx1Q1RJZkdvVE15TjNJNUFycVBSZjltTWJHd2drTEF0Qzl5SC15TmVyYWdwekhVSFNCNjI3blpNQ0FMM1FzQTh5TENyUUdUV1U1NnRUdmtTMnFULXExOHFhV0xRWnNuU0h2aXhMZXdtQ3FoaXBOVE12dnFGMXM1bzY0RnlqR2U0NHRzX3hiS0dtWUJMc3dPZDBBNlU4aURPUm1rRXJ0MW1ZZTUxUXd1OURXOGE3SkY1MWZVa1UtNXVLVW1GRFBNYUs2MFU5NXNyV2xWSWU?oc=5",
+   "ts": "Fri, 04 Dec 2026 18:38:21 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
+   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
   },
   {
    "src": "gnews",
    "title": "Amid US-China business risk clash, companies on ground point to a calmer reality - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOajJqZjkxcmE5UlpEc0xtNTl5Uy1waVZHVHdyc3I5NWVYQ0ttSWoyN1FINVpmQnlsaDVyeFRaaXEyV0ZpWThHOWdsSG1HRGZBVS1hMlVOYWRMY2FaZDZUNlM4SzN0YVdEZGNJOGp1OFpZM0hZUVNWT0R5TkJIdWdGUjFscXd4MDFpbDBUaHJJS3YxQzdhOFR0OUZZVzdCckpKU2VDejhjeHZLdk5Sa0s1U0Vma1pTV29pRDQ5enljNTNKdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOajJqZjkxcmE5UlpEc0xtNTl5Uy1waVZHVHdyc3I5NWVYQ0ttSWoyN1FINVpmQnlsaDVyeFRaaXEyV0ZpWThHOWdsSG1HRGZBVS1hMlVOYWRMY2FaZDZUNlM4SzN0YVdEZGNJOGp1OFpZM0hZUVNWT0R5TkJIdWdGUjFscXd4MDFpbDBUaHJJS3YxQzdhOFR0OUZZVzdCckpKU2VDejhjeHZLdk5Sa0s1U0Vma1pTV29pRDQ5enljNTNKd9IBwgFBVV95cUxORlNpT0RYZWV4MXg1WHo5Nk44c0ZOVzdDZVd0WFlOQ1dHTXgtb21pZjYtbzlVbDdxZTY1Y2huSDNBUlFiWXJDUnBmR3R5SVh1VnowTzVaS3NOREpYTTRzeWlPOElzMzRqOFBSYXpUN3Q0ZXdKZm9FTTFlOFBMVDBSRXVrWjQ4V0JnSGxQTXo4MHFrRGhHYnYtTE5HTEt0bkVaV1h6ZXNySy0yTXZqVloyVDBfUVNac0N2WS0zWHdKbXY1Zw?oc=5",
    "ts": "Fri, 04 Dec 2026 15:00:11 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Opinion | Blaming China does nothing for a world economy in need of rebalancing - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTFJBYV9sRnlNOUJqT0h6U09wTmU5UnQ3aUFMMlNGdHJrOTRtYU1CVGlrbXA2Vml3LXNKWWxCSXpIanhLMGxvZkZfbndrYnVPelJFQ2tXaDlvQm9nRG1FTmpZTE12R21sT0VVZ2E0VE9adXpvNHRlaEV0QnJiR1p6UXVzQ0FFc3hJTHJxMnB3WTI3V21vRmI5TGh4MVFtSk1qSHhmempSYlZ3VUVQeUNqTy04ZDl6WVnSAbcBQVVfeXFMTVU1T0hYMG5fMVA2UFVRWTZwNVdkVU1JS1BueWhSbnNlY1VJaTRuMEdDcTBvVW9WS3kwN1ZYeERMcUF5ZFZOczFzWE5YZ29NaFRSSkRXSWpXMjh1Qlp1NlpDUFdmbFhHalg4UTJKUllac3NSc0h2anl1TVNpTmhSZVdQZmRCMjNxQzU0bjYwSlhLa2RKdUNwQnhfR3MzU1V2XzFKbko2QTVabmg5Wk9GaEtxSU5zSnFR?oc=5",
-   "ts": "Fri, 04 Dec 2026 08:30:09 GMT"
   }
  ]
 }

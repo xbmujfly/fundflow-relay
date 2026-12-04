@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T15:00:28Z",
+ "ts": "2026-12-04T15:15:16Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -419,6 +419,12 @@
   },
   {
    "src": "gnews",
+   "title": "China Monthly Tax Brief: November 2026 - China Briefing",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fYTVUWFg3Umx0OU5DZFBBbURQMUUtSnl4UC1TeFBWM2xDVXl6RzhPMF9YQ19qWU4wRldfUjgtYld3eXJiRHhSQ2t5YTlUckNaTTlqOU4wVmlEY1NVZy1EZDR3MjdtQkdJT3ZaWUZPMUdxV1NRMkp0Ui0zLVg1b2M?oc=5",
+   "ts": "Fri, 04 Dec 2026 15:09:34 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Feds Issue Warning on Doing Business with China - Sandler, Travis & Rosenberg, P.A.",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1dMVzJWUG9NakV5VFQ2UEdyWUF3N0ZleTNGeUFzOHlCMUdlQTVKVVUyMF9xMmRhVThnSWJpTHEzcmxiTFdMbG1xWnU0R202NDllSnhIdUxuRldmNEZmNGVpS3g0SWdRd3UtZjl0cVljdHVVM09CQ09ocGxxeTlDNVU0bGM2aXpSOVdTRk1ZSU1TOTN2c1lvNDNUZmxlYUVLbHkwRzg5clhIcGVDcG1lTzFEVVM0TjNBMXBj?oc=5",
    "ts": "Wed, 02 Dec 2026 20:18:45 GMT"
@@ -428,12 +434,6 @@
    "title": "China-Africa: Beijing increasingly attractive to young African migrants, study shows - BBC",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3dlM0S1BGRDZwYlp5bGNVN1RCTHNpbkhIUUtzREJhSndmMW9PR0RfZnZlRWtPWVVWYnMzQzl5N2hNN3BtMEJFRkd2UG1vYXJXZFNrWElyejRCNW8?oc=5",
    "ts": "Fri, 04 Dec 2026 09:59:28 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China in 2027 - Mercator Institute for China Studies",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByQzdtZHFVMURLY3l5TDI2SklXbUR3VmJiMDUtOEh3TnNlNHVZUEE1Y1liYmRzUE9PVTdDUGNwQ2hPSnZsWjVLaEZ6VW1vT1VrSWtLcmxwS2lRdw?oc=5",
-   "ts": "Thu, 03 Dec 2026 16:10:07 GMT"
   },
   {
    "src": "gnews",

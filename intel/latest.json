@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T00:45:28Z",
+ "ts": "2026-12-04T01:00:47Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -346,15 +346,15 @@
   },
   {
    "src": "gnews",
-   "title": "Why Haven’t We Had a Global Trade War? - Paul Krugman | Substack",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41bDVYWkZiNThWTzR5c2UwT0dTQjY1czdtdERDb2h6NEttYzRyZGdham9VUWx0Wm1odGlWSDhRZjdsbnBBWUJ2blg2ZUJEWWUzQWlEUi1OLWlheXJJMHN1cFpxWndsTzczSW92MEpCVGJEbGZLY3c?oc=5",
-   "ts": "Thu, 03 Dec 2026 11:33:17 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China Business Law Journal Names Partner Lesli Ligorner to 2026 Visionaries A-List - Morgan Lewis",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVXF0T2JhandDWDN3TFJkc2o0V2JTVkNOXzVxN2RsZGFpeHNSOFBOUmhmTm9KWFZsdUJfNllENTNkTmdNQl96U3hMS0k5X1FnQ2t1S2JSSEl3V09DbVJSM2pVYWhqcFlDc0FpdkJ3dXlISDF0RE40SE9uOHJnZEFxY1F2aFBZRlVqTUhCRzlaRGk4R0ozYVZKM3pSVVVpa2Yzb1ZGR215eGUzUUFPTngyNlJvbHlqZw?oc=5",
    "ts": "Thu, 03 Dec 2026 21:01:59 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Why Haven’t We Had a Global Trade War? - Paul Krugman | Substack",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41bDVYWkZiNThWTzR5c2UwT0dTQjY1czdtdERDb2h6NEttYzRyZGdham9VUWx0Wm1odGlWSDhRZjdsbnBBWUJ2blg2ZUJEWWUzQWlEUi1OLWlheXJJMHN1cFpxWndsTzczSW92MEpCVGJEbGZLY3c?oc=5",
+   "ts": "Thu, 03 Dec 2026 11:33:17 GMT"
   },
   {
    "src": "gnews",
@@ -382,9 +382,9 @@
   },
   {
    "src": "gnews",
-   "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yNV9BMmRqWUMxV0ZaNFpYSDRvRENVQXEwQ05hdWlsYU4xRDJUYXNxaTl4SnkzTzExem5XMmktVHlWbUJUZFJuZTNIQWQ4aUVXV3NCQUc5WmdhamxBRGd4MWIwUVFhVl9Rbll5aHg4NlhQT3pZSFFxLTZR0gF_QVVfeXFMUFkxemxUYTU5d25XbFFzSVdyV0VKYzVQUXBHeWROMERsakl5dHNlT29VTlhqampXQWROMDFmZjZ6bTBzY2ZHMUR3MVJOLTczdWtiWkRCcFVpQ0V0cFVFREh2bzBUOHp4WldTYk9zaF9vNXBDanQxTG4tbWlFSDZJMA?oc=5",
-   "ts": "Mon, 30 Nov 2026 22:02:52 GMT"
+   "title": "Spillovers of the US-China Trade War - National Bureau of Economic Research | NBER",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRXhtN1dkTGlJb1NNV19RTEJBTnpOcS03ZW1GaG9DZ0pJRGp3bURuTWZ1RVZtQnVsaUtPVlR2MXBmYUR3TlBBX2hieXBvMUo1UWJ2eTh1YW5KcjlIbVVHaERCYjJEeXM4clJZbjNuTUh1QQ?oc=5",
+   "ts": "Tue, 01 Dec 2026 13:06:56 GMT"
   },
   {
    "src": "gnews",
@@ -400,9 +400,27 @@
   },
   {
    "src": "gnews",
+   "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yNV9BMmRqWUMxV0ZaNFpYSDRvRENVQXEwQ05hdWlsYU4xRDJUYXNxaTl4SnkzTzExem5XMmktVHlWbUJUZFJuZTNIQWQ4aUVXV3NCQUc5WmdhamxBRGd4MWIwUVFhVl9Rbll5aHg4NlhQT3pZSFFxLTZR0gF_QVVfeXFMUFkxemxUYTU5d25XbFFzSVdyV0VKYzVQUXBHeWROMERsakl5dHNlT29VTlhqampXQWROMDFmZjZ6bTBzY2ZHMUR3MVJOLTczdWtiWkRCcFVpQ0V0cFVFREh2bzBUOHp4WldTYk9zaF9vNXBDanQxTG4tbWlFSDZJMA?oc=5",
+   "ts": "Mon, 30 Nov 2026 22:02:52 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
+   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Poilievre talks carbon taxes, avoids criticizing Carney at conservative forum in D.C. - CBC",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IdDdUbldYZjYtcW1tck1qcFRHUWQyYnRIMGYwcC1SeUxOeU90ZWs0bHVmcVdnWHVZVnlOSXUybTBPNmFGLXdSOGhmWWhLX0hKXzRObEdfR2NmOHJHMnJwUmdMQ1BEREx0OTVqSHphVl9rY3QzdlZoWmtJVQ?oc=5",
    "ts": "Thu, 03 Dec 2026 22:54:55 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
+   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -412,9 +430,15 @@
   },
   {
    "src": "gnews",
-   "title": "United States Warns of Heightened Risks for American Businesses Operating in or Doing Business with China - U.S. Embassy in Singapore (.gov)",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON01HOFhwalFYZ0pjanZZd1g4MXNqS0dCTWVheUNZS2UyTjNsb1pTcjduRF83UU9MY2tZdFBuUjBoaHk5aVpTbDF0ZHQzYjU0NllXLUdLMXVkRFJzNGhMTnFKUzlQQzR4QUpMNWt4ckNjX3VobFNVVy1MQTdHekQyazRUbHJGZF9YN2E0TDFWN3hvYlFhVTRnLXhDSVZ0bGxUT3FvNkd6OHQ3YUFXM2dkbFp1SG9kQVBZVkwzeWp6bWxvVU5oM0h0Y0dVZw?oc=5",
-   "ts": "Tue, 01 Dec 2026 05:57:42 GMT"
+   "title": "Copper Trade Flow Flips to China From U.S. - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcXVKWi1DXzNBS2lyQnJBMFRCS0lrQVZtTndVMkRLajNHVEwwSmQza3dtQmd0VEhOUlV1cnFNZy05VDZNbzFUYjB2QV9mRi14bXNkTnhFUXB5YU10VTBFbDFZR0VOOWM3ZzVQTEpPRGthM0dESGg2djhJVmFoZVNKUEdkbXdoS1lNUEE5WlhFbXQ?oc=5",
+   "ts": "Tue, 01 Dec 2026 12:10:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump Team Revs Up Messaging to Sell Unpopular Tariffs - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tLWZ3NEt5TFFYT0NHYTd1NEtiTDJvN2Z3MnZMeXZZNGl5RnBwUTJpaEdLZUUzaVQ0RUVxTzBaVFVzYk9nTEVGMFlzVHF2Q2JkSWp4akdxRnZRX2FIMk9xYVNuaHB4TFBLMFJBS1k3NzViRGk0bWQxa05FNA?oc=5",
+   "ts": "Thu, 03 Dec 2026 12:05:17 GMT"
   },
   {
    "src": "gnews",
@@ -430,153 +454,129 @@
   },
   {
    "src": "gnews",
-   "title": "Trump Team Revs Up Messaging to Sell Unpopular Tariffs - Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tLWZ3NEt5TFFYT0NHYTd1NEtiTDJvN2Z3MnZMeXZZNGl5RnBwUTJpaEdLZUUzaVQ0RUVxTzBaVFVzYk9nTEVGMFlzVHF2Q2JkSWp4akdxRnZRX2FIMk9xYVNuaHB4TFBLMFJBS1k3NzViRGk0bWQxa05FNA?oc=5",
-   "ts": "Thu, 03 Dec 2026 12:05:17 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Carney says he sees a potential 'landing zone' for a trade deal with Trump - CBC",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMVZKTWh2SVFkdDRBMmdIQ3hIT3lRNjZfWURCb0NoTjNuY2Y2TUhOT1dWaG9HSlJaRmlQRHo2dWhKMk96TWxMSVRuVWlNU0ZERTYwWmNsdXRaMDh0THNIeElQMlF0ZjQ1TDF3YnZGMWtYRm5UNnZLQ3JOcDdSOFl0bQ?oc=5",
-   "ts": "Thu, 03 Dec 2026 22:54:23 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Copper Trade Flow Flips to China From U.S. - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcXVKWi1DXzNBS2lyQnJBMFRCS0lrQVZtTndVMkRLajNHVEwwSmQza3dtQmd0VEhOUlV1cnFNZy05VDZNbzFUYjB2QV9mRi14bXNkTnhFUXB5YU10VTBFbDFZR0VOOWM3ZzVQTEpPRGthM0dESGg2djhJVmFoZVNKUEdkbXdoS1lNUEE5WlhFbXQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 12:10:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US Warns of Growing Risks for American Firms in China - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1RWX1VFX2t2UXZKNWVWZWpOeTNCR1BmdEJpRldxVW1NSkpoWGo4ZHlDZ1dlc0VRZGZRV1p5a29KTHpHbmRreVpMVUlRVHJGaml3Qm1tb0RTU0RiNkRyc3djLWROSFZSeFpxMzlDbVlUWElCTkFTb0tYZmRpekluNVBIbUVhSHRhNUU4TnVoQkR5NHpUQVR2Y2RPcWxJR3JSZnJIMkNiZ1kza3hLWnVZOTBybVkxdw?oc=5",
    "ts": "Tue, 01 Dec 2026 01:25:00 GMT"
   },
   {
-   "src": "gnews",
-   "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
-   "ts": "Tue, 01 Dec 2026 00:42:35 GMT"
+   "src": "gdelt",
+   "title": "Donald Trump is  concerned  by Burnham plans to force Netflix viewers to pay BBC licence fee",
+   "url": "https://www.dailymail.com/news/article-16343705/Donald-Trump-Burnham-Netflix-pay-BBC-licence-fee.html",
+   "ts": "20261204T003000Z"
   },
   {
    "src": "gdelt",
-   "title": "Nvidia Jensen Huang faces bruising questions over affair at Senate hearing",
-   "url": "https://www.huntspost.co.uk/news/national/26787857.nvidias-jensen-huang-faces-bruising-questions-affair-senate-hearing/",
-   "ts": "20261203T233000Z"
+   "title": "Embattled Nvidia boss whose firm has key role in united kingdom AI plans  lied to public  ",
+   "url": "https://www.hamhigh.co.uk/news/national/26787973.embattled-nvidia-boss-whose-firm-key-role-uks-ai-plans-lied-public/",
+   "ts": "20261204T003000Z"
   },
   {
    "src": "gdelt",
-   "title": "The Latest : Senators batter Nvidia CEO Jensen Huang in bipartisan hearing on ties to China",
-   "url": "https://www.nvdaily.com/associated_press_national/the-latest-senators-batter-nvidia-ceo-jensen-huang-in-bipartisan-hearing-on-ties-to-china/article_621bc059-95f0-5fff-ba90-eb4b296d3047.html",
-   "ts": "20261203T233000Z"
+   "title": "Justice Department withdraws subpoenas for Los Angeles County election officials in criminal probe",
+   "url": "https://www.republicanherald.com/2026/12/03/california-noncitizen-voting/",
+   "ts": "20261204T003000Z"
   },
   {
    "src": "gdelt",
-   "title": "  Ignorance : AR - 15 arguments at Supreme Court reveal  shocking display of judicial review unburdened by knowledge  * WorldNetDaily * by Bob Unruh",
-   "url": "https://www.wnd.com/2026/12/ignorance-ar-15-arguments-supreme-court-reveal-shocking/",
-   "ts": "20261203T233000Z"
+   "title": "Miss . approves new state Supreme Court voting districts ahead of 2027",
+   "url": "https://www.republicanherald.com/2026/12/03/mississippi-redistricting-2027-elections/",
+   "ts": "20261204T003000Z"
   },
   {
    "src": "gdelt",
-   "title": "WATCH : The British Empire never died ? Barbara Boyd explains why Trump is challenging the global order * WorldNetDaily * by WND Staff",
-   "url": "https://www.wnd.com/2026/12/watch-british-empire-never-died-barbara-boyd-explains/",
-   "ts": "20261203T233000Z"
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing – Ghanamma . com",
+   "url": "https://www.ghanamma.com/2026/12/03/jensen-huang-says-ai-chips-were-smuggled-into-china-in-bruising-senate-hearing/",
+   "ts": "20261204T003000Z"
   },
   {
    "src": "gdelt",
-   "title": "Confidence In U . S . Military Declines Amid Iran Conflict",
-   "url": "https://600wmtradio.iheart.com/content/2026-12-03-confidence-in-us-military-declines-amid-iran-conflict/",
-   "ts": "20261203T233000Z"
+   "title": "New California laws taking effect Jan . 1 , 2027",
+   "url": "https://www.ukiahdailyjournal.com/2026/12/03/new-california-laws-2027/",
+   "ts": "20261204T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Embattled Nvidia boss whose firm has key role in united kingdom AI plans  lied to public  ",
+   "url": "https://www.stroudnewsandjournal.co.uk/news/national/26787973.embattled-nvidia-boss-whose-firm-key-role-uks-ai-plans-lied-public/",
+   "ts": "20261204T003000Z"
   },
   {
    "src": "gdelt",
    "title": "President Trump Issues 63 Pardons And Commutations For Drug , Clean Air Cases",
-   "url": "https://kfyi.iheart.com/content/2026-12-03-president-trump-issues-63-pardons-and-commutations-for-drug-clean-air-cases/",
-   "ts": "20261203T233000Z"
+   "url": "https://wrko.iheart.com/content/2026-12-03-president-trump-issues-63-pardons-and-commutations-for-drug-clean-air-cases/",
+   "ts": "20261204T003000Z"
   },
   {
    "src": "gdelt",
-   "title": " 【 早报 】 深夜爆发 ， 美股光通信 、 存储板块全线大涨 ； 特朗普 ： 美联储应该降低利率 ； 原油大跌 ， 黄金走强 _ 东方财富网",
-   "url": "https://finance.eastmoney.com/a/202612043947001819.html",
-   "ts": "20261203T233000Z"
+   "title": "Рубио напугал министров стран НАТО российскими ракетами",
+   "url": "https://lenta.ru/news/2026/12/04/rubio-napugal-natovskih-ministrov-rossiyskimi-raketami/",
+   "ts": "20261204T003000Z"
   },
   {
    "src": "gdelt",
-   "title": "Trump signs 63 pardons and commutations , including for drug charges and Clean Air Act violations",
-   "url": "https://www.wnep.com/article/news/nation-world/trump-signs-pardons-and-commutations/507-00030a45-e67c-4fbc-9f97-ae7d593d3427",
-   "ts": "20261203T233000Z"
+   "title": "Army plans for Nidal Hasan firing squad execution remain shrouded",
+   "url": "https://www.republicanherald.com/2026/12/03/army-firing-squad-execution-plans/",
+   "ts": "20261204T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Clock ticking , US senators see path to deal to avoid government shutdown",
+   "url": "https://www.newscenter1.tv/news/national/clock-ticking-us-senators-see-path-to-deal-to-avoid-government-shutdown",
+   "ts": "20261204T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trumps light the National Christmas Tree , celebrating a Washington holiday tradition",
+   "url": "https://www.news-gazette.com/news/nation-world/trumps-light-the-national-christmas-tree-celebrating-a-washington-holiday-tradition/article_75c7c83a-6752-510f-9b85-225571d6cd1a.html",
+   "ts": "20261204T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Encontro da Rede Nacional de Comunicao Pública pauta futuro do setor",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/encontro-da-rede-nacional-de-comunicacao-publica-pauta-futuro-do-setor",
+   "ts": "20261204T003000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  Trump promenade  may be on agenda for Dec . 31 meeting , official says",
+   "url": "https://www.republicanherald.com/2026/12/03/trump-promenade/",
+   "ts": "20261204T003000Z"
   },
   {
    "src": "gdelt",
    "title": "Army prepares for Fort Hood shooter execution as he makes final court appeal",
-   "url": "https://www.eppingforestguardian.co.uk/news/national/26787899.army-prepares-fort-hood-shooters-execution-makes-final-court-appeal/",
-   "ts": "20261203T233000Z"
+   "url": "https://www.hamhigh.co.uk/news/national/26787899.army-prepares-fort-hood-shooters-execution-makes-final-court-appeal/",
+   "ts": "20261204T003000Z"
   },
   {
    "src": "gdelt",
-   "title": "Nvidia Jensen Huang faces bruising questions over affair at Senate hearing",
-   "url": "https://www.bucksfreepress.co.uk/news/national/26787857.nvidias-jensen-huang-faces-bruising-questions-affair-senate-hearing/",
-   "ts": "20261203T233000Z"
+   "title": "شینزین سے ماسکو تک ، اور ایک بدلتا ہوا پاکستان – Daily Pakistan",
+   "url": "https://dailypakistan.pk/%D8%B4%DB%8C%D9%86%D8%B2%DB%8C%D9%86-%D8%B3%DB%92-%D9%85%D8%A7%D8%B3%DA%A9%D9%88-%D8%AA%DA%A9%D8%8C-%D8%A7%D9%88%D8%B1-%D8%A7%DB%8C%DA%A9-%D8%A8%D8%AF%D9%84%D8%AA%D8%A7-%DB%81%D9%88%D8%A7-%D9%BE%D8%A7/",
+   "ts": "20261204T003000Z"
   },
   {
    "src": "gdelt",
-   "title": "President Trump Issues 63 Pardons And Commutations For Drug , Clean Air Cases",
-   "url": "https://ktsmradio.iheart.com/content/2026-12-03-president-trump-issues-63-pardons-and-commutations-for-drug-clean-air-cases/",
-   "ts": "20261203T233000Z"
+   "title": "Corporate Welfare : Is Government Favoritism Rigging the American Economy ? ",
+   "url": "https://thyblackman.com/2026/12/03/corporate-welfare-government-favoritism-economic-inequality/",
+   "ts": "20261204T003000Z"
   },
   {
    "src": "gdelt",
    "title": "Texas Senator Cruz Discusses Future Of Republican Party",
-   "url": "https://1190talkradio.iheart.com/content/2026-12-03-texas-senator-cruz-discusses-future-of-republican-party/",
-   "ts": "20261203T233000Z"
+   "url": "https://wrko.iheart.com/content/2026-12-03-texas-senator-cruz-discusses-future-of-republican-party/",
+   "ts": "20261204T003000Z"
   },
   {
    "src": "gdelt",
-   "title": "Trump seeks to fast - track DC construction projects before Democrats take control",
-   "url": "https://www.kmvt.com/politics/the-president/trump-administration-seeks-to-fast-track-dc-construction-projects-before-democrats-take-control-of-congress",
-   "ts": "20261203T233000Z"
+   "title": "Texas Senator Cruz Discusses Future Of Republican Party",
+   "url": "https://wmmbam.iheart.com/content/2026-12-03-texas-senator-cruz-discusses-future-of-republican-party/",
+   "ts": "20261204T003000Z"
   },
   {
    "src": "gdelt",
-   "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-   "url": "https://www.orovillemr.com/2026/12/03/federal-reserve-warsh-trump/",
-   "ts": "20261203T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "What we learned from Nvidia CEO Jensen Huang Senate testimony",
-   "url": "https://www.aspenpublicradio.org/2026-12-03/what-we-learned-from-nvidia-ceo-jensen-huangs-senate-testimony",
-   "ts": "20261203T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Experts react : How the just - passed BAAJA permitting bill will change US energy",
-   "url": "https://www.atlanticcouncil.org/dispatches/experts-react-how-the-just-passed-baaja-permitting-bill-will-change-us-energy/",
-   "ts": "20261203T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  Candide  opera review : Great commentary on class and gender – People World",
-   "url": "https://peoplesworld.org/article/candide-opera-review-romping-music-with-great-commentary-on-class-and-gender/",
-   "ts": "20261203T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Confidence In U . S . Military Declines Amid Iran Conflict",
-   "url": "https://1190talkradio.iheart.com/content/2026-12-03-confidence-in-us-military-declines-amid-iran-conflict/",
-   "ts": "20261203T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "NY円相場 、 続落 1ドル=160円85 〜 95銭 介入警戒は支え",
-   "url": "https://www.nikkei.com/article/DGXZQOFL03CSK0T01C26A2000000/",
-   "ts": "20261203T233000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Το Αμερικανικό Ελληνικό Ινστιτούτο ζητά την διατήρηση αποκλεισμού της Τουρκίας από τα F",
-   "url": "https://www.tanea.gr/2026/12/04/politics/to-amerikaniko-elliniko-institouto-zita-tin-diatirisi-apokleismou-tis-tourkias-apo-ta-f-35-aneksartitos-tou-zitimatos-ton-s-400/",
-   "ts": "20261203T233000Z"
+   "title": "Battle Over Lowering Flags for Those Killed By Undocumented Immigrants",
+   "url": "https://globemagazine.com/battle-rages-in-new-jersey-town-over-lowering-flags-for-victims-killed-by-undocumented-immigrants/",
+   "ts": "20261204T003000Z"
   }
  ]
 }

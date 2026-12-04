@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T04:45:19Z",
+ "ts": "2026-12-04T05:00:20Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -395,6 +395,12 @@
   },
   {
    "src": "gnews",
+   "title": "Europe prepared for Trump’s next trade attack. It actually came from Congress. - POLITICO.eu",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43YmJNaHJIZDNxc1YzbXExbGc1dVFSZDZVXzVCQXhXaU5Wb2Q2Ql9wWFgwQ0p3VEdIUDc1cEN3aVhDcnpGRzg0SzY4RU9yYk10VzZ6VTFSd09adEtWU28yRkwyS0ROellXeUd1aVVhclcxUGQ0dEE?oc=5",
+   "ts": "Thu, 03 Dec 2026 19:08:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump’s Trade Actions Will Keep Manufacturing Jobs in America | Opinion - Newsweek",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa2l6SmZnblNyV0lKeVg4d0UyeFNKUWdveFVjeHVhVTliSGxid1BseU56dWxaWDZRUExKamZHYXFiVG5LYVRVaThEQ0twODU5ak1TYlJMRFJmbEdBVEMyUmhqWlB6VXdhYkh1ZHNMbGs5SDd5QkZ3cFFEOVlvQnA3SHJxTDBhMmRaV2l6cUVCTnpFQTFhN3lOVS1vTlJ5aTA1RFRjVg?oc=5",
    "ts": "Thu, 03 Dec 2026 10:00:00 GMT"
@@ -425,15 +431,9 @@
   },
   {
    "src": "gnews",
-   "title": "Poilievre talks carbon taxes, avoids criticizing Carney at conservative forum in D.C. - CBC",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IdDdUbldYZjYtcW1tck1qcFRHUWQyYnRIMGYwcC1SeUxOeU90ZWs0bHVmcVdnWHVZVnlOSXUybTBPNmFGLXdSOGhmWWhLX0hKXzRObEdfR2NmOHJHMnJwUmdMQ1BEREx0OTVqSHphVl9rY3QzdlZoWmtJVQ?oc=5",
-   "ts": "Thu, 03 Dec 2026 22:54:55 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "United States Warns of Heightened Risks for American Businesses Operating in or Doing Business with China - U.S. Embassy in Singapore (.gov)",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON01HOFhwalFYZ0pjanZZd1g4MXNqS0dCTWVheUNZS2UyTjNsb1pTcjduRF83UU9MY2tZdFBuUjBoaHk5aVpTbDF0ZHQzYjU0NllXLUdLMXVkRFJzNGhMTnFKUzlQQzR4QUpMNWt4ckNjX3VobFNVVy1MQTdHekQyazRUbHJGZF9YN2E0TDFWN3hvYlFhVTRnLXhDSVZ0bGxUT3FvNkd6OHQ3YUFXM2dkbFp1SG9kQVBZVkwzeWp6bWxvVU5oM0h0Y0dVZw?oc=5",
-   "ts": "Tue, 01 Dec 2026 05:57:42 GMT"
+   "title": "Carney says he sees a potential 'landing zone' for a trade deal with Trump - CBC",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMVZKTWh2SVFkdDRBMmdIQ3hIT3lRNjZfWURCb0NoTjNuY2Y2TUhOT1dWaG9HSlJaRmlQRHo2dWhKMk96TWxMSVRuVWlNU0ZERTYwWmNsdXRaMDh0THNIeElQMlF0ZjQ1TDF3YnZGMWtYRm5UNnZLQ3JOcDdSOFl0bQ?oc=5",
+   "ts": "Thu, 03 Dec 2026 22:54:23 GMT"
   },
   {
    "src": "gnews",

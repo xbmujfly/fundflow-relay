@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T10:15:19Z",
+ "ts": "2026-12-04T10:30:20Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -383,18 +382,6 @@
   },
   {
    "src": "gnews",
-   "title": "Spillovers of the US-China Trade War - National Bureau of Economic Research | NBER",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRXhtN1dkTGlJb1NNV19RTEJBTnpOcS03ZW1GaG9DZ0pJRGp3bURuTWZ1RVZtQnVsaUtPVlR2MXBmYUR3TlBBX2hieXBvMUo1UWJ2eTh1YW5KcjlIbVVHaERCYjJEeXM4clJZbjNuTUh1QQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 13:06:56 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
-   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Why Haven’t We Had a Global Trade War? - Paul Krugman | Substack",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41bDVYWkZiNThWTzR5c2UwT0dTQjY1czdtdERDb2h6NEttYzRyZGdham9VUWx0Wm1odGlWSDhRZjdsbnBBWUJ2blg2ZUJEWWUzQWlEUi1OLWlheXJJMHN1cFpxWndsTzczSW92MEpCVGJEbGZLY3c?oc=5",
    "ts": "Thu, 03 Dec 2026 11:33:17 GMT"
@@ -413,9 +400,33 @@
   },
   {
    "src": "gnews",
+   "title": "Feds Issue Warning on Doing Business with China - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1dMVzJWUG9NakV5VFQ2UEdyWUF3N0ZleTNGeUFzOHlCMUdlQTVKVVUyMF9xMmRhVThnSWJpTHEzcmxiTFdMbG1xWnU0R202NDllSnhIdUxuRldmNEZmNGVpS3g0SWdRd3UtZjl0cVljdHVVM09CQ09ocGxxeTlDNVU0bGM2aXpSOVdTRk1ZSU1TOTN2c1lvNDNUZmxlYUVLbHkwRzg5clhIcGVDcG1lTzFEVVM0TjNBMXBj?oc=5",
+   "ts": "Wed, 02 Dec 2026 20:18:45 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Europe prepared for Trump’s next trade attack. It actually came from Congress. - POLITICO.eu",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43YmJNaHJIZDNxc1YzbXExbGc1dVFSZDZVXzVCQXhXaU5Wb2Q2Ql9wWFgwQ0p3VEdIUDc1cEN3aVhDcnpGRzg0SzY4RU9yYk10VzZ6VTFSd09adEtWU28yRkwyS0ROellXeUd1aVVhclcxUGQ0dEE?oc=5",
    "ts": "Thu, 03 Dec 2026 19:08:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Carney says he sees a potential 'landing zone' for a trade deal with Trump - CBC",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMVZKTWh2SVFkdDRBMmdIQ3hIT3lRNjZfWURCb0NoTjNuY2Y2TUhOT1dWaG9HSlJaRmlQRHo2dWhKMk96TWxMSVRuVWlNU0ZERTYwWmNsdXRaMDh0THNIeElQMlF0ZjQ1TDF3YnZGMWtYRm5UNnZLQ3JOcDdSOFl0bQ?oc=5",
+   "ts": "Thu, 03 Dec 2026 22:54:23 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "U.S. importers face a no-win China situation thanks to new rules—and Americans could pay the price - Fortune",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV0FiQWwzVk5CUFJPQ2wwYVlHSjdMSUpyY1FDam1CSnU5QUtOU3Z6MUVXek9jR3hnQjhWSjVDb0FaekFGQXNYV1piNXdaVVNXMU1WOTBSVjduTkw5cmtDVk8ySWRRRzlMNmdzRmRFOXQ5eXNnMTZIVXNiRTBHdDBYZ0pZLTBpZ091WFF3aHNRbHRidzVtZXpDbHRCbjVtQldubGNPcU9Zb283bEc5aHdzdmFlZ0JiMlc5M2NFTw?oc=5",
+   "ts": "Thu, 03 Dec 2026 18:57:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "OECD lifts global growth forecasts as economy weathers energy shock - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdkJ6WHByLUdJM0dHYlVOWndCQjdwMFZCelNzVnZjLUx5dmRkNmtrbmZsd210UHNsNFFNd1ctSEYwY3lGbjJfeHl4X0dkeERBTDh6TTBQQ2dsTlBYZDFxODBLRGJBTHhnWUZidVNCdVJ1czFHS2VtemVJQ0tBNjdaYzVMLW1fQk9kOXFhSHBZVWFKZE40Q3JZY3pCVkt6bm1RV2RJZUoweVYzY1BfUTRkX0Rn?oc=5",
+   "ts": "Fri, 04 Dec 2026 10:15:09 GMT"
   },
   {
    "src": "gnews",
@@ -431,12 +442,6 @@
   },
   {
    "src": "gnews",
-   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
-   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses - CNBC",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yNV9BMmRqWUMxV0ZaNFpYSDRvRENVQXEwQ05hdWlsYU4xRDJUYXNxaTl4SnkzTzExem5XMmktVHlWbUJUZFJuZTNIQWQ4aUVXV3NCQUc5WmdhamxBRGd4MWIwUVFhVl9Rbll5aHg4NlhQT3pZSFFxLTZR0gF_QVVfeXFMUFkxemxUYTU5d25XbFFzSVdyV0VKYzVQUXBHeWROMERsakl5dHNlT29VTlhqampXQWROMDFmZjZ6bTBzY2ZHMUR3MVJOLTczdWtiWkRCcFVpQ0V0cFVFREh2bzBUOHp4WldTYk9zaF9vNXBDanQxTG4tbWlFSDZJMA?oc=5",
    "ts": "Mon, 30 Nov 2026 22:02:52 GMT"
@@ -449,15 +454,129 @@
   },
   {
    "src": "gnews",
-   "title": "Feds Issue Warning on Doing Business with China - Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1dMVzJWUG9NakV5VFQ2UEdyWUF3N0ZleTNGeUFzOHlCMUdlQTVKVVUyMF9xMmRhVThnSWJpTHEzcmxiTFdMbG1xWnU0R202NDllSnhIdUxuRldmNEZmNGVpS3g0SWdRd3UtZjl0cVljdHVVM09CQ09ocGxxeTlDNVU0bGM2aXpSOVdTRk1ZSU1TOTN2c1lvNDNUZmxlYUVLbHkwRzg5clhIcGVDcG1lTzFEVVM0TjNBMXBj?oc=5",
-   "ts": "Wed, 02 Dec 2026 20:18:45 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump’s Expired Tariffs Face Lawsuit for $31 Billion in Refunds - Bloomberg.com",
+   "title": "Trump’s Expired Tariffs Face Suit for $31 Billion in Refunds - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOblJzLVk4LS1yTEdkUmVpZ0NmZUllMnBLdnZYdmRmZUkzcnhrWXk1TWVoU3ZVS1FZUDNnWWVjazB5YmNydTczcktOVkQyZ1MzVFBkYmpWck5GOHlRdGdaLXdrOHBPZGhhcndWU2pRWk1vM3AyMVRDY0ItTEw4dlFkSGRMV2s5WGxqVGI2ZjJKUzF1aVRvZnhZN1JnalpUUnFQank2bU1RVnRCZnF6MFcxcWhGcw?oc=5",
    "ts": "Thu, 03 Dec 2026 22:07:41 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Warnings emerge in Nigeria of a possible  major slaughter over Christmas  – Catholic World Report",
+   "url": "https://www.catholicworldreport.com/2026/12/03/warnings-of-a-major-slaughter-over-christmas-in-nigeria/",
+   "ts": "20261204T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Трамп прокомментировал задержание журналиста Первого канала в США",
+   "url": "https://lenta.ru/news/2026/12/04/tramp-prokommentiroval-zaderzhanie-zhurnalista-pervogo-kanala-v-ssha/",
+   "ts": "20261204T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "India - EU FTA a",
+   "url": "http://www.greekherald.com/news/279482901/india-eu-fta-a-game-changer-integrates-markets-of-two-billion-people-italian-envoy-to-india-antonio-bartoli",
+   "ts": "20261204T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Cop31 host Turkey leads push to sink shipping carbon levy",
+   "url": "https://www.aol.co.uk/articles/cop31-host-turkey-leads-push-050036000.html",
+   "ts": "20261204T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Ex - Trump adviser John Bolton to be sentenced for sending classified material to relatives",
+   "url": "https://www.wltx.com/article/news/nation-world/john-bolton-sentenced-sending-classified-material/507-3939d58c-811d-456a-a169-29f5f7d08e49",
+   "ts": "20261204T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Bessent Says Manufacturers Can Absorb a Substantial Share of Tariffs Through Lower Margins",
+   "url": "https://econotimes.com/Bessent-Says-Manufacturers-Can-Absorb-a-Substantial-Share-of-Tariffs-Through-Lower-Margins-1783201",
+   "ts": "20261204T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "记者观察 ： 中期选举后 美国两党重新布局",
+   "url": "http://www.banyuetan.org/gj/detail/20261204/1000200033136201796348848042777860_1.html",
+   "ts": "20261204T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Ex - Trump adviser John Bolton to be sentenced for sending classified material to relatives",
+   "url": "http://www.sitkasentinel.com/stories/ex-trump-adviser-john-bolton-to-be-sentenced-for-sending-classified-material-to-relatives,190745",
+   "ts": "20261204T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Σε τεντωμένο σχοινί Ρωσία και ΝΑΤΟ για τις επιθέσεις στο Κίεβο : Το « κατηγορώ » της Γερμανίας , οι απειλές της Μόσχας και οι αμφιβολίες Ρούμπιο",
+   "url": "https://www.inewsgr.com/93/se-tentomeno-schoini-rosia-kai-nato-gia-tis-epitheseis-sto-kievo-to-katigoro-tis-germanias-oi-apeiles-tis-moschas-kai-oi-amfivolies-roubio.htm",
+   "ts": "20261204T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "特朗普态度转变称  有权撤回支持  黄仁勋再次离职概率飙升 _ 东方财富网",
+   "url": "https://finance.eastmoney.com/a/202612043947580670.html",
+   "ts": "20261204T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Η έρευνα για την Nvidia μόλις ξεκίνησε : Κλήτευση για το Δ . Σ . της εταιρείας και τον υπουργό Εμπορίου – Αιχμές για την αξιοπιστία του Χουάνγκ",
+   "url": "https://www.inewsgr.com/27/i-erevna-gia-tin-Nvidia-molis-xekinise-klitefsi-gia-to-ds-tis-etaireias-kai-ton-ypourgo-eboriou--aichmes-gia-tin-axiopistia-tou-chouangk.htm",
+   "ts": "20261204T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Iran welcomes regional security framework addressing concerns of all countries : Ghalibaf",
+   "url": "https://tribune.com.pk/story/2643860/iran-welcomes-regional-security-framework-addressing-concerns-of-all-countries-ghalibaf",
+   "ts": "20261204T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "特朗普关税生效在即 ， 全球最大最大生产商拆台 ： 绕不开中国 - CFi . CN 中财网",
+   "url": "http://www.cfi.net.cn/p20261204000410.html",
+   "ts": "20261204T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "California attorney general wont defend death penalty | Regional",
+   "url": "https://napavalleyregister.com/news/regional/bonta-wont-defend-california-death-penalty-calling-it-unconstitutional/article_b84383a8-c413-40d9-96fc-39bfc25c6072.html",
+   "ts": "20261204T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Demokrati budú mať v Snemovni reprezentantov united states najviac kresiel od roku 1990",
+   "url": "https://hnonline.sk/svet/96316781-demokrati-budu-mat-v-snemovni-reprezentantov-usa-najviac-kresiel-od-roku-1990",
+   "ts": "20261204T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump Backs Nvidia CEO Huang but Leaves Support Open to Change",
+   "url": "https://econotimes.com/Trump-Backs-Nvidia-CEO-Huang-but-Leaves-Support-Open-to-Change-1783200",
+   "ts": "20261204T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "В Ульяновске 13 человек предстанут перед судом за хищение более миллиарда рублей | Новости Ульяновска . Смотреть онлайн",
+   "url": "https://misanec.ru/2026/12/04/%D0%B2-%D1%83%D0%BB%D1%8C%D1%8F%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B5-13-%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%BD%D1%83%D1%82-%D0%BF%D0%B5%D1%80%D0%B5/",
+   "ts": "20261204T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "What does the permitting bill Trump is signing actually change ? ",
+   "url": "https://www.themarysue.com/white-house-says-a-bipartisan-permitting-bill-trump-is-signing-could-unlock-1-5-trillion-a-top-house-democrat-warns-its-an-environmental-rollback/",
+   "ts": "20261204T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "인도  빅스텝 … 물가 6 % 뚫리자 금리 예상 2배 올렸다",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03263606645675240&mediaCodeNo=257",
+   "ts": "20261204T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  Такава икономика в САЩ не е имало от 100 години : Тръмп обяви , че е получил похвала от шефа на Фед",
+   "url": "https://www.actualno.com/economy/takava-ikonomika-v-sasht-ne-e-imalo-ot-100-godini-trymp-objavi-che-e-poluchil-pohvala-ot-shefa-na-fed-news_2670437.html",
+   "ts": "20261204T063000Z"
   }
  ]
 }

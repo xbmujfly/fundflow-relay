@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T10:30:20Z",
+ "ts": "2026-12-04T10:45:19Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -418,9 +419,9 @@
   },
   {
    "src": "gnews",
-   "title": "U.S. importers face a no-win China situation thanks to new rules—and Americans could pay the price - Fortune",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV0FiQWwzVk5CUFJPQ2wwYVlHSjdMSUpyY1FDam1CSnU5QUtOU3Z6MUVXek9jR3hnQjhWSjVDb0FaekFGQXNYV1piNXdaVVNXMU1WOTBSVjduTkw5cmtDVk8ySWRRRzlMNmdzRmRFOXQ5eXNnMTZIVXNiRTBHdDBYZ0pZLTBpZ091WFF3aHNRbHRidzVtZXpDbHRCbjVtQldubGNPcU9Zb283bEc5aHdzdmFlZ0JiMlc5M2NFTw?oc=5",
-   "ts": "Thu, 03 Dec 2026 18:57:00 GMT"
+   "title": "USTR’s Overcapacity Findings: What They Are and What They Mean - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdXpmS1QwS04yNFBOYXdrajNVRUpnUWtqWXlLTWZqeG9XZmdrekY3Y3lUREIybTQxcjc3UUI2VWdGbFhGM0g2NWc2YXRWLXpRSjN3dkNXUEt4LVQxSlZRV0pnMlN4ODFWVXlickx4alFnTGNYRmppOTVVcWVDc3VENHFSemoxYjFQWGxRUW56bXZFT2l2?oc=5",
+   "ts": "Wed, 02 Dec 2026 21:03:10 GMT"
   },
   {
    "src": "gnews",
@@ -454,129 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump’s Expired Tariffs Face Suit for $31 Billion in Refunds - Bloomberg.com",
+   "title": "Trump’s Expired Tariffs Face Lawsuit for $31 Billion in Refunds - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOblJzLVk4LS1yTEdkUmVpZ0NmZUllMnBLdnZYdmRmZUkzcnhrWXk1TWVoU3ZVS1FZUDNnWWVjazB5YmNydTczcktOVkQyZ1MzVFBkYmpWck5GOHlRdGdaLXdrOHBPZGhhcndWU2pRWk1vM3AyMVRDY0ItTEw4dlFkSGRMV2s5WGxqVGI2ZjJKUzF1aVRvZnhZN1JnalpUUnFQank2bU1RVnRCZnF6MFcxcWhGcw?oc=5",
    "ts": "Thu, 03 Dec 2026 22:07:41 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "Warnings emerge in Nigeria of a possible  major slaughter over Christmas  – Catholic World Report",
-   "url": "https://www.catholicworldreport.com/2026/12/03/warnings-of-a-major-slaughter-over-christmas-in-nigeria/",
-   "ts": "20261204T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Трамп прокомментировал задержание журналиста Первого канала в США",
-   "url": "https://lenta.ru/news/2026/12/04/tramp-prokommentiroval-zaderzhanie-zhurnalista-pervogo-kanala-v-ssha/",
-   "ts": "20261204T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "India - EU FTA a",
-   "url": "http://www.greekherald.com/news/279482901/india-eu-fta-a-game-changer-integrates-markets-of-two-billion-people-italian-envoy-to-india-antonio-bartoli",
-   "ts": "20261204T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Cop31 host Turkey leads push to sink shipping carbon levy",
-   "url": "https://www.aol.co.uk/articles/cop31-host-turkey-leads-push-050036000.html",
-   "ts": "20261204T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Ex - Trump adviser John Bolton to be sentenced for sending classified material to relatives",
-   "url": "https://www.wltx.com/article/news/nation-world/john-bolton-sentenced-sending-classified-material/507-3939d58c-811d-456a-a169-29f5f7d08e49",
-   "ts": "20261204T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Bessent Says Manufacturers Can Absorb a Substantial Share of Tariffs Through Lower Margins",
-   "url": "https://econotimes.com/Bessent-Says-Manufacturers-Can-Absorb-a-Substantial-Share-of-Tariffs-Through-Lower-Margins-1783201",
-   "ts": "20261204T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "记者观察 ： 中期选举后 美国两党重新布局",
-   "url": "http://www.banyuetan.org/gj/detail/20261204/1000200033136201796348848042777860_1.html",
-   "ts": "20261204T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Ex - Trump adviser John Bolton to be sentenced for sending classified material to relatives",
-   "url": "http://www.sitkasentinel.com/stories/ex-trump-adviser-john-bolton-to-be-sentenced-for-sending-classified-material-to-relatives,190745",
-   "ts": "20261204T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Σε τεντωμένο σχοινί Ρωσία και ΝΑΤΟ για τις επιθέσεις στο Κίεβο : Το « κατηγορώ » της Γερμανίας , οι απειλές της Μόσχας και οι αμφιβολίες Ρούμπιο",
-   "url": "https://www.inewsgr.com/93/se-tentomeno-schoini-rosia-kai-nato-gia-tis-epitheseis-sto-kievo-to-katigoro-tis-germanias-oi-apeiles-tis-moschas-kai-oi-amfivolies-roubio.htm",
-   "ts": "20261204T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "特朗普态度转变称  有权撤回支持  黄仁勋再次离职概率飙升 _ 东方财富网",
-   "url": "https://finance.eastmoney.com/a/202612043947580670.html",
-   "ts": "20261204T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Η έρευνα για την Nvidia μόλις ξεκίνησε : Κλήτευση για το Δ . Σ . της εταιρείας και τον υπουργό Εμπορίου – Αιχμές για την αξιοπιστία του Χουάνγκ",
-   "url": "https://www.inewsgr.com/27/i-erevna-gia-tin-Nvidia-molis-xekinise-klitefsi-gia-to-ds-tis-etaireias-kai-ton-ypourgo-eboriou--aichmes-gia-tin-axiopistia-tou-chouangk.htm",
-   "ts": "20261204T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Iran welcomes regional security framework addressing concerns of all countries : Ghalibaf",
-   "url": "https://tribune.com.pk/story/2643860/iran-welcomes-regional-security-framework-addressing-concerns-of-all-countries-ghalibaf",
-   "ts": "20261204T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "特朗普关税生效在即 ， 全球最大最大生产商拆台 ： 绕不开中国 - CFi . CN 中财网",
-   "url": "http://www.cfi.net.cn/p20261204000410.html",
-   "ts": "20261204T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "California attorney general wont defend death penalty | Regional",
-   "url": "https://napavalleyregister.com/news/regional/bonta-wont-defend-california-death-penalty-calling-it-unconstitutional/article_b84383a8-c413-40d9-96fc-39bfc25c6072.html",
-   "ts": "20261204T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Demokrati budú mať v Snemovni reprezentantov united states najviac kresiel od roku 1990",
-   "url": "https://hnonline.sk/svet/96316781-demokrati-budu-mat-v-snemovni-reprezentantov-usa-najviac-kresiel-od-roku-1990",
-   "ts": "20261204T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump Backs Nvidia CEO Huang but Leaves Support Open to Change",
-   "url": "https://econotimes.com/Trump-Backs-Nvidia-CEO-Huang-but-Leaves-Support-Open-to-Change-1783200",
-   "ts": "20261204T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "В Ульяновске 13 человек предстанут перед судом за хищение более миллиарда рублей | Новости Ульяновска . Смотреть онлайн",
-   "url": "https://misanec.ru/2026/12/04/%D0%B2-%D1%83%D0%BB%D1%8C%D1%8F%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B5-13-%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA-%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%BD%D1%83%D1%82-%D0%BF%D0%B5%D1%80%D0%B5/",
-   "ts": "20261204T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "What does the permitting bill Trump is signing actually change ? ",
-   "url": "https://www.themarysue.com/white-house-says-a-bipartisan-permitting-bill-trump-is-signing-could-unlock-1-5-trillion-a-top-house-democrat-warns-its-an-environmental-rollback/",
-   "ts": "20261204T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "인도  빅스텝 … 물가 6 % 뚫리자 금리 예상 2배 올렸다",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=03263606645675240&mediaCodeNo=257",
-   "ts": "20261204T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  Такава икономика в САЩ не е имало от 100 години : Тръмп обяви , че е получил похвала от шефа на Фед",
-   "url": "https://www.actualno.com/economy/takava-ikonomika-v-sasht-ne-e-imalo-ot-100-godini-trymp-objavi-che-e-poluchil-pohvala-ot-shefa-na-fed-news_2670437.html",
-   "ts": "20261204T063000Z"
   }
  ]
 }

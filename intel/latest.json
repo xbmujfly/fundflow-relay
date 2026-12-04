@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T04:00:22Z",
+ "ts": "2026-12-04T04:15:19Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -371,15 +370,27 @@
   },
   {
    "src": "gnews",
+   "title": "China's role in the world trading system: An assessment on the 25th anniversary of China joining the WTO - Peterson Institute for International Economics",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFg5dVBnalpZcFNRdEEyTG94cExIRnlURENKRHVVM3ZHTW5QN21RWTlVY2RObEJOdlJkQkdncWQ3aVBjM1pFaFpkclNGRVlGXzVKZ24yWGdXT29ZOUlmR2RXVkpZZHQxRkhHdlBPZW5aY24yT2lGRWtxdFpyN1lxdUhjMmN5V2toanduUmJra1FtdzBPMjNoMGUyWURxb3VGa1czd0ZvU3U1TTJub3ZEYnpPQks1MlFG?oc=5",
+   "ts": "Tue, 01 Dec 2026 16:08:57 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China in 2027 - Mercator Institute for China Studies",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByQzdtZHFVMURLY3l5TDI2SklXbUR3VmJiMDUtOEh3TnNlNHVZUEE1Y1liYmRzUE9PVTdDUGNwQ2hPSnZsWjVLaEZ6VW1vT1VrSWtLcmxwS2lRdw?oc=5",
    "ts": "Thu, 03 Dec 2026 16:10:07 GMT"
   },
   {
    "src": "gnews",
-   "title": "China's role in the world trading system: An assessment on the 25th anniversary of China joining the WTO - Peterson Institute for International Economics",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFg5dVBnalpZcFNRdEEyTG94cExIRnlURENKRHVVM3ZHTW5QN21RWTlVY2RObEJOdlJkQkdncWQ3aVBjM1pFaFpkclNGRVlGXzVKZ24yWGdXT29ZOUlmR2RXVkpZZHQxRkhHdlBPZW5aY24yT2lGRWtxdFpyN1lxdUhjMmN5V2toanduUmJra1FtdzBPMjNoMGUyWURxb3VGa1czd0ZvU3U1TTJub3ZEYnpPQks1MlFG?oc=5",
-   "ts": "Tue, 01 Dec 2026 16:08:57 GMT"
+   "title": "Foreign Ministry Spokesperson Mao Ning’s Regular Press Conference on December 3, 2026 - 中华人民共和国外交部",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MMDlFcEtkekJkQVExU1BndWZ1M0ZkNlJkRXNjZDZMSTNuNXowTFdaS2lkY1ZLR00tSmtHOXB0TEdOVVY5WEdhaVhVY2x3RHIxNkQ1dXhjanBRNDVmc1RFVVlzVTFYVVBiWFBVTGU5RF9qUWI5N2tN?oc=5",
+   "ts": "Thu, 03 Dec 2026 11:03:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Spillovers of the US-China Trade War - National Bureau of Economic Research | NBER",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRXhtN1dkTGlJb1NNV19RTEJBTnpOcS03ZW1GaG9DZ0pJRGp3bURuTWZ1RVZtQnVsaUtPVlR2MXBmYUR3TlBBX2hieXBvMUo1UWJ2eTh1YW5KcjlIbVVHaERCYjJEeXM4clJZbjNuTUh1QQ?oc=5",
+   "ts": "Tue, 01 Dec 2026 13:06:56 GMT"
   },
   {
    "src": "gnews",
@@ -389,9 +400,21 @@
   },
   {
    "src": "gnews",
+   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
+   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump’s Trade Actions Will Keep Manufacturing Jobs in America | Opinion - Newsweek",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa2l6SmZnblNyV0lKeVg4d0UyeFNKUWdveFVjeHVhVTliSGxid1BseU56dWxaWDZRUExKamZHYXFiVG5LYVRVaThEQ0twODU5ak1TYlJMRFJmbEdBVEMyUmhqWlB6VXdhYkh1ZHNMbGs5SDd5QkZ3cFFEOVlvQnA3SHJxTDBhMmRaV2l6cUVCTnpFQTFhN3lOVS1vTlJ5aTA1RFRjVg?oc=5",
    "ts": "Thu, 03 Dec 2026 10:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
+   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -407,45 +430,9 @@
   },
   {
    "src": "gnews",
-   "title": "Feds Issue Warning on Doing Business with China - Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1dMVzJWUG9NakV5VFQ2UEdyWUF3N0ZleTNGeUFzOHlCMUdlQTVKVVUyMF9xMmRhVThnSWJpTHEzcmxiTFdMbG1xWnU0R202NDllSnhIdUxuRldmNEZmNGVpS3g0SWdRd3UtZjl0cVljdHVVM09CQ09ocGxxeTlDNVU0bGM2aXpSOVdTRk1ZSU1TOTN2c1lvNDNUZmxlYUVLbHkwRzg5clhIcGVDcG1lTzFEVVM0TjNBMXBj?oc=5",
-   "ts": "Wed, 02 Dec 2026 20:18:45 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "About FFF Associates, Inc. v. Trump, et al. - Liberty Justice Center",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrNldTVi1uN0tDMjkyTmRmVThsazlGTnpjR05tVzJnLVd4ZS1aVzJQVlBRMWtpcEQ1S3lnM0hGTG1ndFlVOGx1VC1pUVpQSTZHNm9FX21tVU8xeHFkaV9wbUNGOHBBUjVYcHc2dU02dzVVdGdEajJjb1NrbGg?oc=5",
-   "ts": "Thu, 03 Dec 2026 13:52:49 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Poilievre talks carbon taxes, avoids criticizing Carney at conservative forum in D.C. - CBC",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IdDdUbldYZjYtcW1tck1qcFRHUWQyYnRIMGYwcC1SeUxOeU90ZWs0bHVmcVdnWHVZVnlOSXUybTBPNmFGLXdSOGhmWWhLX0hKXzRObEdfR2NmOHJHMnJwUmdMQ1BEREx0OTVqSHphVl9rY3QzdlZoWmtJVQ?oc=5",
-   "ts": "Thu, 03 Dec 2026 22:54:55 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "United States Warns of Heightened Risks for American Businesses Operating in or Doing Business with China - U.S. Embassy in Singapore (.gov)",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON01HOFhwalFYZ0pjanZZd1g4MXNqS0dCTWVheUNZS2UyTjNsb1pTcjduRF83UU9MY2tZdFBuUjBoaHk5aVpTbDF0ZHQzYjU0NllXLUdLMXVkRFJzNGhMTnFKUzlQQzR4QUpMNWt4ckNjX3VobFNVVy1MQTdHekQyazRUbHJGZF9YN2E0TDFWN3hvYlFhVTRnLXhDSVZ0bGxUT3FvNkd6OHQ3YUFXM2dkbFp1SG9kQVBZVkwzeWp6bWxvVU5oM0h0Y0dVZw?oc=5",
-   "ts": "Tue, 01 Dec 2026 05:57:42 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Copper Trade Flow Flips to China From U.S. - WSJ",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcXVKWi1DXzNBS2lyQnJBMFRCS0lrQVZtTndVMkRLajNHVEwwSmQza3dtQmd0VEhOUlV1cnFNZy05VDZNbzFUYjB2QV9mRi14bXNkTnhFUXB5YU10VTBFbDFZR0VOOWM3ZzVQTEpPRGthM0dESGg2djhJVmFoZVNKUEdkbXdoS1lNUEE5WlhFbXQ?oc=5",
    "ts": "Tue, 01 Dec 2026 12:10:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump Team Revs Up Messaging to Sell Unpopular Tariffs - Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tLWZ3NEt5TFFYT0NHYTd1NEtiTDJvN2Z3MnZMeXZZNGl5RnBwUTJpaEdLZUUzaVQ0RUVxTzBaVFVzYk9nTEVGMFlzVHF2Q2JkSWp4akdxRnZRX2FIMk9xYVNuaHB4TFBLMFJBS1k3NzViRGk0bWQxa05FNA?oc=5",
-   "ts": "Thu, 03 Dec 2026 12:05:17 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yNV9BMmRqWUMxV0ZaNFpYSDRvRENVQXEwQ05hdWlsYU4xRDJUYXNxaTl4SnkzTzExem5XMmktVHlWbUJUZFJuZTNIQWQ4aUVXV3NCQUc5WmdhamxBRGd4MWIwUVFhVl9Rbll5aHg4NlhQT3pZSFFxLTZR0gF_QVVfeXFMUFkxemxUYTU5d25XbFFzSVdyV0VKYzVQUXBHeWROMERsakl5dHNlT29VTlhqampXQWROMDFmZjZ6bTBzY2ZHMUR3MVJOLTczdWtiWkRCcFVpQ0V0cFVFREh2bzBUOHp4WldTYk9zaF9vNXBDanQxTG4tbWlFSDZJMA?oc=5",
-   "ts": "Mon, 30 Nov 2026 22:02:52 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +442,141 @@
   },
   {
    "src": "gnews",
-   "title": "US Takes Rare Step of Warning Companies on China Business Climate - Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUmVaeGFwVF80S0pfRHhkOVhaSXZuN3pyaW5ZR0dCbC1KVDE1Z2JwTDhiRnBLU3lrY2RVWkNoTHJoZnpUZmhqcTZKQ1ozTXpLeVdpR3RzMzhyZkN0Wkk2bHFUOGZtMlB5WUwxOUJGYlhQWWtwWURpX1B2Y2xRU09leGdWOA?oc=5",
-   "ts": "Tue, 01 Dec 2026 12:00:01 GMT"
+   "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yNV9BMmRqWUMxV0ZaNFpYSDRvRENVQXEwQ05hdWlsYU4xRDJUYXNxaTl4SnkzTzExem5XMmktVHlWbUJUZFJuZTNIQWQ4aUVXV3NCQUc5WmdhamxBRGd4MWIwUVFhVl9Rbll5aHg4NlhQT3pZSFFxLTZR0gF_QVVfeXFMUFkxemxUYTU5d25XbFFzSVdyV0VKYzVQUXBHeWROMERsakl5dHNlT29VTlhqampXQWROMDFmZjZ6bTBzY2ZHMUR3MVJOLTczdWtiWkRCcFVpQ0V0cFVFREh2bzBUOHp4WldTYk9zaF9vNXBDanQxTG4tbWlFSDZJMA?oc=5",
+   "ts": "Mon, 30 Nov 2026 22:02:52 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Feds Issue Warning on Doing Business with China - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1dMVzJWUG9NakV5VFQ2UEdyWUF3N0ZleTNGeUFzOHlCMUdlQTVKVVUyMF9xMmRhVThnSWJpTHEzcmxiTFdMbG1xWnU0R202NDllSnhIdUxuRldmNEZmNGVpS3g0SWdRd3UtZjl0cVljdHVVM09CQ09ocGxxeTlDNVU0bGM2aXpSOVdTRk1ZSU1TOTN2c1lvNDNUZmxlYUVLbHkwRzg5clhIcGVDcG1lTzFEVVM0TjNBMXBj?oc=5",
+   "ts": "Wed, 02 Dec 2026 20:18:45 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump Team Revs Up Messaging to Sell Unpopular Tariffs - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tLWZ3NEt5TFFYT0NHYTd1NEtiTDJvN2Z3MnZMeXZZNGl5RnBwUTJpaEdLZUUzaVQ0RUVxTzBaVFVzYk9nTEVGMFlzVHF2Q2JkSWp4akdxRnZRX2FIMk9xYVNuaHB4TFBLMFJBS1k3NzViRGk0bWQxa05FNA?oc=5",
+   "ts": "Thu, 03 Dec 2026 12:05:17 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "President Trump pardons Oklahoman in Clean Air Act case",
+   "url": "https://www.koco.com/article/president-donald-trump-pardons-james-love-clean-air-act-case/74606079",
+   "ts": "20261204T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump denies report he is considering replacing Defense Secretary Hegseth",
+   "url": "http://en.people.cn/n3/2026/1204/c90000-20525983.html",
+   "ts": "20261204T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Дональд и Мелания Трамп зажгли огни на главной рождественской ёлке США",
+   "url": "https://life.ru/p/donald-i-melaniya-tramp-zazhgli-ogni-na-glavnoy-rozhdestvenskoy-elke-ssha",
+   "ts": "20261204T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Embattled Nvidia boss whose firm has key role in united kingdom AI plans  lied to public  ",
+   "url": "https://www.gazetteandherald.co.uk/news/national/26787973.embattled-nvidia-boss-whose-firm-key-role-uks-ai-plans-lied-public/",
+   "ts": "20261204T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Today richest people are painfully stupid and weird",
+   "url": "https://www.alternet.org/alternet-exclusives/why-are-tech-billionaires-so-weird/",
+   "ts": "20261204T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  The old guard is dead : Why Young MAGA influencers just turned on Trump",
+   "url": "https://www.alternet.org/young-maga-men-trump/",
+   "ts": "20261204T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "واشنطن تدرس تسهيل إجراءات تصدير الأسلحة والمعدات العسكرية لحلفائها",
+   "url": "https://alquds.com/ar/posts/282156",
+   "ts": "20261204T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Donald Trump issues dozens of pardons over drugs charges and Clean Air Act violations - 04 - Dec - 2026",
+   "url": "https://home.nzcity.co.nz/news/article.aspx?id=459254&fm=psp,tst",
+   "ts": "20261204T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "ΗΠΑ : Ο Τραμπ συνομίλησε με τον Τζέφρις πρώτη φορά μετά τις εκλογές",
+   "url": "https://www.sbctv.gr/2026/12/%CE%B7%CF%80%CE%B1-%CE%BF-%CF%84%CF%81%CE%B1%CE%BC%CF%80-%CF%83%CF%85%CE%BD%CE%BF%CE%BC%CE%B9%CE%BB%CE%B7%CF%83%CE%B5/",
+   "ts": "20261204T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "三艘油轮全部改道 美俄柴油协议难落地 _ 新闻频道 _ 中华网",
+   "url": "https://news.china.com/international/1000/20261204/50001849.html",
+   "ts": "20261204T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "5 takeaways from Nvidia CEO Jensen Huang Senate hearing",
+   "url": "https://www.businesstimes.com.sg/international/global/i-dont-believe-word-you-say-5-takeaways-nvidia-ceo-jensen-huangs-senate-hearing",
+   "ts": "20261204T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
+   "url": "https://www.aol.com/articles/dollar-heads-sixth-weekly-gain-021529000.html",
+   "ts": "20261204T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Gaza Stabilization Force Eyes 500 Troops Within 60 Days",
+   "url": "https://www.worthynews.com/119586-gaza-stabilization-force-500-troops",
+   "ts": "20261204T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Hold Trump to His Calls for Taxing the Rich",
+   "url": "https://progressive.org/op-eds/hold-trump-to-his-calls-for-taxing-the-rich-whiten-20261203/",
+   "ts": "20261204T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Wildfire in Oregon  getting worse , poses  generational challenge , state fire chiefs tell lawmakers",
+   "url": "https://bakercityherald.com/2026/12/03/wildfire-in-oregon-getting-worse-poses-generational-challenge-state-fire-chiefs-tell-lawmakers/",
+   "ts": "20261204T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Lawmakers reach deal on Chinese vehicle ban",
+   "url": "https://www.spokesman.com/stories/2026/dec/03/lawmakers-reach-deal-on-chinese-vehicle-ban/",
+   "ts": "20261204T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trumps light the National Christmas Tree",
+   "url": "https://www.koco.com/article/trump-national-christmas-tree-lighting-washington-dc/74606030",
+   "ts": "20261204T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Embattled Nvidia boss whose firm has key role in united kingdom AI plans  lied to public  ",
+   "url": "https://www.ludlowadvertiser.co.uk/news/national/26787973.embattled-nvidia-boss-whose-firm-key-role-uks-ai-plans-lied-public/",
+   "ts": "20261204T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  Not about the gotcha moment : Political commentator breaks down Nvidia CEO testimony",
+   "url": "https://foxsanantonio.com/news/nation-world/not-about-the-gotcha-moments-political-commentator-breaks-down-nvidia-ceo-testimony-china-evidence",
+   "ts": "20261204T033000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Daily World Briefing , Dec . 4",
+   "url": "http://www.europesun.com/news/279482575/daily-world-briefing-dec-4",
+   "ts": "20261204T033000Z"
   }
  ]
 }

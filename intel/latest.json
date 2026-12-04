@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T14:30:20Z",
+ "ts": "2026-12-04T14:45:17Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -364,6 +365,12 @@
   },
   {
    "src": "gnews",
+   "title": "Free Trade Was Supposed to Transform China. How It Changed Us Instead. - Barron's",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1amVWN3NIdm5BTy1PRjlmMURhNnZ2am5xZnBoSFhfelJha3ZzZ1JFX3ROYmhjcTJuVlU1RjZTU3FXNnhkUUJwbUJSS2FZY1I0a21WN2w1TklaLS0ySEFneFFIb2FxY1lGVDR6VTdDSVFybXU3bkJVUg?oc=5",
+   "ts": "Fri, 04 Dec 2026 14:37:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "North Korea’s 20-fold pay rise for state workers sends prices soaring - South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdmlNUktzaUlkdGt1bl9sSHZwdzdERVRTcVhaWHZtbzJvOUJ0MlVOT2M3ZDNlVGJMQXFwM2dDczRRYkxEUUh5WGVvbnJnNzFwVnh2V2ZacTBsNm5mRUVqXzRDZjFzUTg3anRjeWY2Unk1ZFNQUTZ4M25xYTVKWC1STnF5QldMVGdpbDU3eldYUzA0ZWVCOEVENjROOWl5bTZqTEUxbUtGUm9pVnpIekJjcHdkUDlsdVoxZWx30gG7AUFVX3lxTFAtREtFREpWSkp1bGI0cU9LLXVCQ0VGRk91YWtIVjk5TGZ1R1A5TjYyaDF2al9rZU9iNnpaZEUyYkN5aHFRbktPNER5M2dzVndHbHowLVBGWkJMa2FIa2o2ejFWdVBQS1c3TFlfLTFqZ3NKZTVyOVFpa3VLUThubWtVS0N6ZWQ0MzZlbzdSaTM1UW1PUWdQcnRIM0RuTTJEWmRmN25BamR2VW92R0k3a2dnSmd1bFg0T2ZJcUU?oc=5",
    "ts": "Fri, 04 Dec 2026 02:00:23 GMT"
@@ -430,12 +437,6 @@
   },
   {
    "src": "gnews",
-   "title": "China in 2027 - Mercator Institute for China Studies",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByQzdtZHFVMURLY3l5TDI2SklXbUR3VmJiMDUtOEh3TnNlNHVZUEE1Y1liYmRzUE9PVTdDUGNwQ2hPSnZsWjVLaEZ6VW1vT1VrSWtLcmxwS2lRdw?oc=5",
-   "ts": "Thu, 03 Dec 2026 16:10:07 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Copper Trade Flow Flips to China From U.S. - WSJ",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcXVKWi1DXzNBS2lyQnJBMFRCS0lrQVZtTndVMkRLajNHVEwwSmQza3dtQmd0VEhOUlV1cnFNZy05VDZNbzFUYjB2QV9mRi14bXNkTnhFUXB5YU10VTBFbDFZR0VOOWM3ZzVQTEpPRGthM0dESGg2djhJVmFoZVNKUEdkbXdoS1lNUEE5WlhFbXQ?oc=5",
    "ts": "Tue, 01 Dec 2026 12:10:00 GMT"
@@ -457,126 +458,6 @@
    "title": "Why Trump’s tariff ‘pressure tactic’ offers India slim gains at steep cost - South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRGJFOEU2ZUgxcEtnbjdFWXNPLVJ4ZFlwdEVFeFBHY1BWWEdaRjI3NHNWNURDLThhRVFHT1JOZzE5Um84eGNfODRzZXZvVkNMUHVpVUo5dXYwV2U1TEFSeWtsM1VGRGVZUTZ2SXQzSnI5WEY5QkRBb09tYlNYZUI0OEloOUxSWm1EOVp0Qko2WG03SUZuSFF6SGs4QlplRkFJaXFWQWtfVE1tcVBGVG5PUWhnNVlTNm5yMlY1dkZ5SE8zdXU4WEhwWm1pWUFmWFpa0gHQAUFVX3lxTE1fT05BTG44UmJkOGNIMGZwb0g5TTlKNUl0cnpSeUVxVTk4Zk9Nck9OSlBmbW92SjNDZjk4Zl9hQ3owMVpDS29naDlQb1RTYk9vWTZXaFRoS1F5YTZ4M2UzV21fRHRmRUcySDNiUkh6NjYybTE1dXotaS1UMGp4OVZvQm05RWtjcVVfVHF3MzB4MkxJVFNoTDBBWmhreXpxRDJZY0F5OEdTX3JfaGtRTlJOczZxVVBIUlBRb0djT25UY3E5d3BpWVdIWEZRbVFwX3c?oc=5",
    "ts": "Fri, 04 Dec 2026 09:46:32 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "President Trump Investment Team Buys 2 Ultra - Popular Artificial Intelligence ( AI ) Stocks",
-   "url": "https://www.aol.com/articles/president-trumps-investment-team-buys-101701000.html",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "AP News Summary at 2 : 06 a . m . EST",
-   "url": "https://www.ktvo.com/news/nation-world/ap-news-summary-at-2-06-a-m-est/article_bbf52f7e-e2a0-5d21-9e4d-cef457c77942.html",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Thune : Congress Needs Funding Deal by Weekend to Avoid Government Shutdown | NewsRadio 740 KTRH",
-   "url": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-04-thune-congress-needs-funding-deal-by-weekend-to-avoid-government-shutdown/",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "עוד לפני הנר הראשון : חג החנוכה בצל האנטישמיות בארה  ב",
-   "url": "https://www.walla.co.il:443/news/world/383964548",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "川普 ： 赫格塞思是  狠角色  否认炒掉 媒体传有备选人",
-   "url": "https://www.wenxuecity.com/news/2026/12/04/126854859.html",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump says resuming Israeli strikes on Iran after new govt forms",
-   "url": "http://www.iraqsun.com/news/279483064/trump-says-resuming-israeli-strikes-on-iran-after-new-govt-forms-would-certainly-make-sense",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "WSJ : Рубио усомнился в готовности России к переговорам по Украине",
-   "url": "https://news.mail.ru/politics/73350097/",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Huang Way : Dems May Use Nvidia to Impeach Trump | NewsRadio 740 KTRH | KTRH Local Houston and Texas News",
-   "url": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-03-huang-way-dems-may-use-nvidia-to-impeach-trump/",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Aktien Schweiz : SMI ist Trumpf",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-schweiz-smi-ist-trumpf-1036824465",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Crypto Selloff Deepens as AI Profitability Concerns Rattle Investors",
-   "url": "https://www.arabtimesonline.com/news/crypto-selloff-deepens-as-ai-profitability-concerns-rattle-investors/",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Europe STOXX 600 muted ahead of US jobs data ; AI growth doubts hit tech",
-   "url": "https://www.aol.com/articles/european-shares-slip-tech-weakness-081030000.html",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Željko Joksimović otkrio zašto mu je Zagreb toliko poseban :  Naša ljubav traje od 2004 . godine  ",
-   "url": "https://www.tportal.hr/showtime/clanak/zeljko-joksimovic-otkrio-zasto-mu-je-zagreb-toliko-poseban-nasa-ljubav-traje-od-2004-godine-foto-20261204",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "What is India solar manufacturing ecosystem ? ",
-   "url": "https://www.downtoearth.org.in/renewable-energy/what-is-indias-solar-manufacturing-ecosystem",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Забыли вещи в троллейбусе Кишинёва : куда звонить ? ",
-   "url": "https://kp.md/raznoe/zabyli-veshchi-trollejbus-kishinev/",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Hoe hoorzitting over Nvidia - affaire ook in het Witte Huis zal nazinderen :  Het woord  impeachment  valt al  ",
-   "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/hoe-de-hoorzitting-met-nvidia-topman-jensen-huang-ook-in-het-wit/",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "黄仁勋听证会遭  炮轰 ， 特朗普 、 马斯克场外声援 ！ 马斯克怒斥政客  博眼球 ： 这套用在我身上 ， 我必  整个大活  ",
-   "url": "https://www.nbd.com.cn/articles/2026-12-04/4668489.html",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ٹرمپ میں شکست تسلیم کرنے کی ہمت نہیں : سربراہ ایرانی سلامتی کونسل",
-   "url": "https://jang.com.pk/news/1639279",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "City of Toledo receives federal funding for backup generators | News , Sports , Jobs",
-   "url": "https://www.tamatoledonews.com/news/local-news/2026/12/04/city-of-toledo-receives-federal-funding-for-backup-generators/",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Le coût astronomique des catastrophes climatiques de 2026 pour la France , et 3 autres infographies à ne pas rater",
-   "url": "https://www.alternatives-economiques.fr/le-cout-astronomique-des-catastrophes-climatiques-de-2026-pour-la-france-et-3-autres-infographies-a",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "تحرك في مجلس الشيوخ الأمريكي لعرقلة الاتفاق النووي بين إدارة ترامب والسعودية",
-   "url": "https://arabic.euronews.com/2026/12/04/us-senate-democrats-push-block-saudi-nuclear-deal",
-   "ts": "20261204T110000Z"
   }
  ]
 }

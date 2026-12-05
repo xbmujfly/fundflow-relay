@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T01:15:18Z",
+ "ts": "2026-12-05T01:30:17Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -39,6 +39,12 @@
   }
  },
  "items": [
+  {
+   "src": "whitehouse",
+   "title": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne/",
+   "ts": "Sat, 05 Dec 2026 01:27:10 +0000"
+  },
   {
    "src": "whitehouse",
    "title": "Nominations Sent to the Senate",
@@ -152,12 +158,6 @@
    "title": "National Seafood Month, 2026",
    "url": "https://www.whitehouse.gov/presidential-actions/2026/10/national-seafood-month-2026/",
    "ts": "Thu, 22 Oct 2026 20:51:22 +0000"
-  },
-  {
-   "src": "whitehouse",
-   "title": "DECREASING HOUSING COSTS FOR THE AMERICAN PEOPLE",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/10/decreasing-housing-costs-for-the-american-people/",
-   "ts": "Thu, 22 Oct 2026 20:48:38 +0000"
   },
   {
    "src": "ustr",

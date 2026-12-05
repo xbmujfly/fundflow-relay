@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T15:15:19Z",
+ "ts": "2026-12-05T15:30:17Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -389,12 +388,6 @@
   },
   {
    "src": "gnews",
-   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
-   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Why Haven’t We Had a Global Trade War? - Paul Krugman | Substack",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41bDVYWkZiNThWTzR5c2UwT0dTQjY1czdtdERDb2h6NEttYzRyZGdham9VUWx0Wm1odGlWSDhRZjdsbnBBWUJ2blg2ZUJEWWUzQWlEUi1OLWlheXJJMHN1cFpxWndsTzczSW92MEpCVGJEbGZLY3c?oc=5",
    "ts": "Thu, 03 Dec 2026 11:33:17 GMT"
@@ -404,6 +397,12 @@
    "title": "Spillovers of the US-China Trade War - National Bureau of Economic Research | NBER",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRXhtN1dkTGlJb1NNV19RTEJBTnpOcS03ZW1GaG9DZ0pJRGp3bURuTWZ1RVZtQnVsaUtPVlR2MXBmYUR3TlBBX2hieXBvMUo1UWJ2eTh1YW5KcjlIbVVHaERCYjJEeXM4clJZbjNuTUh1QQ?oc=5",
    "ts": "Tue, 01 Dec 2026 13:06:56 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
+   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -419,15 +418,21 @@
   },
   {
    "src": "gnews",
+   "title": "North Korea’s 20-fold pay rise for state workers sends prices soaring - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdmlNUktzaUlkdGt1bl9sSHZwdzdERVRTcVhaWHZtbzJvOUJ0MlVOT2M3ZDNlVGJMQXFwM2dDczRRYkxEUUh5WGVvbnJnNzFwVnh2V2ZacTBsNm5mRUVqXzRDZjFzUTg3anRjeWY2Unk1ZFNQUTZ4M25xYTVKWC1STnF5QldMVGdpbDU3eldYUzA0ZWVCOEVENjROOWl5bTZqTEUxbUtGUm9pVnpIekJjcHdkUDlsdVoxZWx30gG7AUFVX3lxTFAtREtFREpWSkp1bGI0cU9LLXVCQ0VGRk91YWtIVjk5TGZ1R1A5TjYyaDF2al9rZU9iNnpaZEUyYkN5aHFRbktPNER5M2dzVndHbHowLVBGWkJMa2FIa2o2ejFWdVBQS1c3TFlfLTFqZ3NKZTVyOVFpa3VLUThubWtVS0N6ZWQ0MzZlbzdSaTM1UW1PUWdQcnRIM0RuTTJEWmRmN25BamR2VW92R0k3a2dnSmd1bFg0T2ZJcUU?oc=5",
+   "ts": "Fri, 04 Dec 2026 02:00:23 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China-Iran Trade Reroutes Through Central Asia As Border Congestion Mounts - Radio Free Europe/Radio Liberty",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnBBZ0Ywcm9tclBaZmRNWjNKcWRvU0Y0al9HZ0w1M0JrYU9NZnh4V2NPWjBpWno5V0Y1bWpDUE9RWm9xS3MwUTRCb3FubjZpVHlkbm05MmlNeUE1bmp4S29iNWxoVndVeVRuM0dZemsyT0Z2MGxFOVBfTUdJZXpaNDM0VGJLY0RiTUJRb2JWSGVvYWdhcHlwaXNzVdIBngFBVV95cUxPN1ZwNEhxQkIyX2RFUGkzZHYxajJ3cWYzaEFvWDY3TUR2UW9UeW01V1RxM29wc0xHTVVLM3Fad3hBSnBUNlc4ekNUc01qMy0tYVRGMjMzSFY0cnhDcDdWQzJ5Zld1X2wxY29VeWkzc2huQXNPb2hkbHNFR05kYlBIWWVZTXZBUWpKazFGM0ZjZDNXQkt6N2l5X0lXQjlpdw?oc=5",
    "ts": "Fri, 04 Dec 2026 15:40:41 GMT"
   },
   {
    "src": "gnews",
-   "title": "North Korea’s 20-fold pay rise for state workers sends prices soaring - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdmlNUktzaUlkdGt1bl9sSHZwdzdERVRTcVhaWHZtbzJvOUJ0MlVOT2M3ZDNlVGJMQXFwM2dDczRRYkxEUUh5WGVvbnJnNzFwVnh2V2ZacTBsNm5mRUVqXzRDZjFzUTg3anRjeWY2Unk1ZFNQUTZ4M25xYTVKWC1STnF5QldMVGdpbDU3eldYUzA0ZWVCOEVENjROOWl5bTZqTEUxbUtGUm9pVnpIekJjcHdkUDlsdVoxZWx30gG7AUFVX3lxTFAtREtFREpWSkp1bGI0cU9LLXVCQ0VGRk91YWtIVjk5TGZ1R1A5TjYyaDF2al9rZU9iNnpaZEUyYkN5aHFRbktPNER5M2dzVndHbHowLVBGWkJMa2FIa2o2ejFWdVBQS1c3TFlfLTFqZ3NKZTVyOVFpa3VLUThubWtVS0N6ZWQ0MzZlbzdSaTM1UW1PUWdQcnRIM0RuTTJEWmRmN25BamR2VW92R0k3a2dnSmd1bFg0T2ZJcUU?oc=5",
-   "ts": "Fri, 04 Dec 2026 02:00:23 GMT"
+   "title": "United States Warns of Heightened Risks for American Businesses Operating in or Doing Business with China - U.S. Embassy In Nicaragua (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNldNSnJFR2pPQjRza3dyX3U1ZHFLUlplNS12RmdJYnJsekVkUHdEUDgycFlfMnQxRm5KMGozYmhzaWJTbVRkRUdRTG1udjdLOG5wZjBodUJvTWdjOFlRc3dxWFpvcVJFOHBLLVZlNjZzVTBNdXVRaEVXYnQ2VnlyM3FYU1NBNjFtLWFEWGZZZ0lzR2lUcHJNMlVpN3lBcHhuNFpnRUJtMmpsZkJmMm1iMDJ6d0EyZUhvV0V6aTVyR21Pci1SMTgzTkZnRQ?oc=5",
+   "ts": "Wed, 02 Dec 2026 20:33:50 GMT"
   },
   {
    "src": "gnews",
@@ -454,10 +459,124 @@
    "ts": "Wed, 02 Dec 2026 20:18:45 GMT"
   },
   {
-   "src": "gnews",
-   "title": "How Trump and Xi went from tariff war to trade truce - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ1B5ZTVMbHctSmxMMmV2SFRrM25UM2ZvZmJpZkpnMXVCSGRVNjlQbFZrQmVRX1poOXdoQjNiV056eGxRUlhpUnVyclQ3aVBXWHBhS1JXUHZLVmtPcHhVMlotQ2JfbUhZZVRndlg3NzJNci14MEJKdkw1c3BoVWYwOFlBbzlGS25WVGxFRy1tV3h2WGJHV3FOeGpBcnJHSUdvVTc4N2VB?oc=5",
-   "ts": "Mon, 16 Nov 2026 08:00:00 GMT"
+   "src": "gdelt",
+   "title": "Ο Ντόναλντ Τραμπ απένειμε μεταθανάτια χάρη στην Μπίλι Χόλιντεϊ",
+   "url": "https://www.alphatv.gr/kosmos/o-ntonalnt-trab-apeneime-metathanatia-xari-stin-bili-xolintei/",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Control AI Or Risk  Extinction In The Next Few Years , Skype Co - Founder And Anthropic Investor Tallinn Warns",
+   "url": "https://www.ibtimes.com/jaan-tallinn-ai-human-extinction-warning-3810549",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "The U . S . said it deported a Nicaraguan to Mexico . He actually ended up in Africa",
+   "url": "https://www.kjzz.org/npr-top-stories/2026-12-05/the-u-s-said-it-deported-a-nicaraguan-to-mexico-he-actually-ended-up-in-africa",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Nvidia boss says  I dont know  more than 120 times during closed - door interview",
+   "url": "https://www.midweekherald.co.uk/news/national/26791518.nvidia-boss-says-i-dont-know-120-times-closed-door-interview/",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "خصم لك وحدك .. ما لا تخبرك به التطبيقات عن السعر الذي تراه",
+   "url": "https://www.aljazeera.net/tech/2026/12/5/%D8%AE%D8%B5%D9%85-%D9%84%D9%83-%D9%88%D8%AD%D8%AF%D9%83-%D9%85%D8%A7-%D9%84%D8%A7-%D8%AA%D8%AE%D8%A8%D8%B1%D9%83-%D8%A8%D9%87-%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA-%D8%B9%D9%86",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Planned closures of Chicago and California National Archives centers motivated by spite",
+   "url": "https://chicago.suntimes.com/other-views/2026/12/05/national-archives-chicago-san-francisco-bruno-trump-jonathan-van-harmelen",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "The U . S . said it deported a Nicaraguan to Mexico . He actually ended up in Africa",
+   "url": "https://kansaspublicradio.org/npr-news/2026-12-05/the-u-s-said-it-deported-a-nicaraguan-to-mexico-he-actually-ended-up-in-africa",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Nvidia boss says  I dont know  more than 120 times during closed - door interview",
+   "url": "https://www.nwemail.co.uk/news/national/26791518.nvidia-boss-says-i-dont-know-120-times-closed-door-interview/",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "The U . S . said it deported a Nicaraguan to Mexico . He actually ended up in Africa",
+   "url": "https://www.wfae.org/united-states-world/2026-12-05/the-u-s-said-it-deported-a-nicaraguan-to-mexico-he-actually-ended-up-in-africa",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US army firing squad to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
+   "url": "https://www.midweekherald.co.uk/news/national/26791563.us-army-firing-squad-execute-nidal-hasan-fatally-shooting-13-fort-hood/",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "AP Trending SummaryBrief at 4 : 12 a . m . EST",
+   "url": "https://santamariatimes.com/ap/national/ap-trending-summarybrief-at-4-12-a-m-est/article_28c77e53-6719-5b68-90a6-c83386e0f661.html",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump China trade war : Why tariffs really wont bring back American manufacturing",
+   "url": "https://www.vox.com/podcasts/512919/trump-tariffs-furniture-manufacturing-china-america",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "The U . S . said it deported a Nicaraguan to Mexico . He actually ended up in Africa",
+   "url": "https://www.kazu.org/npr-news/2026-12-05/the-u-s-said-it-deported-a-nicaraguan-to-mexico-he-actually-ended-up-in-africa",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Jio प्लेटफॉर्म्स शेयर के बढ़ेंगे भाव ? मॉर्गन स्टेनली और जेफरीज ने कहा - खरीदो",
+   "url": "https://www.livehindustan.com/business/mukesh-ambani-led-jio-platforms-stock-gets-multiple-buy-calls-up-25-percent-from-ipo-price-201796469105583.html",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US army firing squad to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
+   "url": "https://www.halesowennews.co.uk/news/national/26791563.us-army-firing-squad-execute-nidal-hasan-fatally-shooting-13-fort-hood/",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US army firing squad to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
+   "url": "https://www.gazetteherald.co.uk/news/national/26791563.us-army-firing-squad-execute-nidal-hasan-fatally-shooting-13-fort-hood/",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US army firing squad to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
+   "url": "https://www.eastlondonadvertiser.co.uk/news/national/26791563.us-army-firing-squad-execute-nidal-hasan-fatally-shooting-13-fort-hood/",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  This is an emergency . Cities brace for Medicaid cuts with disaster plans",
+   "url": "https://www.iowapublicradio.org/news-from-npr/2026-12-05/this-is-an-emergency-cities-brace-for-medicaid-cuts-with-disaster-plans",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Банківські комісії : про що ви маєте знати Finance . ua",
+   "url": "https://news.finance.ua/ua/bankivs-ki-komisii-pro-shho-vy-mayete-znaty",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Saudi Arabia accuses Houthis of port attack , and other Mideast news",
+   "url": "http://www.dailyadvance.com/news/national/saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news/article_eed4bfab-9924-557f-90d3-6ad20ed4cd77.html",
+   "ts": "20261205T123000Z"
   }
  ]
 }

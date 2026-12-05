@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T01:00:19Z",
+ "ts": "2026-12-05T01:15:18Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "URLError: <urlopen error timed out>"
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -419,6 +419,12 @@
   },
   {
    "src": "gnews",
+   "title": "Morocco presses Brussels over EU’s ‘Made in Europe’ plan, warning it could become collateral damage in China trade war as $15.4 billion automotive exports face risk - Business Insider Africa",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNlU2RUl0MFRqdG9QZUN6QjM2dXVqbUdtcjlXUGVzUnZlV193MHQzejg1ZEg4SS1IUFlCNEZtNWM4MWNjeVpIMnZIelp3a2M3ZUZwbVF1NUJTUEhBUHNaMEpaU254SVNTMTYzUGtSZlgwcWx0Qm5RN0U4N2RoS01uNXowdHpvbDlxbFFPV1l4MFd0TzZCQjd1aGhjNXI5VFpZODlvaTMxMUllU0lQV2pYN2V2TzRqQTVkNTdXUHpTU1ZUSS1FcTdSZ2FnQnhqYXM?oc=5",
+   "ts": "Fri, 04 Dec 2026 22:40:46 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
    "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
@@ -431,15 +437,15 @@
   },
   {
    "src": "gnews",
-   "title": "North Korea’s 20-fold pay rise for state workers sends prices soaring - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdmlNUktzaUlkdGt1bl9sSHZwdzdERVRTcVhaWHZtbzJvOUJ0MlVOT2M3ZDNlVGJMQXFwM2dDczRRYkxEUUh5WGVvbnJnNzFwVnh2V2ZacTBsNm5mRUVqXzRDZjFzUTg3anRjeWY2Unk1ZFNQUTZ4M25xYTVKWC1STnF5QldMVGdpbDU3eldYUzA0ZWVCOEVENjROOWl5bTZqTEUxbUtGUm9pVnpIekJjcHdkUDlsdVoxZWx30gG7AUFVX3lxTFAtREtFREpWSkp1bGI0cU9LLXVCQ0VGRk91YWtIVjk5TGZ1R1A5TjYyaDF2al9rZU9iNnpaZEUyYkN5aHFRbktPNER5M2dzVndHbHowLVBGWkJMa2FIa2o2ejFWdVBQS1c3TFlfLTFqZ3NKZTVyOVFpa3VLUThubWtVS0N6ZWQ0MzZlbzdSaTM1UW1PUWdQcnRIM0RuTTJEWmRmN25BamR2VW92R0k3a2dnSmd1bFg0T2ZJcUU?oc=5",
-   "ts": "Fri, 04 Dec 2026 02:00:23 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Indonesia trade deal a possible back door to Canada for China EVs, industry warns - Automotive News",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZF82YmY3Zm01VHdwaF84ekJlMTJYVFdma1BjZ2FsaGtMWThsR2x3SUcxR3ZCd29yZHB5Qmdkd2dQWjdQZWFSaUJiaXNKalVLMWQ1Tkh3V2dJLThKc21IVV9idHVGVjQ5RkJSejcyN0IyQmFkdDdvMHlaZFAzalFsSWpzOFA4c2g4UlZSNld2MDFhdGM?oc=5",
    "ts": "Fri, 04 Dec 2026 17:54:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "North Korea’s 20-fold pay rise for state workers sends prices soaring - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdmlNUktzaUlkdGt1bl9sSHZwdzdERVRTcVhaWHZtbzJvOUJ0MlVOT2M3ZDNlVGJMQXFwM2dDczRRYkxEUUh5WGVvbnJnNzFwVnh2V2ZacTBsNm5mRUVqXzRDZjFzUTg3anRjeWY2Unk1ZFNQUTZ4M25xYTVKWC1STnF5QldMVGdpbDU3eldYUzA0ZWVCOEVENjROOWl5bTZqTEUxbUtGUm9pVnpIekJjcHdkUDlsdVoxZWx30gG7AUFVX3lxTFAtREtFREpWSkp1bGI0cU9LLXVCQ0VGRk91YWtIVjk5TGZ1R1A5TjYyaDF2al9rZU9iNnpaZEUyYkN5aHFRbktPNER5M2dzVndHbHowLVBGWkJMa2FIa2o2ejFWdVBQS1c3TFlfLTFqZ3NKZTVyOVFpa3VLUThubWtVS0N6ZWQ0MzZlbzdSaTM1UW1PUWdQcnRIM0RuTTJEWmRmN25BamR2VW92R0k3a2dnSmd1bFg0T2ZJcUU?oc=5",
+   "ts": "Fri, 04 Dec 2026 02:00:23 GMT"
   },
   {
    "src": "gnews",
@@ -452,12 +458,6 @@
    "title": "China curbs a risk to AI trade, but quality names remain, says investor - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oSmVjd1ItbDlQUkhjV2pIZEc0VVNsVjdjNEpmNUNINjNIZGZGMVRsakNUMml6TV9iS1JCQ2lKRnduNnBoU1AtYUMyX3Nza0ZLRlpyU2poUXNIbUdhWEl4NV9RbXVqUmc?oc=5",
    "ts": "Fri, 04 Dec 2026 22:17:36 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Feds Issue Warning on Doing Business with China - Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1dMVzJWUG9NakV5VFQ2UEdyWUF3N0ZleTNGeUFzOHlCMUdlQTVKVVUyMF9xMmRhVThnSWJpTHEzcmxiTFdMbG1xWnU0R202NDllSnhIdUxuRldmNEZmNGVpS3g0SWdRd3UtZjl0cVljdHVVM09CQ09ocGxxeTlDNVU0bGM2aXpSOVdTRk1ZSU1TOTN2c1lvNDNUZmxlYUVLbHkwRzg5clhIcGVDcG1lTzFEVVM0TjNBMXBj?oc=5",
-   "ts": "Wed, 02 Dec 2026 20:18:45 GMT"
   }
  ]
 }

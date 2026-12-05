@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T07:30:16Z",
+ "ts": "2026-12-05T07:45:17Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -388,15 +389,15 @@
   },
   {
    "src": "gnews",
-   "title": "China Pushes Back Against Trade Surplus Criticism, Citing Industrial Strength and Yuan Gains - The China-Global South Project",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdWJUWmx5VUV1ZjNXMmw5S25yY2luVWlMc2tvdUdGWTNsN3VYbGVFbnlXSy1pQWctRVN5akQ0Z3p5aFI2Y3lVc21UX3VCWWhSTkJBSExUXzVKYXpSek5GcWNNOXBOQVpJeHZyRVZBQWhIa29LVWtDazBtS1V6d3habTJhWnF5eDBOcm5ENmFSYzVHUjhyakE?oc=5",
-   "ts": "Fri, 04 Dec 2026 11:25:05 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
    "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China Pushes Back Against Trade Surplus Criticism, Citing Industrial Strength and Yuan Gains - The China-Global South Project",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdWJUWmx5VUV1ZjNXMmw5S25yY2luVWlMc2tvdUdGWTNsN3VYbGVFbnlXSy1pQWctRVN5akQ0Z3p5aFI2Y3lVc21UX3VCWWhSTkJBSExUXzVKYXpSek5GcWNNOXBOQVpJeHZyRVZBQWhIa29LVWtDazBtS1V6d3habTJhWnF5eDBOcm5ENmFSYzVHUjhyakE?oc=5",
+   "ts": "Fri, 04 Dec 2026 11:25:05 GMT"
   },
   {
    "src": "gnews",
@@ -406,15 +407,15 @@
   },
   {
    "src": "gnews",
-   "title": "China Business Warning, Lawmakers Push Chip Controls, and USTR Charts Tariff Course - The US-China Business Council",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0tRUzh0Vm1HSlF2YTR0T1RpaE53cmEwOGFwQkZJZ19PLUdFWS1DRHVtanozUG13cTBlOGtOQjJraGZTTjZTV2MyNGwtcUloeWRLcFhLMDdnQ1d5SmZFREs1cWc5bVo3T1pNOFhfQmI3VHppY3J5WWx6TTBoNXE0S1BVd0RDODhmNXRnWGlSZnFaMVExTHBnem5LRi0teEhTQy1NQUdSelZkTUFzYW5sTUlQSkkzZw?oc=5",
-   "ts": "Fri, 04 Dec 2026 16:02:37 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "U.S.-China trade truce will likely be extended despite growing tensions: Economist - CNBC",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGZjNDg0b1FIY0c2cjFkQm1rTEJlTmFOWFZEZWxNQzJDdklmeDd0Y3kwLTBveWNrbVlHSGdGZjJhNXplZlgtYUZUWVZQWDNubkVkYW10TTdCVnRRWEczcTh3eXBDZHp3S18tajhCdlZYb0ZWLXU5cWhuOUFhUXFGalNJc1A1dC1UV29BLWZ2TXF1MzRSck00aGpPeEtwWkgwSEIzOHlzZ1RKRVROa1VRb3loV2V4X3VrRGp2QVpNWUg2QQ?oc=5",
    "ts": "Fri, 04 Dec 2026 03:27:52 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China Business Warning, Lawmakers Push Chip Controls, and USTR Charts Tariff Course - The US-China Business Council",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0tRUzh0Vm1HSlF2YTR0T1RpaE53cmEwOGFwQkZJZ19PLUdFWS1DRHVtanozUG13cTBlOGtOQjJraGZTTjZTV2MyNGwtcUloeWRLcFhLMDdnQ1d5SmZFREs1cWc5bVo3T1pNOFhfQmI3VHppY3J5WWx6TTBoNXE0S1BVd0RDODhmNXRnWGlSZnFaMVExTHBnem5LRi0teEhTQy1NQUdSelZkTUFzYW5sTUlQSkkzZw?oc=5",
+   "ts": "Fri, 04 Dec 2026 16:02:37 GMT"
   },
   {
    "src": "gnews",
@@ -430,15 +431,15 @@
   },
   {
    "src": "gnews",
-   "title": "Morocco presses Brussels over EU’s ‘Made in Europe’ plan, warning it could become collateral damage in China trade war as $15.4 billion automotive exports face risk - Business Insider Africa",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNlU2RUl0MFRqdG9QZUN6QjM2dXVqbUdtcjlXUGVzUnZlV193MHQzejg1ZEg4SS1IUFlCNEZtNWM4MWNjeVpIMnZIelp3a2M3ZUZwbVF1NUJTUEhBUHNaMEpaU254SVNTMTYzUGtSZlgwcWx0Qm5RN0U4N2RoS01uNXowdHpvbDlxbFFPV1l4MFd0TzZCQjd1aGhjNXI5VFpZODlvaTMxMUllU0lQV2pYN2V2TzRqQTVkNTdXUHpTU1ZUSS1FcTdSZ2FnQnhqYXM?oc=5",
-   "ts": "Fri, 04 Dec 2026 22:40:46 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Watch US-China Trade Tensions Simmer Ahead of G20 Summit - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pYQUpndVlhSm1BUVg1QlY4MEU0eDUwSVhTWWJfU1pOTkMwYV9kWnc0Zi1NRktPTkYzWlptTUlmNTFVdnZISUpDaGg2dm9JaDI3c04zOXlndzZ6YWJXQnFIeDFsSFlIMHlULVpWMWwyaWFQemRsTVlwRlE0alJOU0lkZWJlM2ZVTmZVQzFhZGF3clU4bVlDTEtndFlVMFpPQ2RaZ250WFg?oc=5",
    "ts": "Tue, 01 Dec 2026 00:42:35 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Morocco presses Brussels over EU’s ‘Made in Europe’ plan, warning it could become collateral damage in China trade war as $15.4 billion automotive exports face risk - Business Insider Africa",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNlU2RUl0MFRqdG9QZUN6QjM2dXVqbUdtcjlXUGVzUnZlV193MHQzejg1ZEg4SS1IUFlCNEZtNWM4MWNjeVpIMnZIelp3a2M3ZUZwbVF1NUJTUEhBUHNaMEpaU254SVNTMTYzUGtSZlgwcWx0Qm5RN0U4N2RoS01uNXowdHpvbDlxbFFPV1l4MFd0TzZCQjd1aGhjNXI5VFpZODlvaTMxMUllU0lQV2pYN2V2TzRqQTVkNTdXUHpTU1ZUSS1FcTdSZ2FnQnhqYXM?oc=5",
+   "ts": "Fri, 04 Dec 2026 22:40:46 GMT"
   },
   {
    "src": "gnews",
@@ -457,126 +458,6 @@
    "title": "Feds Issue Warning on Doing Business with China - Sandler, Travis & Rosenberg, P.A.",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1dMVzJWUG9NakV5VFQ2UEdyWUF3N0ZleTNGeUFzOHlCMUdlQTVKVVUyMF9xMmRhVThnSWJpTHEzcmxiTFdMbG1xWnU0R202NDllSnhIdUxuRldmNEZmNGVpS3g0SWdRd3UtZjl0cVljdHVVM09CQ09ocGxxeTlDNVU0bGM2aXpSOVdTRk1ZSU1TOTN2c1lvNDNUZmxlYUVLbHkwRzg5clhIcGVDcG1lTzFEVVM0TjNBMXBj?oc=5",
    "ts": "Wed, 02 Dec 2026 20:18:45 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "President Trump Investment Team Buys 2 Ultra - Popular Artificial Intelligence ( AI ) Stocks",
-   "url": "https://www.aol.com/articles/president-trumps-investment-team-buys-101701000.html",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "AP News Summary at 2 : 06 a . m . EST",
-   "url": "https://www.ktvo.com/news/nation-world/ap-news-summary-at-2-06-a-m-est/article_bbf52f7e-e2a0-5d21-9e4d-cef457c77942.html",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Thune : Congress Needs Funding Deal by Weekend to Avoid Government Shutdown | NewsRadio 740 KTRH",
-   "url": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-04-thune-congress-needs-funding-deal-by-weekend-to-avoid-government-shutdown/",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "עוד לפני הנר הראשון : חג החנוכה בצל האנטישמיות בארה  ב",
-   "url": "https://www.walla.co.il:443/news/world/383964548",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "川普 ： 赫格塞思是  狠角色  否认炒掉 媒体传有备选人",
-   "url": "https://www.wenxuecity.com/news/2026/12/04/126854859.html",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump says resuming Israeli strikes on Iran after new govt forms",
-   "url": "http://www.iraqsun.com/news/279483064/trump-says-resuming-israeli-strikes-on-iran-after-new-govt-forms-would-certainly-make-sense",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "WSJ : Рубио усомнился в готовности России к переговорам по Украине",
-   "url": "https://news.mail.ru/politics/73350097/",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Huang Way : Dems May Use Nvidia to Impeach Trump | NewsRadio 740 KTRH | KTRH Local Houston and Texas News",
-   "url": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-03-huang-way-dems-may-use-nvidia-to-impeach-trump/",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Aktien Schweiz : SMI ist Trumpf",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-schweiz-smi-ist-trumpf-1036824465",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Crypto Selloff Deepens as AI Profitability Concerns Rattle Investors",
-   "url": "https://www.arabtimesonline.com/news/crypto-selloff-deepens-as-ai-profitability-concerns-rattle-investors/",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Europe STOXX 600 muted ahead of US jobs data ; AI growth doubts hit tech",
-   "url": "https://www.aol.com/articles/european-shares-slip-tech-weakness-081030000.html",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Željko Joksimović otkrio zašto mu je Zagreb toliko poseban :  Naša ljubav traje od 2004 . godine  ",
-   "url": "https://www.tportal.hr/showtime/clanak/zeljko-joksimovic-otkrio-zasto-mu-je-zagreb-toliko-poseban-nasa-ljubav-traje-od-2004-godine-foto-20261204",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "What is India solar manufacturing ecosystem ? ",
-   "url": "https://www.downtoearth.org.in/renewable-energy/what-is-indias-solar-manufacturing-ecosystem",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Забыли вещи в троллейбусе Кишинёва : куда звонить ? ",
-   "url": "https://kp.md/raznoe/zabyli-veshchi-trollejbus-kishinev/",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Hoe hoorzitting over Nvidia - affaire ook in het Witte Huis zal nazinderen :  Het woord  impeachment  valt al  ",
-   "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/hoe-de-hoorzitting-met-nvidia-topman-jensen-huang-ook-in-het-wit/",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "黄仁勋听证会遭  炮轰 ， 特朗普 、 马斯克场外声援 ！ 马斯克怒斥政客  博眼球 ： 这套用在我身上 ， 我必  整个大活  ",
-   "url": "https://www.nbd.com.cn/articles/2026-12-04/4668489.html",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ٹرمپ میں شکست تسلیم کرنے کی ہمت نہیں : سربراہ ایرانی سلامتی کونسل",
-   "url": "https://jang.com.pk/news/1639279",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "City of Toledo receives federal funding for backup generators | News , Sports , Jobs",
-   "url": "https://www.tamatoledonews.com/news/local-news/2026/12/04/city-of-toledo-receives-federal-funding-for-backup-generators/",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Le coût astronomique des catastrophes climatiques de 2026 pour la France , et 3 autres infographies à ne pas rater",
-   "url": "https://www.alternatives-economiques.fr/le-cout-astronomique-des-catastrophes-climatiques-de-2026-pour-la-france-et-3-autres-infographies-a",
-   "ts": "20261204T110000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "تحرك في مجلس الشيوخ الأمريكي لعرقلة الاتفاق النووي بين إدارة ترامب والسعودية",
-   "url": "https://arabic.euronews.com/2026/12/04/us-senate-democrats-push-block-saudi-nuclear-deal",
-   "ts": "20261204T110000Z"
   }
  ]
 }

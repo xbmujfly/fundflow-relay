@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T11:30:21Z",
+ "ts": "2026-12-05T11:45:20Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -377,6 +377,12 @@
   },
   {
    "src": "gnews",
+   "title": "Why Haven’t We Had a Global Trade War? - Paul Krugman | Substack",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41bDVYWkZiNThWTzR5c2UwT0dTQjY1czdtdERDb2h6NEttYzRyZGdham9VUWx0Wm1odGlWSDhRZjdsbnBBWUJ2blg2ZUJEWWUzQWlEUi1OLWlheXJJMHN1cFpxWndsTzczSW92MEpCVGJEbGZLY3c?oc=5",
+   "ts": "Thu, 03 Dec 2026 11:33:17 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Spillovers of the US-China Trade War - National Bureau of Economic Research | NBER",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRXhtN1dkTGlJb1NNV19RTEJBTnpOcS03ZW1GaG9DZ0pJRGp3bURuTWZ1RVZtQnVsaUtPVlR2MXBmYUR3TlBBX2hieXBvMUo1UWJ2eTh1YW5KcjlIbVVHaERCYjJEeXM4clJZbjNuTUh1QQ?oc=5",
    "ts": "Tue, 01 Dec 2026 13:06:56 GMT"
@@ -392,12 +398,6 @@
    "title": "Free Trade Was Supposed to Transform China. How It Changed Us Instead. - Barron's",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1amVWN3NIdm5BTy1PRjlmMURhNnZ2am5xZnBoSFhfelJha3ZzZ1JFX3ROYmhjcTJuVlU1RjZTU3FXNnhkUUJwbUJSS2FZY1I0a21WN2w1TklaLS0ySEFneFFIb2FxY1lGVDR6VTdDSVFybXU3bkJVUg?oc=5",
    "ts": "Fri, 04 Dec 2026 14:37:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Why Haven’t We Had a Global Trade War? - Paul Krugman | Substack",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41bDVYWkZiNThWTzR5c2UwT0dTQjY1czdtdERDb2h6NEttYzRyZGdham9VUWx0Wm1odGlWSDhRZjdsbnBBWUJ2blg2ZUJEWWUzQWlEUi1OLWlheXJJMHN1cFpxWndsTzczSW92MEpCVGJEbGZLY3c?oc=5",
-   "ts": "Thu, 03 Dec 2026 11:33:17 GMT"
   },
   {
    "src": "gnews",
@@ -419,15 +419,15 @@
   },
   {
    "src": "gnews",
-   "title": "China Business Warning, Lawmakers Push Chip Controls, and USTR Charts Tariff Course - The US-China Business Council",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0tRUzh0Vm1HSlF2YTR0T1RpaE53cmEwOGFwQkZJZ19PLUdFWS1DRHVtanozUG13cTBlOGtOQjJraGZTTjZTV2MyNGwtcUloeWRLcFhLMDdnQ1d5SmZFREs1cWc5bVo3T1pNOFhfQmI3VHppY3J5WWx6TTBoNXE0S1BVd0RDODhmNXRnWGlSZnFaMVExTHBnem5LRi0teEhTQy1NQUdSelZkTUFzYW5sTUlQSkkzZw?oc=5",
-   "ts": "Fri, 04 Dec 2026 16:02:37 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump Team Revs Up Messaging to Sell Unpopular Tariffs - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tLWZ3NEt5TFFYT0NHYTd1NEtiTDJvN2Z3MnZMeXZZNGl5RnBwUTJpaEdLZUUzaVQ0RUVxTzBaVFVzYk9nTEVGMFlzVHF2Q2JkSWp4akdxRnZRX2FIMk9xYVNuaHB4TFBLMFJBS1k3NzViRGk0bWQxa05FNA?oc=5",
    "ts": "Thu, 03 Dec 2026 12:05:17 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China Business Warning, Lawmakers Push Chip Controls, and USTR Charts Tariff Course - The US-China Business Council",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0tRUzh0Vm1HSlF2YTR0T1RpaE53cmEwOGFwQkZJZ19PLUdFWS1DRHVtanozUG13cTBlOGtOQjJraGZTTjZTV2MyNGwtcUloeWRLcFhLMDdnQ1d5SmZFREs1cWc5bVo3T1pNOFhfQmI3VHppY3J5WWx6TTBoNXE0S1BVd0RDODhmNXRnWGlSZnFaMVExTHBnem5LRi0teEhTQy1NQUdSelZkTUFzYW5sTUlQSkkzZw?oc=5",
+   "ts": "Fri, 04 Dec 2026 16:02:37 GMT"
   },
   {
    "src": "gnews",

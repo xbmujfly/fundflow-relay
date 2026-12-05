@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T02:00:21Z",
+ "ts": "2026-12-05T02:15:26Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -39,6 +39,12 @@
   }
  },
  "items": [
+  {
+   "src": "whitehouse",
+   "title": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/",
+   "ts": "Sat, 05 Dec 2026 02:12:58 +0000"
+  },
   {
    "src": "whitehouse",
    "title": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
@@ -152,12 +158,6 @@
    "title": "FURTHER MODIFYING THE SCOPE OF PRODUCTS OF CANADA SUBJECT TO THE ADDITIONAL DUTIES IMPOSED TO OFFSET CANADIAN DISCRIMINATION AGAINST THE COMMERCE OF THE UNITED STATES WITH RESPECT TO MOTOR VEHICLES",
    "url": "https://www.whitehouse.gov/presidential-actions/2026/10/further-modifying-the-scope-of-products-of-canada-subject-to-the-additional-duties-imposed-to-offset-canadian-discrimination-against-the-commerce-of-the-united-states-with-respect-to-motor-vehicles/",
    "ts": "Fri, 23 Oct 2026 19:51:09 +0000"
-  },
-  {
-   "src": "whitehouse",
-   "title": "National Seafood Month, 2026",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/10/national-seafood-month-2026/",
-   "ts": "Thu, 22 Oct 2026 20:51:22 +0000"
   },
   {
    "src": "ustr",

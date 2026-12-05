@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T23:30:16Z",
+ "ts": "2026-12-05T23:45:15Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -342,7 +341,7 @@
   {
    "src": "gnews",
    "title": "Newsom, Trump trade taunts over California death sentence commutations - The Hill",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVGVmSEpuX0RzS0tsT0xPUDlRdmJrMS1MMDFNNkVEbzl6aWJCU1JOWVpOSXA4SDJuLWRJV2hhUTdicURwVVJ3SjJja3cxMjNwekNFZGRMaHJSV0V3NlFVWXlVX2xmMmpkLW5rZGtkeWdvQU5vV1BORG1zYTRyb1ozdlBuVG4xeVRm0gGOAUFVX3lxTE9FbURJZE1Sd01ETmoyUGtvZjRFa1Ytc1FWajhRcW9fbTRNLXhmNUxCTG1qWXlJaThQRzRfbHVpRXk3RGtURWV0X1JneHN1eWlkQWJVeFlySDZUMjJjUTRtSVRCVm0tSU01RDZKVnBsZl9UNjl4QU1pbmU2Z0ZzcTgyTjl3MmF0a3dQOE92cEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSnE5eF9kaDZGU1BkajliSmJqREs0eTdHV1ctOWRiZjNlZkFIUTViMmhiQ3NHUjFQTTJZOG1INmFNbjRpVi1jZV9iWEpmYldIUHVqdlFXMnpzSmFUY3ZUUmZHWk1QcktZX1NrcHFpRGVrMmlSeWNnNDh1UFJzM0xFbl94Ykx5cG9KU0ZCVWZrZGLSAZYBQVVfeXFMT05vam1KVmdjUmpBNjB3OURqdTJCYk1iYXMzZm10TjEzSEg5LTR2eWVHcm85TUtuTTNUTkRsLWFXVTh6MjI1czBoVVoxVjA2QnpEaDNWakVMUWZDQkdfazZ2XzZTVk5Yb0RHSXlWZGF6Tnc4bHBxYmJ3MWNoV3g1VWJva3FzQ2hLR095aUFGMHJtekZyZEdB?oc=5",
    "ts": "Sat, 05 Dec 2026 20:30:00 GMT"
   },
   {
@@ -458,6 +457,126 @@
    "title": "Feds Issue Warning on Doing Business with China - Sandler, Travis & Rosenberg, P.A.",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1dMVzJWUG9NakV5VFQ2UEdyWUF3N0ZleTNGeUFzOHlCMUdlQTVKVVUyMF9xMmRhVThnSWJpTHEzcmxiTFdMbG1xWnU0R202NDllSnhIdUxuRldmNEZmNGVpS3g0SWdRd3UtZjl0cVljdHVVM09CQ09ocGxxeTlDNVU0bGM2aXpSOVdTRk1ZSU1TOTN2c1lvNDNUZmxlYUVLbHkwRzg5clhIcGVDcG1lTzFEVVM0TjNBMXBj?oc=5",
    "ts": "Wed, 02 Dec 2026 20:18:45 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Fort Hood shooter Nidal Hasan executed by firing squad",
+   "url": "https://wtov9.com/news/nation-world/fort-hood-shooter-nidal-hasan-executed-by-firing-squad",
+   "ts": "20261205T213000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "美 연준 추가 긴축 전망 … 내년 3월까지 3차례 인상 관측도",
+   "url": "https://sf.koreatimes.com/article/11634105",
+   "ts": "20261205T213000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Man shot by ICE in San Antonio in critical but stable condition , Hispanic civil rights group says",
+   "url": "https://www.wmtw.com/article/san-antonio-ice-shooting-honduran-man-critical-condition/74620564",
+   "ts": "20261205T213000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Iran claims 5 oil tankers have exploded , and other Mideast news",
+   "url": "http://www.goskagit.com/news/nation/iran-claims-5-oil-tankers-have-exploded-and-other-mideast-news/article_474813e0-8aac-5df3-81ae-61ad46bd504c.html",
+   "ts": "20261205T213000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "India hikes rates sharply as inflation risks mount",
+   "url": "https://www.thedailystar.net/business/global-economy/news/india-hikes-rates-sharply-inflation-risks-mount-4353621",
+   "ts": "20261205T213000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Renaming of San Bernardino National Forest , Santiago Peak for John Wayne is praised , criticized",
+   "url": "https://www.presstelegram.com/2026/12/05/renaming-of-san-bernardino-national-forest-santiago-peak-for-john-wayne-is-praised-criticized/",
+   "ts": "20261205T213000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Cuba condemns airspace violation after plane flies over Havana , pamphlets scattered",
+   "url": "https://arynews.tv/cuba-condemns-airspace-violation-after-plane-flies-over-havana-pamphlets-scattered",
+   "ts": "20261205T213000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump pardons Billie Holiday for 1947 federal narcotics conviction",
+   "url": "https://www.foxnews.com/entertainment/billie-holiday-pardoned-president-donald-trump-nearly-80-years-notorious-hotel-room-drug-raid",
+   "ts": "20261205T213000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Watch : Trump Brings John Wayne Family On Stage , Renames A National Forest And A Peak After The Duke",
+   "url": "https://www.zerohedge.com/markets/watch-trump-brings-john-waynes-family-stage-renames-national-forest-and-peak-after-duke",
+   "ts": "20261205T213000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "2026 notable books include  Yesteryear ,  Regime Change  and centuries - old  Odyssey  – The Navhind Times",
+   "url": "https://navhindtimes.in/panorama/2026s-notable-books-include-yesteryear-regime-change-and-centuries-old-odyssey/",
+   "ts": "20261205T213000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US army firing squad executes Nidal Hasan for fatally shooting 13 at Fort Hood",
+   "url": "https://www.richmondandtwickenhamtimes.co.uk/news/national/26792317.us-army-firing-squad-executes-nidal-hasan-fatally-shooting-13-fort-hood/",
+   "ts": "20261205T213000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "الجيش الأمريكي ينفذ حكم الإعدام رمياً بالرصاص بحق نضال حسن",
+   "url": "https://www.albayan.ae/news/world/us/1569742",
+   "ts": "20261205T213000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Новости СВО 6 декабря : ВС РФ блокируют Орехов , наступление на Краматорск , ВСУ отступают у Шевченково , Трамп требует редкозем от Украины",
+   "url": "https://news.mail.ru/politics/73365086/",
+   "ts": "20261205T213000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump pardons jazz singer Billie Holiday , dozens of others",
+   "url": "https://www.kmuw.org/2026-12-05/trump-pardons-jazz-singer-billie-holiday-dozens-of-others",
+   "ts": "20261205T213000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Nidal Hassan executed for Fort Hood massacre",
+   "url": "https://www.fox5ny.com/news/nidal-hasan-executed-firing-squad-2009-fort-hood-massacre",
+   "ts": "20261205T213000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "От „ Сигналгейт  до прессекретар на Белия дом : Кой е новият говорител на Тръмп",
+   "url": "https://frognews.bg/novini/signalgeit-pressekretar-beliia-dom-koi-noviiat-govoritel-tramp.html",
+   "ts": "20261205T213000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Дональд и Меланья Трамп зажгли огни на главной рождественской елке США",
+   "url": "http://mignews.com/news/lifestyle/donald-i-melanya-tramp-zazhgli-ogni-na-glavnoj-rozhdestvenskoj-elke-ssha.html",
+   "ts": "20261205T213000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Nidal Hasan execution : Fort Hood gunman put to death by firing squad in first US military execution in 65 years",
+   "url": "https://www.smh.com.au/world/north-america/firing-squad-executes-fort-hood-gunman-after-string-of-failed-appeals-20261206-p61k3s.html",
+   "ts": "20261205T213000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Nidal Hasan execution : Fort Hood gunman put to death by firing squad in first US military execution in 65 years",
+   "url": "https://www.watoday.com.au/world/north-america/firing-squad-executes-fort-hood-gunman-after-string-of-failed-appeals-20261206-p61k3s.html",
+   "ts": "20261205T213000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "15 إجراء تستلزم موافقة خطية من المريض أو من",
+   "url": "https://www.alanba.com.kw/1388001",
+   "ts": "20261205T213000Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T12:45:16Z",
+ "ts": "2026-12-05T13:00:22Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -458,6 +457,126 @@
    "title": "Feds Issue Warning on Doing Business with China - Sandler, Travis & Rosenberg, P.A.",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1dMVzJWUG9NakV5VFQ2UEdyWUF3N0ZleTNGeUFzOHlCMUdlQTVKVVUyMF9xMmRhVThnSWJpTHEzcmxiTFdMbG1xWnU0R202NDllSnhIdUxuRldmNEZmNGVpS3g0SWdRd3UtZjl0cVljdHVVM09CQ09ocGxxeTlDNVU0bGM2aXpSOVdTRk1ZSU1TOTN2c1lvNDNUZmxlYUVLbHkwRzg5clhIcGVDcG1lTzFEVVM0TjNBMXBj?oc=5",
    "ts": "Wed, 02 Dec 2026 20:18:45 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Ο Ντόναλντ Τραμπ απένειμε μεταθανάτια χάρη στην Μπίλι Χόλιντεϊ",
+   "url": "https://www.alphatv.gr/kosmos/o-ntonalnt-trab-apeneime-metathanatia-xari-stin-bili-xolintei/",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Control AI Or Risk  Extinction In The Next Few Years , Skype Co - Founder And Anthropic Investor Tallinn Warns",
+   "url": "https://www.ibtimes.com/jaan-tallinn-ai-human-extinction-warning-3810549",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "The U . S . said it deported a Nicaraguan to Mexico . He actually ended up in Africa",
+   "url": "https://www.kjzz.org/npr-top-stories/2026-12-05/the-u-s-said-it-deported-a-nicaraguan-to-mexico-he-actually-ended-up-in-africa",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Nvidia boss says  I dont know  more than 120 times during closed - door interview",
+   "url": "https://www.midweekherald.co.uk/news/national/26791518.nvidia-boss-says-i-dont-know-120-times-closed-door-interview/",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "خصم لك وحدك .. ما لا تخبرك به التطبيقات عن السعر الذي تراه",
+   "url": "https://www.aljazeera.net/tech/2026/12/5/%D8%AE%D8%B5%D9%85-%D9%84%D9%83-%D9%88%D8%AD%D8%AF%D9%83-%D9%85%D8%A7-%D9%84%D8%A7-%D8%AA%D8%AE%D8%A8%D8%B1%D9%83-%D8%A8%D9%87-%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA-%D8%B9%D9%86",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Planned closures of Chicago and California National Archives centers motivated by spite",
+   "url": "https://chicago.suntimes.com/other-views/2026/12/05/national-archives-chicago-san-francisco-bruno-trump-jonathan-van-harmelen",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "The U . S . said it deported a Nicaraguan to Mexico . He actually ended up in Africa",
+   "url": "https://kansaspublicradio.org/npr-news/2026-12-05/the-u-s-said-it-deported-a-nicaraguan-to-mexico-he-actually-ended-up-in-africa",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Nvidia boss says  I dont know  more than 120 times during closed - door interview",
+   "url": "https://www.nwemail.co.uk/news/national/26791518.nvidia-boss-says-i-dont-know-120-times-closed-door-interview/",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "The U . S . said it deported a Nicaraguan to Mexico . He actually ended up in Africa",
+   "url": "https://www.wfae.org/united-states-world/2026-12-05/the-u-s-said-it-deported-a-nicaraguan-to-mexico-he-actually-ended-up-in-africa",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US army firing squad to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
+   "url": "https://www.midweekherald.co.uk/news/national/26791563.us-army-firing-squad-execute-nidal-hasan-fatally-shooting-13-fort-hood/",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "AP Trending SummaryBrief at 4 : 12 a . m . EST",
+   "url": "https://santamariatimes.com/ap/national/ap-trending-summarybrief-at-4-12-a-m-est/article_28c77e53-6719-5b68-90a6-c83386e0f661.html",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump China trade war : Why tariffs really wont bring back American manufacturing",
+   "url": "https://www.vox.com/podcasts/512919/trump-tariffs-furniture-manufacturing-china-america",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "The U . S . said it deported a Nicaraguan to Mexico . He actually ended up in Africa",
+   "url": "https://www.kazu.org/npr-news/2026-12-05/the-u-s-said-it-deported-a-nicaraguan-to-mexico-he-actually-ended-up-in-africa",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Jio प्लेटफॉर्म्स शेयर के बढ़ेंगे भाव ? मॉर्गन स्टेनली और जेफरीज ने कहा - खरीदो",
+   "url": "https://www.livehindustan.com/business/mukesh-ambani-led-jio-platforms-stock-gets-multiple-buy-calls-up-25-percent-from-ipo-price-201796469105583.html",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US army firing squad to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
+   "url": "https://www.halesowennews.co.uk/news/national/26791563.us-army-firing-squad-execute-nidal-hasan-fatally-shooting-13-fort-hood/",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US army firing squad to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
+   "url": "https://www.gazetteherald.co.uk/news/national/26791563.us-army-firing-squad-execute-nidal-hasan-fatally-shooting-13-fort-hood/",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US army firing squad to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
+   "url": "https://www.eastlondonadvertiser.co.uk/news/national/26791563.us-army-firing-squad-execute-nidal-hasan-fatally-shooting-13-fort-hood/",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  This is an emergency . Cities brace for Medicaid cuts with disaster plans",
+   "url": "https://www.iowapublicradio.org/news-from-npr/2026-12-05/this-is-an-emergency-cities-brace-for-medicaid-cuts-with-disaster-plans",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Банківські комісії : про що ви маєте знати Finance . ua",
+   "url": "https://news.finance.ua/ua/bankivs-ki-komisii-pro-shho-vy-mayete-znaty",
+   "ts": "20261205T123000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Saudi Arabia accuses Houthis of port attack , and other Mideast news",
+   "url": "http://www.dailyadvance.com/news/national/saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news/article_eed4bfab-9924-557f-90d3-6ad20ed4cd77.html",
+   "ts": "20261205T123000Z"
   }
  ]
 }

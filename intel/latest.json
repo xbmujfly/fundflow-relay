@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-06T11:00:17Z",
+ "ts": "2026-12-06T11:15:14Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -346,6 +347,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trade between the U.S. and China drives the world economy. It would not exist without Philadelphians. - Inquirer.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUEk0RGtIQVYySWRQXzN4NGFUdGp2cVFiTFlWMEMtUldqajJCQklCZGRIZldEUjlsV3laMnBZanpEU0ZqbG4wb0dGdFlHaG41R3NQank2TmI3ZThhN0VLalZ2clQ3N2h2eDRxbnRCRHhlMDh0YVdpTE9jVHNGU1h3MUl1UTdvOHkyWmNKYjZNWGN1WG1tSFJvd1dZakdtblVndGw0bll3MWp4RTA?oc=5",
+   "ts": "Sun, 06 Dec 2026 11:01:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "New Tariffs Test U.S.-China Trade Truce - WSJ",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV2haQkF1ckpZLXlDNElLZ1FXNHBYMENtWHJoRXc0c0EzX1hGSl80RkJOZ3ZyN0NUZHhSVUJqWHNCS3czV29id2xGbVRyS3NRaldQa3hXR3hDQmRsaDZHYnQtUldsX0JqUkkzbnVrNHFhc25fT2xBakJESnhiRmxLWXFIeXRWWFlWWHMybA?oc=5",
    "ts": "Mon, 30 Nov 2026 11:56:00 GMT"
@@ -451,132 +458,6 @@
    "title": "Feds Issue Warning on Doing Business with China - Sandler, Travis & Rosenberg, P.A.",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1dMVzJWUG9NakV5VFQ2UEdyWUF3N0ZleTNGeUFzOHlCMUdlQTVKVVUyMF9xMmRhVThnSWJpTHEzcmxiTFdMbG1xWnU0R202NDllSnhIdUxuRldmNEZmNGVpS3g0SWdRd3UtZjl0cVljdHVVM09CQ09ocGxxeTlDNVU0bGM2aXpSOVdTRk1ZSU1TOTN2c1lvNDNUZmxlYUVLbHkwRzg5clhIcGVDcG1lTzFEVVM0TjNBMXBj?oc=5",
    "ts": "Wed, 02 Dec 2026 20:18:45 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "How Trump and Xi went from tariff war to trade truce - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ1B5ZTVMbHctSmxMMmV2SFRrM25UM2ZvZmJpZkpnMXVCSGRVNjlQbFZrQmVRX1poOXdoQjNiV056eGxRUlhpUnVyclQ3aVBXWHBhS1JXUHZLVmtPcHhVMlotQ2JfbUhZZVRndlg3NzJNci14MEJKdkw1c3BoVWYwOFlBbzlGS25WVGxFRy1tV3h2WGJHV3FOeGpBcnJHSUdvVTc4N2VB?oc=5",
-   "ts": "Mon, 16 Nov 2026 08:00:00 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "فرینڈلی فائر تھا یا دشمن کا حملہ ؟ آبنائے ہرمز میں امریکی ایف 16 طیارے کی تباہی کی تحقیقات جاری - World",
-   "url": "https://www.aaj.tv/news/30528922/friendly-fire-or-an-enemy-attack-investigation-underway-into-the-destruction-of-a-us-f-16-aircraft-in-the-strait-of-hormuz",
-   "ts": "20261206T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Pete Hegseth pozvao Kongres da poveća vojni proračun Pentagona",
-   "url": "https://net.hr/danas/svijet/pete-hegseth-pozvao-kongres-da-poveca-vojni-proracun-pentagona-486ea225-f13f-11f1-96ed-9600040c8f8e",
-   "ts": "20261206T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Julio Frenk discusses antisemitism , federal funding freeze at free speech panel",
-   "url": "https://dailybruin.com/2026/12/05/julio-frenk-discusses-antisemitism-federal-funding-freeze-at-free-speech-panel",
-   "ts": "20261206T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Переговори України з РФ - Зеленський закликав Трампа змінити тактику щодо Путіна",
-   "url": "https://www.obozrevatel.com/ukr/section-politics-news/news-tse-ne-pratsyuye-zelenskyy-zaklykav-trampa-zminyty-taktyku-shchodo-putina-06-12-2026.html",
-   "ts": "20261206T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "U . S . unexpectedly sheds jobs in November - Xinhua",
-   "url": "https://english.news.cn/20261206/e00701d3ec3b4228a32ed613affa1c4b/c.html",
-   "ts": "20261206T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Hàng hóa Bắc Ninh trước cơ hội mở rộng thị trường UAE : Chuyển lợi thế sản xuất thành năng lực cạnh tranh",
-   "url": "https://baophapluat.vn/hang-hoa-bac-ninh-truoc-co-hoi-mo-rong-thi-truong-uae-chuyen-loi-the-san-xuat-thanh-nang-luc-canh-tranh.html",
-   "ts": "20261206T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "伊朗拒绝  非战非和  特朗普考虑恢复打击 美民众不愿战事扩大",
-   "url": "https://baijiahao.baidu.com/s?id=1883783347787636441",
-   "ts": "20261206T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Зеленський підказав Трампу , як змусити Путіна до поступок",
-   "url": "https://glavcom.ua/world/world-politics/zelenskij-pidkazav-trampu-jak-zmusiti-putina-do-postupok-1160305.html",
-   "ts": "20261206T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  오전에 1억 넣었는데 오후에 8750만원 … 삼전 · 하이닉스 무너뜨린 챗GPT의 쇼크 [ 머니 시그널 ] ",
-   "url": "https://www.fnnews.com/news/202612061358160708",
-   "ts": "20261206T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Fort Hood families , survivors meet execution with anguish and relief – NBC Connecticut",
-   "url": "https://www.nbcconnecticut.com/news/national-international/fort-hood-families-and-survivors-meet-nidal-hasans-execution-with-anguish-and-relief/3802814/",
-   "ts": "20261206T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Мъск атакува Гейтс заради милиарди долари от USAID",
-   "url": "https://www.segabg.com/hot/musk-atakuva-geyts-zaradi-miliardi-dolari-usaid",
-   "ts": "20261206T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "December stargazing : Geminid meteor shower , Super Cold Moon",
-   "url": "https://www.wisn.com/article/december-astronomical-events-geminid-meteor-shower-super-cold-moon/74581346",
-   "ts": "20261206T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Fort Hood shooter execution : Families recount firing squad",
-   "url": "https://punchng.com/fort-hood-shooter-families-recount-witnessing-us-firing-squad-execution/",
-   "ts": "20261206T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "트럼프  김정은과 조만간 만날 것 … 내가 대통령인 한 안전  ",
-   "url": "https://www.segye.com:443/newsView/20261206504018",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": " « Дружній вогонь » біля Ормузької протоки : американський F - 16 могла збити ракета з іншого винищувача , CNN",
-   "url": "https://focus.ua/uk/world/777278-druzhniy-vogon-bilya-ormuzkoji-protoki-amerikanskiy-f-16-mogla-zbiti-raketa-z-inshogo-vinishchuvacha-cnn",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Эксперт Ливен сомневается в принятии договора между США и РФ по евробезопасности",
-   "url": "https://news.mail.ru/politics/73365998/",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "He poured millions into a luxury resort in Venezuela . Now it mired in court . ",
-   "url": "https://www.hindustantimes.com/world-news/he-poured-millions-into-a-luxury-resort-in-venezuela-now-it-s-mired-in-court-101796501848066.html",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Jensen Huang Senate grilling may be just a preview for what big tech has coming",
-   "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Russia unlikely to end Ukraine war until spring , CIA",
-   "url": "https://www.centralwesterndaily.com.au/story/9403784/russia-unlikely-to-end-ukraine-war-until-spring-cia/",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": " « Акт справедливости »: Трамп высказался о первой за 65 лет казни по приговору военного суда",
-   "url": "https://news.mail.ru/politics/73366026/",
-   "ts": "20261206T041500Z"
   }
  ]
 }

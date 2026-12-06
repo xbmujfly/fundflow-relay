@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-06T09:00:19Z",
+ "ts": "2026-12-06T09:15:22Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -353,15 +353,15 @@
   },
   {
    "src": "gnews",
-   "title": "DW News. . While Donald Trump is putting up trade barriers, India is busy expanding its trade partnerships. From Europe and the US to the Gulf region and Latin America, New Delhi is looking for new ma",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMjRWajRyT2h3amtwSmpJSVFUazhaRkx3WXVTYV9DOEkyamVMNDNMVnFxaFlEcnBienRxbXptbW5pMUVMWWUtc05heko1T19jNE8yWjEwbmtOUWEwTnE1WDBkQ1A1NE9xMEdWekRhYVJXdFU5UEV0OG5KTWxGYXllUnJMeG9hUmZVQzdDcHFWeHVJWVVzeENjN0tka2FLMWgxVU9kNXN3UFNyWmxVQ3NPeVhGcw?oc=5",
-   "ts": "Sun, 06 Dec 2026 06:55:08 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Carter-Era Treasury Chief Says ‘I Should Have Known Better’ on China - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeTljOTdOOFktNERIMlhPdDlwTnc1V3lzUmxXYlJmd3FjTlBrdnJSNUoyMzZHcHZoS3VKUXhfMC1jakJUNHlyY2VEbkU5amcwVGZodjQxZ2tobnRYVVhZOU1MN0RFZms4bmxDNWhsQXk5RExsdDFiN0lYdE04QmduOGhYNUR2UVBkeGkyUVBrc2lHLWdid2JZNTdpOWxFMU1tY1l4eGpiOVVJQ3hZN08wSTVRaHlkeUU?oc=5",
    "ts": "Sat, 05 Dec 2026 11:45:02 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "DW News. . While Donald Trump is putting up trade barriers, India is busy expanding its trade partnerships. From Europe and the US to the Gulf region and Latin America, New Delhi is looking for new ma",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMjRWajRyT2h3amtwSmpJSVFUazhaRkx3WXVTYV9DOEkyamVMNDNMVnFxaFlEcnBienRxbXptbW5pMUVMWWUtc05heko1T19jNE8yWjEwbmtOUWEwTnE1WDBkQ1A1NE9xMEdWekRhYVJXdFU5UEV0OG5KTWxGYXllUnJMeG9hUmZVQzdDcHFWeHVJWVVzeENjN0tka2FLMWgxVU9kNXN3UFNyWmxVQ3NPeVhGcw?oc=5",
+   "ts": "Sun, 06 Dec 2026 06:55:08 GMT"
   },
   {
    "src": "gnews",
@@ -383,15 +383,21 @@
   },
   {
    "src": "gnews",
+   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
+   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Mark Carney Calls Snap Canada Election for April 28, Citing Trump Trade Threats: 7 outlets compared - NewsCord",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdXJfZzJrZVJlcUFVaG5tVmNRSDZnbTZQRk9CZUpIN0dUeDV3RllqWkp1OHhydTB1clJQWVFOd2tocVlfOVlZMXJVV3A5WHAwdExwb2RMNHJiTl9lamIyZ2lXMXhvaW5lT0NzN0NUZDgzX1huSDVydXpmWUNWeXhmWURlYXQ2UWVlekR0OEszQWhUNWU3aXFWdTNHTzVTdHdTUkhDWUh2UVAta2EzVzREdHVMVjBsQkQxTUZsQnRUTmc5N0tFbDlXT2p3NFVSdnk1eTduUTI5WU0yV3dSMUg1WE1sb1BpcmM?oc=5",
    "ts": "Sun, 06 Dec 2026 03:04:55 GMT"
   },
   {
    "src": "gnews",
-   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
-   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
+   "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWnE3UGRkdGhTOTc4dnNDbTNfS2k5TFBmNjdxWXBySmF1OVB3UVNJcFRPSUcxNktDb2hBa0JhMllWcVBjeHFJdjVtcG1XVUdtQTRucTdNQUNKc2ZxSHJzNHg2MFZKVzJETTByYXlSdDN1NnA3NktxT3JUODBYd3pfMEQ0eVpKSWZpb095eUJqTkt4V2M?oc=5",
+   "ts": "Wed, 02 Dec 2026 10:03:05 GMT"
   },
   {
    "src": "gnews",
@@ -428,12 +434,6 @@
    "title": "Trump’s China trade war: Why tariffs really won’t bring back American manufacturing - Vox",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVklWSFdlZnl6T1JzSjJpZ29FRk11TmhYaVRKN1JwNV9ZZEhNWlIxM1pEWWhBMjhOb1ZmMDZfbTh0S2w0cnlod1NmOGp5cHVvTk1NcUM0cjFFTlZVODEwa3R6QkI2eHR2YkR0Tk5qYzVVS0J6a0doU2VIY3hhWFpnbkI2Tjg0RlN3S1VuWW9LTkc?oc=5",
    "ts": "Sat, 05 Dec 2026 12:00:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up - The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1LUJ2YXhZbW1LbnNOTl9uaWVVR2M4R3BSVUgwMnlJVmFUQWhsWkZpdG5SUlhocGpyenNUa0pKOEU2aTdZX1pNN2cyanB3QVE5X054cmpPdVlIYlRlU0xUZXhXU01RM3RjTUg2VFptZGZLRk9iWUktb2p2aF90N0k?oc=5",
-   "ts": "Sat, 05 Dec 2026 12:02:00 GMT"
   },
   {
    "src": "gnews",

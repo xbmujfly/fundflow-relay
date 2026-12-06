@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-06T07:00:22Z",
+ "ts": "2026-12-06T07:15:21Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -358,15 +359,15 @@
   },
   {
    "src": "gnews",
-   "title": "China, US trading partners hit back at Trump’s new tariff plans - The North State Journal",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGVMamNwSE9vNHZNZmI3X1A4Y3U5a0pzZDNaT19lVGZraldvQkI3NllkR1pkbTZJS3RaUmJvdW9xaDJFTW5YZEFoVnFWTzRncU1sRS1uVHVYQUMwamZvb0hNWXpLN3ZUMDZnaWFmNUZPemV4MExjcTVkN2NwaWpVZHdjdw?oc=5",
-   "ts": "Sat, 05 Dec 2026 14:55:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China's role in the world trading system: An assessment on the 25th anniversary of China joining the WTO - Peterson Institute for International Economics",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFg5dVBnalpZcFNRdEEyTG94cExIRnlURENKRHVVM3ZHTW5QN21RWTlVY2RObEJOdlJkQkdncWQ3aVBjM1pFaFpkclNGRVlGXzVKZ24yWGdXT29ZOUlmR2RXVkpZZHQxRkhHdlBPZW5aY24yT2lGRWtxdFpyN1lxdUhjMmN5V2toanduUmJra1FtdzBPMjNoMGUyWURxb3VGa1czd0ZvU3U1TTJub3ZEYnpPQks1MlFG?oc=5",
    "ts": "Tue, 01 Dec 2026 16:08:57 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China, US trading partners hit back at Trump’s new tariff plans - The North State Journal",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGVMamNwSE9vNHZNZmI3X1A4Y3U5a0pzZDNaT19lVGZraldvQkI3NllkR1pkbTZJS3RaUmJvdW9xaDJFTW5YZEFoVnFWTzRncU1sRS1uVHVYQUMwamZvb0hNWXpLN3ZUMDZnaWFmNUZPemV4MExjcTVkN2NwaWpVZHdjdw?oc=5",
+   "ts": "Sat, 05 Dec 2026 14:55:00 GMT"
   },
   {
    "src": "gnews",
@@ -388,9 +389,9 @@
   },
   {
    "src": "gnews",
-   "title": "PM Tusk to Beijing to improve Poland’s trade relations with China - European Interest",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQmh1R1pJUElyVnpvWFRMajNaRXZmRjJYc2ZmcGRUZlhXWGZteFZRMnRaTC13akV1Smk5SlhmUWFBblREWk9CeDJLNGxoSktjM3ZVeHF5bHRNWFRPVlpqMHd0VHVzY3k1enVRRXJIU2wtQ1dIZnJaLU1tRmRwbmhiZTFGS3J5cVBUbGcyOHpJcVlWRUlub200eXNzZlgtdw?oc=5",
-   "ts": "Sat, 05 Dec 2026 18:41:24 GMT"
+   "title": "Why Haven’t We Had a Global Trade War? - Paul Krugman | Substack",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41bDVYWkZiNThWTzR5c2UwT0dTQjY1czdtdERDb2h6NEttYzRyZGdham9VUWx0Wm1odGlWSDhRZjdsbnBBWUJ2blg2ZUJEWWUzQWlEUi1OLWlheXJJMHN1cFpxWndsTzczSW92MEpCVGJEbGZLY3c?oc=5",
+   "ts": "Thu, 03 Dec 2026 11:33:17 GMT"
   },
   {
    "src": "gnews",
@@ -400,21 +401,21 @@
   },
   {
    "src": "gnews",
-   "title": "Why Haven’t We Had a Global Trade War? - Paul Krugman | Substack",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41bDVYWkZiNThWTzR5c2UwT0dTQjY1czdtdERDb2h6NEttYzRyZGdham9VUWx0Wm1odGlWSDhRZjdsbnBBWUJ2blg2ZUJEWWUzQWlEUi1OLWlheXJJMHN1cFpxWndsTzczSW92MEpCVGJEbGZLY3c?oc=5",
-   "ts": "Thu, 03 Dec 2026 11:33:17 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump’s China trade war: Why tariffs really won’t bring back American manufacturing - Vox",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVklWSFdlZnl6T1JzSjJpZ29FRk11TmhYaVRKN1JwNV9ZZEhNWlIxM1pEWWhBMjhOb1ZmMDZfbTh0S2w0cnlod1NmOGp5cHVvTk1NcUM0cjFFTlZVODEwa3R6QkI2eHR2YkR0Tk5qYzVVS0J6a0doU2VIY3hhWFpnbkI2Tjg0RlN3S1VuWW9LTkc?oc=5",
-   "ts": "Sat, 05 Dec 2026 12:00:00 GMT"
+   "title": "PM Tusk to Beijing to improve Poland’s trade relations with China - European Interest",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQmh1R1pJUElyVnpvWFRMajNaRXZmRjJYc2ZmcGRUZlhXWGZteFZRMnRaTC13akV1Smk5SlhmUWFBblREWk9CeDJLNGxoSktjM3ZVeHF5bHRNWFRPVlpqMHd0VHVzY3k1enVRRXJIU2wtQ1dIZnJaLU1tRmRwbmhiZTFGS3J5cVBUbGcyOHpJcVlWRUlub200eXNzZlgtdw?oc=5",
+   "ts": "Sat, 05 Dec 2026 18:41:24 GMT"
   },
   {
    "src": "gnews",
    "title": "Warnock, Trump trade words over Nvidia CEO Jensen Huang's Senate committee hearing - CBS News",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYzJfMzFFOXRiUUhrUTNSVGZCY2V3NUlnX0FpRENTeUpMN1FRZWhLeFI3WUVFcjBPLXMtZnFWLWNDOFZDZVdpSmJBUWVRWWJLbm43WjNhSS00RG5JT05jT216OVBGamdIWkVSc1NCX3ROYlFGalZpUlAwZktZbEM0UnNwSU9zYVZUSWw5b01YcW1SQkluaks5S0JfVXl2bnAzSGJQVWFTMXJyYnJmMVlJZ05vclZYUFBvTHc?oc=5",
    "ts": "Fri, 04 Dec 2026 19:17:47 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump’s China trade war: Why tariffs really won’t bring back American manufacturing - Vox",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVklWSFdlZnl6T1JzSjJpZ29FRk11TmhYaVRKN1JwNV9ZZEhNWlIxM1pEWWhBMjhOb1ZmMDZfbTh0S2w0cnlod1NmOGp5cHVvTk1NcUM0cjFFTlZVODEwa3R6QkI2eHR2YkR0Tk5qYzVVS0J6a0doU2VIY3hhWFpnbkI2Tjg0RlN3S1VuWW9LTkc?oc=5",
+   "ts": "Sat, 05 Dec 2026 12:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -430,9 +431,9 @@
   },
   {
    "src": "gnews",
-   "title": "China is defying the laws of economics to manufacture ever more - The Economist",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ0Fqb2NORmFzXy1KRGtSaDJqSDcxdTN2REJIOG43Y2ZCM19rMFZvY1lNeHBNMWhlRGRxZWNnVGdJODExWmw4TFNjdndGc05tNUJUMUxfTXlBZDlpNWNjN2lwbDd3YVZMbEJBRC12bmNHRDZJWVF6Mkh5VGhoQTlkcFNEWXo1NlFPMzVhTlJrVHJNU2RPTkppU0FSTkZ4dkhIRm5xblg1UDE5d1F3ZE14UzJ2aEEwek8yTDVRVHRn?oc=5",
-   "ts": "Fri, 04 Dec 2026 11:44:15 GMT"
+   "title": "United States Warns of Heightened Risks for American Businesses Operating in or Doing Business with China - U.S. Embassy In Nicaragua (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNldNSnJFR2pPQjRza3dyX3U1ZHFLUlplNS12RmdJYnJsekVkUHdEUDgycFlfMnQxRm5KMGozYmhzaWJTbVRkRUdRTG1udjdLOG5wZjBodUJvTWdjOFlRc3dxWFpvcVJFOHBLLVZlNjZzVTBNdXVRaEVXYnQ2VnlyM3FYU1NBNjFtLWFEWGZZZ0lzR2lUcHJNMlVpN3lBcHhuNFpnRUJtMmpsZkJmMm1iMDJ6d0EyZUhvV0V6aTVyR21Pci1SMTgzTkZnRQ?oc=5",
+   "ts": "Wed, 02 Dec 2026 20:33:50 GMT"
   },
   {
    "src": "gnews",
@@ -457,126 +458,6 @@
    "title": "Feds Issue Warning on Doing Business with China - Sandler, Travis & Rosenberg, P.A.",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1dMVzJWUG9NakV5VFQ2UEdyWUF3N0ZleTNGeUFzOHlCMUdlQTVKVVUyMF9xMmRhVThnSWJpTHEzcmxiTFdMbG1xWnU0R202NDllSnhIdUxuRldmNEZmNGVpS3g0SWdRd3UtZjl0cVljdHVVM09CQ09ocGxxeTlDNVU0bGM2aXpSOVdTRk1ZSU1TOTN2c1lvNDNUZmxlYUVLbHkwRzg5clhIcGVDcG1lTzFEVVM0TjNBMXBj?oc=5",
    "ts": "Wed, 02 Dec 2026 20:18:45 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "트럼프  김정은과 조만간 만날 것 … 내가 대통령인 한 안전  ",
-   "url": "https://www.segye.com:443/newsView/20261206504018",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": " « Дружній вогонь » біля Ормузької протоки : американський F - 16 могла збити ракета з іншого винищувача , CNN",
-   "url": "https://focus.ua/uk/world/777278-druzhniy-vogon-bilya-ormuzkoji-protoki-amerikanskiy-f-16-mogla-zbiti-raketa-z-inshogo-vinishchuvacha-cnn",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Эксперт Ливен сомневается в принятии договора между США и РФ по евробезопасности",
-   "url": "https://news.mail.ru/politics/73365998/",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "He poured millions into a luxury resort in Venezuela . Now it mired in court . ",
-   "url": "https://www.hindustantimes.com/world-news/he-poured-millions-into-a-luxury-resort-in-venezuela-now-it-s-mired-in-court-101796501848066.html",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Jensen Huang Senate grilling may be just a preview for what big tech has coming",
-   "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Russia unlikely to end Ukraine war until spring , CIA",
-   "url": "https://www.centralwesterndaily.com.au/story/9403784/russia-unlikely-to-end-ukraine-war-until-spring-cia/",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": " « Акт справедливости »: Трамп высказался о первой за 65 лет казни по приговору военного суда",
-   "url": "https://news.mail.ru/politics/73366026/",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary – Winnipeg Free Press",
-   "url": "https://www.winnipegfreepress.com/world/2026/12/05/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Nidal Hasan execution  filmed from multiple angle after livestream scrapped",
-   "url": "https://www.express.co.uk/news/world/2271956/nidal-hasan-execution-filmed-from-multiple-angles-soldiers-fort-hood",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Defense Department officials told to film Fort Hood gunman execution – NBC 5 Dallas - Fort Worth",
-   "url": "https://www.nbcdfw.com/news/national-international/defense-department-officials-told-to-film-fort-hood-gunman-execution/4114751/",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "New federal plan would sell public lands ,  consolidate  staff",
-   "url": "https://www.spokanepublicradio.org/2026-12-05/new-federal-plan-would-sell-public-lands-consolidate-staff",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Fort Hood Shooter Nidal Hasan Executed By Military Firing Squad",
-   "url": "https://www.eurasiareview.com/06122026-fort-hood-shooter-nidal-hasan-executed-by-military-firing-squad/",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Nidal Hasan Executed By Firing Squad At Fort Hood | News Radio 1400 WRAK",
-   "url": "https://wrak.iheart.com/content/2026-12-06-nidal-hasan-executed-by-firing-squad-at-fort-hood/",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Szef CIA ujawnił plan Putina na zimę . Kluczowy raport wywiadu",
-   "url": "https://wiadomosci.wp.pl/szef-cia-ujawnil-plan-putina-na-zime-kluczowy-raport-wywiadu-7358576702495104a",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Will Bitcoin Bounce Back Next Week ? Fed Rate Decision , ETF Outflows and Quantum Fears Hold the Key After Crash",
-   "url": "https://www.ibtimes.com.au/bitcoin-price-outlook-fed-etf-outflows-quantum-fears-1879857",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "أذربيجان تصف تصريحات المتحدث باسم وزارة الخارجية الإيرانية بشأن رئيسها بأنها  غير مقبولة  ",
-   "url": "http://arabic.news.cn/20261206/224a8a2d83fc4a2bb6bb3ef7c05ed15c/c.html",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
-   "url": "http://www.goskagit.com/news/politics/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary/article_79a7c81e-89cf-5867-ba8f-ea6a36e850af.html",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "汽车出口专列破万 ， 铁路运车的生意变天了 - 钛媒体官方网站",
-   "url": "https://www.tmtpost.com/8230329.html",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "CIA chief says Russia wont end Ukraine war this winter , touts Trump  strategic patience  on Iran",
-   "url": "http://www.bozemandailychronicle.com/wire/news/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trump-s-strategic-patience/article_d9498c9e-e313-5dda-81a5-a7cc4d8189eb.html",
-   "ts": "20261206T041500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Лавров о предпочтительной стратегии Запада в отношении РФ : просто оставьте в покое",
-   "url": "https://news.mail.ru/politics/73365961/",
-   "ts": "20261206T041500Z"
   }
  ]
 }

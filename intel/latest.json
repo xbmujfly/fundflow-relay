@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-06T23:00:16Z",
+ "ts": "2026-12-06T23:15:24Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -29,13 +29,13 @@
    "err": "HTTPError: HTTP Error 403: Forbidden"
   },
   "gnews": {
-   "ok": true,
-   "n": 25
-  },
-  "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  "gdelt": {
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -340,124 +340,124 @@
    "ts": "Fri, 9 Oct 2026 14:00:00 GMT"
   },
   {
-   "src": "gnews",
-   "title": "Trade between the U.S. and China drives the world economy. It would not exist without Philadelphians. - Inquirer.com",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUEk0RGtIQVYySWRQXzN4NGFUdGp2cVFiTFlWMEMtUldqajJCQklCZGRIZldEUjlsV3laMnBZanpEU0ZqbG4wb0dGdFlHaG41R3NQank2TmI3ZThhN0VLalZ2clQ3N2h2eDRxbnRCRHhlMDh0YVdpTE9jVHNGU1h3MUl1UTdvOHkyWmNKYjZNWGN1WG1tSFJvd1dZakdtblVndGw0bll3MWp4RTA?oc=5",
-   "ts": "Sun, 06 Dec 2026 11:01:00 GMT"
+   "src": "gdelt",
+   "title": "Arizona doctor fighting DEA for right to try psychedelic mushroom therapy",
+   "url": "https://reason.com/2026/12/06/do-you-have-a-right-to-try-magic-mushrooms/",
+   "ts": "20261206T160000Z"
   },
   {
-   "src": "gnews",
-   "title": "Europe prepared for Trump’s next trade attack. It actually came from Congress. - Politico",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNWJLVmZILTY0TlVCelpZaTgtaWhCRXRTVVMyVHY5OXNNN1FMTk0zMTNpVVBLR00zMzVNRVBuamNyakstQmhhU3lSZm1WVlJWVGQxbFVsTktkcW1JZl9RWlN4M0ctTnZONUdQM2RKc0MxcFVCWHNSUVd5ZEJkbGY0SFVoNkNkUFlHbzZqZVVfbF94N3hBMjI2M1hsN1M3by0xQ2ZvcjdhOVE1ZGlsdHpSNlpEVW9OSXoyZVZiWGJfUk1GREE?oc=5",
-   "ts": "Fri, 04 Dec 2026 09:45:00 GMT"
+   "src": "gdelt",
+   "title": "NYT : Senator Schumer Will Not Seek Re - Election In 2028",
+   "url": "https://960weli.iheart.com/content/2026-12-06-nyt-senator-schumer-will-not-seek-re-election-in-2028/",
+   "ts": "20261206T160000Z"
   },
   {
-   "src": "gnews",
-   "title": "The labyrinth of trade. China dominance. Dogs named for comfort food & Vita Nova. - Chartbook | Adam Tooze",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5waVFPSnVzd0Z4dDhmelotTTVkTV9mQk5NS0FZMXh4MjdUZHpyeUgyRUg3a2Z1d1pqQ2lUTTlmTnYxSF9pUUZNS3pGTWYzYlJUeVRSQzJKZzlrU2dabkp0THBKUVdVODRmYTNPU1pybWpNcElCZlE3d3poWQ?oc=5",
-   "ts": "Sun, 06 Dec 2026 11:30:48 GMT"
+   "src": "gdelt",
+   "title": "Chuck Schumer to retire and not seek a sixth Senate term , ending reelection plans for 2028",
+   "url": "https://nebraska.tv/news/nation-world/chuck-schumer-says-he-will-not-seek-a-sixth-senate-term-ending-reelection-plans-for-2028-new-york-city-aoc-house-senate-congress-biden-administration-obama",
+   "ts": "20261206T160000Z"
   },
   {
-   "src": "gnews",
-   "title": "New Tariffs Test U.S.-China Trade Truce - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV2haQkF1ckpZLXlDNElLZ1FXNHBYMENtWHJoRXc0c0EzX1hGSl80RkJOZ3ZyN0NUZHhSVUJqWHNCS3czV29id2xGbVRyS3NRaldQa3hXR3hDQmRsaDZHYnQtUldsX0JqUkkzbnVrNHFhc25fT2xBakJESnhiRmxLWXFIeXRWWFlWWHMybA?oc=5",
-   "ts": "Mon, 30 Nov 2026 11:56:00 GMT"
+   "src": "gdelt",
+   "title": "Trump Renames California Forest For John Wayne",
+   "url": "https://1150wima.iheart.com/content/2026-12-06-trump-renames-california-forest-for-john-wayne/",
+   "ts": "20261206T160000Z"
   },
   {
-   "src": "gnews",
-   "title": "Newsom, Trump trade taunts over California death sentence commutations - The Hill",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVGVmSEpuX0RzS0tsT0xPUDlRdmJrMS1MMDFNNkVEbzl6aWJCU1JOWVpOSXA4SDJuLWRJV2hhUTdicURwVVJ3SjJja3cxMjNwekNFZGRMaHJSV0V3NlFVWXlVX2xmMmpkLW5rZGtkeWdvQU5vV1BORG1zYTRyb1ozdlBuVG4xeVRm0gGOAUFVX3lxTE9FbURJZE1Sd01ETmoyUGtvZjRFa1Ytc1FWajhRcW9fbTRNLXhmNUxCTG1qWXlJaThQRzRfbHVpRXk3RGtURWV0X1JneHN1eWlkQWJVeFlySDZUMjJjUTRtSVRCVm0tSU01RDZKVnBsZl9UNjl4QU1pbmU2Z0ZzcTgyTjl3MmF0a3dQOE92cEE?oc=5",
-   "ts": "Sat, 05 Dec 2026 20:30:00 GMT"
+   "src": "gdelt",
+   "title": "Chuck Schumer to retire and not seek a sixth Senate term , ending reelection plans for 2028",
+   "url": "https://bakersfieldnow.com/news/nation-world/chuck-schumer-says-he-will-not-seek-a-sixth-senate-term-ending-reelection-plans-for-2028-new-york-city-aoc-house-senate-congress-biden-administration-obama",
+   "ts": "20261206T160000Z"
   },
   {
-   "src": "gnews",
-   "title": "China's role in the world trading system: An assessment on the 25th anniversary of China joining the WTO - Peterson Institute for International Economics",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFg5dVBnalpZcFNRdEEyTG94cExIRnlURENKRHVVM3ZHTW5QN21RWTlVY2RObEJOdlJkQkdncWQ3aVBjM1pFaFpkclNGRVlGXzVKZ24yWGdXT29ZOUlmR2RXVkpZZHQxRkhHdlBPZW5aY24yT2lGRWtxdFpyN1lxdUhjMmN5V2toanduUmJra1FtdzBPMjNoMGUyWURxb3VGa1czd0ZvU3U1TTJub3ZEYnpPQks1MlFG?oc=5",
-   "ts": "Tue, 01 Dec 2026 16:08:57 GMT"
+   "src": "gdelt",
+   "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+   "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
+   "ts": "20261206T160000Z"
   },
   {
-   "src": "gnews",
-   "title": "Trump and Xi Expected to Meet at G20 as Trade Deadline Nears - Ag Bull Trading",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaGV0QWN1VXdKODdEbXdIN1pRNll5Uk1JSkxhdkVES1hCdnRNQVhNNTB4TWVfY2pKS2xGbm1Gay1yUmRYS2lOZHhITjdUZy1LVms4WWZySDNYb19nZzAxR0VTQXdfQldYZzZMTzhpdGtwLTZRa1Nmd3JCRThBNlIxcjY5aGdpNG9rNmctYw?oc=5",
-   "ts": "Sun, 06 Dec 2026 16:27:09 GMT"
+   "src": "gdelt",
+   "title": "Zelenski : Tko je šef , Putin ili Trump ? ",
+   "url": "https://www.index.hr/vijesti/clanak/zelenski-tko-je-sef-putin-ili-trump/2865204.aspx?index_tid=1246684&index_ref=naslovnica_vijesti_ostalo_d_0",
+   "ts": "20261206T160000Z"
   },
   {
-   "src": "gnews",
-   "title": "Carter-Era Treasury Chief Says ‘I Should Have Known Better’ on China - Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeTljOTdOOFktNERIMlhPdDlwTnc1V3lzUmxXYlJmd3FjTlBrdnJSNUoyMzZHcHZoS3VKUXhfMC1jakJUNHlyY2VEbkU5amcwVGZodjQxZ2tobnRYVVhZOU1MN0RFZms4bmxDNWhsQXk5RExsdDFiN0lYdE04QmduOGhYNUR2UVBkeGkyUVBrc2lHLWdid2JZNTdpOWxFMU1tY1l4eGpiOVVJQ3hZN08wSTVRaHlkeUU?oc=5",
-   "ts": "Sat, 05 Dec 2026 11:45:02 GMT"
+   "src": "gdelt",
+   "title": "Inside a growing fight over regulating political influencers",
+   "url": "https://www.stcatharinesstandard.ca/news/world/inside-the-growing-fight-over-how-to-regulate-political-influencers/article_797943f8-e4a9-5fb4-af04-41cd258d8661.html",
+   "ts": "20261206T160000Z"
   },
   {
-   "src": "gnews",
-   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
-   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
+   "src": "gdelt",
+   "title": "How the 120th Congress can deliver bipartisan , pro - growth reform",
+   "url": "https://www.sgvtribune.com/2026/12/06/how-the-120th-congress-can-deliver-bipartisan-pro-growth-reform/",
+   "ts": "20261206T160000Z"
   },
   {
-   "src": "gnews",
-   "title": "At Yeutter event, VanGrasstek explains historical factors shaping U.S.-China trade relations - IANR News",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWW0tV2ZpbEZzeHo0U1NfMXp3VVI3bFpNYS0zeGhpQUZjdUpIRXFsQ2d5NTVGNW1LbmRMNlUzUmdLNTFoUnUyQWxZNGVXLUtJR3Z3Q010Ukk4Ymx1ZnlCNzBTZG1xaGhSczhLalFnSnJraXlCSEpDZnFTUVJUZFVIV2JXcTkzaE5DOXVYZHUtak53a0dTXzVyOTZXVUVhZzV4ekN3MlY3N0lMS1NzaXAwd3ZfUUJIa3U3T3V0LWNnWQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 17:38:01 GMT"
+   "src": "gdelt",
+   "title": "Prediction : 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now",
+   "url": "https://www.fool.com/investing/2026/12/06/predict-stocks-worth-more-than-nvidia-10-years-from-now/",
+   "ts": "20261206T160000Z"
   },
   {
-   "src": "gnews",
-   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
-   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
+   "src": "gdelt",
+   "title": "Israeli strike kills Hamas military chief in Gaza",
+   "url": "https://www.wxxinews.org/npr-news/2026-12-06/israeli-strike-kills-hamas-military-chief-in-gaza",
+   "ts": "20261206T160000Z"
   },
   {
-   "src": "gnews",
-   "title": "Warnock, Trump trade words over Nvidia CEO Jensen Huang's Senate committee hearing - CBS News",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYzJfMzFFOXRiUUhrUTNSVGZCY2V3NUlnX0FpRENTeUpMN1FRZWhLeFI3WUVFcjBPLXMtZnFWLWNDOFZDZVdpSmJBUWVRWWJLbm43WjNhSS00RG5JT05jT216OVBGamdIWkVSc1NCX3ROYlFGalZpUlAwZktZbEM0UnNwSU9zYVZUSWw5b01YcW1SQkluaks5S0JfVXl2bnAzSGJQVWFTMXJyYnJmMVlJZ05vclZYUFBvTHc?oc=5",
-   "ts": "Fri, 04 Dec 2026 19:17:47 GMT"
+   "src": "gdelt",
+   "title": "Chuck Schumer to retire and not seek a sixth Senate term , ending reelection plans for 2028",
+   "url": "https://cbs4local.com/news/nation-world/chuck-schumer-says-he-will-not-seek-a-sixth-senate-term-ending-reelection-plans-for-2028-new-york-city-aoc-house-senate-congress-biden-administration-obama",
+   "ts": "20261206T160000Z"
   },
   {
-   "src": "gnews",
-   "title": "DW News. . While Donald Trump is putting up trade barriers, India is busy expanding its trade partnerships. From Europe and the US to the Gulf region and Latin America, New Delhi is looking for new ma",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMjRWajRyT2h3amtwSmpJSVFUazhaRkx3WXVTYV9DOEkyamVMNDNMVnFxaFlEcnBienRxbXptbW5pMUVMWWUtc05heko1T19jNE8yWjEwbmtOUWEwTnE1WDBkQ1A1NE9xMEdWekRhYVJXdFU5UEV0OG5KTWxGYXllUnJMeG9hUmZVQzdDcHFWeHVJWVVzeENjN0tka2FLMWgxVU9kNXN3UFNyWmxVQ3NPeVhGcw?oc=5",
-   "ts": "Sun, 06 Dec 2026 06:55:08 GMT"
+   "src": "gdelt",
+   "title": "Extending BBC licence fee to streamers is not comparable to poll tax – Reynolds",
+   "url": "https://www.halsteadgazette.co.uk/news/national/26792602.extending-bbc-licence-fee-streamers-not-comparable-poll-tax---reynolds/",
+   "ts": "20261206T160000Z"
   },
   {
-   "src": "gnews",
-   "title": "Spillovers of the US-China Trade War - National Bureau of Economic Research | NBER",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRXhtN1dkTGlJb1NNV19RTEJBTnpOcS03ZW1GaG9DZ0pJRGp3bURuTWZ1RVZtQnVsaUtPVlR2MXBmYUR3TlBBX2hieXBvMUo1UWJ2eTh1YW5KcjlIbVVHaERCYjJEeXM4clJZbjNuTUh1QQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 13:06:56 GMT"
+   "src": "gdelt",
+   "title": "Trump Renames California Forest For John Wayne",
+   "url": "https://960weli.iheart.com/content/2026-12-06-trump-renames-california-forest-for-john-wayne/",
+   "ts": "20261206T160000Z"
   },
   {
-   "src": "gnews",
-   "title": "U.S.-China trade truce will likely be extended despite growing tensions: Economist - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGZjNDg0b1FIY0c2cjFkQm1rTEJlTmFOWFZEZWxNQzJDdklmeDd0Y3kwLTBveWNrbVlHSGdGZjJhNXplZlgtYUZUWVZQWDNubkVkYW10TTdCVnRRWEczcTh3eXBDZHp3S18tajhCdlZYb0ZWLXU5cWhuOUFhUXFGalNJc1A1dC1UV29BLWZ2TXF1MzRSck00aGpPeEtwWkgwSEIzOHlzZ1RKRVROa1VRb3loV2V4X3VrRGp2QVpNWUg2QQ?oc=5",
-   "ts": "Fri, 04 Dec 2026 03:27:00 GMT"
+   "src": "gdelt",
+   "title": "President Donald Trump Pledged Not to Touch Social Security , but Ended Up Delivering a Double Whammy to America Top Retirement Program",
+   "url": "https://www.fool.com/retirement/2026/12/06/donald-trump-pledged-not-touch-social-security-ended-up-delivering-double-whammy-to-top-retirement-program/",
+   "ts": "20261206T160000Z"
   },
   {
-   "src": "gnews",
-   "title": "China, US trading partners hit back at Trump’s new tariff plans - The North State Journal",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGVMamNwSE9vNHZNZmI3X1A4Y3U5a0pzZDNaT19lVGZraldvQkI3NllkR1pkbTZJS3RaUmJvdW9xaDJFTW5YZEFoVnFWTzRncU1sRS1uVHVYQUMwamZvb0hNWXpLN3ZUMDZnaWFmNUZPemV4MExjcTVkN2NwaWpVZHdjdw?oc=5",
-   "ts": "Sat, 05 Dec 2026 14:55:00 GMT"
+   "src": "gdelt",
+   "title": "Israel electricity prices to rise by 2 . 17 % in January 2027",
+   "url": "http://www.jpost.com/business-and-innovation/energy-and-infrastructure/article-917287",
+   "ts": "20261206T160000Z"
   },
   {
-   "src": "gnews",
-   "title": "China’s Exports in 2026: What the Latest Customs Data Reveal for Businesses - China Briefing",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmlhSVFIQS1jNDVjaFpvT3BJbnZBTkJSQnlMbHhZS1dkTTd0dWl1amdlR014dkxiWWVEZzFSVkFYTGpScE82dTBZWUU0eDBOV2ZUR3pXLTFGdHhkTUkzdk1RcjhhX0liRHlrRE9kYnZJYW11TXQ1N0tVRlBYNHA0RnlBSmsxbzA3dnRQbjVZUWZpNTVfODU0a21XVE45SmQzVk9seHJDaWJNV0ZFME40?oc=5",
-   "ts": "Wed, 02 Dec 2026 18:31:55 GMT"
+   "src": "gdelt",
+   "title": "AI has upended the security of our online world",
+   "url": "https://www.stcatharinesstandard.ca/opinion/columnists/this-is-what-s-behind-the-sudden-rash-of-cyberattacks-better-prepare-for-some-chaos/article_a0844b32-c26c-5c4c-beda-ec9ea7ef3cfb.html",
+   "ts": "20261206T160000Z"
   },
   {
-   "src": "gnews",
-   "title": "North Korea’s 20-fold pay rise for state workers sends prices soaring - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdmlNUktzaUlkdGt1bl9sSHZwdzdERVRTcVhaWHZtbzJvOUJ0MlVOT2M3ZDNlVGJMQXFwM2dDczRRYkxEUUh5WGVvbnJnNzFwVnh2V2ZacTBsNm5mRUVqXzRDZjFzUTg3anRjeWY2Unk1ZFNQUTZ4M25xYTVKWC1STnF5QldMVGdpbDU3eldYUzA0ZWVCOEVENjROOWl5bTZqTEUxbUtGUm9pVnpIekJjcHdkUDlsdVoxZWx30gG7AUFVX3lxTFAtREtFREpWSkp1bGI0cU9LLXVCQ0VGRk91YWtIVjk5TGZ1R1A5TjYyaDF2al9rZU9iNnpaZEUyYkN5aHFRbktPNER5M2dzVndHbHowLVBGWkJMa2FIa2o2ejFWdVBQS1c3TFlfLTFqZ3NKZTVyOVFpa3VLUThubWtVS0N6ZWQ0MzZlbzdSaTM1UW1PUWdQcnRIM0RuTTJEWmRmN25BamR2VW92R0k3a2dnSmd1bFg0T2ZJcUU?oc=5",
-   "ts": "Fri, 04 Dec 2026 02:00:23 GMT"
+   "src": "gdelt",
+   "title": "Column : Drama in Chicago Bears stadium saga never really ends",
+   "url": "https://www.chicagotribune.com/2026/12/06/chicago-bears-stadium-saga-mlb-lockout/",
+   "ts": "20261206T160000Z"
   },
   {
-   "src": "gnews",
-   "title": "Trump's new tariffs aim to prise global trade from China's grip - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaUdXQjZTRVJvNzVESnNzMlpfZmxhTEgweFZsUHRZRTVLa29xcENmUjJaUUNjWExsaVNTREJqNlNwSFZzNXFuRUFqSlpRam4tZkZHWXEwZXQ5VlhPVFJzcmNnZEw5a3N2ZVBndnpnNzhiN1Y1NkRtU1M5WE05UmRFcGMzUVk0NXYyRTVpM05MOUhISDhmb3BPTERXcmNHWE9zc2dR?oc=5",
-   "ts": "Thu, 26 Nov 2026 08:00:00 GMT"
+   "src": "gdelt",
+   "title": "Dusan Vlahovic gollerine devam ediyor",
+   "url": "https://www.haberler.com/spor/dusan-vlahovic-gollerine-devam-ediyor-20497116-haberi/",
+   "ts": "20261206T160000Z"
   },
   {
-   "src": "gnews",
-   "title": "Why Haven’t We Had a Global Trade War? - Paul Krugman | Substack",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41bDVYWkZiNThWTzR5c2UwT0dTQjY1czdtdERDb2h6NEttYzRyZGdham9VUWx0Wm1odGlWSDhRZjdsbnBBWUJ2blg2ZUJEWWUzQWlEUi1OLWlheXJJMHN1cFpxWndsTzczSW92MEpCVGJEbGZLY3c?oc=5",
-   "ts": "Thu, 03 Dec 2026 11:33:17 GMT"
+   "src": "gdelt",
+   "title": "Marking one year since death of Koshrow Alikordi , Iranian human rights lawyer",
+   "url": "http://www.jpost.com/middle-east/iran-news/article-917280",
+   "ts": "20261206T160000Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-07T00:15:21Z",
+ "ts": "2026-12-07T00:30:14Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -407,12 +407,6 @@
   },
   {
    "src": "gnews",
-   "title": "Spillovers of the US-China Trade War - National Bureau of Economic Research | NBER",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRXhtN1dkTGlJb1NNV19RTEJBTnpOcS03ZW1GaG9DZ0pJRGp3bURuTWZ1RVZtQnVsaUtPVlR2MXBmYUR3TlBBX2hieXBvMUo1UWJ2eTh1YW5KcjlIbVVHaERCYjJEeXM4clJZbjNuTUh1QQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 13:06:56 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Warnock, Trump trade words over Nvidia CEO Jensen Huang's Senate committee hearing - CBS News",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYzJfMzFFOXRiUUhrUTNSVGZCY2V3NUlnX0FpRENTeUpMN1FRZWhLeFI3WUVFcjBPLXMtZnFWLWNDOFZDZVdpSmJBUWVRWWJLbm43WjNhSS00RG5JT05jT216OVBGamdIWkVSc1NCX3ROYlFGalZpUlAwZktZbEM0UnNwSU9zYVZUSWw5b01YcW1SQkluaks5S0JfVXl2bnAzSGJQVWFTMXJyYnJmMVlJZ05vclZYUFBvTHc?oc=5",
    "ts": "Fri, 04 Dec 2026 19:17:47 GMT"
@@ -422,6 +416,12 @@
    "title": "U.S.-China trade truce will likely be extended despite growing tensions: Economist - CNBC",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGZjNDg0b1FIY0c2cjFkQm1rTEJlTmFOWFZEZWxNQzJDdklmeDd0Y3kwLTBveWNrbVlHSGdGZjJhNXplZlgtYUZUWVZQWDNubkVkYW10TTdCVnRRWEczcTh3eXBDZHp3S18tajhCdlZYb0ZWLXU5cWhuOUFhUXFGalNJc1A1dC1UV29BLWZ2TXF1MzRSck00aGpPeEtwWkgwSEIzOHlzZ1RKRVROa1VRb3loV2V4X3VrRGp2QVpNWUg2QQ?oc=5",
    "ts": "Fri, 04 Dec 2026 03:27:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Spillovers of the US-China Trade War - National Bureau of Economic Research | NBER",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRXhtN1dkTGlJb1NNV19RTEJBTnpOcS03ZW1GaG9DZ0pJRGp3bURuTWZ1RVZtQnVsaUtPVlR2MXBmYUR3TlBBX2hieXBvMUo1UWJ2eTh1YW5KcjlIbVVHaERCYjJEeXM4clJZbjNuTUh1QQ?oc=5",
+   "ts": "Tue, 01 Dec 2026 13:06:56 GMT"
   },
   {
    "src": "gnews",

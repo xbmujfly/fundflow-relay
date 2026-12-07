@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-07T14:30:11Z",
+ "ts": "2026-12-07T14:46:18Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -412,15 +413,9 @@
   },
   {
    "src": "gnews",
-   "title": "Asian stocks mostly lower as AI jitters linger; eyes on China trade and inflation data - Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQUJ4WGVmdEtyUVFvYW9rWHlISE5tZklibEdubzdqeEFaNGpITm1JZE53d1NhYl9rNmd2NzRUZGlkRzFrcU1VS0YzOVZNQy1NanVaVGdpbTdEalRydUpoWnpsS01QQ0JSWW1ETnhkWjczVUl5NUxnaE9HM0FQdDFKMTEzTkpVQnp2RnJfenQtdURqUWdCVkl0M2QyQzVUTVlEVzVTWVFyVVlJMjZXcHFrZUY4ZzZiMDgyNmJLZ3JTTUU?oc=5",
-   "ts": "Mon, 07 Dec 2026 06:45:19 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Poland’s Tusk Heads to Beijing as EU-China Trade Tensions Grow - Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlNZT1JKQlFKOFpiZURHem5Rd3N4LUpwelRoV1dfcmdPMVkxak1aZTRHRUpYS0tIb2Z4b0d0SFRyOGM3YkI0ZFRxWE1QYkdneXcwN2tSemkxM0c5b0xGNFN3REpRaFJJeE85VThKbjg0Z2w1SDdhOGdVU3dOSUJOdWJQNG83emtYTmdmNVc1ZGpLc0otN2lsSmo3V3FDOFY5dVVBT1NlcWhia01fdmQ0UnAzVQ?oc=5",
-   "ts": "Mon, 07 Dec 2026 05:15:00 GMT"
+   "title": "UK Trade Secretary Reynolds Hints at China Trade Talks Next Year - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQU1BY1Z0UHlrSHE5UHFZMG5Xb3dzSlNiLXFDTEQwV0lOMUhjNmNHNk1MdTU5SjJUc29pQ01FcGd1UTFXa1FNV2FWdHJoY01MTkt3U3ZXNGxHYjF2eUxuNTE0VmZaU0tQd0tiR3VQaWpHbDJYNThqWTltdVN3cUJpZm5NYkp5R180c3FHdElhTzdOdjRkN1BVWDNtUldHOUVoWUZJbER3MVhVWkFBRlowTUx3VTljUQ?oc=5",
+   "ts": "Mon, 07 Dec 2026 14:09:11 GMT"
   },
   {
    "src": "gnews",
@@ -430,9 +425,9 @@
   },
   {
    "src": "gnews",
-   "title": "UK Trade Secretary Reynolds Hints at China Trade Talks Next Year - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQU1BY1Z0UHlrSHE5UHFZMG5Xb3dzSlNiLXFDTEQwV0lOMUhjNmNHNk1MdTU5SjJUc29pQ01FcGd1UTFXa1FNV2FWdHJoY01MTkt3U3ZXNGxHYjF2eUxuNTE0VmZaU0tQd0tiR3VQaWpHbDJYNThqWTltdVN3cUJpZm5NYkp5R180c3FHdElhTzdOdjRkN1BVWDNtUldHOUVoWUZJbER3MVhVWkFBRlowTUx3VTljUQ?oc=5",
-   "ts": "Mon, 07 Dec 2026 14:09:11 GMT"
+   "title": "Poland’s Tusk Heads to Beijing as EU-China Trade Tensions Grow - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlNZT1JKQlFKOFpiZURHem5Rd3N4LUpwelRoV1dfcmdPMVkxak1aZTRHRUpYS0tIb2Z4b0d0SFRyOGM3YkI0ZFRxWE1QYkdneXcwN2tSemkxM0c5b0xGNFN3REpRaFJJeE85VThKbjg0Z2w1SDdhOGdVU3dOSUJOdWJQNG83emtYTmdmNVc1ZGpLc0otN2lsSmo3V3FDOFY5dVVBT1NlcWhia01fdmQ0UnAzVQ?oc=5",
+   "ts": "Mon, 07 Dec 2026 05:15:00 GMT"
   },
   {
    "src": "gnews",
@@ -442,141 +437,27 @@
   },
   {
    "src": "gnews",
-   "title": "EU to Launch Tariff, Export Curb Plan to Break China Dependence - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUlJwcnh3VmVxdVNkejhkLTUxc2JOVmtfcDBBQ1lXaEtPTzNTdHh1dG9aaXRZbXZoNkVOOVZ2WkE0dnh1blY5WmI3Q0poWG1zeERnMEZ1RDhDMWNFcE1qWEJsX1Z5c0dHVXN0Q0FydHNsOTBaQVVudHZVSzJqYXVFc19TYXRvU2MxVEZHZXdrTWlIZ255MFRGSHAwOUxDUW93UkFJelB1Z0lIWm5KbVdTSVk1VQ?oc=5",
-   "ts": "Mon, 07 Dec 2026 08:49:07 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China Set to Surpass Germany in Machinery Trade for First Time - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcUVXZ3IxNFdZdTd0YlcwOHc2Yi1lYWh5aTNtMmlydUlKNFRuZnB2Yjc5Q09zMTR1Y2hzVW50b01NZC1mUlp6X3VLYmM2elg2SGl2WURXdzhwdm9rY0JFV3RpWGdpUlpKQklzZjQyalBsY3ByU0h2OUt2MFhwQWlsanppWWpXMkozSzJXdm8wUGNQUEt2elptRl9KVXFkYmluaXVMd3QwSGxKTkVxMjRmNWxlQQ?oc=5",
    "ts": "Mon, 07 Dec 2026 09:52:30 GMT"
   },
   {
    "src": "gnews",
+   "title": "EU to Launch Tariff, Export Curb Plan to Break China Dependence - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUlJwcnh3VmVxdVNkejhkLTUxc2JOVmtfcDBBQ1lXaEtPTzNTdHh1dG9aaXRZbXZoNkVOOVZ2WkE0dnh1blY5WmI3Q0poWG1zeERnMEZ1RDhDMWNFcE1qWEJsX1Z5c0dHVXN0Q0FydHNsOTBaQVVudHZVSzJqYXVFc19TYXRvU2MxVEZHZXdrTWlIZ255MFRGSHAwOUxDUW93UkFJelB1Z0lIWm5KbVdTSVk1VQ?oc=5",
+   "ts": "Mon, 07 Dec 2026 08:49:07 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "The Bipartisan Jensen Huang Moment Has Geoeconomic Consequences - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVHZBRWptZ3RQN0ZnLVNvU1BjTGNSMEJES29xNmtGRzd3ZENBcm5jWlhQd3BGSVRUTXllekZXRmpoMmZvcUFDVE5zUFAtQzRVVTFjTWRabEI1NVNEenNpWVBWS1J6cE5leUJqLW9EclQzeTFYdG9mOVREQWJGdnhoQ2x4LTh1UVFHbWFyZV9pSmxqcU0?oc=5",
+   "ts": "Mon, 07 Dec 2026 12:00:55 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Carter-Era Treasury Chief Says ‘I Should Have Known Better’ on China - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeTljOTdOOFktNERIMlhPdDlwTnc1V3lzUmxXYlJmd3FjTlBrdnJSNUoyMzZHcHZoS3VKUXhfMC1jakJUNHlyY2VEbkU5amcwVGZodjQxZ2tobnRYVVhZOU1MN0RFZms4bmxDNWhsQXk5RExsdDFiN0lYdE04QmduOGhYNUR2UVBkeGkyUVBrc2lHLWdid2JZNTdpOWxFMU1tY1l4eGpiOVVJQ3hZN08wSTVRaHlkeUU?oc=5",
    "ts": "Sat, 05 Dec 2026 11:45:02 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "Kaja Kallas krytykuje Jareda Kushnera . „ Przyswoił rosyjskie narracje  ",
-   "url": "https://www.rp.pl/dyplomacja/art45598261-szefowa-unijnej-dyplomacji-krytykuje-wyslannika-trumpa-przyswoil-rosyjskie-narracje",
-   "ts": "20261207T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Mother gifted three flats worth ₹45 lakh each to daughters ; why Karnataka HC backed cancellation of deeds",
-   "url": "https://www.livemint.com/news/india/mother-gifted-three-flats-worth-rs-45-lakh-each-to-daughters-why-karnataka-hc-backed-cancellation-of-deeds-11796635063657.html",
-   "ts": "20261207T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump Reveals Plans for Lincoln Memorial Promenade in Next DC Project",
-   "url": "https://www.newsweek.com/trump-reveals-plans-for-lincoln-memorial-promenade-in-next-dc-project-12799212",
-   "ts": "20261207T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump War on Friendly Fire Should Extend to Ukraine",
-   "url": "https://www.newsweek.com/trump-war-friendly-fire-ukraine-russia-putin-12799425",
-   "ts": "20261207T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Kennedy Center Honors Move To Capital One Arena",
-   "url": "https://700wlw.iheart.com/content/2026-12-07-kennedy-center-honors-move-to-capital-one-arena/",
-   "ts": "20261207T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ТОП - 5 компаний для ремонта квартиры под ключ в Москве",
-   "url": "https://www.km.ru/nedvizhimost/926129-top-5-kompanii-dlya-remonta-kvartiry-pod-klyuch-v-moskve",
-   "ts": "20261207T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Anthropic CEO says US shouldnt pause AI unless China joins ( ANT : NASDAQ ) ",
-   "url": "https://seekingalpha.com/news/4679876-anthropic-ceo-says-us-shouldnt-pause-ai-unless-china-joins",
-   "ts": "20261207T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Thomas Begay , one of the last surviving Navajo Code Talkers from World War II , dead at 101",
-   "url": "https://www.kgw.com/article/news/nation-world/thomas-begay-navajo-code-breakers-new-mexico-albuquerque-death/507-31faa957-d272-40b0-b409-796c745e08a7",
-   "ts": "20261207T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "A Chesco man won asylum . ICE kept him | Morning Newsletter",
-   "url": "https://www.inquirer.com/newsletters/morning/coatesville-asylum-javier-munoz-jimenez-ice-philadelphia-council-challengers-20261207.html",
-   "ts": "20261207T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump Admin Purchase of Delaney Hall Sparks Oversight Concerns",
-   "url": "https://www.newsweek.com/trump-administration-purchase-delaney-hall-oversight-concerns-12799369",
-   "ts": "20261207T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Mike Huckabee Hits Back As Tucker Carlson Calls Tenure  Daily Humiliation  ",
-   "url": "https://www.newsweek.com/mike-huckabee-hits-back-tucker-carlson-calls-israel-tenure-daily-humiliation-12799210",
-   "ts": "20261207T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Indian trading firms offering ₹2 crore salary packages to new IIT graduates in talent war with banks ; check details",
-   "url": "https://www.livemint.com/companies/news/indian-trading-firm-quants-offer-rs-2-crore-salary-package-new-iit-engineering-graduates-talent-war-banks-check-details-11796635897208.html",
-   "ts": "20261207T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "다시 불붙는 이민법 개정 논의",
-   "url": "https://www.koreatimes.com/article/11634204",
-   "ts": "20261207T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "AM Markets Need to Know : Trump demands Fed rate cuts , Blue Origin raises $10B , and more",
-   "url": "https://seekingalpha.com/news/4679883-am-markets-need-to-know-trump-demands-fed-rate-cuts-blue-origin-raises-10b-and-more",
-   "ts": "20261207T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Нефть дорожает на глазах : сколько стоит 1 баррель нефти сегодня",
-   "url": "https://www.unian.net/economics/energetics/neft-dorozhaet-na-glazah-skolko-stoit-1-barrel-nefti-segodnya-13583235.html",
-   "ts": "20261207T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Stocks ease as caution prevails before Nvidia earnings",
-   "url": "https://www.bendigoadvertiser.com.au/story/9404897/stocks-ease-as-caution-prevails-before-nvidia-earnings/",
-   "ts": "20261207T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Outrage grows over death of Brooklyn chef following subway attack",
-   "url": "https://www.nbcnewyork.com/news/national-international/outrage-death-brooklyn-chef-following-subway-attack/6580390/",
-   "ts": "20261207T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Tariffs Announced for Other Countries - Tariff Southeast AgNET",
-   "url": "https://southeastagnet.com/2026/12/07/tariffs-announced-other-countries/",
-   "ts": "20261207T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "트럼프 ,  미국 공장 안지으면 300 % 관세  ",
-   "url": "https://www.koreatimes.com/article/11634248",
-   "ts": "20261207T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Bitcoin crash : Deutsche Bank says watch these 3 things before the sell - off ends",
-   "url": "https://www.aol.com/articles/bitcoin-crash-deutsche-bank-says-110546000.html",
-   "ts": "20261207T114500Z"
   }
  ]
 }

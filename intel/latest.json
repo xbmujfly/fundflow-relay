@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-07T11:15:14Z",
+ "ts": "2026-12-07T11:30:14Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -341,12 +341,6 @@
   },
   {
    "src": "gnews",
-   "title": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0lKak12X2hGSHRFenNLb3BJN0dIMjZvOGlDN0VZcF8xRm9QSUM4bE9nNDVtZHBhUW1XZVVuWTJILXlVSkhma18zN2V5X3NfQW5BR01fYVBKa0Q4Q1liNjMzNi1XYnoxcVFrR2JlQkpjX21haUQzOUFpampxZnFKREY0WXBmbWVZX2pMYnRSMmxoWWdOY3lUSDNhWQ?oc=5",
-   "ts": "Mon, 07 Dec 2026 09:38:29 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Poland’s Tusk Heads to Beijing as EU-China Trade Tensions Grow - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlNZT1JKQlFKOFpiZURHem5Rd3N4LUpwelRoV1dfcmdPMVkxak1aZTRHRUpYS0tIb2Z4b0d0SFRyOGM3YkI0ZFRxWE1QYkdneXcwN2tSemkxM0c5b0xGNFN3REpRaFJJeE85VThKbjg0Z2w1SDdhOGdVU3dOSUJOdWJQNG83emtYTmdmNVc1ZGpLc0otN2lsSmo3V3FDOFY5dVVBT1NlcWhia01fdmQ0UnAzVQ?oc=5",
    "ts": "Mon, 07 Dec 2026 05:15:00 GMT"
@@ -365,15 +359,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trade between the U.S. and China drives the world economy. It would not exist without Philadelphians. - Inquirer.com",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUEk0RGtIQVYySWRQXzN4NGFUdGp2cVFiTFlWMEMtUldqajJCQklCZGRIZldEUjlsV3laMnBZanpEU0ZqbG4wb0dGdFlHaG41R3NQank2TmI3ZThhN0VLalZ2clQ3N2h2eDRxbnRCRHhlMDh0YVdpTE9jVHNGU1h3MUl1UTdvOHkyWmNKYjZNWGN1WG1tSFJvd1dZakdtblVndGw0bll3MWp4RTA?oc=5",
-   "ts": "Sun, 06 Dec 2026 11:01:00 GMT"
+   "title": "China's exports seen extending solid momentum in November: Reuters poll - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWDQwLTBJUEFSaXYycF9FTGxwU0JaU3plTm9pV21Ia2ZWVTVnLVNMN1N6bmdSUWU2bXc5SXY4eDdEQVQxZHdEbkxldEZRY3NNVU1JckhCVWQzcmtxVE5qbFE5NUxRMHl2LXNXTDVuN09aeUs1Y3JjaE9aMHdSTmk2SS1nRzZjVmR3RHl3c1dXelltR1NJaXNsMm10eG5Pcy16bEpyTA?oc=5",
+   "ts": "Mon, 07 Dec 2026 06:51:41 GMT"
   },
   {
    "src": "gnews",
-   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
-   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
+   "title": "Trade between the U.S. and China drives the world economy. It would not exist without Philadelphians. - Inquirer.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUEk0RGtIQVYySWRQXzN4NGFUdGp2cVFiTFlWMEMtUldqajJCQklCZGRIZldEUjlsV3laMnBZanpEU0ZqbG4wb0dGdFlHaG41R3NQank2TmI3ZThhN0VLalZ2clQ3N2h2eDRxbnRCRHhlMDh0YVdpTE9jVHNGU1h3MUl1UTdvOHkyWmNKYjZNWGN1WG1tSFJvd1dZakdtblVndGw0bll3MWp4RTA?oc=5",
+   "ts": "Sun, 06 Dec 2026 11:01:00 GMT"
   },
   {
    "src": "gnews",
@@ -383,9 +377,27 @@
   },
   {
    "src": "gnews",
+   "title": "China pledges to modernize factories as US trade truce nears expiry - Jefferson City News Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSVBDUDRXWHY2YlBFUkZqU0JaVElkY0ZaYjdFTFloNENyZldaQmtKZ1NPRVJvb1gybXpsYWw0dXJicTk5QjZiTVVqUFpDaVRwV3NVbXlGQ2lFU0hOOGxQV3ZIU3dvVC1CRk55YUlyY18yaWs4aFlFTUgzZ0RKSEs1V2YtVllia1ZWZHFjbkxXOXlKeWY4VmhPNVZJcHJLaDdsVHIzUU9zZEVPZGF1clZkTWp4NA?oc=5",
+   "ts": "Mon, 07 Dec 2026 09:40:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Asian stocks mostly lower as AI jitters linger; eyes on China trade and inflation data - Seeking Alpha",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQUJ4WGVmdEtyUVFvYW9rWHlISE5tZklibEdubzdqeEFaNGpITm1JZE53d1NhYl9rNmd2NzRUZGlkRzFrcU1VS0YzOVZNQy1NanVaVGdpbTdEalRydUpoWnpsS01QQ0JSWW1ETnhkWjczVUl5NUxnaE9HM0FQdDFKMTEzTkpVQnp2RnJfenQtdURqUWdCVkl0M2QyQzVUTVlEVzVTWVFyVVlJMjZXcHFrZUY4ZzZiMDgyNmJLZ3JTTUU?oc=5",
    "ts": "Mon, 07 Dec 2026 06:45:19 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "The Push and Pull of U.S.-China Trade Policy - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFJjNE1Jd2FmNi1ydTdwOHBsNm9GS3lvVDE2Tnd6cFZvN1ZlNUxYbWktM21MellsN0xBRS00LWpiTWF5a2hhNEhzbXAzT01oSDVFU2xFS0tMUlEtMkljTlVXS1EtOVFJWkdJdE1LUm5UMTRtczhMT2tNLXc0TlZXbUNBdW9Fbk9kZ0ItTURMUEd2V2N1SWtHNUt4VFBoRS15X2JXWnVNYi1NMVpwa3YzWFVJOUg4dw?oc=5",
+   "ts": "Fri, 20 Nov 2026 08:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China, US trading partners hit back at Trump’s new tariff plans - The North State Journal",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGVMamNwSE9vNHZNZmI3X1A4Y3U5a0pzZDNaT19lVGZraldvQkI3NllkR1pkbTZJS3RaUmJvdW9xaDJFTW5YZEFoVnFWTzRncU1sRS1uVHVYQUMwamZvb0hNWXpLN3ZUMDZnaWFmNUZPemV4MExjcTVkN2NwaWpVZHdjdw?oc=5",
+   "ts": "Sat, 05 Dec 2026 14:55:00 GMT"
   },
   {
    "src": "gnews",
@@ -407,9 +419,9 @@
   },
   {
    "src": "gnews",
-   "title": "Spillovers of the US-China Trade War - National Bureau of Economic Research | NBER",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRXhtN1dkTGlJb1NNV19RTEJBTnpOcS03ZW1GaG9DZ0pJRGp3bURuTWZ1RVZtQnVsaUtPVlR2MXBmYUR3TlBBX2hieXBvMUo1UWJ2eTh1YW5KcjlIbVVHaERCYjJEeXM4clJZbjNuTUh1QQ?oc=5",
-   "ts": "Tue, 01 Dec 2026 13:06:56 GMT"
+   "title": "Korea’s trade minister plans US visit to defend 15% tariff deal - The Korea Herald",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BaUUySFoxV1BVUDZtczdSWHJkd2lXX1JNQjNoaEdjb3V4T2Z4ZEN6amowWXBqc3hmRjlXSmFPeTloa2hGR2dCa3BKZC1KdzBwdUMweU5mOA?oc=5",
+   "ts": "Mon, 07 Dec 2026 06:19:48 GMT"
   },
   {
    "src": "gnews",
@@ -419,9 +431,15 @@
   },
   {
    "src": "gnews",
-   "title": "China's exports seen extending solid momentum in November: Reuters poll - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWDQwLTBJUEFSaXYycF9FTGxwU0JaU3plTm9pV21Ia2ZWVTVnLVNMN1N6bmdSUWU2bXc5SXY4eDdEQVQxZHdEbkxldEZRY3NNVU1JckhCVWQzcmtxVE5qbFE5NUxRMHl2LXNXTDVuN09aeUs1Y3JjaE9aMHdSTmk2SS1nRzZjVmR3RHl3c1dXelltR1NJaXNsMm10eG5Pcy16bEpyTA?oc=5",
-   "ts": "Mon, 07 Dec 2026 06:51:41 GMT"
+   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
+   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else. - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjBqeE1uLXJVeDBJZmJmWDQ3M2NGZGtWeTNaLWpBcFpMWmI1RmtKMDc3MXlWS0d4bTF2c1FuNmpZcUcwNzBfUU9HU3hIUzJUcURFNHJFWVhYc2tCN0YxbWVvOVlROXM4QjBDS3V0ZVhuTW5YazAzaTBxSXVwdk5fd1RR?oc=5",
+   "ts": "Sun, 06 Dec 2026 16:21:25 GMT"
   },
   {
    "src": "gnews",
@@ -440,24 +458,6 @@
    "title": "Carter-Era Treasury Chief Says ‘I Should Have Known Better’ on China - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeTljOTdOOFktNERIMlhPdDlwTnc1V3lzUmxXYlJmd3FjTlBrdnJSNUoyMzZHcHZoS3VKUXhfMC1jakJUNHlyY2VEbkU5amcwVGZodjQxZ2tobnRYVVhZOU1MN0RFZms4bmxDNWhsQXk5RExsdDFiN0lYdE04QmduOGhYNUR2UVBkeGkyUVBrc2lHLWdid2JZNTdpOWxFMU1tY1l4eGpiOVVJQ3hZN08wSTVRaHlkeUU?oc=5",
    "ts": "Sat, 05 Dec 2026 11:45:02 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US Democratic senator introduces bill to end China's trade status ahead of Trump-Xi meeting - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXQtUnc0dXFSSFBBcmQ3R0c5RXhWZFVVSmtxMUpqU21EOUlNNExWYWVacWdwTHJ1cUZWZVFMS293d2FTb3BfZlJhZ3k3ejNQYnB5Vy04S216ZjVTeWxXOWVrSVNQeWlJN1hTRkI2VmV1Mml6aDA4RG9hRUlaZ0l0WUZtZVRjNW1BLVhVTjlreGJ6R08yTWNZX1c2UHFZRThJajNheTRsT203aGZudmpBcTR3dndXallfcmVoUTNR?oc=5",
-   "ts": "Tue, 17 Nov 2026 08:00:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China central bank official says trade imbalance debate too focused on surpluses - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmZIZzljXy1DZ1FtM1EzN2I1cHRKREdpYVRvNElpbHp0Tm02VE5xdHhmQ3BhczhsVXhBaVFZQ3NnVENZR2hKR1FGRHlLa2syejBxMnZQNjNyVDI2QV9sSGFMbThLR0V5OVhCN253cGFSTTRlWnRIY1U3N3lJcERHT3FlNnBtT2diMVVXMnduVXI1RGNxdDFHYlo1ZWk0V0paWmlPdzJnS0hsT05keTZaajlXOTJaek9MLXRaaHpwcHRVa0Vu?oc=5",
-   "ts": "Fri, 04 Dec 2026 09:35:02 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else. - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjBqeE1uLXJVeDBJZmJmWDQ3M2NGZGtWeTNaLWpBcFpMWmI1RmtKMDc3MXlWS0d4bTF2c1FuNmpZcUcwNzBfUU9HU3hIUzJUcURFNHJFWVhYc2tCN0YxbWVvOVlROXM4QjBDS3V0ZVhuTW5YazAzaTBxSXVwdk5fd1RR?oc=5",
-   "ts": "Sun, 06 Dec 2026 16:01:14 GMT"
   }
  ]
 }

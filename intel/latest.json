@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-08T23:00:37Z",
+ "ts": "2026-12-08T23:15:36Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -353,15 +353,15 @@
   },
   {
    "src": "gnews",
-   "title": "China’s November import growth hit five-year high, outpacing exports for second month - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fcm9nRC02SE5oRWdEbEo2TENFRE15UVpWeTZNSXA2emFHQzREX0lNY2hGU21oVXZaNzdTeHJSV0hFcHRqNlVJZEM3MTFpbUV6cnpOMnNYYk1IZ28tLXRzUHNnWjlueVVwaEw5VkY2TXo1WUZBQkMzMzVDONIBgAFBVV95cUxOUjNSVEgta05BQi1ZLVNEdmIxc1pMMUVOXy15eWhPaktIa1JTVXFBeWZiaHpEWEJPRFBIRTRrZ0VkOUdFNTI1MEVlQlduUEJTbzUtWjZ5dTVRSFRwcWtoZ3hUcWRFQkRnRFdXNDRQRlZSLVd3d3d3WTRCM2FLS25QUA?oc=5",
-   "ts": "Tue, 08 Dec 2026 02:50:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
    "ts": "Tue, 08 Dec 2026 06:30:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China’s November import growth hit five-year high, outpacing exports for second month - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fcm9nRC02SE5oRWdEbEo2TENFRE15UVpWeTZNSXA2emFHQzREX0lNY2hGU21oVXZaNzdTeHJSV0hFcHRqNlVJZEM3MTFpbUV6cnpOMnNYYk1IZ28tLXRzUHNnWjlueVVwaEw5VkY2TXo1WUZBQkMzMzVDONIBgAFBVV95cUxOUjNSVEgta05BQi1ZLVNEdmIxc1pMMUVOXy15eWhPaktIa1JTVXFBeWZiaHpEWEJPRFBIRTRrZ0VkOUdFNTI1MEVlQlduUEJTbzUtWjZ5dTVRSFRwcWtoZ3hUcWRFQkRnRFdXNDRQRlZSLVd3d3d3WTRCM2FLS25QUA?oc=5",
+   "ts": "Tue, 08 Dec 2026 02:50:00 GMT"
   },
   {
    "src": "gnews",
@@ -377,21 +377,33 @@
   },
   {
    "src": "gnews",
-   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
-   "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China’s grip on food ingredient supply: How vulnerable is Europe? - FoodNavigator.com",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObGtCZE9PanR4YWhYaWx5Tnh0dC1hYktUM1NXX0NwaEZJSkVHZGdiZUROV1dqRTQ2YkNjVTBSdzYwODVHaGJyb0hMeGQ3LTdDb2JES2VlWkhtSV9MZkRiVkY1enlTMjAwX3E4WkFEeXpUMzdxSlQ1UVdCeG45UXc2bmNoQ0NHZVBJeTA5UHR0VkQ1Z0pkby1RMlplbmNfZw?oc=5",
    "ts": "Tue, 08 Dec 2026 16:15:03 GMT"
   },
   {
    "src": "gnews",
+   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
+   "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Vietnam unveils plans for $920M Trump Tower amid high-stakes trade negotiations with US - KCRA",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMG00QjZpUzM4M2JHWEJZb3BZU0FENnRURFFmaTdvUlJfNnF4Z2YzVmNvdGZOUm9RRm9nT0w3WENOdU14NzZ2QjBSSG5FbVBQdUEtM3FRbkZrdUxGY0plei1TNWxPSEVaUm8yNG1HMFl6UmR6dm5LcVhDUS02NVdfZ1BUdURiVmJ6NFF5OEkwWUc?oc=5",
    "ts": "Tue, 08 Dec 2026 15:44:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else. - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjBqeE1uLXJVeDBJZmJmWDQ3M2NGZGtWeTNaLWpBcFpMWmI1RmtKMDc3MXlWS0d4bTF2c1FuNmpZcUcwNzBfUU9HU3hIUzJUcURFNHJFWVhYc2tCN0YxbWVvOVlROXM4QjBDS3V0ZVhuTW5YazAzaTBxSXVwdk5fd1RR?oc=5",
+   "ts": "Tue, 08 Dec 2026 15:01:21 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Why Winning the AI Race Means Trump Losing His Trade War - Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQSkZ1VTBCeGJjRUotMVBiZjNVOGhuSG9QbWtYOWJFMTF2bEkyQXFaWTlaNlNDS2J0LVdOVmVqOU9MdmNmbk91Q3RrZzB4a1VPLXJUVkYzTVlVM3ppOGdwOEE2ZkI5bkls?oc=5",
+   "ts": "Tue, 08 Dec 2026 17:55:00 GMT"
   },
   {
    "src": "gnews",
@@ -407,33 +419,21 @@
   },
   {
    "src": "gnews",
-   "title": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else. - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjBqeE1uLXJVeDBJZmJmWDQ3M2NGZGtWeTNaLWpBcFpMWmI1RmtKMDc3MXlWS0d4bTF2c1FuNmpZcUcwNzBfUU9HU3hIUzJUcURFNHJFWVhYc2tCN0YxbWVvOVlROXM4QjBDS3V0ZVhuTW5YazAzaTBxSXVwdk5fd1RR?oc=5",
-   "ts": "Tue, 08 Dec 2026 13:31:21 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Why Winning the AI Race Means Trump Losing His Trade War - Newsweek",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQSkZ1VTBCeGJjRUotMVBiZjNVOGhuSG9QbWtYOWJFMTF2bEkyQXFaWTlaNlNDS2J0LVdOVmVqOU9MdmNmbk91Q3RrZzB4a1VPLXJUVkYzTVlVM3ppOGdwOEE2ZkI5bkls?oc=5",
-   "ts": "Tue, 08 Dec 2026 17:55:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "'Kill switch', diversification, connected cars: What's in the EU's new China trade package - Euronews.com",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVmZDQmhPVVRlOVJJZ0ZtdHBFWWlFVEJibDlxemJCZ09zT00yZDhLOWlNbVdVNnNrVkJuaDZDTnAtemFXYlpxZ1YtWjJpbjBGSE1hREp0WXMyWmxtZnZfYzlpZlk0dmJ3LU5VUmtUay04VFQyZmdqbVNkMS1jcTVwaW50Rl85NUhnR2c2dFFBMmcwYnBpR2lOaWNXaldVN3g3Rks2Vk9ZM1hVZUNOMG92T0thY1JPN29oTjBr?oc=5",
    "ts": "Tue, 08 Dec 2026 13:30:54 GMT"
   },
   {
    "src": "gnews",
-   "title": "Germany treads carefully in 'de-risking' China partnership - DW.com",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVU5GbFIwQ0pyLXhlcWdkZHhkR3Z2YVljd0MwTnM1bmY4d3ZBV2h0VVlZM0FhdG1kRVdDa1ZrX3paVGllRmhkOUVtRnJfMVVLM2pDa09LVmctR2EyeVllWkwwZ0k2S1VjVDBWNHZqaldPTlJhZ2pFWTdzM01qV3NFQWVjRHZrSXlQbmN5TUxjN1lhVEXSAZMBQVVfeXFMTXlVZlpUWmxBS1VoY0RnQ1ZPZmFwOFVwU1A0QTJNbXpVUzJTX2FuRUJKMUVKVXJ0d2xFcFFHcU1YQ3R4NXlkZzFhWTdOWGZScmRRcXJhcVFyMjFxOHhKM0ptZFBzNHFjMmhxWjlBaVhteWVGY3RObXotblZjQ3lvSWZzaDVFWU5tQ0FlVDdVRXQ4aGRB?oc=5",
-   "ts": "Tue, 08 Dec 2026 18:04:33 GMT"
+   "title": "China's trade surplus swells to $1.16 trillion, shy of breaking full-year record - Quartz",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5d2RyZlQ2YlNJR1FNTE9NalJxUmRjbmRCdnNqd3RjZkFIX0p4UXVPYkRSZUEyWlRqX29xazdMc0V6NjYzdmNjLXc2dHZKU01hVlRRYTBWNDVEUTdhcU5hV2lfUTJyVW5FSHdsbS1iUHFCQ1IyNjVoVA?oc=5",
+   "ts": "Tue, 08 Dec 2026 14:05:17 GMT"
   },
   {
    "src": "gnews",
-   "title": "EU Trade Arsenal Set to Include a ‘Kill Switch’ to Protect Industries, Supply - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZWNHSG1FTEJHRGlSM2NpSGJwdTUxU0pfc09PUlBacjBtR1V0LWpFX2dYalU3X1QzVWxuR1pwVlh1dVhUWnVfMUZmODhfb2dwbmZlak1peHM3VHBpdHc2dFNQajdrOEt4dmRYaGV6bXp4ajR0eXFxZEMyR3paME1rNEZGREVmb0JId1owMnNB?oc=5",
-   "ts": "Tue, 08 Dec 2026 12:00:00 GMT"
+   "title": "Germany treads carefully in 'de-risking' China partnership - DW.com",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVU5GbFIwQ0pyLXhlcWdkZHhkR3Z2YVljd0MwTnM1bmY4d3ZBV2h0VVlZM0FhdG1kRVdDa1ZrX3paVGllRmhkOUVtRnJfMVVLM2pDa09LVmctR2EyeVllWkwwZ0k2S1VjVDBWNHZqaldPTlJhZ2pFWTdzM01qV3NFQWVjRHZrSXlQbmN5TUxjN1lhVEXSAZMBQVVfeXFMTXlVZlpUWmxBS1VoY0RnQ1ZPZmFwOFVwU1A0QTJNbXpVUzJTX2FuRUJKMUVKVXJ0d2xFcFFHcU1YQ3R4NXlkZzFhWTdOWGZScmRRcXJhcVFyMjFxOHhKM0ptZFBzNHFjMmhxWjlBaVhteWVGY3RObXotblZjQ3lvSWZzaDVFWU5tQ0FlVDdVRXQ4aGRB?oc=5",
+   "ts": "Tue, 08 Dec 2026 18:04:33 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "China's trade surplus swells to $1.16 trillion, shy of breaking full-year record - Quartz",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5d2RyZlQ2YlNJR1FNTE9NalJxUmRjbmRCdnNqd3RjZkFIX0p4UXVPYkRSZUEyWlRqX29xazdMc0V6NjYzdmNjLXc2dHZKU01hVlRRYTBWNDVEUTdhcU5hV2lfUTJyVW5FSHdsbS1iUHFCQ1IyNjVoVA?oc=5",
-   "ts": "Tue, 08 Dec 2026 14:05:17 GMT"
+   "title": "EU Trade Arsenal Set to Include a ‘Kill Switch’ to Protect Industries, Supply - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZWNHSG1FTEJHRGlSM2NpSGJwdTUxU0pfc09PUlBacjBtR1V0LWpFX2dYalU3X1QzVWxuR1pwVlh1dVhUWnVfMUZmODhfb2dwbmZlak1peHM3VHBpdHc2dFNQajdrOEt4dmRYaGV6bXp4ajR0eXFxZEMyR3paME1rNEZGREVmb0JId1owMnNB?oc=5",
+   "ts": "Tue, 08 Dec 2026 12:00:00 GMT"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-08T15:00:40Z",
+ "ts": "2026-12-08T15:15:39Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -10,9 +10,8 @@
    "n": 10
   },
   "fed": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 404: Not Found"
+   "ok": true,
+   "n": 20
   },
   "reuters": {
    "ok": false,
@@ -221,6 +220,126 @@
    "ts": "Tue, 01 Dec 2026 17:06:11 +0000"
   },
   {
+   "src": "fed",
+   "title": "Federal Reserve Board announces approval of application by First Bancorp",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+   "ts": "Fri, 4 Dec 2026 21:30:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastruc",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "ts": "Tue, 1 Dec 2026 21:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+   "ts": "Wed, 25 Nov 2026 20:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+   "ts": "Wed, 25 Nov 2026 20:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+   "ts": "Tue, 24 Nov 2026 19:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve announces College Fed Challenge winners",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+   "ts": "Fri, 20 Nov 2026 21:15:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+   "ts": "Fri, 20 Nov 2026 15:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+   "ts": "Thu, 19 Nov 2026 16:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+   "ts": "Wed, 18 Nov 2026 19:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Agencies extend comment period for proposed third-party risk management guidance",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
+   "ts": "Fri, 13 Nov 2026 21:15:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check ",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+   "ts": "Thu, 12 Nov 2026 18:30:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+   "ts": "Thu, 12 Nov 2026 17:45:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
+   "ts": "Thu, 12 Nov 2026 16:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
+   "ts": "Mon, 9 Nov 2026 21:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
+   "ts": "Thu, 5 Nov 2026 16:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
+   "ts": "Thu, 29 Oct 2026 20:30:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve issues FOMC statement",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+   "ts": "Wed, 28 Oct 2026 18:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261016a.htm",
+   "ts": "Fri, 16 Oct 2026 15:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
+   "ts": "Tue, 13 Oct 2026 18:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
+   "ts": "Fri, 9 Oct 2026 14:00:00 GMT"
+  },
+  {
    "src": "gnews",
    "title": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0lKak12X2hGSHRFenNLb3BJN0dIMjZvOGlDN0VZcF8xRm9QSUM4bE9nNDVtZHBhUW1XZVVuWTJILXlVSkhma18zN2V5X3NfQW5BR01fYVBKa0Q4Q1liNjMzNi1XYnoxcVFrR2JlQkpjX21haUQzOUFpampxZnFKREY0WXBmbWVZX2pMYnRSMmxoWWdOY3lUSDNhWQ?oc=5",
@@ -234,9 +353,9 @@
   },
   {
    "src": "gnews",
-   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
-   "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
+   "title": "EU Trade Arsenal Set to Include a ‘Kill Switch’ to Protect Industries, Supply - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZWNHSG1FTEJHRGlSM2NpSGJwdTUxU0pfc09PUlBacjBtR1V0LWpFX2dYalU3X1QzVWxuR1pwVlh1dVhUWnVfMUZmODhfb2dwbmZlak1peHM3VHBpdHc2dFNQajdrOEt4dmRYaGV6bXp4ajR0eXFxZEMyR3paME1rNEZGREVmb0JId1owMnNB?oc=5",
+   "ts": "Tue, 08 Dec 2026 12:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -246,15 +365,15 @@
   },
   {
    "src": "gnews",
-   "title": "China's Trade Surplus Hits Fresh Record Despite Massive Gold Imports - BullionVault",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTXV1Y2ZHclh5ZDZndl91OGkxbUVsU1d6TWZLYXNMZ3ZxTEZVdWlrOGw0U2hOSzdGeHZHU0plZHJ0a3BCRElHZVV6VEg5MVVDOGd6TzI2NnFKZXRna1h6SmdWOTlDNjVXNkpKemk2cldVT0Rpa2JYdTRjbmRJeG1yaVRQYnV4SXFDbVdLTW4wSUswajlfMjM2aXEzT0Zrdw?oc=5",
-   "ts": "Tue, 08 Dec 2026 14:26:15 GMT"
+   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
+   "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "EU Trade Arsenal Set to Include a ‘Kill Switch’ to Protect Industries, Supply - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZWNHSG1FTEJHRGlSM2NpSGJwdTUxU0pfc09PUlBacjBtR1V0LWpFX2dYalU3X1QzVWxuR1pwVlh1dVhUWnVfMUZmODhfb2dwbmZlak1peHM3VHBpdHc2dFNQajdrOEt4dmRYaGV6bXp4ajR0eXFxZEMyR3paME1rNEZGREVmb0JId1owMnNB?oc=5",
-   "ts": "Tue, 08 Dec 2026 12:00:00 GMT"
+   "title": "China's Trade Surplus Hits Fresh Record Despite Massive Gold Imports - BullionVault",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTXV1Y2ZHclh5ZDZndl91OGkxbUVsU1d6TWZLYXNMZ3ZxTEZVdWlrOGw0U2hOSzdGeHZHU0plZHJ0a3BCRElHZVV6VEg5MVVDOGd6TzI2NnFKZXRna1h6SmdWOTlDNjVXNkpKemk2cldVT0Rpa2JYdTRjbmRJeG1yaVRQYnV4SXFDbVdLTW4wSUswajlfMjM2aXEzT0Zrdw?oc=5",
+   "ts": "Tue, 08 Dec 2026 14:26:15 GMT"
   },
   {
    "src": "gnews",
@@ -270,9 +389,9 @@
   },
   {
    "src": "gnews",
-   "title": "Mark Carney Strengthens Majority as Trump Trade War Continues - Newsweek",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTEZFdEhsbXBldkhvU1VXRjZjS2hsWDdfWnROVHFlaGQ2X2dpUFEyb2pnUVhfZkppQ0EzR3h0WkdBWGw0U2xJRzNCWW1pVzZJMVJkN1pyZlhrOVRVbUlZQmVRYUFZdF9YOVROSWFLamdFY2hmLWFGejRrRWNoRUhheEpFTjZhNXNS?oc=5",
-   "ts": "Tue, 08 Dec 2026 13:24:00 GMT"
+   "title": "German Foreign Minister says China's trade imbalance 'not sustainable' - DW.com",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeTNOemhMSm9leDJtRXNObUJ3WGR0emtvcmNhSGxnMEMtWVA2cERrZGd4cnFSb2hOMWpRV2txeFFxbE5seTlPRGpINEhFWnE5ZzJjazhBMGtfQ0d0QlMzVjJ2enZUTVh1NURxU1BySXhMZlFfRDhrcWVDX2VhWERmdzU5UmZlSFJKakxGRng3b2RrZXBqLWlxLVQ3WTNwUGdmakQwbUxXYw?oc=5",
+   "ts": "Tue, 08 Dec 2026 06:15:51 GMT"
   },
   {
    "src": "gnews",
@@ -282,15 +401,27 @@
   },
   {
    "src": "gnews",
-   "title": "German Foreign Minister says China's trade imbalance 'not sustainable' - DW.com",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeTNOemhMSm9leDJtRXNObUJ3WGR0emtvcmNhSGxnMEMtWVA2cERrZGd4cnFSb2hOMWpRV2txeFFxbE5seTlPRGpINEhFWnE5ZzJjazhBMGtfQ0d0QlMzVjJ2enZUTVh1NURxU1BySXhMZlFfRDhrcWVDX2VhWERmdzU5UmZlSFJKakxGRng3b2RrZXBqLWlxLVQ3WTNwUGdmakQwbUxXYw?oc=5",
-   "ts": "Tue, 08 Dec 2026 06:15:51 GMT"
+   "title": "Mark Carney Strengthens Majority as Trump Trade War Continues - Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTEZFdEhsbXBldkhvU1VXRjZjS2hsWDdfWnROVHFlaGQ2X2dpUFEyb2pnUVhfZkppQ0EzR3h0WkdBWGw0U2xJRzNCWW1pVzZJMVJkN1pyZlhrOVRVbUlZQmVRYUFZdF9YOVROSWFLamdFY2hmLWFGejRrRWNoRUhheEpFTjZhNXNS?oc=5",
+   "ts": "Tue, 08 Dec 2026 13:24:00 GMT"
   },
   {
    "src": "gnews",
    "title": "China's trade surplus swells to $1.16 trillion, shy of breaking full-year record - Quartz",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5d2RyZlQ2YlNJR1FNTE9NalJxUmRjbmRCdnNqd3RjZkFIX0p4UXVPYkRSZUEyWlRqX29xazdMc0V6NjYzdmNjLXc2dHZKU01hVlRRYTBWNDVEUTdhcU5hV2lfUTJyVW5FSHdsbS1iUHFCQ1IyNjVoVA?oc=5",
    "ts": "Tue, 08 Dec 2026 14:05:17 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "EU plans to curb reliance on China for critical supplies - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdHZ6aVUxWG1MejFKNzQ3NzFJUHM5MnViWHpqUk1xZ0t4djRRVDdsdmxmOGxhRUFhZFZRdEJhWDF6aUlLSW9iWnpzVHo1bzdhdkdXZ3RPM1k5U05TTnUwcXBJTTdqU3lPQXJDX2hhUm92VHFrYWtNNl9oUTBFMFdxdWxDX1JoSEE0NUN1S2o5N0FkRTJXY0RnSTd3?oc=5",
+   "ts": "Tue, 08 Dec 2026 07:10:26 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Vietnam unveils plans for Trump Tower amid high-stakes trade negotiations with US - CNN",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EcGRPTExxLXhfcXppbTgyNnFZSkJ5ZFNqNnIxdXpBdlM3ZjNRQjJEblN0alZ3cEJyY3NaX0ZUZ2NQeHBxMmROclQ2WHhmT1h0dkVVTmMtVnFPWWNabEYyODRLUlMwZExWSlFmYUdLX1FDTzE2LW1DaXpR?oc=5",
+   "ts": "Tue, 08 Dec 2026 07:40:57 GMT"
   },
   {
    "src": "gnews",
@@ -303,12 +434,6 @@
    "title": "China’s trade surplus edges closer to last year’s record as November exports soar - ABC News - Breaking News, Latest News and Videos",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSlZWSEFockZBSEY5RDJXaWNNOWwtX05nWVF5MTB2UUVzbFByRlprMDItS2NFamNFSHhyY1dMZzFTd2J2cWlEY2J6U3pSMk5HV2UwaW1QVUlaX2s2VGRCc191RzI4R09xQ2lvV2hQYzNlQlZzWFl6eEdxbDZXWUhXbjlFekN3MnRRYlUtWVB3UGZjSFZ5TkJVdGtscHVxUUlzYWx3WUItY9IBrAFBVV95cUxPeFpKc2JXZ0pTNEtZUldHeUVLQ0tVVzBPVXJtREc4WjYwWXYyci12YkxtVmdiWlpRY3BKbWZ6QnRrNHVqOGlxUDVLcGp6dzJ3YjVKc1d6dmFlUmtaWVpZVmgzeUZ6Q254Qlg5LTVVQ3lWWFMySDh1UkVvYnR2cWJFdGFEY0ViTXBuRENidlBIVUpBNG9iVEZGR19Oa0hWdElrMHpxd1BwVmliRWUw?oc=5",
    "ts": "Tue, 08 Dec 2026 03:51:35 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Vietnam unveils plans for Trump Tower amid high-stakes trade negotiations with US - CNN",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EcGRPTExxLXhfcXppbTgyNnFZSkJ5ZFNqNnIxdXpBdlM3ZjNRQjJEblN0alZ3cEJyY3NaX0ZUZ2NQeHBxMmROclQ2WHhmT1h0dkVVTmMtVnFPWWNabEYyODRLUlMwZExWSlFmYUdLX1FDTzE2LW1DaXpR?oc=5",
-   "ts": "Tue, 08 Dec 2026 07:40:57 GMT"
   },
   {
    "src": "gnews",
@@ -333,12 +458,6 @@
    "title": "China Trade Surplus Swells Closer to Record Despite Import Surge - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV25leklid3hSUVF2aXhNMmhzY292M3VQbE84MXhvZ0pWVnEwdndxUDVSS3VRNW5kaDZ6R0RTM3Q1MGJzZ2F5eVVBeUwyMU41SU8wU19HVjRSLXBuU3F1VEhvTmVUazZIaW1GbFdCR2xyakVRZnJuM1dySXVwM1JVUVVPaWpXdDdSZ1pid1dCRUhiTHBSR1k3RFRoLXVhNGNZcjRHWm5jOW4zY3VHa0N4NnVIMFN4QQ?oc=5",
    "ts": "Tue, 08 Dec 2026 05:06:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Why the ‘Trump Trade’ Is Fading - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcU16Y1VfcjhzRUowcEJVTklwV2doVEdDMUk2WWJuWDNnN0kzMkJzWlVNbFhTUkJSemhQSWd4dmZseE96bTVITHhmNXVtREJHcXgxSGhNaGFyQ0d0cUp5SGRyRy1HaENCYW0yT09YQmNWbl9qN3p0SGVRaG83SE5PNy1UeGZ4eXR0bnFz?oc=5",
-   "ts": "Mon, 07 Dec 2026 20:15:22 GMT"
   }
  ]
 }

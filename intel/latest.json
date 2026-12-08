@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-07T23:46:15Z",
+ "ts": "2026-12-08T00:01:09Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -389,15 +389,21 @@
   },
   {
    "src": "gnews",
+   "title": "US scrutiny of Nvidia’s China ties reshapes chip trade - Semafor",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbGE5c21PU2RDVUZ6NzdqT2NoSk1vcnNodlZDRXB3U3JnbHByQTZKdEswRi15SFNmcnVPR1IzamdyeW1xWl9EVUxfU01aZWhZUFdhQlMxOHRQc1d1Z3NBcWlELUV6UjQ4NXplUnVkRHBoZ2p0blZSVlFQMEl1alowM2tTSFhvYW9wLXB4eDIzVFN2ZTNid2lzYmJRZHh2M2lPS0tVekpsbw?oc=5",
+   "ts": "Mon, 07 Dec 2026 11:54:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trade between the U.S. and China drives the world economy. It would not exist without Philadelphians. - Inquirer.com",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUEk0RGtIQVYySWRQXzN4NGFUdGp2cVFiTFlWMEMtUldqajJCQklCZGRIZldEUjlsV3laMnBZanpEU0ZqbG4wb0dGdFlHaG41R3NQank2TmI3ZThhN0VLalZ2clQ3N2h2eDRxbnRCRHhlMDh0YVdpTE9jVHNGU1h3MUl1UTdvOHkyWmNKYjZNWGN1WG1tSFJvd1dZakdtblVndGw0bll3MWp4RTA?oc=5",
    "ts": "Sun, 06 Dec 2026 11:01:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "US scrutiny of Nvidia’s China ties reshapes chip trade - Semafor",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbGE5c21PU2RDVUZ6NzdqT2NoSk1vcnNodlZDRXB3U3JnbHByQTZKdEswRi15SFNmcnVPR1IzamdyeW1xWl9EVUxfU01aZWhZUFdhQlMxOHRQc1d1Z3NBcWlELUV6UjQ4NXplUnVkRHBoZ2p0blZSVlFQMEl1alowM2tTSFhvYW9wLXB4eDIzVFN2ZTNid2lzYmJRZHh2M2lPS0tVekpsbw?oc=5",
-   "ts": "Mon, 07 Dec 2026 11:54:00 GMT"
+   "title": "China’s WTO membership at 25: where trade has grown most - fDi Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeUhLWEVGUUgyTkF1QWNJM3dTMW16ZlF0WUIyWGdBaXMycmd3RGRDUEljLVc5YkVLNDlZM1p5TXltTldIWTV2cDA2UmFDRTFIMVgzSEEyRWstY2hMUGV4LVg2R0plN2dKb2RKWFVyWXduWXdJOGtMVTZoTEtpcmRJYzRR?oc=5",
+   "ts": "Mon, 07 Dec 2026 10:36:16 GMT"
   },
   {
    "src": "gnews",
@@ -413,15 +419,9 @@
   },
   {
    "src": "gnews",
-   "title": "New Tariffs Test U.S.-China Trade Truce - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV2haQkF1ckpZLXlDNElLZ1FXNHBYMENtWHJoRXc0c0EzX1hGSl80RkJOZ3ZyN0NUZHhSVUJqWHNCS3czV29id2xGbVRyS3NRaldQa3hXR3hDQmRsaDZHYnQtUldsX0JqUkkzbnVrNHFhc25fT2xBakJESnhiRmxLWXFIeXRWWFlWWHMybA?oc=5",
-   "ts": "Mon, 30 Nov 2026 11:56:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China’s WTO membership at 25: where trade has grown most - fDi Intelligence",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeUhLWEVGUUgyTkF1QWNJM3dTMW16ZlF0WUIyWGdBaXMycmd3RGRDUEljLVc5YkVLNDlZM1p5TXltTldIWTV2cDA2UmFDRTFIMVgzSEEyRWstY2hMUGV4LVg2R0plN2dKb2RKWFVyWXduWXdJOGtMVTZoTEtpcmRJYzRR?oc=5",
-   "ts": "Mon, 07 Dec 2026 10:36:16 GMT"
+   "title": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else. - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjBqeE1uLXJVeDBJZmJmWDQ3M2NGZGtWeTNaLWpBcFpMWmI1RmtKMDc3MXlWS0d4bTF2c1FuNmpZcUcwNzBfUU9HU3hIUzJUcURFNHJFWVhYc2tCN0YxbWVvOVlROXM4QjBDS3V0ZVhuTW5YazAzaTBxSXVwdk5fd1RR?oc=5",
+   "ts": "Mon, 07 Dec 2026 16:21:47 GMT"
   },
   {
    "src": "gnews",
@@ -443,9 +443,9 @@
   },
   {
    "src": "gnews",
-   "title": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else. - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjBqeE1uLXJVeDBJZmJmWDQ3M2NGZGtWeTNaLWpBcFpMWmI1RmtKMDc3MXlWS0d4bTF2c1FuNmpZcUcwNzBfUU9HU3hIUzJUcURFNHJFWVhYc2tCN0YxbWVvOVlROXM4QjBDS3V0ZVhuTW5YazAzaTBxSXVwdk5fd1RR?oc=5",
-   "ts": "Mon, 07 Dec 2026 16:21:47 GMT"
+   "title": "New Tariffs Test U.S.-China Trade Truce - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV2haQkF1ckpZLXlDNElLZ1FXNHBYMENtWHJoRXc0c0EzX1hGSl80RkJOZ3ZyN0NUZHhSVUJqWHNCS3czV29id2xGbVRyS3NRaldQa3hXR3hDQmRsaDZHYnQtUldsX0JqUkkzbnVrNHFhc25fT2xBakJESnhiRmxLWXFIeXRWWFlWWHMybA?oc=5",
+   "ts": "Mon, 30 Nov 2026 11:56:00 GMT"
   },
   {
    "src": "gnews",

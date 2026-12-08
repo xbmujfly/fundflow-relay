@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-08T13:15:41Z",
+ "ts": "2026-12-08T13:30:47Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -377,21 +377,15 @@
   },
   {
    "src": "gnews",
+   "title": "German Foreign Minister says China's trade imbalance 'not sustainable' - DW.com",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeTNOemhMSm9leDJtRXNObUJ3WGR0emtvcmNhSGxnMEMtWVA2cERrZGd4cnFSb2hOMWpRV2txeFFxbE5seTlPRGpINEhFWnE5ZzJjazhBMGtfQ0d0QlMzVjJ2enZUTVh1NURxU1BySXhMZlFfRDhrcWVDX2VhWERmdzU5UmZlSFJKakxGRng3b2RrZXBqLWlxLVQ3WTNwUGdmakQwbUxXYw?oc=5",
+   "ts": "Tue, 08 Dec 2026 06:15:51 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "November exports drive China's trade surplus toward new annual record | Daily Sabah - Daily Sabah",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbXVOWDB5SDRUR0JPYXVBd3AwaXBsWG9JUnV2SG1YQV83eTVPREo4TFJpLS1PM1l5R0gxVm41czBQLUN3QVhDbzhMWk1FVWlFLVVFMHdPbkM3d3pzS2R3bU1iN0ZJYmNNWVpZWVhKVmxzZXZXWnEtc2dmVWdJV0t4bXdDMzlxekFZbmV3R0ZNTWlib1ZzMGh6LTh2TzlnMlFDcWFuYUxwTktrQ3E2TTFoMmpR0gG3AUFVX3lxTE5tWHlSLTJSZkJzTVBLckZzRFY5bFQzYi1ac2NWRmhJR2JNNWVMN1FiTmFuWTd3NC1TcmhEUV9NUmxTXzNFSzBRajBuOUdEVEpxREJYMzJuQi1WdVZkMXVqWkk5WGtuNHJncTg4NWNxbjUyektvZVdiSlN5N1R1TlhqWVJXV0JNamd6WUIwdmRwaDJjX2FZOVd5SHhoMlBLQkhrLVBnd3pocFhzNmduZG15azdVNmZYNA?oc=5",
    "ts": "Tue, 08 Dec 2026 08:40:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Germany-China diplomacy stuck on trade tensions, Russia support - DW.com",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY2pmQlRYN2hjMkRHVkM0OFF2b2JnNWhmVWNkcDlSOFVSLVhXSm5kcWlLaHhCQWVYSHliY3ItUjV4c094dnVxaFUzVUVIV0pzZkRfNmJjd0RvTk1kd3BfMTVBbTB3dHkySGhwYWloczJSMnVYanc0WGlzSGdqZXZxM3Z5ME1DZWc0aGJxd3B1NUREeVl5LW1XSHcwWdIBmwFBVV95cUxNZU1lVkxhN2xSTlU0NWJJLTQ4ZDZNeFBtWHRIWlZjcEc5Ykpwekk5ZUdTNkJibEtyY0hwLTdzZUtxODZjbVF1WUJhZ0ZSbEgyZmJ1UHIwbXdiTnl4a1NqVDlVaXEwamxtUWNseHp2YTBRdGEzUVVxcTFxbTdPUnlDRFQ1V2N2bDdTa0NZUFowMnFWd1Ntbm9tN2pJbw?oc=5",
-   "ts": "Tue, 08 Dec 2026 00:47:14 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China’s Trade Surplus Hits Record $1.16 Trillion as Exports Stay Strong - The China-Global South Project",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTDI1VE5nYUtWYlRxUC1HUjdUWGMxaVV4aWJPYmE0Rzl4eFJQQ2NkZkVmTVhNc0NILUFCTjJqM0FZeUpGLU5MT3FqVE1sU3FyYUVFSGtyVnM1eXZNLXA2eW45SXpRLTRqTzhSSkVQcWpicmpsRlFXNDEzRUZHb1UyUlhUUi0wQlgwUHVyXzdjWQ?oc=5",
-   "ts": "Tue, 08 Dec 2026 04:50:05 GMT"
   },
   {
    "src": "gnews",
@@ -431,6 +425,12 @@
   },
   {
    "src": "gnews",
+   "title": "Germany-China diplomacy stuck on trade tensions, Russia support - DW.com",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY2pmQlRYN2hjMkRHVkM0OFF2b2JnNWhmVWNkcDlSOFVSLVhXSm5kcWlLaHhCQWVYSHliY3ItUjV4c094dnVxaFUzVUVIV0pzZkRfNmJjd0RvTk1kd3BfMTVBbTB3dHkySGhwYWloczJSMnVYanc0WGlzSGdqZXZxM3Z5ME1DZWc0aGJxd3B1NUREeVl5LW1XSHcwWdIBmwFBVV95cUxNZU1lVkxhN2xSTlU0NWJJLTQ4ZDZNeFBtWHRIWlZjcEc5Ykpwekk5ZUdTNkJibEtyY0hwLTdzZUtxODZjbVF1WUJhZ0ZSbEgyZmJ1UHIwbXdiTnl4a1NqVDlVaXEwamxtUWNseHp2YTBRdGEzUVVxcTFxbTdPUnlDRFQ1V2N2bDdTa0NZUFowMnFWd1Ntbm9tN2pJbw?oc=5",
+   "ts": "Tue, 08 Dec 2026 00:47:14 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China Trade Surplus Swells Closer to Record Despite Import Surge - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV25leklid3hSUVF2aXhNMmhzY292M3VQbE84MXhvZ0pWVnEwdndxUDVSS3VRNW5kaDZ6R0RTM3Q1MGJzZ2F5eVVBeUwyMU41SU8wU19HVjRSLXBuU3F1VEhvTmVUazZIaW1GbFdCR2xyakVRZnJuM1dySXVwM1JVUVVPaWpXdDdSZ1pid1dCRUhiTHBSR1k3RFRoLXVhNGNZcjRHWm5jOW4zY3VHa0N4NnVIMFN4QQ?oc=5",
    "ts": "Tue, 08 Dec 2026 05:06:00 GMT"
@@ -443,6 +443,12 @@
   },
   {
    "src": "gnews",
+   "title": "China’s Trade Surplus Hits Record $1.16 Trillion as Exports Stay Strong - The China-Global South Project",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTDI1VE5nYUtWYlRxUC1HUjdUWGMxaVV4aWJPYmE0Rzl4eFJQQ2NkZkVmTVhNc0NILUFCTjJqM0FZeUpGLU5MT3FqVE1sU3FyYUVFSGtyVnM1eXZNLXA2eW45SXpRLTRqTzhSSkVQcWpicmpsRlFXNDEzRUZHb1UyUlhUUi0wQlgwUHVyXzdjWQ?oc=5",
+   "ts": "Tue, 08 Dec 2026 04:50:05 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China’s Export Machine Roared On in November - WSJ",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzZDZHV6YUJxRFlVWHVGbVoxZnlzMjFGbmd3RlJKbjVURHE1aVdsdlZiTEhlLWVVbzl0RHBYdkViYkl1MGt5cFRzTlJNNTFLTlV4UUctNzRwRFJ6WEJ0ODk5eVpPbUlzN2Zvc244c0JHZ2locXZCWDVfQnZFVS00aUpTZmVlcTJmNzFCTUhLdw?oc=5",
    "ts": "Tue, 08 Dec 2026 04:13:00 GMT"
@@ -452,12 +458,6 @@
    "title": "China’s Trade Surplus Hits Record $1.16 Trillion as Exports Surge - Global Trade Magazine",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSXJCZ0F1WUZUQXpsbEVJb0JyLUIwTFdqaWVtSkVrV0FZd0dlbjJ2R0V4UFdzUnF2WFJ0bjQzMDJXWlFOd25lMUdrZHRoWFBtVzAxaEFmYjJxNUhJRjhNNUV3UGlNeGJ3Sld6OV9sOEpxZl9NRWh5bkNPUF9BVGt0aTQ1V0JPc3RJVVowNWFMZlNnNTlBbTUxVUVJWQ?oc=5",
    "ts": "Tue, 08 Dec 2026 09:42:33 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Americans have rebuked Donald Trump’s tariffs, Australian trade minister says - Politico",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON3pOLWJRRDZaeDlJQmt4QkdUZEdzQzNnTjBYWV9zeHJsWmkybU80VlBuSWFmSGE1Q2ItRldzakE5MlY0TzlzeVdwY05oZHAyQnM2OUVqel9SeFRuNXpoWGZEaG9BNXFhbmVScXc4bmE5WTJUWkg0OXZpU2NwQXhtY0pxZjNXU0s3TXpGNGdxbnVuT0NKS0tMWVpvV21PY09ZLXpfNVRPSks0c0JBUF81QlM4eG1YTkttY2E0dGd6U21DM2M?oc=5",
-   "ts": "Mon, 07 Dec 2026 12:11:00 GMT"
   }
  ]
 }

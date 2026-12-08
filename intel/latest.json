@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-08T07:00:43Z",
+ "ts": "2026-12-08T07:15:41Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -359,6 +359,12 @@
   },
   {
    "src": "gnews",
+   "title": "U.S.-China trade truce offers little guarantee of stability in 2027: Goldman Sachs - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcExSRVB5Q1UtSmM2NEpLWlRJUkJjREtiVC1KY2tLVE9BQTBXM1g2M3ExZDZvLW9vbElSVVpvVExaZ0Y1RERRVjBWSHhvRlhkcTJVVzNiTzgtVlI3bmFfVVZpT1F4Zk1maXZ2SFlVcTFsYXpHVExyVHBPdndHVlZxSWpXTTJoNTlSanZ6ZGs0Y2Q5S0I5TnVWVlUzODZBSzlsVDh4RXhMcGx0R0hBSnI0NU5ZemVjX0wwbG01WGVDX0pnUQ?oc=5",
+   "ts": "Tue, 08 Dec 2026 06:18:10 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
    "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
@@ -371,15 +377,15 @@
   },
   {
    "src": "gnews",
-   "title": "China Trade Surplus Swells Closer to Record Despite Import Surge - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV25leklid3hSUVF2aXhNMmhzY292M3VQbE84MXhvZ0pWVnEwdndxUDVSS3VRNW5kaDZ6R0RTM3Q1MGJzZ2F5eVVBeUwyMU41SU8wU19HVjRSLXBuU3F1VEhvTmVUazZIaW1GbFdCR2xyakVRZnJuM1dySXVwM1JVUVVPaWpXdDdSZ1pid1dCRUhiTHBSR1k3RFRoLXVhNGNZcjRHWm5jOW4zY3VHa0N4NnVIMFN4QQ?oc=5",
-   "ts": "Tue, 08 Dec 2026 05:06:00 GMT"
+   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
+   "ts": "Tue, 08 Dec 2026 06:30:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "China’s November import growth hit five-year high, outpacing exports for second month - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fcm9nRC02SE5oRWdEbEo2TENFRE15UVpWeTZNSXA2emFHQzREX0lNY2hGU21oVXZaNzdTeHJSV0hFcHRqNlVJZEM3MTFpbUV6cnpOMnNYYk1IZ28tLXRzUHNnWjlueVVwaEw5VkY2TXo1WUZBQkMzMzVDONIBgAFBVV95cUxOUjNSVEgta05BQi1ZLVNEdmIxc1pMMUVOXy15eWhPaktIa1JTVXFBeWZiaHpEWEJPRFBIRTRrZ0VkOUdFNTI1MEVlQlduUEJTbzUtWjZ5dTVRSFRwcWtoZ3hUcWRFQkRnRFdXNDRQRlZSLVd3d3d3WTRCM2FLS25QUA?oc=5",
-   "ts": "Tue, 08 Dec 2026 02:50:00 GMT"
+   "title": "China Trade Surplus Swells Closer to Record Despite Import Surge - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV25leklid3hSUVF2aXhNMmhzY292M3VQbE84MXhvZ0pWVnEwdndxUDVSS3VRNW5kaDZ6R0RTM3Q1MGJzZ2F5eVVBeUwyMU41SU8wU19HVjRSLXBuU3F1VEhvTmVUazZIaW1GbFdCR2xyakVRZnJuM1dySXVwM1JVUVVPaWpXdDdSZ1pid1dCRUhiTHBSR1k3RFRoLXVhNGNZcjRHWm5jOW4zY3VHa0N4NnVIMFN4QQ?oc=5",
+   "ts": "Tue, 08 Dec 2026 05:06:00 GMT"
   },
   {
    "src": "gnews",
@@ -389,9 +395,9 @@
   },
   {
    "src": "gnews",
-   "title": "China’s trade surplus is on track for a record year as November exports soar - FOX40",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMmtYRWU5dVFmVUhOMlRZMXRIUHdEc3ZCVGI0VEk4Rmp5UmlUb3RsYllZNGlJV2gzVU1ndjhZc2owb09iMkJ5RU82a2dLbi1aTzg2VnQ2VVhmSTlSQnQxemZJS2xmY1lGMlhET3c3Y3g5d2ltTzd5akhyOFpZeVdKTFNYNnBDQ1BhMm9iY1ZDWXlJUXVTcGZlTWtueEpsVllyV1ZfcTUwcVVTZkdsQVNZd3RtV1FRZE1LLTlYTjJNR3NuOTlzdlHSAcsBQVVfeXFMT2k2b0ZpRWg0X1BvM0F0X01IcWNQTnhRenRKb01wMUJ5ci05Y2pYMnA1SzR4UG9Fd2xoUkRRQTBfaWoxTVBrZ01rUExkTF9kLVRKWVFkaThCUzA2a2llQ21OVmhmOVNZN2QyQ2NUbmhScDdqbktCeEZpci1FdXdYbnhWaGZEeXVxemJBUzloVW9IQ3lpaGJHdXAyRnpFVFdCQVhCUHhUWHJKV0NodnVVcnRreERNTHNYd08xYWprTHpBaDFYME5UVmhqV0k?oc=5",
-   "ts": "Tue, 08 Dec 2026 06:30:13 GMT"
+   "title": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0lKak12X2hGSHRFenNLb3BJN0dIMjZvOGlDN0VZcF8xRm9QSUM4bE9nNDVtZHBhUW1XZVVuWTJILXlVSkhma18zN2V5X3NfQW5BR01fYVBKa0Q4Q1liNjMzNi1XYnoxcVFrR2JlQkpjX21haUQzOUFpampxZnFKREY0WXBmbWVZX2pMYnRSMmxoWWdOY3lUSDNhWQ?oc=5",
+   "ts": "Tue, 08 Dec 2026 00:47:09 GMT"
   },
   {
    "src": "gnews",
@@ -401,27 +407,9 @@
   },
   {
    "src": "gnews",
-   "title": "China’s trade surplus edges closer to last year’s record as November exports soar - AP News",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
-   "ts": "Tue, 08 Dec 2026 03:13:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China’s Export Machine Roared On in November - WSJ",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzZDZHV6YUJxRFlVWHVGbVoxZnlzMjFGbmd3RlJKbjVURHE1aVdsdlZiTEhlLWVVbzl0RHBYdkViYkl1MGt5cFRzTlJNNTFLTlV4UUctNzRwRFJ6WEJ0ODk5eVpPbUlzN2Zvc244c0JHZ2locXZCWDVfQnZFVS00aUpTZmVlcTJmNzFCTUhLdw?oc=5",
    "ts": "Tue, 08 Dec 2026 04:13:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0lKak12X2hGSHRFenNLb3BJN0dIMjZvOGlDN0VZcF8xRm9QSUM4bE9nNDVtZHBhUW1XZVVuWTJILXlVSkhma18zN2V5X3NfQW5BR01fYVBKa0Q4Q1liNjMzNi1XYnoxcVFrR2JlQkpjX21haUQzOUFpampxZnFKREY0WXBmbWVZX2pMYnRSMmxoWWdOY3lUSDNhWQ?oc=5",
-   "ts": "Tue, 08 Dec 2026 00:47:09 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China’s exports jump, imports surge as trade surplus nears record - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZlVPNFIwU29NaHYwRllpdXVKUi1VU0ljMnJKTzg4VHlKWmJ5LW5PaDNjcXhidDJON1l6bmtPSmpSMUhfY0FxVThDVHZONDQxVkVEVm82MGlhWktjbXgwaXdtTlByM1lheWx5VU1lRmU4Z1RpWHpSU2xvRVk4LWF4a0Z5RkVQcG5EWHV5Mml6d2R0NkZmaENqajdhb0JGSXFyeHRlcG9zbjUwRHJVTkFoMk5pa3lIRjlQZmZacGs3bk5peG5IRWI1ZzJwenRhQ2t00gHQAUFVX3lxTE83Z0c3cUFzSktzUDJNQXZpTkxpQy14T1BWTVdZX2w0NVYwUXJMQ2hrTmVORzFtSjFPemtqWjFMaTFMdVNTRXA5WDQ1ak5OR25zSFRhOFNYTmhjU1FKQVFOcy1FOTc4Y1N0MDI5TFdESEEzanA1SWRxS19zdVA1eTFVN1ZhVUJYM0pSRGcyVjJ1XzFoZEVhRjZvajBVbHdhN2JFR1M1RkFNZHB1Z1BtUy1helVRc3l3RVJObDhFVnlvMVhrTS13Z1Jmak0yUThfeXk?oc=5",
-   "ts": "Tue, 08 Dec 2026 02:45:00 GMT"
   },
   {
    "src": "gnews",
@@ -431,15 +419,33 @@
   },
   {
    "src": "gnews",
-   "title": "China's trade surplus nears record as exports surge - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTHZiNzR3VXN3OGRENmthQnZYX1VmRE4xLXV1X2JzNkNWZFZZazMya0RYdmtXNmlRNVhNMmIwX0FxSlV0RFVkQUx2dngtLVFDeGJQX3poYnJxc0p4b3V4X01LNF84TzNHMVVLZnU1ZVgxZzc5TEY3S1U4Y0lIT0pQMGY5RG9mYXIxMGcyZWMyczVWNjQwU2sxX201d1ZHMms?oc=5",
-   "ts": "Tue, 08 Dec 2026 05:33:00 GMT"
+   "title": "China’s trade surplus is on track for a record year as November exports soar - The Killeen Daily Herald",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWFBjekR1bUdwWEt2ajZrTGV2cm5vSEg5ajV0eDFOQlR6RTRPeElRaGNybmIwUnIzT2dLVzIycGM2QWhsdDJadVBvUWpuck9IMEpCV3AwQlFRMjYtU0hydnYxeGpiMEZjUnE0NnMzLXJacVVvT1p3Q3pfRy1BVGZ1eFhyajZZSkNjNEVlVmtfdEpWc2pZeGtXelptbW1YTDlvVGRKeFJoRDNaU0kzQUZpaThDVW5ZRFZZeVNzcmZlbllSVEx3WGhadnZ4cENScGU2ZkZWXzdOMGRCdFQyN3NOeDJNVVFyZTluSjlFYmR3?oc=5",
+   "ts": "Tue, 08 Dec 2026 06:30:13 GMT"
   },
   {
    "src": "gnews",
-   "title": "U.S.-China trade truce offers little guarantee of stability in 2027: Goldman Sachs - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcExSRVB5Q1UtSmM2NEpLWlRJUkJjREtiVC1KY2tLVE9BQTBXM1g2M3ExZDZvLW9vbElSVVpvVExaZ0Y1RERRVjBWSHhvRlhkcTJVVzNiTzgtVlI3bmFfVVZpT1F4Zk1maXZ2SFlVcTFsYXpHVExyVHBPdndHVlZxSWpXTTJoNTlSanZ6ZGs0Y2Q5S0I5TnVWVlUzODZBSzlsVDh4RXhMcGx0R0hBSnI0NU5ZemVjX0wwbG01WGVDX0pnUQ?oc=5",
-   "ts": "Tue, 08 Dec 2026 06:18:10 GMT"
+   "title": "China’s exports jump, imports surge as trade surplus nears record - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZlVPNFIwU29NaHYwRllpdXVKUi1VU0ljMnJKTzg4VHlKWmJ5LW5PaDNjcXhidDJON1l6bmtPSmpSMUhfY0FxVThDVHZONDQxVkVEVm82MGlhWktjbXgwaXdtTlByM1lheWx5VU1lRmU4Z1RpWHpSU2xvRVk4LWF4a0Z5RkVQcG5EWHV5Mml6d2R0NkZmaENqajdhb0JGSXFyeHRlcG9zbjUwRHJVTkFoMk5pa3lIRjlQZmZacGs3bk5peG5IRWI1ZzJwenRhQ2t00gHQAUFVX3lxTE83Z0c3cUFzSktzUDJNQXZpTkxpQy14T1BWTVdZX2w0NVYwUXJMQ2hrTmVORzFtSjFPemtqWjFMaTFMdVNTRXA5WDQ1ak5OR25zSFRhOFNYTmhjU1FKQVFOcy1FOTc4Y1N0MDI5TFdESEEzanA1SWRxS19zdVA1eTFVN1ZhVUJYM0pSRGcyVjJ1XzFoZEVhRjZvajBVbHdhN2JFR1M1RkFNZHB1Z1BtUy1helVRc3l3RVJObDhFVnlvMVhrTS13Z1Jmak0yUThfeXk?oc=5",
+   "ts": "Tue, 08 Dec 2026 02:45:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China’s trade surplus edges closer to last year’s record as November exports soar - ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSlZWSEFockZBSEY5RDJXaWNNOWwtX05nWVF5MTB2UUVzbFByRlprMDItS2NFamNFSHhyY1dMZzFTd2J2cWlEY2J6U3pSMk5HV2UwaW1QVUlaX2s2VGRCc191RzI4R09xQ2lvV2hQYzNlQlZzWFl6eEdxbDZXWUhXbjlFekN3MnRRYlUtWVB3UGZjSFZ5TkJVdGtscHVxUUlzYWx3WUItY9IBrAFBVV95cUxPeFpKc2JXZ0pTNEtZUldHeUVLQ0tVVzBPVXJtREc4WjYwWXYyci12YkxtVmdiWlpRY3BKbWZ6QnRrNHVqOGlxUDVLcGp6dzJ3YjVKc1d6dmFlUmtaWVpZVmgzeUZ6Q254Qlg5LTVVQ3lWWFMySDh1UkVvYnR2cWJFdGFEY0ViTXBuRENidlBIVUpBNG9iVEZGR19Oa0hWdElrMHpxd1BwVmliRWUw?oc=5",
+   "ts": "Tue, 08 Dec 2026 03:51:35 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China’s November import growth hit five-year high, outpacing exports for second month - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fcm9nRC02SE5oRWdEbEo2TENFRE15UVpWeTZNSXA2emFHQzREX0lNY2hGU21oVXZaNzdTeHJSV0hFcHRqNlVJZEM3MTFpbUV6cnpOMnNYYk1IZ28tLXRzUHNnWjlueVVwaEw5VkY2TXo1WUZBQkMzMzVDONIBgAFBVV95cUxOUjNSVEgta05BQi1ZLVNEdmIxc1pMMUVOXy15eWhPaktIa1JTVXFBeWZiaHpEWEJPRFBIRTRrZ0VkOUdFNTI1MEVlQlduUEJTbzUtWjZ5dTVRSFRwcWtoZ3hUcWRFQkRnRFdXNDRQRlZSLVd3d3d3WTRCM2FLS25QUA?oc=5",
+   "ts": "Tue, 08 Dec 2026 02:50:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China's trade surplus nears record as exports surge - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTHZiNzR3VXN3OGRENmthQnZYX1VmRE4xLXV1X2JzNkNWZFZZazMya0RYdmtXNmlRNVhNMmIwX0FxSlV0RFVkQUx2dngtLVFDeGJQX3poYnJxc0p4b3V4X01LNF84TzNHMVVLZnU1ZVgxZzc5TEY3S1U4Y0lIT0pQMGY5RG9mYXIxMGcyZWMyczVWNjQwU2sxX201d1ZHMms?oc=5",
+   "ts": "Tue, 08 Dec 2026 05:33:00 GMT"
   },
   {
    "src": "gnews",
@@ -449,15 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "UK Trade Secretary Reynolds Hints at China Trade Talks Next Year - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQU1BY1Z0UHlrSHE5UHFZMG5Xb3dzSlNiLXFDTEQwV0lOMUhjNmNHNk1MdTU5SjJUc29pQ01FcGd1UTFXa1FNV2FWdHJoY01MTkt3U3ZXNGxHYjF2eUxuNTE0VmZaU0tQd0tiR3VQaWpHbDJYNThqWTltdVN3cUJpZm5NYkp5R180c3FHdElhTzdOdjRkN1BVWDNtUldHOUVoWUZJbER3MVhVWkFBRlowTUx3VTljUQ?oc=5",
-   "ts": "Mon, 07 Dec 2026 14:09:11 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China’s trade surplus is on track for a record year as November exports soar - The Killeen Daily Herald",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWFBjekR1bUdwWEt2ajZrTGV2cm5vSEg5ajV0eDFOQlR6RTRPeElRaGNybmIwUnIzT2dLVzIycGM2QWhsdDJadVBvUWpuck9IMEpCV3AwQlFRMjYtU0hydnYxeGpiMEZjUnE0NnMzLXJacVVvT1p3Q3pfRy1BVGZ1eFhyajZZSkNjNEVlVmtfdEpWc2pZeGtXelptbW1YTDlvVGRKeFJoRDNaU0kzQUZpaThDVW5ZRFZZeVNzcmZlbllSVEx3WGhadnZ4cENScGU2ZkZWXzdOMGRCdFQyN3NOeDJNVVFyZTluSjlFYmR3?oc=5",
-   "ts": "Tue, 08 Dec 2026 06:30:13 GMT"
+   "title": "German Foreign Minister says China's trade imbalance 'not sustainable' - DW.com",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeTNOemhMSm9leDJtRXNObUJ3WGR0emtvcmNhSGxnMEMtWVA2cERrZGd4cnFSb2hOMWpRV2txeFFxbE5seTlPRGpINEhFWnE5ZzJjazhBMGtfQ0d0QlMzVjJ2enZUTVh1NURxU1BySXhMZlFfRDhrcWVDX2VhWERmdzU5UmZlSFJKakxGRng3b2RrZXBqLWlxLVQ3WTNwUGdmakQwbUxXYw?oc=5",
+   "ts": "Mon, 07 Dec 2026 16:34:56 GMT"
   }
  ]
 }

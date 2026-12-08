@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-08T03:01:24Z",
+ "ts": "2026-12-08T03:16:14Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -365,15 +365,15 @@
   },
   {
    "src": "gnews",
-   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
-   "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Economic Analysis of Trade is Focus of ITC Inquiry - Sandler, Travis & Rosenberg, P.A.",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdURoLWQ3eU1QTjI1MXNhT1NhWndVcDZIa0VwTGYzTWVMMkQ1bXpIQ2FxS1J4MFg1YTJKWjVrYUVuUlBBQkF1azEtYlFkMmI0ZVo4VVZ3M194Y2xnc19reDRtQ0JTTmtEdlhNNW5wbndVTGstLUZsTXE3UUdqVWZhbmRFSU5GcE4td3podHpCbjNaMFdMc3Jwcldfdlp2b283aExSVVF6cnRURGdLWUh3elloZkxHVmk3Vm94a3pERQ?oc=5",
    "ts": "Mon, 07 Dec 2026 21:23:02 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China's November exports grow 30.2% y/y, trade surplus hits $1.16 trillion - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTXNrZnpBdG50RXVNMnpzODI1RGJQVVFNYWw0TVZlWkxrclF5OGZPV1g3QTlSZmt5a0xhaGFHQUZiVV83M0dqcjlLYVBYbXZlOFFka2tiZXdjZWNHWGgxcTNxdzhyWDlVZHpsSUlKTXZzSUVJc0hJOVgxWENaeE9QeHAtV0tfVHVMYjNiQXdqT3VmYVU?oc=5",
+   "ts": "Tue, 08 Dec 2026 02:44:00 GMT"
   },
   {
    "src": "gnews",
@@ -386,6 +386,12 @@
    "title": "The United States and Like-Minded Trading Partners Must Join Forces To Address China’s Industrial Overcapacity - Center for American Progress",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUUNteUFCSTd0NGpybko1ejBJcTVEWWx0Ump0YnZGWGNCRVE2c0Q4eDhJeTJ4R2VGelN0REgwWWlibzNaUG1XcEw3OW01NzlmeV9Nd1NIZTVxWUgyZ1VxQ2llM1BSZ2FzSDNicjNybnJVYm1hbmFJbThVSnVKNWM0aUI0bms0MFhZUkNSUFJBWHVaMTVGZ1llcGNTSzZpZG1DaGFPRFRuTE01dXpFMDVvY1ZjcEJrN1NfdGFUQlhFdkFhbTZ1LWRyVlZ3TU5JU0pfU0ZuZC1iQmR0V2NBSUt2UTdrR0tndw?oc=5",
    "ts": "Mon, 07 Dec 2026 14:17:19 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - news8000.com",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeEh4cm1TVVU0YVd6ME9sUjlvMmt6al9SWWVjZGEtdzZ3c0lyUzZBeXJFdl8zTkt5RXpUb3E1dldILUpMbFlWV2dOTXU0dzF0aFFHRElmaHh4NDZhY2h0MHVZbmFBdVFnSVpRUXFGSF9MYWhHNmlGaHloazlfSGxsZGFkdC1OdERCcE1jMHE3ZkRkLWNESGpoMnFmeWYtdU94TnBGQXBoSVdjektxX3lCSGk4WVFBRlhNUTUtbTZBYm42a3dHeDFvN05GSGdyUnFJRVlVaGxDZFdpbkVDd1VSbFhhQ0J1T2kyZ0t4T19R?oc=5",
+   "ts": "Tue, 08 Dec 2026 02:52:38 GMT"
   },
   {
    "src": "gnews",
@@ -407,21 +413,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trade between the U.S. and China drives the world economy. It would not exist without Philadelphians. - Inquirer.com",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUEk0RGtIQVYySWRQXzN4NGFUdGp2cVFiTFlWMEMtUldqajJCQklCZGRIZldEUjlsV3laMnBZanpEU0ZqbG4wb0dGdFlHaG41R3NQank2TmI3ZThhN0VLalZ2clQ3N2h2eDRxbnRCRHhlMDh0YVdpTE9jVHNGU1h3MUl1UTdvOHkyWmNKYjZNWGN1WG1tSFJvd1dZakdtblVndGw0bll3MWp4RTA?oc=5",
-   "ts": "Sun, 06 Dec 2026 11:01:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China’s Trade Balance: Surplus widens to CNY791.03 billion in November - FXStreet",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVUVBTTNKYWNLaDFnLXVNbXNFSFhlMjUwNENXd1ZNUE4yOUtvcGpnOHBhM2FMNjBMVG9wQ1RqSDFlTFc4UGNRM1VlRGVTd1NEcmJrbHVZUnFtU2VFNzNhWFdkMnE5ZDdxM0FfSlk3UjhCeXppYWZ2UjJ3S01hZ0I2bjZZSTVXVFZRZEFFSUtral9nZzZrYUF4UDFYeFc2eC12WGZrMGRfZDRrLWxhb1lZ?oc=5",
    "ts": "Tue, 08 Dec 2026 02:40:19 GMT"
   },
   {
    "src": "gnews",
-   "title": "Inside Nvidia's \"secret agreement\" with Beijing, hidden from the U.S. until last week - CBS News",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91d2ZMZ0tPNGNtR0tXZ3NkNldjZ2tNaWhLNWZqa014YjFjYjllRU9mRFJKZGlhaGhBak5QbExlSzJTM085TUxITHhWS0tMWXd6QzJOa3YtUTF2akdyd3FfdTctT2xVa2NxUVpVNWZMLWhUSURlRlh4bGFGNkk?oc=5",
-   "ts": "Mon, 07 Dec 2026 16:22:00 GMT"
+   "title": "Trade between the U.S. and China drives the world economy. It would not exist without Philadelphians. - Inquirer.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUEk0RGtIQVYySWRQXzN4NGFUdGp2cVFiTFlWMEMtUldqajJCQklCZGRIZldEUjlsV3laMnBZanpEU0ZqbG4wb0dGdFlHaG41R3NQank2TmI3ZThhN0VLalZ2clQ3N2h2eDRxbnRCRHhlMDh0YVdpTE9jVHNGU1h3MUl1UTdvOHkyWmNKYjZNWGN1WG1tSFJvd1dZakdtblVndGw0bll3MWp4RTA?oc=5",
+   "ts": "Sun, 06 Dec 2026 11:01:00 GMT"
   },
   {
    "src": "gnews",

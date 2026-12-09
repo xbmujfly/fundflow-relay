@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T13:30:44Z",
+ "ts": "2026-12-09T13:45:40Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -383,12 +383,6 @@
   },
   {
    "src": "gnews",
-   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
-   "ts": "Tue, 08 Dec 2026 05:46:32 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "‘Kill switch’, diversification, connected cars: What’s in the EU’s new China trade package - PubAffairs Bruxelles",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZnBvdVhQbjhVZkNMODExbE1nUEl0bHRucUpLS003ekFGSFdCYlpsX2g3VE9TUWxSMEpYSWtYeV9lS2gzYWZyV29UaHpBajRiMkpSTGdWanBzMmpSSDRyb3FkMzctQ2hrT0M2SHlHdFhuTXBqYXVvRzBQWjNWNmpXd0FhM1FCbFNwOUF4QjFUMGNwMURzNG1MLXFJZlA1aWtISU9XYVFqWWE4WWVhZVEyVDVHOHJjbTZnNHZrVEVaNGdEX3Z3SGxlZy1mNWo0UkE2?oc=5",
    "ts": "Wed, 09 Dec 2026 10:47:13 GMT"
@@ -407,9 +401,21 @@
   },
   {
    "src": "gnews",
+   "title": "Vietnam Says US Trade Talks Have Concluded as Hanoi Fast-Tracks a Trump Tower Project - U.S. News & World Report",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdUh6UjBYc0NzQ09TaUt2Mk00RllHeFcxeVRTcjJITlR0UGhMVjMxMDFOa0p0cGpOZEp5VXRNQXB2bUgwcW83OGNHZnN1YmhtcjNPc3IxS3A4RmdWYm9IbGtnQlFCV1lmVHA3R1NHZ3dtWlNEdzNVZEdONGlacnNfeE91SlFUaG4xNWJ4YUhBaGFKcGU4U3JrUjY3Qzl3dFpYZUR1TGl4UVpZdWx5dWVHa1pkUnE3SXNtTWZsTnN0d2NDYS10VHdpWDRHdUR5LUVnTlhBd2RDclNhZw?oc=5",
+   "ts": "Wed, 09 Dec 2026 10:45:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "EU reaches for economic heavy artillery as China trade fears mount - South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2N6cy1ZX3pyU015b09IclZXVzBYeE5qMXVPN2tnOE1oS2hXRXowUXlsdm9YSnp1Y016akwzdENNejFEQzFPci1ZaGpVaXFOWjF0cW5lNXBKZ2o3VUJEa0hSSVBpQlRWd2hjcG1kWC1TQXhucFpOTWhPSFlKckxFdXpMZGgwazJCb05hdm9qSHF0Q0wtOVZ4OExheEdYSXhjXzA3MFMzRWN2eGvSAasBQVVfeXFMTl83andLMXF1WFliYkVPRjZDQjNHUHgweUhOVlNwUmJYOG9UVWhxaWMtN01Ib2dzdkJwZWF3V2ZNbXZrVmo5dV9ndGVjS3hyZmg2Tmpmc3ZsUUZkUFF4blhaS0hidXpvSldYN3p2NnVPSFJkZUtzZG5CUFhXQ1l2allpM05JZkk3eGsyRVpHZldEV0Q4WENSRWJjTXhkUFJNa3dpcXIzMS1yeDBV?oc=5",
    "ts": "Tue, 08 Dec 2026 18:16:22 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
+   "ts": "Tue, 08 Dec 2026 06:30:00 GMT"
   },
   {
    "src": "gnews",
@@ -419,33 +425,21 @@
   },
   {
    "src": "gnews",
-   "title": "AUD/JPY Pullback Persists Despite Strong China Trade - TradingPedia",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRUdxM3RLeUxHWjZYY2tFMkQ0eXU0WkhGVFJpMExRbGZUMXdWNjU5M2VvUzJmOWZ3elpabF9OTWQ3QjUzUjdqZjg1cUJKNHF6UFctRmxYb09ib1h4ajQ5TnM5Ny1yVllWdjlBSnNTMTlWQmZORTk4OWNzVEtKSko1MHNGdUNhenBNdTlPUU15ejVSQ0sxOXdtTA?oc=5",
-   "ts": "Wed, 09 Dec 2026 07:40:14 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China's Trade Surplus Hits Fresh Record Despite Massive Gold Imports - BullionVault",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTXV1Y2ZHclh5ZDZndl91OGkxbUVsU1d6TWZLYXNMZ3ZxTEZVdWlrOGw0U2hOSzdGeHZHU0plZHJ0a3BCRElHZVV6VEg5MVVDOGd6TzI2NnFKZXRna1h6SmdWOTlDNjVXNkpKemk2cldVT0Rpa2JYdTRjbmRJeG1yaVRQYnV4SXFDbVdLTW4wSUswajlfMjM2aXEzT0Zrdw?oc=5",
-   "ts": "Tue, 08 Dec 2026 14:29:18 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "'Kill switch', diversification, connected cars: What's in the EU's new China trade package - Euronews.com",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVmZDQmhPVVRlOVJJZ0ZtdHBFWWlFVEJibDlxemJCZ09zT00yZDhLOWlNbVdVNnNrVkJuaDZDTnAtemFXYlpxZ1YtWjJpbjBGSE1hREp0WXMyWmxtZnZfYzlpZlk0dmJ3LU5VUmtUay04VFQyZmdqbVNkMS1jcTVwaW50Rl85NUhnR2c2dFFBMmcwYnBpR2lOaWNXaldVN3g3Rks2Vk9ZM1hVZUNOMG92T0thY1JPN29oTjBr?oc=5",
-   "ts": "Tue, 08 Dec 2026 13:30:54 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Poland's Tusk raises Ukraine, trade with China's Xi in Beijing talks - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGtlMG9yQlNOWW5uTS1qS3FCRkEtZFlfOTdjZVhGUGRVa3dfclhNT3Q4M3RSQ3NlSHNSVjZ6NWNtX2dOMUo5bV9LVW1rcjY0Q0NzNTVtanVpVFplNkw2YXhXS3p1OHZzdnN0MXVWZWRYZ0N4QWU2TUtOUnpEaEN4cUdIaGQxcW1PQXZqODhlczlkU0xXdjV3dnhvd1V3bVhKaDZiMDg0dUdPVnVOYjkw?oc=5",
-   "ts": "Tue, 08 Dec 2026 16:27:32 GMT"
+   "title": "EU to target magnets, inverters as first step to cut reliance on China - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzZKem9tU19xdDEzSW03QWZQTWZhUG8xR09Xa0RPazlldHFCNWdfUmwwZ2M2dUdPWElWeXRteHE4bGN5RnJiWGYwM1lMNG9fSGxrV000RDdhVXBQOXBCelNhYnNqb0ZzQS12ZWJKWEZaTU9hQk5iODRxbzQ2NGRmZm9FUWViLS1JRzlPSnMteW41cllSQllxRU04aVZHaFhsX25UY2ZPN0loV2U1ZWNGbGRaNC1HSzdyTktjU2QwNm5EUQ?oc=5",
+   "ts": "Wed, 09 Dec 2026 13:35:16 GMT"
   },
   {
    "src": "gnews",
    "title": "How to liberalise trade while surviving politically - Bruegel",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQm1HdWZnSjVOYTdKb2VPOUVwRmw2NWpaYTh0SHJ2RkFlWVlwM0xKQjZVY1p2LVVhNFVDWEdZNTJxdlpGT1FraGQ4a2tKbk91bmZINzBTQnVqalBYNEFvSW9feEN0R2lXR3FVSmxNa19qM2hkcVB3VEpTTy10ZDlKVThjUTdaNUFXSmpmcV93?oc=5",
    "ts": "Wed, 09 Dec 2026 08:26:10 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "EU’s trade ‘kill switch’: A deterrent or a step towards a trade war? - Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdXJOQmhDN2YybDRQeU9PR01TVmlDeWFVNzZKTFpHMk5LWmp6ampkeTdZMTVMU1AteFdUcHp0WFdfaTBqRERudGJHbmU1Nmd6MktxbjB6VHJhN2lxSW4tN3lPek1TSS1JWFBiajZHTlpBeE8tMlEyNmliLUluV2ZoNUtVQTE1dVRiYng4ZnNKcGFfcFNqV3lCVDU0MFVFT3lBeW4xbVd0UdIBrAFBVV95cUxPTmR5dzEwZkpROEtMSm42RzFsYTNCOHc5aWJzUm9EdFBJMzAxSmxUZkozLVZwOG9ld25JZWNYY0JPX0hFQm5udjFib0U5TW51Q0J0MG9saTUxMUgzSmlnUVVCSDhqTzhuUVhCT0VLaldGcHVyMHJyUVJxT0dERF9vems2T1J1SjZPVjZxUVRfTDVwLWlmSmI3SVZGaTA3WXBDMHhfUjVSLVV4aFlR?oc=5",
+   "ts": "Wed, 09 Dec 2026 13:34:22 GMT"
   },
   {
    "src": "gnews",
@@ -458,6 +452,12 @@
    "title": "Americans have rebuked Donald Trump’s tariffs, Australian trade minister says - Politico",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON3pOLWJRRDZaeDlJQmt4QkdUZEdzQzNnTjBYWV9zeHJsWmkybU80VlBuSWFmSGE1Q2ItRldzakE5MlY0TzlzeVdwY05oZHAyQnM2OUVqel9SeFRuNXpoWGZEaG9BNXFhbmVScXc4bmE5WTJUWkg0OXZpU2NwQXhtY0pxZjNXU0s3TXpGNGdxbnVuT0NKS0tMWVpvV21PY09ZLXpfNVRPSks0c0JBUF81QlM4eG1YTkttY2E0dGd6U21DM2M?oc=5",
    "ts": "Mon, 07 Dec 2026 12:11:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Poland's Tusk raises Ukraine, trade with China's Xi in Beijing talks - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGtlMG9yQlNOWW5uTS1qS3FCRkEtZFlfOTdjZVhGUGRVa3dfclhNT3Q4M3RSQ3NlSHNSVjZ6NWNtX2dOMUo5bV9LVW1rcjY0Q0NzNTVtanVpVFplNkw2YXhXS3p1OHZzdnN0MXVWZWRYZ0N4QWU2TUtOUnpEaEN4cUdIaGQxcW1PQXZqODhlczlkU0xXdjV3dnhvd1V3bVhKaDZiMDg0dUdPVnVOYjkw?oc=5",
+   "ts": "Tue, 08 Dec 2026 16:27:32 GMT"
   }
  ]
 }

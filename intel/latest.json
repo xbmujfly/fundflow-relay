@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T15:30:40Z",
+ "ts": "2026-12-09T15:45:39Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "URLError: <urlopen error timed out>"
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -371,12 +371,6 @@
   },
   {
    "src": "gnews",
-   "title": "EU Unveils Tools To Fight Back In Case Of China Trade War - Barron's",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWThaeTBuY0ttcDIwVTdvUDYybFJnY1hrRDVRUVQ2ampNeEZVWW1ENkNwUGx6LURhOFZvdkZaZC1NTEY0b0FjZkQ3VU9jY05vM3A1WkJVcWIxM3VtWWZndXE3dkdlcW9SU2Zsb1BaYXlnUVVnZkpUX3RoRTJrOWl6eHVhTThObm9Sdmp6MjZpcmJYS05Eenl4dV9OcFcydw?oc=5",
-   "ts": "Wed, 09 Dec 2026 10:28:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China’s November import growth hit five-year high, outpacing exports for second month - CNBC",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fcm9nRC02SE5oRWdEbEo2TENFRE15UVpWeTZNSXA2emFHQzREX0lNY2hGU21oVXZaNzdTeHJSV0hFcHRqNlVJZEM3MTFpbUV6cnpOMnNYYk1IZ28tLXRzUHNnWjlueVVwaEw5VkY2TXo1WUZBQkMzMzVDONIBgAFBVV95cUxOUjNSVEgta05BQi1ZLVNEdmIxc1pMMUVOXy15eWhPaktIa1JTVXFBeWZiaHpEWEJPRFBIRTRrZ0VkOUdFNTI1MEVlQlduUEJTbzUtWjZ5dTVRSFRwcWtoZ3hUcWRFQkRnRFdXNDRQRlZSLVd3d3d3WTRCM2FLS25QUA?oc=5",
    "ts": "Tue, 08 Dec 2026 02:50:00 GMT"
@@ -386,6 +380,12 @@
    "title": "On the political economy of trade liberalisation: tariff versus non-tariff measures - Bruegel",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUtna3dVNzJqZzU0R0hLT0Z1UU9xekZZZkVwa1Y2eXRFSTFSRm5rM0hnY3AtcnZoazJlajRfQWZHSm9iaWZCVl9Obkl6UERWX3BHczRWRDNXaUJhY2Ywd20yQnBGeDU4WmJSeG9KRUlZcmdLRHJOdl9EOTVabm9CR01NU3R6dFBhbTR2eE02VnpQSHBFZFJvcEY0WFctYVltM0R4YXRGYTUySVhtbXNV?oc=5",
    "ts": "Wed, 09 Dec 2026 08:26:10 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "EU Unveils Tools To Fight Back In Case Of China Trade War - Barron's",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWThaeTBuY0ttcDIwVTdvUDYybFJnY1hrRDVRUVQ2ampNeEZVWW1ENkNwUGx6LURhOFZvdkZaZC1NTEY0b0FjZkQ3VU9jY05vM3A1WkJVcWIxM3VtWWZndXE3dkdlcW9SU2Zsb1BaYXlnUVVnZkpUX3RoRTJrOWl6eHVhTThObm9Sdmp6MjZpcmJYS05Eenl4dV9OcFcydw?oc=5",
+   "ts": "Wed, 09 Dec 2026 10:28:00 GMT"
   },
   {
    "src": "gnews",
@@ -431,9 +431,9 @@
   },
   {
    "src": "gnews",
-   "title": "EU Chiefs Plan to Meet China’s Xi at G20 as Trade Tensions Grow - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDdhTTF5OFJPMnZJbmlfUFh5YWZiT09XWkNySmxIMW53bkVCTmRodHRPSGQzV042UXVfdnhjUUVqN2ZSNXFXNlhhVnFGQUI0TnlMaWFvbW82dFBRWFZ6Qm1vS2F6dDF4YWM3WElHUThzSF9nRHBnd2NsblFwTlIyTzJXdFlVVDJVTnJickQ5Q3dTcmZidnE2LTNTcTRVVkZEa3RrcUNOVkdIYWw4MXI1TWNBWjU?oc=5",
-   "ts": "Wed, 09 Dec 2026 13:45:25 GMT"
+   "title": "EU Targets China and US With Robust New Trade Defense Powers - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWEt5dU14YVBaN0VOZjZjenBleXJHRWFoemVtdi00TXd5eTVCWWpQeXk0T1hhSlVxaEhxdnIwMGpobVVYZDk5cmFubGdTLUlfUXJlc2t5LVlFY01RX3E0ZVljMkpjYm9jODNIVUtrR3pDRWt2V1JWM29xRTI0alJySU5Xa21qc2ozZXE0ZW1DTWV4dVZDZ2ViSTRHb1VhemVvTU0wVnR2UjFEeXhmcURWcw?oc=5",
+   "ts": "Wed, 09 Dec 2026 14:24:28 GMT"
   },
   {
    "src": "gnews",
@@ -443,9 +443,9 @@
   },
   {
    "src": "gnews",
-   "title": "EU Targets China and US With Robust New Trade Defense Powers - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWEt5dU14YVBaN0VOZjZjenBleXJHRWFoemVtdi00TXd5eTVCWWpQeXk0T1hhSlVxaEhxdnIwMGpobVVYZDk5cmFubGdTLUlfUXJlc2t5LVlFY01RX3E0ZVljMkpjYm9jODNIVUtrR3pDRWt2V1JWM29xRTI0alJySU5Xa21qc2ozZXE0ZW1DTWV4dVZDZ2ViSTRHb1VhemVvTU0wVnR2UjFEeXhmcURWcw?oc=5",
-   "ts": "Wed, 09 Dec 2026 14:24:28 GMT"
+   "title": "EU Chiefs Plan to Meet China’s Xi at G20 as Trade Tensions Grow - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDdhTTF5OFJPMnZJbmlfUFh5YWZiT09XWkNySmxIMW53bkVCTmRodHRPSGQzV042UXVfdnhjUUVqN2ZSNXFXNlhhVnFGQUI0TnlMaWFvbW82dFBRWFZ6Qm1vS2F6dDF4YWM3WElHUThzSF9nRHBnd2NsblFwTlIyTzJXdFlVVDJVTnJickQ5Q3dTcmZidnE2LTNTcTRVVkZEa3RrcUNOVkdIYWw4MXI1TWNBWjU?oc=5",
+   "ts": "Wed, 09 Dec 2026 13:45:25 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "EU reaches for economic heavy artillery as China trade fears mount - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2N6cy1ZX3pyU015b09IclZXVzBYeE5qMXVPN2tnOE1oS2hXRXowUXlsdm9YSnp1Y016akwzdENNejFEQzFPci1ZaGpVaXFOWjF0cW5lNXBKZ2o3VUJEa0hSSVBpQlRWd2hjcG1kWC1TQXhucFpOTWhPSFlKckxFdXpMZGgwazJCb05hdm9qSHF0Q0wtOVZ4OExheEdYSXhjXzA3MFMzRWN2eGvSAasBQVVfeXFMTl83andLMXF1WFliYkVPRjZDQjNHUHgweUhOVlNwUmJYOG9UVWhxaWMtN01Ib2dzdkJwZWF3V2ZNbXZrVmo5dV9ndGVjS3hyZmg2Tmpmc3ZsUUZkUFF4blhaS0hidXpvSldYN3p2NnVPSFJkZUtzZG5CUFhXQ1l2allpM05JZkk3eGsyRVpHZldEV0Q4WENSRWJjTXhkUFJNa3dpcXIzMS1yeDBV?oc=5",
-   "ts": "Tue, 08 Dec 2026 18:16:22 GMT"
+   "title": "EU’s trade ‘kill switch’: A deterrent or a step towards a trade war? - Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdXJOQmhDN2YybDRQeU9PR01TVmlDeWFVNzZKTFpHMk5LWmp6ampkeTdZMTVMU1AteFdUcHp0WFdfaTBqRERudGJHbmU1Nmd6MktxbjB6VHJhN2lxSW4tN3lPek1TSS1JWFBiajZHTlpBeE8tMlEyNmliLUluV2ZoNUtVQTE1dVRiYng4ZnNKcGFfcFNqV3lCVDU0MFVFT3lBeW4xbVd0UdIBrAFBVV95cUxPTmR5dzEwZkpROEtMSm42RzFsYTNCOHc5aWJzUm9EdFBJMzAxSmxUZkozLVZwOG9ld25JZWNYY0JPX0hFQm5udjFib0U5TW51Q0J0MG9saTUxMUgzSmlnUVVCSDhqTzhuUVhCT0VLaldGcHVyMHJyUVJxT0dERF9vems2T1J1SjZPVjZxUVRfTDVwLWlmSmI3SVZGaTA3WXBDMHhfUjVSLVV4aFlR?oc=5",
+   "ts": "Wed, 09 Dec 2026 13:34:22 GMT"
   }
  ]
 }

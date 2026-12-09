@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T23:30:39Z",
+ "ts": "2026-12-09T23:45:38Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -365,9 +365,21 @@
   },
   {
    "src": "gnews",
+   "title": "Senior member of Trump administration doesn't anticipate Canada-U.S. trade deal before 2027 - CBC",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS3pBR0NPSFVtVkNmWWpRX2R5ZGwyRXBmX3p0Tmt1WFFoNnZRcVdKNDRiWTdqZmJkZExLNHZkTEZQUTlHRTFZYmlXZ05HbTRqYW1DeEhVZTM5UVYwYm5kbnZGVGdyUHNnRmEtQWdvNGZnTkhianBMc0pkNERUSnczUzJwb3lVSVZBb0IxX2ZfMFhWQ1ZrcGNXVzVlTFFUVGhyUU1JQkxoVzRRUjct?oc=5",
+   "ts": "Wed, 09 Dec 2026 22:30:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "In the News: Tariff Refunds, Carbon Tax, Transshipment - Sandler, Travis & Rosenberg, P.A.",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOTRWRHhGYUZockVCZ3ptdGt0MmgweWZTc0NiYjdqSkFXdTVQc3BZQmhscTlMNUJmOHkyVkdyTlFrcmNHWktBd3BNSDQ0b1FwWk9iLVFBT0k2UUVXeGJXazVNTkNsd09RNE8xTzlURDBhRWgxb25YRUJNb3NfWmZyMndrbEpNcTJ2N3ZTNEhGOEJfcGVkUEFUVV9lSUthU1ExS1doeUVOYWU1aGMyUWR6U0hDRERjcGk5RDZXVVktQ0I?oc=5",
    "ts": "Wed, 09 Dec 2026 20:20:53 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’ - The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWkZ6cDlaM2tZTkJ4S3RTeWRpdE5idUgybExnUzlRU1lmTUZybC13eGhyQnZpeVpOa1c5OEl0TEp0UlhtaVQ1U1ZVZzBFc0tpRWF1U3hDUTZaaFJ0M19xeEJYS0Jva19jbk00SHJjV2EtbUJrUDVwWEg3UG5WMENiY0tva2xHZ3c0dENsaEZqaXRmZE9BSnJRbkhrWFh2Mk1XZkl3M0w2anR4YjY3OXlUQUJqZGR1VWVUNXFIZ01Tc0hZcHdCTXc?oc=5",
+   "ts": "Wed, 09 Dec 2026 22:15:00 GMT"
   },
   {
    "src": "gnews",
@@ -377,21 +389,9 @@
   },
   {
    "src": "gnews",
-   "title": "Senior member of Trump administration doesn't anticipate Canada-U.S. trade deal before 2027 - CBC",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS3pBR0NPSFVtVkNmWWpRX2R5ZGwyRXBmX3p0Tmt1WFFoNnZRcVdKNDRiWTdqZmJkZExLNHZkTEZQUTlHRTFZYmlXZ05HbTRqYW1DeEhVZTM5UVYwYm5kbnZGVGdyUHNnRmEtQWdvNGZnTkhianBMc0pkNERUSnczUzJwb3lVSVZBb0IxX2ZfMFhWQ1ZrcGNXVzVlTFFUVGhyUU1JQkxoVzRRUjct?oc=5",
-   "ts": "Wed, 09 Dec 2026 22:30:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "EU Chiefs Plan to Meet China’s Xi at G20 as Trade Tensions Grow - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDdhTTF5OFJPMnZJbmlfUFh5YWZiT09XWkNySmxIMW53bkVCTmRodHRPSGQzV042UXVfdnhjUUVqN2ZSNXFXNlhhVnFGQUI0TnlMaWFvbW82dFBRWFZ6Qm1vS2F6dDF4YWM3WElHUThzSF9nRHBnd2NsblFwTlIyTzJXdFlVVDJVTnJickQ5Q3dTcmZidnE2LTNTcTRVVkZEa3RrcUNOVkdIYWw4MXI1TWNBWjU?oc=5",
    "ts": "Wed, 09 Dec 2026 13:45:25 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’ - The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWkZ6cDlaM2tZTkJ4S3RTeWRpdE5idUgybExnUzlRU1lmTUZybC13eGhyQnZpeVpOa1c5OEl0TEp0UlhtaVQ1U1ZVZzBFc0tpRWF1U3hDUTZaaFJ0M19xeEJYS0Jva19jbk00SHJjV2EtbUJrUDVwWEg3UG5WMENiY0tva2xHZ3c0dENsaEZqaXRmZE9BSnJRbkhrWFh2Mk1XZkl3M0w2anR4YjY3OXlUQUJqZGR1VWVUNXFIZ01Tc0hZcHdCTXc?oc=5",
-   "ts": "Wed, 09 Dec 2026 20:27:00 GMT"
   },
   {
    "src": "gnews",

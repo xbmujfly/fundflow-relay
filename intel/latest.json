@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T07:30:39Z",
+ "ts": "2026-12-09T07:45:40Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -353,6 +353,12 @@
   },
   {
    "src": "gnews",
+   "title": "EU set to unveil ‘kill switch’ in case of trade war with China - Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZGI1RldBRHY5TkhkbEJ0WlVqZ3RCYW1PNEhuQnZPOGxxV21vVERxYlkyVFliX1d3WGdOVGpicS1TdlZyRjBETFZFc3ltTnFMeGd0ZHV6emEyZWdDY0FrNUxTRG5qaHBwNlBuYTlQeVV4SG1UV0Q4M2hRVnczaDlFMWFIVGlYYUNqN2lRT2ZWWFJtYzdVUFlJOGVFVWJ6YXZlOWZF0gGoAUFVX3lxTFBZU2hhMmNnSjcxMFZDZG5rODRBSEN0N05qSlF1WWtOZG1pTWYyalpXZ05YVU1ZWkY3WXh6MkFUTnBrYVRYMjJhd28yX0laU1dNRFNhZ2tUZ0lzNlp5c0pWcVFjYllrYlY5TmZFXzIycVd4ZWNmekRMVldqMWJONTUxVXVxQmw0NnUxZ09GbW1SSk8yQVAyNHc5c1VnYVFZWWpuaENkclZGcQ?oc=5",
+   "ts": "Wed, 09 Dec 2026 04:46:58 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Watch Schuman on US-China Trade Tensions, Nvidia Scrutiny - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNTY2Ml9GVm92VUpFOG1YS2tFLUQ3akhxOVFZX2R6VENzX2pqQ3U4UGRCNzBmNUVIUDRrbTZiMmtXdTZWQzg3emFuZC1sTFY2bUJuUUpXckdYT3dFZHRrb1N4XzJaVUtuUEZaRXEtNmlIeXl2cFY1OHlTdzRkZlpzcWJCQjVUMXBFd09FRHptRmZCTTUzbFd0ZzEtdk5GX2QyRThSajdzWnk?oc=5",
    "ts": "Wed, 09 Dec 2026 00:00:00 GMT"
@@ -368,12 +374,6 @@
    "title": "China’s November import growth hit five-year high, outpacing exports for second month - CNBC",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fcm9nRC02SE5oRWdEbEo2TENFRE15UVpWeTZNSXA2emFHQzREX0lNY2hGU21oVXZaNzdTeHJSV0hFcHRqNlVJZEM3MTFpbUV6cnpOMnNYYk1IZ28tLXRzUHNnWjlueVVwaEw5VkY2TXo1WUZBQkMzMzVDONIBgAFBVV95cUxOUjNSVEgta05BQi1ZLVNEdmIxc1pMMUVOXy15eWhPaktIa1JTVXFBeWZiaHpEWEJPRFBIRTRrZ0VkOUdFNTI1MEVlQlduUEJTbzUtWjZ5dTVRSFRwcWtoZ3hUcWRFQkRnRFdXNDRQRlZSLVd3d3d3WTRCM2FLS25QUA?oc=5",
    "ts": "Tue, 08 Dec 2026 02:50:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "EU set to unveil ‘kill switch’ in case of trade war with China - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZGI1RldBRHY5TkhkbEJ0WlVqZ3RCYW1PNEhuQnZPOGxxV21vVERxYlkyVFliX1d3WGdOVGpicS1TdlZyRjBETFZFc3ltTnFMeGd0ZHV6emEyZWdDY0FrNUxTRG5qaHBwNlBuYTlQeVV4SG1UV0Q4M2hRVnczaDlFMWFIVGlYYUNqN2lRT2ZWWFJtYzdVUFlJOGVFVWJ6YXZlOWZF0gGoAUFVX3lxTFBZU2hhMmNnSjcxMFZDZG5rODRBSEN0N05qSlF1WWtOZG1pTWYyalpXZ05YVU1ZWkY3WXh6MkFUTnBrYVRYMjJhd28yX0laU1dNRFNhZ2tUZ0lzNlp5c0pWcVFjYllrYlY5TmZFXzIycVd4ZWNmekRMVldqMWJONTUxVXVxQmw0NnUxZ09GbW1SSk8yQVAyNHc5c1VnYVFZWWpuaENkclZGcQ?oc=5",
-   "ts": "Wed, 09 Dec 2026 04:46:58 GMT"
   },
   {
    "src": "gnews",
@@ -425,9 +425,9 @@
   },
   {
    "src": "gnews",
-   "title": "US Sen. Kim criticizes Trump's trade policy toward S. Korea, calls for stronger partnership - The Korea Herald",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9nWjBjczNfQ2taSzZxZmVTYjh0M0VnZHpYcmh3UHE0T2lDamFpaGdrNFlpMFh1M0dENmNqdF84T1c4dGZCN0NyUjlVM1RJWVVBMGxTTWhycw?oc=5",
-   "ts": "Wed, 09 Dec 2026 00:24:20 GMT"
+   "title": "AUD/JPY Pullback Persists Despite Strong China Trade - TradingPedia",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRUdxM3RLeUxHWjZYY2tFMkQ0eXU0WkhGVFJpMExRbGZUMXdWNjU5M2VvUzJmOWZ3elpabF9OTWQ3QjUzUjdqZjg1cUJKNHF6UFctRmxYb09ib1h4ajQ5TnM5Ny1yVllWdjlBSnNTMTlWQmZORTk4OWNzVEtKSko1MHNGdUNhenBNdTlPUU15ejVSQ0sxOXdtTA?oc=5",
+   "ts": "Wed, 09 Dec 2026 07:40:14 GMT"
   },
   {
    "src": "gnews",

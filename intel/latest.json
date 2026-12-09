@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T04:00:41Z",
+ "ts": "2026-12-09T04:15:37Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -341,15 +341,15 @@
   },
   {
    "src": "gnews",
-   "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
-   "ts": "Tue, 08 Dec 2026 07:25:20 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US, Canada eye breakthrough on key trade sticking point - Politico",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1FGN1hOZlpjQUJEYndNNUlQTXI5Vm5kTWlNU25NSXEtYzFVZTh2WDJxa3BtaThOVkt1WmtNVUk1S25Cdk1heVRSeE1Jck9DSU1FbDhkZnEyQ205Q2Njd2tVWG5UcllLVHNLRGVBeWNTMjZHWlBYQXVEcnhldlFiRlU0bjl6eGVvN0FhWmQzY1JJeTB2cmVoU0ZQNlM?oc=5",
    "ts": "Tue, 08 Dec 2026 23:37:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
+   "ts": "Tue, 08 Dec 2026 07:25:20 GMT"
   },
   {
    "src": "gnews",
@@ -359,21 +359,15 @@
   },
   {
    "src": "gnews",
-   "title": "EU reaches for economic heavy artillery as China trade fears mount - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2N6cy1ZX3pyU015b09IclZXVzBYeE5qMXVPN2tnOE1oS2hXRXowUXlsdm9YSnp1Y016akwzdENNejFEQzFPci1ZaGpVaXFOWjF0cW5lNXBKZ2o3VUJEa0hSSVBpQlRWd2hjcG1kWC1TQXhucFpOTWhPSFlKckxFdXpMZGgwazJCb05hdm9qSHF0Q0wtOVZ4OExheEdYSXhjXzA3MFMzRWN2eGvSAasBQVVfeXFMTl83andLMXF1WFliYkVPRjZDQjNHUHgweUhOVlNwUmJYOG9UVWhxaWMtN01Ib2dzdkJwZWF3V2ZNbXZrVmo5dV9ndGVjS3hyZmg2Tmpmc3ZsUUZkUFF4blhaS0hidXpvSldYN3p2NnVPSFJkZUtzZG5CUFhXQ1l2allpM05JZkk3eGsyRVpHZldEV0Q4WENSRWJjTXhkUFJNa3dpcXIzMS1yeDBV?oc=5",
-   "ts": "Tue, 08 Dec 2026 18:16:22 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else. - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjBqeE1uLXJVeDBJZmJmWDQ3M2NGZGtWeTNaLWpBcFpMWmI1RmtKMDc3MXlWS0d4bTF2c1FuNmpZcUcwNzBfUU9HU3hIUzJUcURFNHJFWVhYc2tCN0YxbWVvOVlROXM4QjBDS3V0ZVhuTW5YazAzaTBxSXVwdk5fd1RR?oc=5",
-   "ts": "Wed, 09 Dec 2026 03:31:22 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Watch Schuman on US-China Trade Tensions, Nvidia Scrutiny - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNTY2Ml9GVm92VUpFOG1YS2tFLUQ3akhxOVFZX2R6VENzX2pqQ3U4UGRCNzBmNUVIUDRrbTZiMmtXdTZWQzg3emFuZC1sTFY2bUJuUUpXckdYT3dFZHRrb1N4XzJaVUtuUEZaRXEtNmlIeXl2cFY1OHlTdzRkZlpzcWJCQjVUMXBFd09FRHptRmZCTTUzbFd0ZzEtdk5GX2QyRThSajdzWnk?oc=5",
    "ts": "Wed, 09 Dec 2026 00:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "EU reaches for economic heavy artillery as China trade fears mount - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2N6cy1ZX3pyU015b09IclZXVzBYeE5qMXVPN2tnOE1oS2hXRXowUXlsdm9YSnp1Y016akwzdENNejFEQzFPci1ZaGpVaXFOWjF0cW5lNXBKZ2o3VUJEa0hSSVBpQlRWd2hjcG1kWC1TQXhucFpOTWhPSFlKckxFdXpMZGgwazJCb05hdm9qSHF0Q0wtOVZ4OExheEdYSXhjXzA3MFMzRWN2eGvSAasBQVVfeXFMTl83andLMXF1WFliYkVPRjZDQjNHUHgweUhOVlNwUmJYOG9UVWhxaWMtN01Ib2dzdkJwZWF3V2ZNbXZrVmo5dV9ndGVjS3hyZmg2Tmpmc3ZsUUZkUFF4blhaS0hidXpvSldYN3p2NnVPSFJkZUtzZG5CUFhXQ1l2allpM05JZkk3eGsyRVpHZldEV0Q4WENSRWJjTXhkUFJNa3dpcXIzMS1yeDBV?oc=5",
+   "ts": "Tue, 08 Dec 2026 18:16:22 GMT"
   },
   {
    "src": "gnews",
@@ -434,6 +428,12 @@
    "title": "US Sen. Kim criticizes Trump's trade policy toward S. Korea, calls for stronger partnership - The Korea Herald",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9nWjBjczNfQ2taSzZxZmVTYjh0M0VnZHpYcmh3UHE0T2lDamFpaGdrNFlpMFh1M0dENmNqdF84T1c4dGZCN0NyUjlVM1RJWVVBMGxTTWhycw?oc=5",
    "ts": "Wed, 09 Dec 2026 00:24:20 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Why Winning the AI Race Means Trump Losing His Trade War - Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQSkZ1VTBCeGJjRUotMVBiZjNVOGhuSG9QbWtYOWJFMTF2bEkyQXFaWTlaNlNDS2J0LVdOVmVqOU9MdmNmbk91Q3RrZzB4a1VPLXJUVkYzTVlVM3ppOGdwOEE2ZkI5bkls?oc=5",
+   "ts": "Tue, 08 Dec 2026 17:55:00 GMT"
   },
   {
    "src": "gnews",

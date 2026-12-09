@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T05:30:39Z",
+ "ts": "2026-12-09T05:45:39Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -370,27 +371,15 @@
   },
   {
    "src": "gnews",
-   "title": "EU reaches for economic heavy artillery as China trade fears mount - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2N6cy1ZX3pyU015b09IclZXVzBYeE5qMXVPN2tnOE1oS2hXRXowUXlsdm9YSnp1Y016akwzdENNejFEQzFPci1ZaGpVaXFOWjF0cW5lNXBKZ2o3VUJEa0hSSVBpQlRWd2hjcG1kWC1TQXhucFpOTWhPSFlKckxFdXpMZGgwazJCb05hdm9qSHF0Q0wtOVZ4OExheEdYSXhjXzA3MFMzRWN2eGvSAasBQVVfeXFMTl83andLMXF1WFliYkVPRjZDQjNHUHgweUhOVlNwUmJYOG9UVWhxaWMtN01Ib2dzdkJwZWF3V2ZNbXZrVmo5dV9ndGVjS3hyZmg2Tmpmc3ZsUUZkUFF4blhaS0hidXpvSldYN3p2NnVPSFJkZUtzZG5CUFhXQ1l2allpM05JZkk3eGsyRVpHZldEV0Q4WENSRWJjTXhkUFJNa3dpcXIzMS1yeDBV?oc=5",
-   "ts": "Tue, 08 Dec 2026 18:16:22 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China’s November import growth hit five-year high, outpacing exports for second month - CNBC",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fcm9nRC02SE5oRWdEbEo2TENFRE15UVpWeTZNSXA2emFHQzREX0lNY2hGU21oVXZaNzdTeHJSV0hFcHRqNlVJZEM3MTFpbUV6cnpOMnNYYk1IZ28tLXRzUHNnWjlueVVwaEw5VkY2TXo1WUZBQkMzMzVDONIBgAFBVV95cUxOUjNSVEgta05BQi1ZLVNEdmIxc1pMMUVOXy15eWhPaktIa1JTVXFBeWZiaHpEWEJPRFBIRTRrZ0VkOUdFNTI1MEVlQlduUEJTbzUtWjZ5dTVRSFRwcWtoZ3hUcWRFQkRnRFdXNDRQRlZSLVd3d3d3WTRCM2FLS25QUA?oc=5",
    "ts": "Tue, 08 Dec 2026 02:50:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "China's Trade Surplus Hits Fresh Record Despite Massive Gold Imports - BullionVault",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTXV1Y2ZHclh5ZDZndl91OGkxbUVsU1d6TWZLYXNMZ3ZxTEZVdWlrOGw0U2hOSzdGeHZHU0plZHJ0a3BCRElHZVV6VEg5MVVDOGd6TzI2NnFKZXRna1h6SmdWOTlDNjVXNkpKemk2cldVT0Rpa2JYdTRjbmRJeG1yaVRQYnV4SXFDbVdLTW4wSUswajlfMjM2aXEzT0Zrdw?oc=5",
-   "ts": "Tue, 08 Dec 2026 14:29:18 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "'Kill switch', diversification, connected cars: What's in the EU's new China trade package - Euronews.com",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVmZDQmhPVVRlOVJJZ0ZtdHBFWWlFVEJibDlxemJCZ09zT00yZDhLOWlNbVdVNnNrVkJuaDZDTnAtemFXYlpxZ1YtWjJpbjBGSE1hREp0WXMyWmxtZnZfYzlpZlk0dmJ3LU5VUmtUay04VFQyZmdqbVNkMS1jcTVwaW50Rl85NUhnR2c2dFFBMmcwYnBpR2lOaWNXaldVN3g3Rks2Vk9ZM1hVZUNOMG92T0thY1JPN29oTjBr?oc=5",
-   "ts": "Tue, 08 Dec 2026 13:30:54 GMT"
+   "title": "EU reaches for economic heavy artillery as China trade fears mount - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2N6cy1ZX3pyU015b09IclZXVzBYeE5qMXVPN2tnOE1oS2hXRXowUXlsdm9YSnp1Y016akwzdENNejFEQzFPci1ZaGpVaXFOWjF0cW5lNXBKZ2o3VUJEa0hSSVBpQlRWd2hjcG1kWC1TQXhucFpOTWhPSFlKckxFdXpMZGgwazJCb05hdm9qSHF0Q0wtOVZ4OExheEdYSXhjXzA3MFMzRWN2eGvSAasBQVVfeXFMTl83andLMXF1WFliYkVPRjZDQjNHUHgweUhOVlNwUmJYOG9UVWhxaWMtN01Ib2dzdkJwZWF3V2ZNbXZrVmo5dV9ndGVjS3hyZmg2Tmpmc3ZsUUZkUFF4blhaS0hidXpvSldYN3p2NnVPSFJkZUtzZG5CUFhXQ1l2allpM05JZkk3eGsyRVpHZldEV0Q4WENSRWJjTXhkUFJNa3dpcXIzMS1yeDBV?oc=5",
+   "ts": "Tue, 08 Dec 2026 18:16:22 GMT"
   },
   {
    "src": "gnews",
@@ -403,6 +392,18 @@
    "title": "China’s grip on food ingredient supply: How vulnerable is Europe? - FoodNavigator.com",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObGtCZE9PanR4YWhYaWx5Tnh0dC1hYktUM1NXX0NwaEZJSkVHZGdiZUROV1dqRTQ2YkNjVTBSdzYwODVHaGJyb0hMeGQ3LTdDb2JES2VlWkhtSV9MZkRiVkY1enlTMjAwX3E4WkFEeXpUMzdxSlQ1UVdCeG45UXc2bmNoQ0NHZVBJeTA5UHR0VkQ1Z0pkby1RMlplbmNfZw?oc=5",
    "ts": "Tue, 08 Dec 2026 16:15:03 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China's Trade Surplus Hits Fresh Record Despite Massive Gold Imports - BullionVault",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTXV1Y2ZHclh5ZDZndl91OGkxbUVsU1d6TWZLYXNMZ3ZxTEZVdWlrOGw0U2hOSzdGeHZHU0plZHJ0a3BCRElHZVV6VEg5MVVDOGd6TzI2NnFKZXRna1h6SmdWOTlDNjVXNkpKemk2cldVT0Rpa2JYdTRjbmRJeG1yaVRQYnV4SXFDbVdLTW4wSUswajlfMjM2aXEzT0Zrdw?oc=5",
+   "ts": "Tue, 08 Dec 2026 14:29:18 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "'Kill switch', diversification, connected cars: What's in the EU's new China trade package - Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVmZDQmhPVVRlOVJJZ0ZtdHBFWWlFVEJibDlxemJCZ09zT00yZDhLOWlNbVdVNnNrVkJuaDZDTnAtemFXYlpxZ1YtWjJpbjBGSE1hREp0WXMyWmxtZnZfYzlpZlk0dmJ3LU5VUmtUay04VFQyZmdqbVNkMS1jcTVwaW50Rl85NUhnR2c2dFFBMmcwYnBpR2lOaWNXaldVN3g3Rks2Vk9ZM1hVZUNOMG92T0thY1JPN29oTjBr?oc=5",
+   "ts": "Tue, 08 Dec 2026 13:30:54 GMT"
   },
   {
    "src": "gnews",
@@ -430,6 +431,12 @@
   },
   {
    "src": "gnews",
+   "title": "Why Winning the AI Race Means Trump Losing His Trade War - Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQSkZ1VTBCeGJjRUotMVBiZjNVOGhuSG9QbWtYOWJFMTF2bEkyQXFaWTlaNlNDS2J0LVdOVmVqOU9MdmNmbk91Q3RrZzB4a1VPLXJUVkYzTVlVM3ppOGdwOEE2ZkI5bkls?oc=5",
+   "ts": "Tue, 08 Dec 2026 17:55:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Poland's Tusk raises Ukraine, trade with China's Xi in Beijing talks - Reuters",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGtlMG9yQlNOWW5uTS1qS3FCRkEtZFlfOTdjZVhGUGRVa3dfclhNT3Q4M3RSQ3NlSHNSVjZ6NWNtX2dOMUo5bV9LVW1rcjY0Q0NzNTVtanVpVFplNkw2YXhXS3p1OHZzdnN0MXVWZWRYZ0N4QWU2TUtOUnpEaEN4cUdIaGQxcW1PQXZqODhlczlkU0xXdjV3dnhvd1V3bVhKaDZiMDg0dUdPVnVOYjkw?oc=5",
    "ts": "Tue, 08 Dec 2026 16:27:32 GMT"
@@ -448,135 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "Poland’s Tusk Heads to Beijing as EU-China Trade Tensions Grow - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlNZT1JKQlFKOFpiZURHem5Rd3N4LUpwelRoV1dfcmdPMVkxak1aZTRHRUpYS0tIb2Z4b0d0SFRyOGM3YkI0ZFRxWE1QYkdneXcwN2tSemkxM0c5b0xGNFN3REpRaFJJeE85VThKbjg0Z2w1SDdhOGdVU3dOSUJOdWJQNG83emtYTmdmNVc1ZGpLc0otN2lsSmo3V3FDOFY5dVVBT1NlcWhia01fdmQ0UnAzVQ?oc=5",
-   "ts": "Mon, 07 Dec 2026 05:15:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "EU plans to curb reliance on China for critical supplies - Reuters",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdHZ6aVUxWG1MejFKNzQ3NzFJUHM5MnViWHpqUk1xZ0t4djRRVDdsdmxmOGxhRUFhZFZRdEJhWDF6aUlLSW9iWnpzVHo1bzdhdkdXZ3RPM1k5U05TTnUwcXBJTTdqU3lPQXJDX2hhUm92VHFrYWtNNl9oUTBFMFdxdWxDX1JoSEE0NUN1S2o5N0FkRTJXY0RnSTd3?oc=5",
    "ts": "Tue, 08 Dec 2026 07:10:26 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "American Approval Of Trump On Economy Ticks Higher",
-   "url": "https://wtag.iheart.com/content/2026-12-08-americans-approval-of-trump-on-economy-ticks-higher/",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Biden - Appointed Judge Weighs Blocking Trump Rule on Illegal Aliens in Housing",
-   "url": "https://www.breitbart.com/politics/2026/12/07/biden-appointed-judge-weighs-blocking-trump-rule-illegal-aliens-housing/",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "The Latest : US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China",
-   "url": "https://www.nvdaily.com/associated_press_national/the-latest-us-indictment-alleges-megaspeed-facilitated-the-smuggling-of-nvidia-ai-chips-to-china/article_1d7364f0-e002-5966-a4e9-335ddd107294.html",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Early poll gives first look at Kentucky 2027 race for governor",
-   "url": "https://www.wvxu.org/2026-12-08/early-poll-gives-first-look-at-kentuckys-2027-race-for-governor",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Today mortgage rates : 30 - year fixed rate holds at 7 . 21 % while buyers stay on the sidelines",
-   "url": "https://www.aol.com/articles/today-mortgage-rates-30-fixed-161126000.html",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "The Latest : The Supreme Court weighs Trump - backed push for voters to prove citizenship",
-   "url": "https://www.nvdaily.com/associated_press_national/the-latest-the-supreme-court-weighs-trump-backed-push-for-voters-to-prove-citizenship/article_bda5a505-1f17-5e1e-b3e3-f5c165f662f2.html",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Kenyan court strikes down $2 . 5 bn Trump health pact",
-   "url": "http://www.kenyastar.com/news/279490842/kenyan-court-strikes-down-25-bn-trump-health-pact",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "The US AI advantage relies on hard power , not better tech",
-   "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/09/2003869128",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Ρωσία : Σιωπή από το FBI για το αμερικανικό Boeing",
-   "url": "https://pelop.gr/rosia-amerikaniko-boeing-fbi-nea-stoicheia-ptiseis/",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  Hasta los empleados se querían ir : el drama detrás del cierre de la churrería de Messi en Funes",
-   "url": "https://diariosanrafael.com.ar/hasta-los-empleados-se-querian-ir-el-drama-detras-del-cierre-de-la-churreria-de-messi-en-funes/",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Microsoft president calls for regulating advanced AI – NBC New York",
-   "url": "https://www.nbcnewyork.com/news/national-international/microsoft-president-warning-regulating-advanced-ai-nuclear-technology/6580976/",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "The Latest : The Supreme Court to weigh Trump - backed push to enforce strict voting laws in Arizona",
-   "url": "https://www.dailygazette.com/leader_herald/ap/national/the-latest-the-supreme-court-to-weigh-trump-backed-push-to-enforce-strict-voting-laws/article_3550ee17-dbae-59ae-825b-98ae5e13e3ca.html",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Sci - fi and fantasy audiobooks were a great escape for listeners in 2026",
-   "url": "https://www.sentinelandenterprise.com/2026/12/08/sci-fi-and-fantasy-audiobooks-were-a-great-escape-for-listeners-in-2026/",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "RH CEO Gary Friedman Just Put Up 1 . 7 Million Shares as Loan Collateral",
-   "url": "https://247wallst.com/investing/2026/12/08/rh-ceo-gary-friedman-just-put-up-1-7-million-shares-as-loan-collateral/",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "U . S . Labor Productivity Increases at Fastest Pace in 6 Years",
-   "url": "https://www.breitbart.com/economy/2026/12/08/u-s-labor-productivity-increases-at-fastest-pace-in-6-years/",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Redding Chico Eureka",
-   "url": "https://krcrtv.com/news/nation-world/supreme-court-weighs-arizona-voting-laws-on-citizenship-proof-voter-roll-purges-republican-national-committee-trump-administration-justice-department-dnc-national-voter-registration-act-federal-only",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Power buy cost hits KSEB , loss touches Rs 974 crore | Thiruvananthapuram News",
-   "url": "https://timesofindia.indiatimes.com/city/thiruvananthapuram/power-buy-cost-hits-kseb-loss-touches-rs-974-crore/articleshow/136568377.cms",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  Confused  Admiral Begins Using War Planners To  Anticipate  Trump : Report",
-   "url": "https://crooksandliars.com/2026/12/confused-admiral-begins-using-war-planners",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Armas no registradas en Argentina : las nuevas reglas del RENAR y los 3 impedimentos graves para regularizarlas",
-   "url": "https://www.canal26.com/general/2026/12/08/armas-no-registradas-en-argentina-las-nuevas-reglas-del-renar-y-los-3-impedimentos-graves-para-regularizarlas/",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Após flertar com a extrema direita , Merz fala em medo com AfD no poder na Alemanha",
-   "url": "https://revistaforum.com.br/global/merz-medo-afd-poder-alemanha/",
-   "ts": "20261208T171500Z"
   }
  ]
 }

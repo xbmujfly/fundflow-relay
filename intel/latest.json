@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T11:45:38Z",
+ "ts": "2026-12-09T12:00:48Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -353,12 +353,6 @@
   },
   {
    "src": "gnews",
-   "title": "Watch Schuman on US-China Trade Tensions, Nvidia Scrutiny - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNTY2Ml9GVm92VUpFOG1YS2tFLUQ3akhxOVFZX2R6VENzX2pqQ3U4UGRCNzBmNUVIUDRrbTZiMmtXdTZWQzg3emFuZC1sTFY2bUJuUUpXckdYT3dFZHRrb1N4XzJaVUtuUEZaRXEtNmlIeXl2cFY1OHlTdzRkZlpzcWJCQjVUMXBFd09FRHptRmZCTTUzbFd0ZzEtdk5GX2QyRThSajdzWnk?oc=5",
-   "ts": "Wed, 09 Dec 2026 02:54:32 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US, Canada eye breakthrough on key trade sticking point - Politico",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1FGN1hOZlpjQUJEYndNNUlQTXI5Vm5kTWlNU25NSXEtYzFVZTh2WDJxa3BtaThOVkt1WmtNVUk1S25Cdk1heVRSeE1Jck9DSU1FbDhkZnEyQ205Q2Njd2tVWG5UcllLVHNLRGVBeWNTMjZHWlBYQXVEcnhldlFiRlU0bjl6eGVvN0FhWmQzY1JJeTB2cmVoU0ZQNlM?oc=5",
    "ts": "Tue, 08 Dec 2026 23:37:00 GMT"
@@ -371,15 +365,15 @@
   },
   {
    "src": "gnews",
-   "title": "China’s November import growth hit five-year high, outpacing exports for second month - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fcm9nRC02SE5oRWdEbEo2TENFRE15UVpWeTZNSXA2emFHQzREX0lNY2hGU21oVXZaNzdTeHJSV0hFcHRqNlVJZEM3MTFpbUV6cnpOMnNYYk1IZ28tLXRzUHNnWjlueVVwaEw5VkY2TXo1WUZBQkMzMzVDONIBgAFBVV95cUxOUjNSVEgta05BQi1ZLVNEdmIxc1pMMUVOXy15eWhPaktIa1JTVXFBeWZiaHpEWEJPRFBIRTRrZ0VkOUdFNTI1MEVlQlduUEJTbzUtWjZ5dTVRSFRwcWtoZ3hUcWRFQkRnRFdXNDRQRlZSLVd3d3d3WTRCM2FLS25QUA?oc=5",
-   "ts": "Tue, 08 Dec 2026 02:50:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China’s Export Machine Roared On in November - WSJ",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzZDZHV6YUJxRFlVWHVGbVoxZnlzMjFGbmd3RlJKbjVURHE1aVdsdlZiTEhlLWVVbzl0RHBYdkViYkl1MGt5cFRzTlJNNTFLTlV4UUctNzRwRFJ6WEJ0ODk5eVpPbUlzN2Zvc244c0JHZ2locXZCWDVfQnZFVS00aUpTZmVlcTJmNzFCTUhLdw?oc=5",
    "ts": "Wed, 09 Dec 2026 11:44:43 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China’s November import growth hit five-year high, outpacing exports for second month - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fcm9nRC02SE5oRWdEbEo2TENFRE15UVpWeTZNSXA2emFHQzREX0lNY2hGU21oVXZaNzdTeHJSV0hFcHRqNlVJZEM3MTFpbUV6cnpOMnNYYk1IZ28tLXRzUHNnWjlueVVwaEw5VkY2TXo1WUZBQkMzMzVDONIBgAFBVV95cUxOUjNSVEgta05BQi1ZLVNEdmIxc1pMMUVOXy15eWhPaktIa1JTVXFBeWZiaHpEWEJPRFBIRTRrZ0VkOUdFNTI1MEVlQlduUEJTbzUtWjZ5dTVRSFRwcWtoZ3hUcWRFQkRnRFdXNDRQRlZSLVd3d3d3WTRCM2FLS25QUA?oc=5",
+   "ts": "Tue, 08 Dec 2026 02:50:00 GMT"
   },
   {
    "src": "gnews",
@@ -434,6 +428,12 @@
    "title": "'Kill switch', diversification, connected cars: What's in the EU's new China trade package - Euronews.com",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVmZDQmhPVVRlOVJJZ0ZtdHBFWWlFVEJibDlxemJCZ09zT00yZDhLOWlNbVdVNnNrVkJuaDZDTnAtemFXYlpxZ1YtWjJpbjBGSE1hREp0WXMyWmxtZnZfYzlpZlk0dmJ3LU5VUmtUay04VFQyZmdqbVNkMS1jcTVwaW50Rl85NUhnR2c2dFFBMmcwYnBpR2lOaWNXaldVN3g3Rks2Vk9ZM1hVZUNOMG92T0thY1JPN29oTjBr?oc=5",
    "ts": "Tue, 08 Dec 2026 13:30:54 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China's Trade Surplus Hits Fresh Record Despite Massive Gold Imports - BullionVault",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTXV1Y2ZHclh5ZDZndl91OGkxbUVsU1d6TWZLYXNMZ3ZxTEZVdWlrOGw0U2hOSzdGeHZHU0plZHJ0a3BCRElHZVV6VEg5MVVDOGd6TzI2NnFKZXRna1h6SmdWOTlDNjVXNkpKemk2cldVT0Rpa2JYdTRjbmRJeG1yaVRQYnV4SXFDbVdLTW4wSUswajlfMjM2aXEzT0Zrdw?oc=5",
+   "ts": "Tue, 08 Dec 2026 14:29:18 GMT"
   },
   {
    "src": "gnews",

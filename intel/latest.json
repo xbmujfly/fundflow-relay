@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T10:45:38Z",
+ "ts": "2026-12-09T11:00:41Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
   }
  },
  "items": [
@@ -382,6 +383,12 @@
   },
   {
    "src": "gnews",
+   "title": "‘Kill switch’, diversification, connected cars: What’s in the EU’s new China trade package - PubAffairs Bruxelles",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZnBvdVhQbjhVZkNMODExbE1nUEl0bHRucUpLS003ekFGSFdCYlpsX2g3VE9TUWxSMEpYSWtYeV9lS2gzYWZyV29UaHpBajRiMkpSTGdWanBzMmpSSDRyb3FkMzctQ2hrT0M2SHlHdFhuTXBqYXVvRzBQWjNWNmpXd0FhM1FCbFNwOUF4QjFUMGNwMURzNG1MLXFJZlA1aWtISU9XYVFqWWE4WWVhZVEyVDVHOHJjbTZnNHZrVEVaNGdEX3Z3SGxlZy1mNWo0UkE2?oc=5",
+   "ts": "Wed, 09 Dec 2026 10:47:13 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
    "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
@@ -391,12 +398,6 @@
    "title": "EU reaches for economic heavy artillery as China trade fears mount - South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2N6cy1ZX3pyU015b09IclZXVzBYeE5qMXVPN2tnOE1oS2hXRXowUXlsdm9YSnp1Y016akwzdENNejFEQzFPci1ZaGpVaXFOWjF0cW5lNXBKZ2o3VUJEa0hSSVBpQlRWd2hjcG1kWC1TQXhucFpOTWhPSFlKckxFdXpMZGgwazJCb05hdm9qSHF0Q0wtOVZ4OExheEdYSXhjXzA3MFMzRWN2eGvSAasBQVVfeXFMTl83andLMXF1WFliYkVPRjZDQjNHUHgweUhOVlNwUmJYOG9UVWhxaWMtN01Ib2dzdkJwZWF3V2ZNbXZrVmo5dV9ndGVjS3hyZmg2Tmpmc3ZsUUZkUFF4blhaS0hidXpvSldYN3p2NnVPSFJkZUtzZG5CUFhXQ1l2allpM05JZkk3eGsyRVpHZldEV0Q4WENSRWJjTXhkUFJNa3dpcXIzMS1yeDBV?oc=5",
    "ts": "Tue, 08 Dec 2026 18:16:22 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "India finds itself on the horns of a trade dilemma with China - Atlantic Council",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVBqSVpKcUNlUkVSOURvZXJqeGljVW9pQ2VaeWVrbWNjMFZ0VG9hRGtRMTd5M2NCSXNyZ1hfTzU3T2g2eFZKaFpGbnhLSWd1eEhXaVJETnVnMUlCUnBWZm9PYkhKTkJSbXFVTFdmbVBOTTZPV2FkZUVKZlVxai03eXd5aDFlMnBWcjFTbzJ4TUNhNmtMWDk2bVYyZ01zdlliYnhSY1pBLWVTNkZwMVIyWUlIYWg?oc=5",
-   "ts": "Mon, 07 Dec 2026 21:24:00 GMT"
   },
   {
    "src": "gnews",
@@ -430,12 +431,6 @@
   },
   {
    "src": "gnews",
-   "title": "Trump administration moves to cut military ties with Canada as 50% auto tariffs loom - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa2tOSWdHS3pWa0hBMzVuNEtIUFZreGNqUE40NFpMTHF6VG8yUW4yaUtyaC04RGYwVG5RUDRGbGppdDUtY3VsUzNjZEkxbF9pekJtbkdHeHNNTTdMUm9tbTNvTjFGOFp6c2laMU5SaEtLVnJ0dWN6YzAzQkhHNXM4RXhmaW1BcnpFWFhqWFdHd3N6TGVlbDNFdlVVMnNZRmREU1pOWG1jQ3o2NDZRZi1oN2JhcTBZSURZV3pfc0RGLWhqRFVUT3BEc1lrRzlDMDV1Tmtjb1hMbw?oc=5",
-   "ts": "Tue, 08 Dec 2026 14:06:58 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Poland's Tusk raises Ukraine, trade with China's Xi in Beijing talks - Reuters",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGtlMG9yQlNOWW5uTS1qS3FCRkEtZFlfOTdjZVhGUGRVa3dfclhNT3Q4M3RSQ3NlSHNSVjZ6NWNtX2dOMUo5bV9LVW1rcjY0Q0NzNTVtanVpVFplNkw2YXhXS3p1OHZzdnN0MXVWZWRYZ0N4QWU2TUtOUnpEaEN4cUdIaGQxcW1PQXZqODhlczlkU0xXdjV3dnhvd1V3bVhKaDZiMDg0dUdPVnVOYjkw?oc=5",
    "ts": "Tue, 08 Dec 2026 16:27:32 GMT"
@@ -454,129 +449,15 @@
   },
   {
    "src": "gnews",
+   "title": "Brussels makes its move to rebalance trade with China - Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU0YyVy00YnE5dmNLcXdjd2NOSmNQMzRRRGphdDZhWm9PMUNkN0tyeHJkVEN4SUNZVGFyUDNFVDkxYVlYcVVLNG5yeDZaRGJSTmRsU2hyancyN3pRVHljMXM3RlEtM245VTVvUGRaZGVxY1FXaXBnV3VnUEVfazYzMURXR1JYa1ljekhUOWFDclhUbFk?oc=5",
+   "ts": "Wed, 09 Dec 2026 07:30:25 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0lKak12X2hGSHRFenNLb3BJN0dIMjZvOGlDN0VZcF8xRm9QSUM4bE9nNDVtZHBhUW1XZVVuWTJILXlVSkhma18zN2V5X3NfQW5BR01fYVBKa0Q4Q1liNjMzNi1XYnoxcVFrR2JlQkpjX21haUQzOUFpampxZnFKREY0WXBmbWVZX2pMYnRSMmxoWWdOY3lUSDNhWQ?oc=5",
    "ts": "Mon, 07 Dec 2026 10:02:58 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "Cumhurbaşkanı Yardımcısı Yılmaz : Emeklilere enflasyonun üzerinde zam",
-   "url": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-yardimcisi-yilmaz-emeklilere-enflasyonun-uzerinde-zam-43407107",
-   "ts": "20261209T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Песков сообщил , что поездки Путина за рубеж до конца года не планируются",
-   "url": "https://news.mail.ru/politics/73403891/",
-   "ts": "20261209T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "2026年度最時尚人物 ： 風格不止於衣著",
-   "url": "https://big5.sputniknews.cn/20261209/1074552464.html",
-   "ts": "20261209T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "AJet küresel risklere rağmen büyümesini hız kesmeden sürdürüyor",
-   "url": "https://www.haberler.com/ekonomi/ajet-kuresel-risklere-ragmen-buyumesini-hiz-20506534-haberi/",
-   "ts": "20261209T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US court strikes down Trump administration  unlawful  decision to end Venezuelan deportation protections",
-   "url": "https://www.hindustantimes.com/world-news/us-news/us-court-strikes-down-trump-administration-s-unlawful-decision-to-end-venezuelans-deportation-protections-101796795545755.html",
-   "ts": "20261209T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Personne nen parle mais tout le monde fait la transition vers Deezer , écouter ses artistes préférés gratuitement pendant 3 mois ça ne se refuse pas",
-   "url": "https://www.bfmtv.com/tech/bons-plans/personne-n-en-parle-mais-tout-le-monde-fait-la-transition-vers-deezer-ecouter-ses-artistes-preferes-gratuitement-pendant-3-mois-ca-ne-se-refuse-pas_AB-202612090043.html",
-   "ts": "20261209T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "LatAm Expat & Nomad Daily Guide for Wednesday , December 9 , 2026",
-   "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-wednesday-december-9-2026/",
-   "ts": "20261209T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Panorama Económico Latinoamericano - Del 9 al 16 de diciembre de 2026",
-   "url": "https://www.surysur.net/panorama-economico-latinoamericano-del-9-al-16-de-diciembre-de-2026/",
-   "ts": "20261209T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US Supreme Court weighs Arizona proof - of - citizenship voter requirements | Courts News",
-   "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements",
-   "ts": "20261209T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Европа разделилась на два лагеря по вопросу диалога с Россией в Норвегии раскрыли подробности",
-   "url": "https://unn.ua/ru/news/yevropa-razdelilas-na-dva-lagerya-po-voprosu-dialoga-s-rossiei-v-norvegii-raskrili-podrobnosti",
-   "ts": "20261209T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": " « Путін має контроль над Трампом »: сенатори США звинуватили президента у поступках Кремлю",
-   "url": "https://glavcom.ua/world/world-politics/putin-maje-kontrol-nad-trampom-senatori-ssha-zvinuvatili-prezidenta-u-postupkakh-kremlju-1160999.html",
-   "ts": "20261209T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "White House communications director to step down in early 2027",
-   "url": "https://en.apa.az/america/white-house-communications-director-to-step-down-in-early-2027-541035",
-   "ts": "20261209T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US halts contributions to Ebola hazard bonuses , calls on DRC to do more – Ghanamma . com",
-   "url": "https://www.ghanamma.com/2026/12/09/us-halts-contributions-to-ebola-hazard-bonuses-calls-on-drc-to-do-more/",
-   "ts": "20261209T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "It the first study to gauge what actually happened with HIV deaths after USAID cuts",
-   "url": "https://www.krvs.org/npr-news/2026-12-08/its-the-first-study-to-gauge-what-actually-happened-with-hiv-deaths-after-usaid-cuts",
-   "ts": "20261209T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "СМИ : Трамп проведет во Флориде рекордные 23 дня",
-   "url": "https://1news.az/news/20261209095519305-SMI-Tramp-provedet-vo-Floride-rekordnye-23-dnya",
-   "ts": "20261209T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Iran Warns of Border  Action  Despite Yerevan Assurances - The Armenian Mirror - Spectator",
-   "url": "https://mirrorspectator.com/2026/12/08/iran-warns-of-border-action-despite-yerevans-assurances/",
-   "ts": "20261209T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "特朗普威脅停擺即撤軍斷援 共和黨參議員蒂利斯 ： 可惡 、 危險 、 致命",
-   "url": "https://www.singtaousa.com/2026/12/08/news/usa/with-a-government-shutdown-looming-congress-remains-divided-and-trump-threatens-to-end-foreign-aid/",
-   "ts": "20261209T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "EEOC Ends Race , Gender Reporting For Employers",
-   "url": "https://veropatriot.iheart.com/content/2026-12-09-eeoc-ends-race-gender-reporting-for-employers/",
-   "ts": "20261209T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  5만명 북한軍 , 러시아가 추가 파병 받을 계획  젤렌스키 거듭 주장",
-   "url": "https://biz.heraldcorp.com/article/10963969?sec=009",
-   "ts": "20261209T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Νέα κλιμάκωση Ρωσίας - Ευρώπης : Πυρηνικές απειλές από τη Μόσχα , φόβοι επίθεσης στο ΝΑΤΟ και τελεσίγραφο Τραμπ",
-   "url": "https://www.tothemaonline.com/Article/481855/nea-klimakwsh-rwsias-eyrwphs-pyrhnikes-apeiles-apo-th-mosha-foboi-epitheshs-sto-nato-kai-telesigrafo-tramp",
-   "ts": "20261209T063000Z"
   }
  ]
 }

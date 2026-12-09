@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T13:15:38Z",
+ "ts": "2026-12-09T13:30:44Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -29,9 +29,8 @@
    "err": "HTTPError: HTTP Error 403: Forbidden"
   },
   "gnews": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 25
   },
   "gdelt": {
    "ok": false,
@@ -339,6 +338,126 @@
    "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
    "ts": "Fri, 9 Oct 2026 14:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "EU set to unveil ‘kill switch’ in case of trade war with China - Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZGI1RldBRHY5TkhkbEJ0WlVqZ3RCYW1PNEhuQnZPOGxxV21vVERxYlkyVFliX1d3WGdOVGpicS1TdlZyRjBETFZFc3ltTnFMeGd0ZHV6emEyZWdDY0FrNUxTRG5qaHBwNlBuYTlQeVV4SG1UV0Q4M2hRVnczaDlFMWFIVGlYYUNqN2lRT2ZWWFJtYzdVUFlJOGVFVWJ6YXZlOWZF0gGoAUFVX3lxTFBZU2hhMmNnSjcxMFZDZG5rODRBSEN0N05qSlF1WWtOZG1pTWYyalpXZ05YVU1ZWkY3WXh6MkFUTnBrYVRYMjJhd28yX0laU1dNRFNhZ2tUZ0lzNlp5c0pWcVFjYllrYlY5TmZFXzIycVd4ZWNmekRMVldqMWJONTUxVXVxQmw0NnUxZ09GbW1SSk8yQVAyNHc5c1VnYVFZWWpuaENkclZGcQ?oc=5",
+   "ts": "Wed, 09 Dec 2026 04:46:58 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
+   "ts": "Tue, 08 Dec 2026 02:44:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "EU To Unveil Tools To Fight Back In Case Of China Trade War - Barron's",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWThaeTBuY0ttcDIwVTdvUDYybFJnY1hrRDVRUVQ2ampNeEZVWW1ENkNwUGx6LURhOFZvdkZaZC1NTEY0b0FjZkQ3VU9jY05vM3A1WkJVcWIxM3VtWWZndXE3dkdlcW9SU2Zsb1BaYXlnUVVnZkpUX3RoRTJrOWl6eHVhTThObm9Sdmp6MjZpcmJYS05Eenl4dV9OcFcydw?oc=5",
+   "ts": "Wed, 09 Dec 2026 10:28:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US, Canada eye breakthrough on key trade sticking point - Politico",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1FGN1hOZlpjQUJEYndNNUlQTXI5Vm5kTWlNU25NSXEtYzFVZTh2WDJxa3BtaThOVkt1WmtNVUk1S25Cdk1heVRSeE1Jck9DSU1FbDhkZnEyQ205Q2Njd2tVWG5UcllLVHNLRGVBeWNTMjZHWlBYQXVEcnhldlFiRlU0bjl6eGVvN0FhWmQzY1JJeTB2cmVoU0ZQNlM?oc=5",
+   "ts": "Tue, 08 Dec 2026 23:37:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Watch Schuman on US-China Trade Tensions, Nvidia Scrutiny - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNTY2Ml9GVm92VUpFOG1YS2tFLUQ3akhxOVFZX2R6VENzX2pqQ3U4UGRCNzBmNUVIUDRrbTZiMmtXdTZWQzg3emFuZC1sTFY2bUJuUUpXckdYT3dFZHRrb1N4XzJaVUtuUEZaRXEtNmlIeXl2cFY1OHlTdzRkZlpzcWJCQjVUMXBFd09FRHptRmZCTTUzbFd0ZzEtdk5GX2QyRThSajdzWnk?oc=5",
+   "ts": "Wed, 09 Dec 2026 00:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China’s November import growth hit five-year high, outpacing exports for second month - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fcm9nRC02SE5oRWdEbEo2TENFRE15UVpWeTZNSXA2emFHQzREX0lNY2hGU21oVXZaNzdTeHJSV0hFcHRqNlVJZEM3MTFpbUV6cnpOMnNYYk1IZ28tLXRzUHNnWjlueVVwaEw5VkY2TXo1WUZBQkMzMzVDONIBgAFBVV95cUxOUjNSVEgta05BQi1ZLVNEdmIxc1pMMUVOXy15eWhPaktIa1JTVXFBeWZiaHpEWEJPRFBIRTRrZ0VkOUdFNTI1MEVlQlduUEJTbzUtWjZ5dTVRSFRwcWtoZ3hUcWRFQkRnRFdXNDRQRlZSLVd3d3d3WTRCM2FLS25QUA?oc=5",
+   "ts": "Tue, 08 Dec 2026 02:50:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "On the political economy of trade liberalisation: tariff versus non-tariff measures - Bruegel",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUtna3dVNzJqZzU0R0hLT0Z1UU9xekZZZkVwa1Y2eXRFSTFSRm5rM0hnY3AtcnZoazJlajRfQWZHSm9iaWZCVl9Obkl6UERWX3BHczRWRDNXaUJhY2Ywd20yQnBGeDU4WmJSeG9KRUlZcmdLRHJOdl9EOTVabm9CR01NU3R6dFBhbTR2eE02VnpQSHBFZFJvcEY0WFctYVltM0R4YXRGYTUySVhtbXNV?oc=5",
+   "ts": "Wed, 09 Dec 2026 08:26:10 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
+   "ts": "Tue, 08 Dec 2026 05:46:32 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "‘Kill switch’, diversification, connected cars: What’s in the EU’s new China trade package - PubAffairs Bruxelles",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZnBvdVhQbjhVZkNMODExbE1nUEl0bHRucUpLS003ekFGSFdCYlpsX2g3VE9TUWxSMEpYSWtYeV9lS2gzYWZyV29UaHpBajRiMkpSTGdWanBzMmpSSDRyb3FkMzctQ2hrT0M2SHlHdFhuTXBqYXVvRzBQWjNWNmpXd0FhM1FCbFNwOUF4QjFUMGNwMURzNG1MLXFJZlA1aWtISU9XYVFqWWE4WWVhZVEyVDVHOHJjbTZnNHZrVEVaNGdEX3Z3SGxlZy1mNWo0UkE2?oc=5",
+   "ts": "Wed, 09 Dec 2026 10:47:13 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US Agencies Issue China Business Advisory on Risks Arising from Recent State Council Decrees - Global Sanctions and Export Controls Blog",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb1h5LXdaZTVCNjdxRnpKVEwtNnd5Zi1BdjN4aG9yWk90UXMxeWZScmlfOGxvZEtwNl9mNzBvVHdZX21MZk1xdnlNeHk2MG4xM1Z6N2xSa0g4QV9OSExLRllRM05KWjQ3aUE0bGoxQTBadjdhXzRoVEpMZjRnOEg5UGlIMzdhMmZJU0JJeUE2bmU1QlhPOHlLaDd5dmQ3TTRieXNXeFVOOTFPVWNYQjZNcmxTNTFzNlZsdk9OdGN1MGpGVFZRZENPOEJ6WGxzQQ?oc=5",
+   "ts": "Tue, 08 Dec 2026 16:02:33 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
+   "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "EU reaches for economic heavy artillery as China trade fears mount - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2N6cy1ZX3pyU015b09IclZXVzBYeE5qMXVPN2tnOE1oS2hXRXowUXlsdm9YSnp1Y016akwzdENNejFEQzFPci1ZaGpVaXFOWjF0cW5lNXBKZ2o3VUJEa0hSSVBpQlRWd2hjcG1kWC1TQXhucFpOTWhPSFlKckxFdXpMZGgwazJCb05hdm9qSHF0Q0wtOVZ4OExheEdYSXhjXzA3MFMzRWN2eGvSAasBQVVfeXFMTl83andLMXF1WFliYkVPRjZDQjNHUHgweUhOVlNwUmJYOG9UVWhxaWMtN01Ib2dzdkJwZWF3V2ZNbXZrVmo5dV9ndGVjS3hyZmg2Tmpmc3ZsUUZkUFF4blhaS0hidXpvSldYN3p2NnVPSFJkZUtzZG5CUFhXQ1l2allpM05JZkk3eGsyRVpHZldEV0Q4WENSRWJjTXhkUFJNa3dpcXIzMS1yeDBV?oc=5",
+   "ts": "Tue, 08 Dec 2026 18:16:22 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China’s grip on food ingredient supply: How vulnerable is Europe? - FoodNavigator.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObGtCZE9PanR4YWhYaWx5Tnh0dC1hYktUM1NXX0NwaEZJSkVHZGdiZUROV1dqRTQ2YkNjVTBSdzYwODVHaGJyb0hMeGQ3LTdDb2JES2VlWkhtSV9MZkRiVkY1enlTMjAwX3E4WkFEeXpUMzdxSlQ1UVdCeG45UXc2bmNoQ0NHZVBJeTA5UHR0VkQ1Z0pkby1RMlplbmNfZw?oc=5",
+   "ts": "Tue, 08 Dec 2026 16:15:03 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "AUD/JPY Pullback Persists Despite Strong China Trade - TradingPedia",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRUdxM3RLeUxHWjZYY2tFMkQ0eXU0WkhGVFJpMExRbGZUMXdWNjU5M2VvUzJmOWZ3elpabF9OTWQ3QjUzUjdqZjg1cUJKNHF6UFctRmxYb09ib1h4ajQ5TnM5Ny1yVllWdjlBSnNTMTlWQmZORTk4OWNzVEtKSko1MHNGdUNhenBNdTlPUU15ejVSQ0sxOXdtTA?oc=5",
+   "ts": "Wed, 09 Dec 2026 07:40:14 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China's Trade Surplus Hits Fresh Record Despite Massive Gold Imports - BullionVault",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTXV1Y2ZHclh5ZDZndl91OGkxbUVsU1d6TWZLYXNMZ3ZxTEZVdWlrOGw0U2hOSzdGeHZHU0plZHJ0a3BCRElHZVV6VEg5MVVDOGd6TzI2NnFKZXRna1h6SmdWOTlDNjVXNkpKemk2cldVT0Rpa2JYdTRjbmRJeG1yaVRQYnV4SXFDbVdLTW4wSUswajlfMjM2aXEzT0Zrdw?oc=5",
+   "ts": "Tue, 08 Dec 2026 14:29:18 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "'Kill switch', diversification, connected cars: What's in the EU's new China trade package - Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVmZDQmhPVVRlOVJJZ0ZtdHBFWWlFVEJibDlxemJCZ09zT00yZDhLOWlNbVdVNnNrVkJuaDZDTnAtemFXYlpxZ1YtWjJpbjBGSE1hREp0WXMyWmxtZnZfYzlpZlk0dmJ3LU5VUmtUay04VFQyZmdqbVNkMS1jcTVwaW50Rl85NUhnR2c2dFFBMmcwYnBpR2lOaWNXaldVN3g3Rks2Vk9ZM1hVZUNOMG92T0thY1JPN29oTjBr?oc=5",
+   "ts": "Tue, 08 Dec 2026 13:30:54 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Poland's Tusk raises Ukraine, trade with China's Xi in Beijing talks - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGtlMG9yQlNOWW5uTS1qS3FCRkEtZFlfOTdjZVhGUGRVa3dfclhNT3Q4M3RSQ3NlSHNSVjZ6NWNtX2dOMUo5bV9LVW1rcjY0Q0NzNTVtanVpVFplNkw2YXhXS3p1OHZzdnN0MXVWZWRYZ0N4QWU2TUtOUnpEaEN4cUdIaGQxcW1PQXZqODhlczlkU0xXdjV3dnhvd1V3bVhKaDZiMDg0dUdPVnVOYjkw?oc=5",
+   "ts": "Tue, 08 Dec 2026 16:27:32 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "How to liberalise trade while surviving politically - Bruegel",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQm1HdWZnSjVOYTdKb2VPOUVwRmw2NWpaYTh0SHJ2RkFlWVlwM0xKQjZVY1p2LVVhNFVDWEdZNTJxdlpGT1FraGQ4a2tKbk91bmZINzBTQnVqalBYNEFvSW9feEN0R2lXR3FVSmxNa19qM2hkcVB3VEpTTy10ZDlKVThjUTdaNUFXSmpmcV93?oc=5",
+   "ts": "Wed, 09 Dec 2026 08:26:10 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Germany's Trade Deficit With China Tops 100 Bn Euros: Data - Barron's",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVW81dzRyTWVRUXRMWUFVaURkZl93WXIzTHhIdEVsZzNCNDd1TFMwVFJrTThIRkdOX1NuZDBvZU5OT0JlZWVtV3lOZlFBcnQxc09HVmZZTkpIODFPYnp4a1R2Zl9RbHhpMGRSUDhGOWdsSFVvc3E2aVl6WWw2RW5SeUtrTlYtNEliSVNaUE5DQldVN3p2amZqaE9pVQ?oc=5",
+   "ts": "Wed, 09 Dec 2026 11:09:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Americans have rebuked Donald Trump’s tariffs, Australian trade minister says - Politico",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON3pOLWJRRDZaeDlJQmt4QkdUZEdzQzNnTjBYWV9zeHJsWmkybU80VlBuSWFmSGE1Q2ItRldzakE5MlY0TzlzeVdwY05oZHAyQnM2OUVqel9SeFRuNXpoWGZEaG9BNXFhbmVScXc4bmE5WTJUWkg0OXZpU2NwQXhtY0pxZjNXU0s3TXpGNGdxbnVuT0NKS0tMWVpvV21PY09ZLXpfNVRPSks0c0JBUF81QlM4eG1YTkttY2E0dGd6U21DM2M?oc=5",
+   "ts": "Mon, 07 Dec 2026 12:11:00 GMT"
   }
  ]
 }

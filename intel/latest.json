@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T15:45:39Z",
+ "ts": "2026-12-09T23:00:38Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -39,6 +39,12 @@
   }
  },
  "items": [
+  {
+   "src": "whitehouse",
+   "title": "Providing An Order Of Succession Within The Department of Justice",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/",
+   "ts": "Wed, 09 Dec 2026 21:07:53 +0000"
+  },
   {
    "src": "whitehouse",
    "title": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
@@ -154,12 +160,6 @@
    "ts": "Wed, 28 Oct 2026 20:03:48 +0000"
   },
   {
-   "src": "whitehouse",
-   "title": "FURTHER MODIFYING THE SCOPE OF PRODUCTS OF CANADA SUBJECT TO THE ADDITIONAL DUTIES IMPOSED TO OFFSET CANADIAN DISCRIMINATION AGAINST THE COMMERCE OF THE UNITED STATES WITH RESPECT TO MOTOR VEHICLES",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/10/further-modifying-the-scope-of-products-of-canada-subject-to-the-additional-duties-imposed-to-offset-canadian-discrimination-against-the-commerce-of-the-united-states-with-respect-to-motor-vehicles/",
-   "ts": "Fri, 23 Oct 2026 19:51:09 +0000"
-  },
-  {
    "src": "ustr",
    "title": "Weekly Trade Focus: APEC",
    "url": "https://ustr.gov/about-us/policy-offices/press-office/blog/weekly-trade-focus-apec",
@@ -221,6 +221,18 @@
   },
   {
    "src": "fed",
+   "title": "Federal Reserve issues FOMC statement",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "ts": "Wed, 9 Dec 2026 19:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "ts": "Wed, 9 Dec 2026 19:00:00 GMT"
+  },
+  {
+   "src": "fed",
    "title": "Federal Reserve Board announces approval of application by First Bancorp",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
    "ts": "Fri, 4 Dec 2026 21:30:00 GMT"
@@ -233,14 +245,14 @@
   },
   {
    "src": "fed",
-   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
    "ts": "Wed, 25 Nov 2026 20:00:00 GMT"
   },
   {
    "src": "fed",
-   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
    "ts": "Wed, 25 Nov 2026 20:00:00 GMT"
   },
   {
@@ -328,16 +340,16 @@
    "ts": "Fri, 16 Oct 2026 15:00:00 GMT"
   },
   {
-   "src": "fed",
-   "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
-   "ts": "Tue, 13 Oct 2026 18:00:00 GMT"
+   "src": "gnews",
+   "title": "EU arms itself with new powers in case of China trade war - Courthouse News Service",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd3hiRm9KV0ZyN3F6Yjhlblg5N1BIdmRYUm5mZTFRVFhDRHdfMjJYNkl3Q3FnVnE0WmN1YjhrMU1WUThOTVJEX3lDRVIwemRPM2c4VVNzV2lFMHBCNEhOcVZUNjBfWTN0bkRDaklhNXI3bmlUcWlCLVZUUW1QQU5Wd0ltdkdESGxKODRreU9mSzg0VDQ?oc=5",
+   "ts": "Wed, 09 Dec 2026 19:21:53 GMT"
   },
   {
-   "src": "fed",
-   "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
-   "ts": "Fri, 9 Oct 2026 14:00:00 GMT"
+   "src": "gnews",
+   "title": "Event Recap: At the table: The women who have shaped US-China trade policy - US-China Education Trust",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT21OSXJoY29CUFgtOXdYcUt6U0pub3RsUzc1OF9RYmZGeFVTT3F6ZGE3aGZHek5uZWxQVTBoUVlEdXJkYUNCcUFaZmcyMmx6bTdRck9nR0N6a0RKcGF5WlhFaFdCMzVpWHRLZkhEcl9jekRZVDlyVlBhcFc5dnowYVpDWVk2a2VnUEtZdG9XSjMxeF9URHc?oc=5",
+   "ts": "Wed, 09 Dec 2026 20:46:17 GMT"
   },
   {
    "src": "gnews",
@@ -353,21 +365,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trade Wars Accelerate the Eclipse of Modern Economic Growth - China-US Focus",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU2hyR2NrMlVPVlBxYlBnTnE4bk9RdUdQeHkycDVhdm1Ud214bThOZzZFVXk5X2cxU1FJVEdKNFlYN0k4RHQ5M3lXc1lIRlJsY0oxeGIzU1ctWVBVaHR1Mk9jdlFfUm5MYS1YSktMd2VTdDlFM3VfSnFURHU5UGxZM3RIWlRBS1YzNVJmeFVOc1RDVi1ITHdaNVZyX1VJTEl4cUlERnA5RQ?oc=5",
-   "ts": "Wed, 09 Dec 2026 09:53:54 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Brussels Flexes Trade Muscle But China Challenge Remains - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdTM2b2ZSTmNqekFwbXRiYmdQdjJfRWNtWWpRVVBqZTdRUkg1TlFwRFdtU2w2RTVsSXI3bTZjTk1tenNDbTlBMURUVjNiNDViaDhRaTJjNWFDTlFiSnd1MXNWN1F0OHFiR3d3LVU4dWszM1FfNDJ4SzNtZXZUb2xIQ1lXc0VVYldFLWl1bkZLb1RTdmktU1NFQlpGY3E5SnM5RlhScTdhZEo4Snpi?oc=5",
-   "ts": "Wed, 09 Dec 2026 14:00:08 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US, Canada eye breakthrough on key trade sticking point - Politico",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1FGN1hOZlpjQUJEYndNNUlQTXI5Vm5kTWlNU25NSXEtYzFVZTh2WDJxa3BtaThOVkt1WmtNVUk1S25Cdk1heVRSeE1Jck9DSU1FbDhkZnEyQ205Q2Njd2tVWG5UcllLVHNLRGVBeWNTMjZHWlBYQXVEcnhldlFiRlU0bjl6eGVvN0FhWmQzY1JJeTB2cmVoU0ZQNlM?oc=5",
-   "ts": "Tue, 08 Dec 2026 23:37:00 GMT"
+   "title": "In the News: Tariff Refunds, Carbon Tax, Transshipment - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOTRWRHhGYUZockVCZ3ptdGt0MmgweWZTc0NiYjdqSkFXdTVQc3BZQmhscTlMNUJmOHkyVkdyTlFrcmNHWktBd3BNSDQ0b1FwWk9iLVFBT0k2UUVXeGJXazVNTkNsd09RNE8xTzlURDBhRWgxb25YRUJNb3NfWmZyMndrbEpNcTJ2N3ZTNEhGOEJfcGVkUEFUVV9lSUthU1ExS1doeUVOYWU1aGMyUWR6U0hDRERjcGk5RDZXVVktQ0I?oc=5",
+   "ts": "Wed, 09 Dec 2026 20:20:53 GMT"
   },
   {
    "src": "gnews",
@@ -377,15 +377,21 @@
   },
   {
    "src": "gnews",
-   "title": "On the political economy of trade liberalisation: tariff versus non-tariff measures - Bruegel",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUtna3dVNzJqZzU0R0hLT0Z1UU9xekZZZkVwa1Y2eXRFSTFSRm5rM0hnY3AtcnZoazJlajRfQWZHSm9iaWZCVl9Obkl6UERWX3BHczRWRDNXaUJhY2Ywd20yQnBGeDU4WmJSeG9KRUlZcmdLRHJOdl9EOTVabm9CR01NU3R6dFBhbTR2eE02VnpQSHBFZFJvcEY0WFctYVltM0R4YXRGYTUySVhtbXNV?oc=5",
-   "ts": "Wed, 09 Dec 2026 08:26:10 GMT"
+   "title": "EU Chiefs Plan to Meet China’s Xi at G20 as Trade Tensions Grow - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDdhTTF5OFJPMnZJbmlfUFh5YWZiT09XWkNySmxIMW53bkVCTmRodHRPSGQzV042UXVfdnhjUUVqN2ZSNXFXNlhhVnFGQUI0TnlMaWFvbW82dFBRWFZ6Qm1vS2F6dDF4YWM3WElHUThzSF9nRHBnd2NsblFwTlIyTzJXdFlVVDJVTnJickQ5Q3dTcmZidnE2LTNTcTRVVkZEa3RrcUNOVkdIYWw4MXI1TWNBWjU?oc=5",
+   "ts": "Wed, 09 Dec 2026 13:45:25 GMT"
   },
   {
    "src": "gnews",
-   "title": "EU Unveils Tools To Fight Back In Case Of China Trade War - Barron's",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWThaeTBuY0ttcDIwVTdvUDYybFJnY1hrRDVRUVQ2ampNeEZVWW1ENkNwUGx6LURhOFZvdkZaZC1NTEY0b0FjZkQ3VU9jY05vM3A1WkJVcWIxM3VtWWZndXE3dkdlcW9SU2Zsb1BaYXlnUVVnZkpUX3RoRTJrOWl6eHVhTThObm9Sdmp6MjZpcmJYS05Eenl4dV9OcFcydw?oc=5",
-   "ts": "Wed, 09 Dec 2026 10:28:00 GMT"
+   "title": "Senior member of Trump administration doesn't anticipate Canada-U.S. trade deal before 2027 - CBC",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS3pBR0NPSFVtVkNmWWpRX2R5ZGwyRXBmX3p0Tmt1WFFoNnZRcVdKNDRiWTdqZmJkZExLNHZkTEZQUTlHRTFZYmlXZ05HbTRqYW1DeEhVZTM5UVYwYm5kbnZGVGdyUHNnRmEtQWdvNGZnTkhianBMc0pkNERUSnczUzJwb3lVSVZBb0IxX2ZfMFhWQ1ZrcGNXVzVlTFFUVGhyUU1JQkxoVzRRUjct?oc=5",
+   "ts": "Wed, 09 Dec 2026 22:30:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’ - The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWkZ6cDlaM2tZTkJ4S3RTeWRpdE5idUgybExnUzlRU1lmTUZybC13eGhyQnZpeVpOa1c5OEl0TEp0UlhtaVQ1U1ZVZzBFc0tpRWF1U3hDUTZaaFJ0M19xeEJYS0Jva19jbk00SHJjV2EtbUJrUDVwWEg3UG5WMENiY0tva2xHZ3c0dENsaEZqaXRmZE9BSnJRbkhrWFh2Mk1XZkl3M0w2anR4YjY3OXlUQUJqZGR1VWVUNXFIZ01Tc0hZcHdCTXc?oc=5",
+   "ts": "Wed, 09 Dec 2026 20:27:00 GMT"
   },
   {
    "src": "gnews",
@@ -401,63 +407,57 @@
   },
   {
    "src": "gnews",
-   "title": "‘Kill switch’, diversification, connected cars: What’s in the EU’s new China trade package - PubAffairs Bruxelles",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZnBvdVhQbjhVZkNMODExbE1nUEl0bHRucUpLS003ekFGSFdCYlpsX2g3VE9TUWxSMEpYSWtYeV9lS2gzYWZyV29UaHpBajRiMkpSTGdWanBzMmpSSDRyb3FkMzctQ2hrT0M2SHlHdFhuTXBqYXVvRzBQWjNWNmpXd0FhM1FCbFNwOUF4QjFUMGNwMURzNG1MLXFJZlA1aWtISU9XYVFqWWE4WWVhZVEyVDVHOHJjbTZnNHZrVEVaNGdEX3Z3SGxlZy1mNWo0UkE2?oc=5",
-   "ts": "Wed, 09 Dec 2026 10:47:13 GMT"
+   "title": "Trade Wars Accelerate the Eclipse of Modern Economic Growth - China-US Focus",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU2hyR2NrMlVPVlBxYlBnTnE4bk9RdUdQeHkycDVhdm1Ud214bThOZzZFVXk5X2cxU1FJVEdKNFlYN0k4RHQ5M3lXc1lIRlJsY0oxeGIzU1ctWVBVaHR1Mk9jdlFfUm5MYS1YSktMd2VTdDlFM3VfSnFURHU5UGxZM3RIWlRBS1YzNVJmeFVOc1RDVi1ITHdaNVZyX1VJTEl4cUlERnA5RQ?oc=5",
+   "ts": "Wed, 09 Dec 2026 09:53:54 GMT"
   },
   {
    "src": "gnews",
-   "title": "US Agencies Issue China Business Advisory on Risks Arising from Recent State Council Decrees - Global Sanctions and Export Controls Blog",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb1h5LXdaZTVCNjdxRnpKVEwtNnd5Zi1BdjN4aG9yWk90UXMxeWZScmlfOGxvZEtwNl9mNzBvVHdZX21MZk1xdnlNeHk2MG4xM1Z6N2xSa0g4QV9OSExLRllRM05KWjQ3aUE0bGoxQTBadjdhXzRoVEpMZjRnOEg5UGlIMzdhMmZJU0JJeUE2bmU1QlhPOHlLaDd5dmQ3TTRieXNXeFVOOTFPVWNYQjZNcmxTNTFzNlZsdk9OdGN1MGpGVFZRZENPOEJ6WGxzQQ?oc=5",
-   "ts": "Tue, 08 Dec 2026 16:02:33 GMT"
+   "title": "On the political economy of trade liberalisation: tariff versus non-tariff measures - Bruegel",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUtna3dVNzJqZzU0R0hLT0Z1UU9xekZZZkVwa1Y2eXRFSTFSRm5rM0hnY3AtcnZoazJlajRfQWZHSm9iaWZCVl9Obkl6UERWX3BHczRWRDNXaUJhY2Ywd20yQnBGeDU4WmJSeG9KRUlZcmdLRHJOdl9EOTVabm9CR01NU3R6dFBhbTR2eE02VnpQSHBFZFJvcEY0WFctYVltM0R4YXRGYTUySVhtbXNV?oc=5",
+   "ts": "Wed, 09 Dec 2026 08:26:10 GMT"
   },
   {
    "src": "gnews",
-   "title": "Vietnam Says US Trade Talks Have Concluded as Hanoi Fast-Tracks a Trump Tower Project - U.S. News & World Report",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdUh6UjBYc0NzQ09TaUt2Mk00RllHeFcxeVRTcjJITlR0UGhMVjMxMDFOa0p0cGpOZEp5VXRNQXB2bUgwcW83OGNHZnN1YmhtcjNPc3IxS3A4RmdWYm9IbGtnQlFCV1lmVHA3R1NHZ3dtWlNEdzNVZEdONGlacnNfeE91SlFUaG4xNWJ4YUhBaGFKcGU4U3JrUjY3Qzl3dFpYZUR1TGl4UVpZdWx5dWVHa1pkUnE3SXNtTWZsTnN0d2NDYS10VHdpWDRHdUR5LUVnTlhBd2RDclNhZw?oc=5",
-   "ts": "Wed, 09 Dec 2026 10:45:00 GMT"
+   "title": "EU Arms Itself With New Powers In Case Of China Trade War - Barron's",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWThaeTBuY0ttcDIwVTdvUDYybFJnY1hrRDVRUVQ2ampNeEZVWW1ENkNwUGx6LURhOFZvdkZaZC1NTEY0b0FjZkQ3VU9jY05vM3A1WkJVcWIxM3VtWWZndXE3dkdlcW9SU2Zsb1BaYXlnUVVnZkpUX3RoRTJrOWl6eHVhTThObm9Sdmp6MjZpcmJYS05Eenl4dV9OcFcydw?oc=5",
+   "ts": "Wed, 09 Dec 2026 10:28:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "Germany's trade deficit with China tops 100 bn euros: data - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeEs5MHJoVlpJZFJNYXFjYVNFRUFnUHVIa3AzMzBSTHVvRnNCTVpkYlA4T0tEaUFlSEdfRGdKY3NZeHg3S3ZNRXhEYlFiY0FFUVYxVTdJSnNicmFSeEdEYXNCcFBoS2d6OHJjb241N3RmaDd2ZmtjckNoTTBMS0dIZXdSbmZEdE9KZThheTZXY1FQa2FpTjhDcFhkenNKS2s?oc=5",
-   "ts": "Wed, 09 Dec 2026 11:09:10 GMT"
+   "title": "Europe Tonight: EU unveils China trade shield as Russian oil sneaks past sanctions - Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52M05JZ1VUeUJoLVpYajB4SzV1Y3daVldTazMxSG03eGowemhCZTkya1puR0F1bFdqczJaSTdXMy1xc2VrcU1wRWFHSHVENDgwVXBSa0Fnb0NMT1ZIVkF3QUVGbG05V3luZWVyekxMaW55SkxCX1VqNGFzSQ?oc=5",
+   "ts": "Wed, 09 Dec 2026 17:02:44 GMT"
   },
   {
    "src": "gnews",
    "title": "EU to target magnets, inverters as first step to cut reliance on China - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzZKem9tU19xdDEzSW03QWZQTWZhUG8xR09Xa0RPazlldHFCNWdfUmwwZ2M2dUdPWElWeXRteHE4bGN5RnJiWGYwM1lMNG9fSGxrV000RDdhVXBQOXBCelNhYnNqb0ZzQS12ZWJKWEZaTU9hQk5iODRxbzQ2NGRmZm9FUWViLS1JRzlPSnMteW41cllSQllxRU04aVZHaFhsX25UY2ZPN0loV2U1ZWNGbGRaNC1HSzdyTktjU2QwNm5EUQ?oc=5",
-   "ts": "Wed, 09 Dec 2026 14:01:12 GMT"
+   "ts": "Wed, 09 Dec 2026 21:12:32 GMT"
   },
   {
    "src": "gnews",
-   "title": "EU Targets China and US With Robust New Trade Defense Powers - Bloomberg.com",
+   "title": "EU Targets China and US With Robust New Trade Defense Powers - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWEt5dU14YVBaN0VOZjZjenBleXJHRWFoemVtdi00TXd5eTVCWWpQeXk0T1hhSlVxaEhxdnIwMGpobVVYZDk5cmFubGdTLUlfUXJlc2t5LVlFY01RX3E0ZVljMkpjYm9jODNIVUtrR3pDRWt2V1JWM29xRTI0alJySU5Xa21qc2ozZXE0ZW1DTWV4dVZDZ2ViSTRHb1VhemVvTU0wVnR2UjFEeXhmcURWcw?oc=5",
    "ts": "Wed, 09 Dec 2026 14:24:28 GMT"
   },
   {
    "src": "gnews",
-   "title": "How to liberalise trade while surviving politically - Bruegel",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQm1HdWZnSjVOYTdKb2VPOUVwRmw2NWpaYTh0SHJ2RkFlWVlwM0xKQjZVY1p2LVVhNFVDWEdZNTJxdlpGT1FraGQ4a2tKbk91bmZINzBTQnVqalBYNEFvSW9feEN0R2lXR3FVSmxNa19qM2hkcVB3VEpTTy10ZDlKVThjUTdaNUFXSmpmcV93?oc=5",
-   "ts": "Wed, 09 Dec 2026 08:26:10 GMT"
+   "title": "Vietnam concludes US trade talks as Hanoi fast-tracks a Trump Tower project - AP News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnNNUVhYZnpsQ2lGaVNXcVNxb1doaWhVM1J6N2t3NjFLeFczNDItNXdqTUR1QTlpbXh1cWpKNHJyZWkzWXFJcXVMUnZXMGJoMlZ3RHpNUjREZ010TkV3amRLMEJaVFNKQ2dIbnZSSmFqakI4ZEVlYkg2TzVQbmtvR1ZoU09kUlBpMmxrT1pvS3pHTkxKTnc?oc=5",
+   "ts": "Wed, 09 Dec 2026 16:19:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "EU Chiefs Plan to Meet China’s Xi at G20 as Trade Tensions Grow - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDdhTTF5OFJPMnZJbmlfUFh5YWZiT09XWkNySmxIMW53bkVCTmRodHRPSGQzV042UXVfdnhjUUVqN2ZSNXFXNlhhVnFGQUI0TnlMaWFvbW82dFBRWFZ6Qm1vS2F6dDF4YWM3WElHUThzSF9nRHBnd2NsblFwTlIyTzJXdFlVVDJVTnJickQ5Q3dTcmZidnE2LTNTcTRVVkZEa3RrcUNOVkdIYWw4MXI1TWNBWjU?oc=5",
-   "ts": "Wed, 09 Dec 2026 13:45:25 GMT"
+   "title": "EU Pursues Robust New Trade Defense Powers to Deter China and US - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUnJfUG5ldUtkLUp0RXFWZUcwRXRhTDFPbldMYXU4eDhJajRZZFBPT2M1eFp4MThtdlZKV0xFaGJlTHBheVhBWkgzN2ktMXppMEVQY2JXYVF6WHEzSVBMLXgxaks5N1JQdjR0UWswS0dUWGtCeE5NS0tUUTRrNlduSVoxS0ZUTkpGekZicHFjY3VpNTdVMzRrSnp5aHNheFFqSjd4TVgwalRMcDdOY2JnSlZ6ZUVuYV91TXc?oc=5",
+   "ts": "Wed, 09 Dec 2026 17:03:48 GMT"
   },
   {
    "src": "gnews",
-   "title": "Poland's Tusk raises Ukraine, trade with China's Xi in Beijing talks - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGtlMG9yQlNOWW5uTS1qS3FCRkEtZFlfOTdjZVhGUGRVa3dfclhNT3Q4M3RSQ3NlSHNSVjZ6NWNtX2dOMUo5bV9LVW1rcjY0Q0NzNTVtanVpVFplNkw2YXhXS3p1OHZzdnN0MXVWZWRYZ0N4QWU2TUtOUnpEaEN4cUdIaGQxcW1PQXZqODhlczlkU0xXdjV3dnhvd1V3bVhKaDZiMDg0dUdPVnVOYjkw?oc=5",
-   "ts": "Tue, 08 Dec 2026 16:27:32 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "EU’s trade ‘kill switch’: A deterrent or a step towards a trade war? - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdXJOQmhDN2YybDRQeU9PR01TVmlDeWFVNzZKTFpHMk5LWmp6ampkeTdZMTVMU1AteFdUcHp0WFdfaTBqRERudGJHbmU1Nmd6MktxbjB6VHJhN2lxSW4tN3lPek1TSS1JWFBiajZHTlpBeE8tMlEyNmliLUluV2ZoNUtVQTE1dVRiYng4ZnNKcGFfcFNqV3lCVDU0MFVFT3lBeW4xbVd0UdIBrAFBVV95cUxPTmR5dzEwZkpROEtMSm42RzFsYTNCOHc5aWJzUm9EdFBJMzAxSmxUZkozLVZwOG9ld25JZWNYY0JPX0hFQm5udjFib0U5TW51Q0J0MG9saTUxMUgzSmlnUVVCSDhqTzhuUVhCT0VLaldGcHVyMHJyUVJxT0dERF9vems2T1J1SjZPVjZxUVRfTDVwLWlmSmI3SVZGaTA3WXBDMHhfUjVSLVV4aFlR?oc=5",
-   "ts": "Wed, 09 Dec 2026 13:34:22 GMT"
+   "title": "Brussels Flexes Trade Muscle But China Challenge Remains - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdTM2b2ZSTmNqekFwbXRiYmdQdjJfRWNtWWpRVVBqZTdRUkg1TlFwRFdtU2w2RTVsSXI3bTZjTk1tenNDbTlBMURUVjNiNDViaDhRaTJjNWFDTlFiSnd1MXNWN1F0OHFiR3d3LVU4dWszM1FfNDJ4SzNtZXZUb2xIQ1lXc0VVYldFLWl1bkZLb1RTdmktU1NFQlpGY3E5SnM5RlhScTdhZEo4Snpi?oc=5",
+   "ts": "Wed, 09 Dec 2026 14:00:08 GMT"
   }
  ]
 }

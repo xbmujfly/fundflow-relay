@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T00:00:39Z",
+ "ts": "2026-12-09T00:15:37Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -395,6 +394,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy - MarketWatch",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbFd5a2J5M3I1WmZFMExLejhSYjVkLU10bkI0SFowNU1qUWpEem9NRmhfdUVUSlpmU3cyR01YeWFOZ0tBM0lkZzVpcktaZjlXMnVlTWhydkx0aERqSnZmTE5rcDl0QklmS01vdmdYM0NVM3pNalM1XzlpUm1nNUxaSFg5V3AzeW13clVrbE8zWEt1VG9jYTVnQXRiNC11eHhieXhXbkNoX1ZRQldFdkhGZHl5VGRMblVuNVA0b21QX0xpXzlQaWNsVWxrSkRiTzZDSlE?oc=5",
+   "ts": "Tue, 08 Dec 2026 19:43:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Vietnam unveils plans for $920M Trump Tower amid high-stakes trade negotiations with US - KCRA",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMG00QjZpUzM4M2JHWEJZb3BZU0FENnRURFFmaTdvUlJfNnF4Z2YzVmNvdGZOUm9RRm9nT0w3WENOdU14NzZ2QjBSSG5FbVBQdUEtM3FRbkZrdUxGY0plei1TNWxPSEVaUm8yNG1HMFl6UmR6dm5LcVhDUS02NVdfZ1BUdURiVmJ6NFF5OEkwWUc?oc=5",
    "ts": "Tue, 08 Dec 2026 15:44:00 GMT"
@@ -431,12 +436,6 @@
   },
   {
    "src": "gnews",
-   "title": "EU Trade Arsenal Set to Include a ‘Kill Switch’ to Protect Industries, Supply - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZWNHSG1FTEJHRGlSM2NpSGJwdTUxU0pfc09PUlBacjBtR1V0LWpFX2dYalU3X1QzVWxuR1pwVlh1dVhUWnVfMUZmODhfb2dwbmZlak1peHM3VHBpdHc2dFNQajdrOEt4dmRYaGV6bXp4ajR0eXFxZEMyR3paME1rNEZGREVmb0JId1owMnNB?oc=5",
-   "ts": "Tue, 08 Dec 2026 12:00:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Poland's Tusk raises Ukraine, trade with China's Xi in Beijing talks - Reuters",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGtlMG9yQlNOWW5uTS1qS3FCRkEtZFlfOTdjZVhGUGRVa3dfclhNT3Q4M3RSQ3NlSHNSVjZ6NWNtX2dOMUo5bV9LVW1rcjY0Q0NzNTVtanVpVFplNkw2YXhXS3p1OHZzdnN0MXVWZWRYZ0N4QWU2TUtOUnpEaEN4cUdIaGQxcW1PQXZqODhlczlkU0xXdjV3dnhvd1V3bVhKaDZiMDg0dUdPVnVOYjkw?oc=5",
    "ts": "Tue, 08 Dec 2026 16:27:32 GMT"
@@ -449,15 +448,135 @@
   },
   {
    "src": "gnews",
+   "title": "EU Trade Arsenal Set to Include a ‘Kill Switch’ to Protect Industries, Supply - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZWNHSG1FTEJHRGlSM2NpSGJwdTUxU0pfc09PUlBacjBtR1V0LWpFX2dYalU3X1QzVWxuR1pwVlh1dVhUWnVfMUZmODhfb2dwbmZlak1peHM3VHBpdHc2dFNQajdrOEt4dmRYaGV6bXp4ajR0eXFxZEMyR3paME1rNEZGREVmb0JId1owMnNB?oc=5",
+   "ts": "Tue, 08 Dec 2026 12:00:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Germany treads carefully in 'de-risking' China partnership - DW.com",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVU5GbFIwQ0pyLXhlcWdkZHhkR3Z2YVljd0MwTnM1bmY4d3ZBV2h0VVlZM0FhdG1kRVdDa1ZrX3paVGllRmhkOUVtRnJfMVVLM2pDa09LVmctR2EyeVllWkwwZ0k2S1VjVDBWNHZqaldPTlJhZ2pFWTdzM01qV3NFQWVjRHZrSXlQbmN5TUxjN1lhVEXSAZMBQVVfeXFMTXlVZlpUWmxBS1VoY0RnQ1ZPZmFwOFVwU1A0QTJNbXpVUzJTX2FuRUJKMUVKVXJ0d2xFcFFHcU1YQ3R4NXlkZzFhWTdOWGZScmRRcXJhcVFyMjFxOHhKM0ptZFBzNHFjMmhxWjlBaVhteWVGY3RObXotblZjQ3lvSWZzaDVFWU5tQ0FlVDdVRXQ4aGRB?oc=5",
    "ts": "Tue, 08 Dec 2026 18:04:33 GMT"
   },
   {
-   "src": "gnews",
-   "title": "China's trade surplus swells to $1.16 trillion, shy of breaking full-year record - Quartz",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5d2RyZlQ2YlNJR1FNTE9NalJxUmRjbmRCdnNqd3RjZkFIX0p4UXVPYkRSZUEyWlRqX29xazdMc0V6NjYzdmNjLXc2dHZKU01hVlRRYTBWNDVEUTdhcU5hV2lfUTJyVW5FSHdsbS1iUHFCQ1IyNjVoVA?oc=5",
-   "ts": "Tue, 08 Dec 2026 14:05:17 GMT"
+   "src": "gdelt",
+   "title": "American Approval Of Trump On Economy Ticks Higher",
+   "url": "https://wtag.iheart.com/content/2026-12-08-americans-approval-of-trump-on-economy-ticks-higher/",
+   "ts": "20261208T171500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Biden - Appointed Judge Weighs Blocking Trump Rule on Illegal Aliens in Housing",
+   "url": "https://www.breitbart.com/politics/2026/12/07/biden-appointed-judge-weighs-blocking-trump-rule-illegal-aliens-housing/",
+   "ts": "20261208T171500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "The Latest : US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China",
+   "url": "https://www.nvdaily.com/associated_press_national/the-latest-us-indictment-alleges-megaspeed-facilitated-the-smuggling-of-nvidia-ai-chips-to-china/article_1d7364f0-e002-5966-a4e9-335ddd107294.html",
+   "ts": "20261208T171500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Early poll gives first look at Kentucky 2027 race for governor",
+   "url": "https://www.wvxu.org/2026-12-08/early-poll-gives-first-look-at-kentuckys-2027-race-for-governor",
+   "ts": "20261208T171500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Today mortgage rates : 30 - year fixed rate holds at 7 . 21 % while buyers stay on the sidelines",
+   "url": "https://www.aol.com/articles/today-mortgage-rates-30-fixed-161126000.html",
+   "ts": "20261208T171500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "The Latest : The Supreme Court weighs Trump - backed push for voters to prove citizenship",
+   "url": "https://www.nvdaily.com/associated_press_national/the-latest-the-supreme-court-weighs-trump-backed-push-for-voters-to-prove-citizenship/article_bda5a505-1f17-5e1e-b3e3-f5c165f662f2.html",
+   "ts": "20261208T171500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Kenyan court strikes down $2 . 5 bn Trump health pact",
+   "url": "http://www.kenyastar.com/news/279490842/kenyan-court-strikes-down-25-bn-trump-health-pact",
+   "ts": "20261208T171500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "The US AI advantage relies on hard power , not better tech",
+   "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/09/2003869128",
+   "ts": "20261208T171500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Ρωσία : Σιωπή από το FBI για το αμερικανικό Boeing",
+   "url": "https://pelop.gr/rosia-amerikaniko-boeing-fbi-nea-stoicheia-ptiseis/",
+   "ts": "20261208T171500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  Hasta los empleados se querían ir : el drama detrás del cierre de la churrería de Messi en Funes",
+   "url": "https://diariosanrafael.com.ar/hasta-los-empleados-se-querian-ir-el-drama-detras-del-cierre-de-la-churreria-de-messi-en-funes/",
+   "ts": "20261208T171500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Microsoft president calls for regulating advanced AI – NBC New York",
+   "url": "https://www.nbcnewyork.com/news/national-international/microsoft-president-warning-regulating-advanced-ai-nuclear-technology/6580976/",
+   "ts": "20261208T171500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "The Latest : The Supreme Court to weigh Trump - backed push to enforce strict voting laws in Arizona",
+   "url": "https://www.dailygazette.com/leader_herald/ap/national/the-latest-the-supreme-court-to-weigh-trump-backed-push-to-enforce-strict-voting-laws/article_3550ee17-dbae-59ae-825b-98ae5e13e3ca.html",
+   "ts": "20261208T171500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Sci - fi and fantasy audiobooks were a great escape for listeners in 2026",
+   "url": "https://www.sentinelandenterprise.com/2026/12/08/sci-fi-and-fantasy-audiobooks-were-a-great-escape-for-listeners-in-2026/",
+   "ts": "20261208T171500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "RH CEO Gary Friedman Just Put Up 1 . 7 Million Shares as Loan Collateral",
+   "url": "https://247wallst.com/investing/2026/12/08/rh-ceo-gary-friedman-just-put-up-1-7-million-shares-as-loan-collateral/",
+   "ts": "20261208T171500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "U . S . Labor Productivity Increases at Fastest Pace in 6 Years",
+   "url": "https://www.breitbart.com/economy/2026/12/08/u-s-labor-productivity-increases-at-fastest-pace-in-6-years/",
+   "ts": "20261208T171500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Redding Chico Eureka",
+   "url": "https://krcrtv.com/news/nation-world/supreme-court-weighs-arizona-voting-laws-on-citizenship-proof-voter-roll-purges-republican-national-committee-trump-administration-justice-department-dnc-national-voter-registration-act-federal-only",
+   "ts": "20261208T171500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Power buy cost hits KSEB , loss touches Rs 974 crore | Thiruvananthapuram News",
+   "url": "https://timesofindia.indiatimes.com/city/thiruvananthapuram/power-buy-cost-hits-kseb-loss-touches-rs-974-crore/articleshow/136568377.cms",
+   "ts": "20261208T171500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  Confused  Admiral Begins Using War Planners To  Anticipate  Trump : Report",
+   "url": "https://crooksandliars.com/2026/12/confused-admiral-begins-using-war-planners",
+   "ts": "20261208T171500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Armas no registradas en Argentina : las nuevas reglas del RENAR y los 3 impedimentos graves para regularizarlas",
+   "url": "https://www.canal26.com/general/2026/12/08/armas-no-registradas-en-argentina-las-nuevas-reglas-del-renar-y-los-3-impedimentos-graves-para-regularizarlas/",
+   "ts": "20261208T171500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Após flertar com a extrema direita , Merz fala em medo com AfD no poder na Alemanha",
+   "url": "https://revistaforum.com.br/global/merz-medo-afd-poder-alemanha/",
+   "ts": "20261208T171500Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T00:45:37Z",
+ "ts": "2026-12-09T01:00:43Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
   }
  },
  "items": [
@@ -394,15 +395,15 @@
   },
   {
    "src": "gnews",
-   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
-   "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy - MarketWatch",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbFd5a2J5M3I1WmZFMExLejhSYjVkLU10bkI0SFowNU1qUWpEem9NRmhfdUVUSlpmU3cyR01YeWFOZ0tBM0lkZzVpcktaZjlXMnVlTWhydkx0aERqSnZmTE5rcDl0QklmS01vdmdYM0NVM3pNalM1XzlpUm1nNUxaSFg5V3AzeW13clVrbE8zWEt1VG9jYTVnQXRiNC11eHhieXhXbkNoX1ZRQldFdkhGZHl5VGRMblVuNVA0b21QX0xpXzlQaWNsVWxrSkRiTzZDSlE?oc=5",
    "ts": "Tue, 08 Dec 2026 19:43:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
+   "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
   },
   {
    "src": "gnews",
@@ -438,7 +439,7 @@
    "src": "gnews",
    "title": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0lKak12X2hGSHRFenNLb3BJN0dIMjZvOGlDN0VZcF8xRm9QSUM4bE9nNDVtZHBhUW1XZVVuWTJILXlVSkhma18zN2V5X3NfQW5BR01fYVBKa0Q4Q1liNjMzNi1XYnoxcVFrR2JlQkpjX21haUQzOUFpampxZnFKREY0WXBmbWVZX2pMYnRSMmxoWWdOY3lUSDNhWQ?oc=5",
-   "ts": "Tue, 08 Dec 2026 00:47:09 GMT"
+   "ts": "Mon, 07 Dec 2026 06:27:00 GMT"
   },
   {
    "src": "gnews",
@@ -457,126 +458,6 @@
    "title": "'Kill switch', diversification, connected cars: What's in the EU's new China trade package - Euronews.com",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVmZDQmhPVVRlOVJJZ0ZtdHBFWWlFVEJibDlxemJCZ09zT00yZDhLOWlNbVdVNnNrVkJuaDZDTnAtemFXYlpxZ1YtWjJpbjBGSE1hREp0WXMyWmxtZnZfYzlpZlk0dmJ3LU5VUmtUay04VFQyZmdqbVNkMS1jcTVwaW50Rl85NUhnR2c2dFFBMmcwYnBpR2lOaWNXaldVN3g3Rks2Vk9ZM1hVZUNOMG92T0thY1JPN29oTjBr?oc=5",
    "ts": "Tue, 08 Dec 2026 13:30:54 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "American Approval Of Trump On Economy Ticks Higher",
-   "url": "https://wtag.iheart.com/content/2026-12-08-americans-approval-of-trump-on-economy-ticks-higher/",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Biden - Appointed Judge Weighs Blocking Trump Rule on Illegal Aliens in Housing",
-   "url": "https://www.breitbart.com/politics/2026/12/07/biden-appointed-judge-weighs-blocking-trump-rule-illegal-aliens-housing/",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "The Latest : US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China",
-   "url": "https://www.nvdaily.com/associated_press_national/the-latest-us-indictment-alleges-megaspeed-facilitated-the-smuggling-of-nvidia-ai-chips-to-china/article_1d7364f0-e002-5966-a4e9-335ddd107294.html",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Early poll gives first look at Kentucky 2027 race for governor",
-   "url": "https://www.wvxu.org/2026-12-08/early-poll-gives-first-look-at-kentuckys-2027-race-for-governor",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Today mortgage rates : 30 - year fixed rate holds at 7 . 21 % while buyers stay on the sidelines",
-   "url": "https://www.aol.com/articles/today-mortgage-rates-30-fixed-161126000.html",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "The Latest : The Supreme Court weighs Trump - backed push for voters to prove citizenship",
-   "url": "https://www.nvdaily.com/associated_press_national/the-latest-the-supreme-court-weighs-trump-backed-push-for-voters-to-prove-citizenship/article_bda5a505-1f17-5e1e-b3e3-f5c165f662f2.html",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Kenyan court strikes down $2 . 5 bn Trump health pact",
-   "url": "http://www.kenyastar.com/news/279490842/kenyan-court-strikes-down-25-bn-trump-health-pact",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "The US AI advantage relies on hard power , not better tech",
-   "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/09/2003869128",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Ρωσία : Σιωπή από το FBI για το αμερικανικό Boeing",
-   "url": "https://pelop.gr/rosia-amerikaniko-boeing-fbi-nea-stoicheia-ptiseis/",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  Hasta los empleados se querían ir : el drama detrás del cierre de la churrería de Messi en Funes",
-   "url": "https://diariosanrafael.com.ar/hasta-los-empleados-se-querian-ir-el-drama-detras-del-cierre-de-la-churreria-de-messi-en-funes/",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Microsoft president calls for regulating advanced AI – NBC New York",
-   "url": "https://www.nbcnewyork.com/news/national-international/microsoft-president-warning-regulating-advanced-ai-nuclear-technology/6580976/",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "The Latest : The Supreme Court to weigh Trump - backed push to enforce strict voting laws in Arizona",
-   "url": "https://www.dailygazette.com/leader_herald/ap/national/the-latest-the-supreme-court-to-weigh-trump-backed-push-to-enforce-strict-voting-laws/article_3550ee17-dbae-59ae-825b-98ae5e13e3ca.html",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Sci - fi and fantasy audiobooks were a great escape for listeners in 2026",
-   "url": "https://www.sentinelandenterprise.com/2026/12/08/sci-fi-and-fantasy-audiobooks-were-a-great-escape-for-listeners-in-2026/",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "RH CEO Gary Friedman Just Put Up 1 . 7 Million Shares as Loan Collateral",
-   "url": "https://247wallst.com/investing/2026/12/08/rh-ceo-gary-friedman-just-put-up-1-7-million-shares-as-loan-collateral/",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "U . S . Labor Productivity Increases at Fastest Pace in 6 Years",
-   "url": "https://www.breitbart.com/economy/2026/12/08/u-s-labor-productivity-increases-at-fastest-pace-in-6-years/",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Redding Chico Eureka",
-   "url": "https://krcrtv.com/news/nation-world/supreme-court-weighs-arizona-voting-laws-on-citizenship-proof-voter-roll-purges-republican-national-committee-trump-administration-justice-department-dnc-national-voter-registration-act-federal-only",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Power buy cost hits KSEB , loss touches Rs 974 crore | Thiruvananthapuram News",
-   "url": "https://timesofindia.indiatimes.com/city/thiruvananthapuram/power-buy-cost-hits-kseb-loss-touches-rs-974-crore/articleshow/136568377.cms",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  Confused  Admiral Begins Using War Planners To  Anticipate  Trump : Report",
-   "url": "https://crooksandliars.com/2026/12/confused-admiral-begins-using-war-planners",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Armas no registradas en Argentina : las nuevas reglas del RENAR y los 3 impedimentos graves para regularizarlas",
-   "url": "https://www.canal26.com/general/2026/12/08/armas-no-registradas-en-argentina-las-nuevas-reglas-del-renar-y-los-3-impedimentos-graves-para-regularizarlas/",
-   "ts": "20261208T171500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Após flertar com a extrema direita , Merz fala em medo com AfD no poder na Alemanha",
-   "url": "https://revistaforum.com.br/global/merz-medo-afd-poder-alemanha/",
-   "ts": "20261208T171500Z"
   }
  ]
 }

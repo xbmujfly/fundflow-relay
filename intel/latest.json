@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T01:45:40Z",
+ "ts": "2026-12-09T02:00:40Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "err": "URLError: <urlopen error timed out>"
   }
  },
  "items": [
@@ -353,6 +353,12 @@
   },
   {
    "src": "gnews",
+   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
+   "ts": "Tue, 08 Dec 2026 06:30:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "US and Canada near compromise on auto tariffs - Politico",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1FGN1hOZlpjQUJEYndNNUlQTXI5Vm5kTWlNU25NSXEtYzFVZTh2WDJxa3BtaThOVkt1WmtNVUk1S25Cdk1heVRSeE1Jck9DSU1FbDhkZnEyQ205Q2Njd2tVWG5UcllLVHNLRGVBeWNTMjZHWlBYQXVEcnhldlFiRlU0bjl6eGVvN0FhWmQzY1JJeTB2cmVoU0ZQNlM?oc=5",
    "ts": "Tue, 08 Dec 2026 23:37:00 GMT"
@@ -365,9 +371,9 @@
   },
   {
    "src": "gnews",
-   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
-   "ts": "Tue, 08 Dec 2026 06:30:00 GMT"
+   "title": "China’s grip on food ingredient supply: How vulnerable is Europe? - FoodNavigator.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObGtCZE9PanR4YWhYaWx5Tnh0dC1hYktUM1NXX0NwaEZJSkVHZGdiZUROV1dqRTQ2YkNjVTBSdzYwODVHaGJyb0hMeGQ3LTdDb2JES2VlWkhtSV9MZkRiVkY1enlTMjAwX3E4WkFEeXpUMzdxSlQ1UVdCeG45UXc2bmNoQ0NHZVBJeTA5UHR0VkQ1Z0pkby1RMlplbmNfZw?oc=5",
+   "ts": "Tue, 08 Dec 2026 16:15:03 GMT"
   },
   {
    "src": "gnews",
@@ -383,9 +389,15 @@
   },
   {
    "src": "gnews",
-   "title": "China’s grip on food ingredient supply: How vulnerable is Europe? - FoodNavigator.com",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObGtCZE9PanR4YWhYaWx5Tnh0dC1hYktUM1NXX0NwaEZJSkVHZGdiZUROV1dqRTQ2YkNjVTBSdzYwODVHaGJyb0hMeGQ3LTdDb2JES2VlWkhtSV9MZkRiVkY1enlTMjAwX3E4WkFEeXpUMzdxSlQ1UVdCeG45UXc2bmNoQ0NHZVBJeTA5UHR0VkQ1Z0pkby1RMlplbmNfZw?oc=5",
-   "ts": "Tue, 08 Dec 2026 16:15:03 GMT"
+   "title": "Mark Carney Strengthens Majority as Trump Trade War Continues - Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTEZFdEhsbXBldkhvU1VXRjZjS2hsWDdfWnROVHFlaGQ2X2dpUFEyb2pnUVhfZkppQ0EzR3h0WkdBWGw0U2xJRzNCWW1pVzZJMVJkN1pyZlhrOVRVbUlZQmVRYUFZdF9YOVROSWFLamdFY2hmLWFGejRrRWNoRUhheEpFTjZhNXNS?oc=5",
+   "ts": "Tue, 08 Dec 2026 13:24:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy - MarketWatch",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbFd5a2J5M3I1WmZFMExLejhSYjVkLU10bkI0SFowNU1qUWpEem9NRmhfdUVUSlpmU3cyR01YeWFOZ0tBM0lkZzVpcktaZjlXMnVlTWhydkx0aERqSnZmTE5rcDl0QklmS01vdmdYM0NVM3pNalM1XzlpUm1nNUxaSFg5V3AzeW13clVrbE8zWEt1VG9jYTVnQXRiNC11eHhieXhXbkNoX1ZRQldFdkhGZHl5VGRMblVuNVA0b21QX0xpXzlQaWNsVWxrSkRiTzZDSlE?oc=5",
+   "ts": "Tue, 08 Dec 2026 19:43:00 GMT"
   },
   {
    "src": "gnews",
@@ -401,21 +413,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy - MarketWatch",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbFd5a2J5M3I1WmZFMExLejhSYjVkLU10bkI0SFowNU1qUWpEem9NRmhfdUVUSlpmU3cyR01YeWFOZ0tBM0lkZzVpcktaZjlXMnVlTWhydkx0aERqSnZmTE5rcDl0QklmS01vdmdYM0NVM3pNalM1XzlpUm1nNUxaSFg5V3AzeW13clVrbE8zWEt1VG9jYTVnQXRiNC11eHhieXhXbkNoX1ZRQldFdkhGZHl5VGRMblVuNVA0b21QX0xpXzlQaWNsVWxrSkRiTzZDSlE?oc=5",
-   "ts": "Tue, 08 Dec 2026 19:43:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Vietnam unveils plans for $920M Trump Tower amid high-stakes trade negotiations with US - KCRA",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMG00QjZpUzM4M2JHWEJZb3BZU0FENnRURFFmaTdvUlJfNnF4Z2YzVmNvdGZOUm9RRm9nT0w3WENOdU14NzZ2QjBSSG5FbVBQdUEtM3FRbkZrdUxGY0plei1TNWxPSEVaUm8yNG1HMFl6UmR6dm5LcVhDUS02NVdfZ1BUdURiVmJ6NFF5OEkwWUc?oc=5",
    "ts": "Tue, 08 Dec 2026 15:44:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
-   "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
   },
   {
    "src": "gnews",
@@ -431,15 +431,21 @@
   },
   {
    "src": "gnews",
-   "title": "Why Winning the AI Race Means Trump Losing His Trade War - Newsweek",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQSkZ1VTBCeGJjRUotMVBiZjNVOGhuSG9QbWtYOWJFMTF2bEkyQXFaWTlaNlNDS2J0LVdOVmVqOU9MdmNmbk91Q3RrZzB4a1VPLXJUVkYzTVlVM3ppOGdwOEE2ZkI5bkls?oc=5",
-   "ts": "Tue, 08 Dec 2026 17:55:00 GMT"
+   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
+   "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
   },
   {
    "src": "gnews",
    "title": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0lKak12X2hGSHRFenNLb3BJN0dIMjZvOGlDN0VZcF8xRm9QSUM4bE9nNDVtZHBhUW1XZVVuWTJILXlVSkhma18zN2V5X3NfQW5BR01fYVBKa0Q4Q1liNjMzNi1XYnoxcVFrR2JlQkpjX21haUQzOUFpampxZnFKREY0WXBmbWVZX2pMYnRSMmxoWWdOY3lUSDNhWQ?oc=5",
    "ts": "Mon, 07 Dec 2026 06:27:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Why Winning the AI Race Means Trump Losing His Trade War - Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQSkZ1VTBCeGJjRUotMVBiZjNVOGhuSG9QbWtYOWJFMTF2bEkyQXFaWTlaNlNDS2J0LVdOVmVqOU9MdmNmbk91Q3RrZzB4a1VPLXJUVkYzTVlVM3ppOGdwOEE2ZkI5bkls?oc=5",
+   "ts": "Tue, 08 Dec 2026 17:55:00 GMT"
   },
   {
    "src": "gnews",
@@ -452,12 +458,6 @@
    "title": "EU plans to curb reliance on China for critical supplies - Reuters",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdHZ6aVUxWG1MejFKNzQ3NzFJUHM5MnViWHpqUk1xZ0t4djRRVDdsdmxmOGxhRUFhZFZRdEJhWDF6aUlLSW9iWnpzVHo1bzdhdkdXZ3RPM1k5U05TTnUwcXBJTTdqU3lPQXJDX2hhUm92VHFrYWtNNl9oUTBFMFdxdWxDX1JoSEE0NUN1S2o5N0FkRTJXY0RnSTd3?oc=5",
    "ts": "Tue, 08 Dec 2026 07:10:26 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US Sen. Kim criticizes Trump's trade policy toward S. Korea, calls for stronger partnership - The Korea Herald",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9nWjBjczNfQ2taSzZxZmVTYjh0M0VnZHpYcmh3UHE0T2lDamFpaGdrNFlpMFh1M0dENmNqdF84T1c4dGZCN0NyUjlVM1RJWVVBMGxTTWhycw?oc=5",
-   "ts": "Wed, 09 Dec 2026 00:24:20 GMT"
   }
  ]
 }

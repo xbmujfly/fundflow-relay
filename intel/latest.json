@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T13:45:40Z",
+ "ts": "2026-12-09T14:00:46Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
   }
  },
  "items": [
@@ -389,15 +389,15 @@
   },
   {
    "src": "gnews",
-   "title": "US Agencies Issue China Business Advisory on Risks Arising from Recent State Council Decrees - Global Sanctions and Export Controls Blog",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb1h5LXdaZTVCNjdxRnpKVEwtNnd5Zi1BdjN4aG9yWk90UXMxeWZScmlfOGxvZEtwNl9mNzBvVHdZX21MZk1xdnlNeHk2MG4xM1Z6N2xSa0g4QV9OSExLRllRM05KWjQ3aUE0bGoxQTBadjdhXzRoVEpMZjRnOEg5UGlIMzdhMmZJU0JJeUE2bmU1QlhPOHlLaDd5dmQ3TTRieXNXeFVOOTFPVWNYQjZNcmxTNTFzNlZsdk9OdGN1MGpGVFZRZENPOEJ6WGxzQQ?oc=5",
-   "ts": "Tue, 08 Dec 2026 16:02:33 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
    "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US Agencies Issue China Business Advisory on Risks Arising from Recent State Council Decrees - Global Sanctions and Export Controls Blog",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb1h5LXdaZTVCNjdxRnpKVEwtNnd5Zi1BdjN4aG9yWk90UXMxeWZScmlfOGxvZEtwNl9mNzBvVHdZX21MZk1xdnlNeHk2MG4xM1Z6N2xSa0g4QV9OSExLRllRM05KWjQ3aUE0bGoxQTBadjdhXzRoVEpMZjRnOEg5UGlIMzdhMmZJU0JJeUE2bmU1QlhPOHlLaDd5dmQ3TTRieXNXeFVOOTFPVWNYQjZNcmxTNTFzNlZsdk9OdGN1MGpGVFZRZENPOEJ6WGxzQQ?oc=5",
+   "ts": "Tue, 08 Dec 2026 16:02:33 GMT"
   },
   {
    "src": "gnews",
@@ -419,12 +419,6 @@
   },
   {
    "src": "gnews",
-   "title": "China’s grip on food ingredient supply: How vulnerable is Europe? - FoodNavigator.com",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObGtCZE9PanR4YWhYaWx5Tnh0dC1hYktUM1NXX0NwaEZJSkVHZGdiZUROV1dqRTQ2YkNjVTBSdzYwODVHaGJyb0hMeGQ3LTdDb2JES2VlWkhtSV9MZkRiVkY1enlTMjAwX3E4WkFEeXpUMzdxSlQ1UVdCeG45UXc2bmNoQ0NHZVBJeTA5UHR0VkQ1Z0pkby1RMlplbmNfZw?oc=5",
-   "ts": "Tue, 08 Dec 2026 16:15:03 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "EU to target magnets, inverters as first step to cut reliance on China - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzZKem9tU19xdDEzSW03QWZQTWZhUG8xR09Xa0RPazlldHFCNWdfUmwwZ2M2dUdPWElWeXRteHE4bGN5RnJiWGYwM1lMNG9fSGxrV000RDdhVXBQOXBCelNhYnNqb0ZzQS12ZWJKWEZaTU9hQk5iODRxbzQ2NGRmZm9FUWViLS1JRzlPSnMteW41cllSQllxRU04aVZHaFhsX25UY2ZPN0loV2U1ZWNGbGRaNC1HSzdyTktjU2QwNm5EUQ?oc=5",
    "ts": "Wed, 09 Dec 2026 13:35:16 GMT"
@@ -434,6 +428,12 @@
    "title": "How to liberalise trade while surviving politically - Bruegel",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQm1HdWZnSjVOYTdKb2VPOUVwRmw2NWpaYTh0SHJ2RkFlWVlwM0xKQjZVY1p2LVVhNFVDWEdZNTJxdlpGT1FraGQ4a2tKbk91bmZINzBTQnVqalBYNEFvSW9feEN0R2lXR3FVSmxNa19qM2hkcVB3VEpTTy10ZDlKVThjUTdaNUFXSmpmcV93?oc=5",
    "ts": "Wed, 09 Dec 2026 08:26:10 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "EU Targets China and US With Robust New Trade Defense Powers - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWEt5dU14YVBaN0VOZjZjenBleXJHRWFoemVtdi00TXd5eTVCWWpQeXk0T1hhSlVxaEhxdnIwMGpobVVYZDk5cmFubGdTLUlfUXJlc2t5LVlFY01RX3E0ZVljMkpjYm9jODNIVUtrR3pDRWt2V1JWM29xRTI0alJySU5Xa21qc2ozZXE0ZW1DTWV4dVZDZ2ViSTRHb1VhemVvTU0wVnR2UjFEeXhmcURWcw?oc=5",
+   "ts": "Wed, 09 Dec 2026 13:33:40 GMT"
   },
   {
    "src": "gnews",

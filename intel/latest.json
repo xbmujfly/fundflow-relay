@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T10:15:36Z",
+ "ts": "2026-12-09T10:30:42Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -383,12 +383,6 @@
   },
   {
    "src": "gnews",
-   "title": "China’s Export Machine Roared On in November - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzZDZHV6YUJxRFlVWHVGbVoxZnlzMjFGbmd3RlJKbjVURHE1aVdsdlZiTEhlLWVVbzl0RHBYdkViYkl1MGt5cFRzTlJNNTFLTlV4UUctNzRwRFJ6WEJ0ODk5eVpPbUlzN2Zvc244c0JHZ2locXZCWDVfQnZFVS00aUpTZmVlcTJmNzFCTUhLdw?oc=5",
-   "ts": "Wed, 09 Dec 2026 08:44:43 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "EU reaches for economic heavy artillery as China trade fears mount - South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2N6cy1ZX3pyU015b09IclZXVzBYeE5qMXVPN2tnOE1oS2hXRXowUXlsdm9YSnp1Y016akwzdENNejFEQzFPci1ZaGpVaXFOWjF0cW5lNXBKZ2o3VUJEa0hSSVBpQlRWd2hjcG1kWC1TQXhucFpOTWhPSFlKckxFdXpMZGgwazJCb05hdm9qSHF0Q0wtOVZ4OExheEdYSXhjXzA3MFMzRWN2eGvSAasBQVVfeXFMTl83andLMXF1WFliYkVPRjZDQjNHUHgweUhOVlNwUmJYOG9UVWhxaWMtN01Ib2dzdkJwZWF3V2ZNbXZrVmo5dV9ndGVjS3hyZmg2Tmpmc3ZsUUZkUFF4blhaS0hidXpvSldYN3p2NnVPSFJkZUtzZG5CUFhXQ1l2allpM05JZkk3eGsyRVpHZldEV0Q4WENSRWJjTXhkUFJNa3dpcXIzMS1yeDBV?oc=5",
    "ts": "Tue, 08 Dec 2026 18:16:22 GMT"
@@ -452,6 +446,12 @@
    "title": "Brussels makes its move to rebalance trade with China - Euronews.com",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU0YyVy00YnE5dmNLcXdjd2NOSmNQMzRRRGphdDZhWm9PMUNkN0tyeHJkVEN4SUNZVGFyUDNFVDkxYVlYcVVLNG5yeDZaRGJSTmRsU2hyancyN3pRVHljMXM3RlEtM245VTVvUGRaZGVxY1FXaXBnV3VnUEVfazYzMURXR1JYa1ljekhUOWFDclhUbFk?oc=5",
    "ts": "Wed, 09 Dec 2026 07:30:25 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Poland’s Tusk Heads to Beijing as EU-China Trade Tensions Grow - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlNZT1JKQlFKOFpiZURHem5Rd3N4LUpwelRoV1dfcmdPMVkxak1aZTRHRUpYS0tIb2Z4b0d0SFRyOGM3YkI0ZFRxWE1QYkdneXcwN2tSemkxM0c5b0xGNFN3REpRaFJJeE85VThKbjg0Z2w1SDdhOGdVU3dOSUJOdWJQNG83emtYTmdmNVc1ZGpLc0otN2lsSmo3V3FDOFY5dVVBT1NlcWhia01fdmQ0UnAzVQ?oc=5",
+   "ts": "Mon, 07 Dec 2026 05:15:00 GMT"
   },
   {
    "src": "gnews",

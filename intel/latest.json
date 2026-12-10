@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-10T04:00:39Z",
+ "ts": "2026-12-10T04:15:39Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -347,15 +347,15 @@
   },
   {
    "src": "gnews",
-   "title": "EU arms itself with new powers in case of China trade war - Courthouse News Service",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRU5RV1ltdzVzWTlzVkdSNk1uT1hqZG94b0FpUXBxRXRPTkxaRld0UXhWR0U5TnFINnpNNksxb0tNYXB1ZlM0TkJsenBNQkM4cFNEZjBNbHRBU1NwUTBnVjB1QTZBcExjb1hPVVZialE3M29teURlUHM5LXFSSFFDdzBlLXVENFV2QktxcWprR1R6QQ?oc=5",
-   "ts": "Wed, 09 Dec 2026 19:21:53 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
    "ts": "Tue, 08 Dec 2026 07:25:20 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "EU arms itself with new powers in case of China trade war - Courthouse News Service",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRU5RV1ltdzVzWTlzVkdSNk1uT1hqZG94b0FpUXBxRXRPTkxaRld0UXhWR0U5TnFINnpNNksxb0tNYXB1ZlM0TkJsenBNQkM4cFNEZjBNbHRBU1NwUTBnVjB1QTZBcExjb1hPVVZialE3M29teURlUHM5LXFSSFFDdzBlLXVENFV2QktxcWprR1R6QQ?oc=5",
+   "ts": "Wed, 09 Dec 2026 19:21:53 GMT"
   },
   {
    "src": "gnews",
@@ -365,15 +365,15 @@
   },
   {
    "src": "gnews",
-   "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’ - The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWkZ6cDlaM2tZTkJ4S3RTeWRpdE5idUgybExnUzlRU1lmTUZybC13eGhyQnZpeVpOa1c5OEl0TEp0UlhtaVQ1U1ZVZzBFc0tpRWF1U3hDUTZaaFJ0M19xeEJYS0Jva19jbk00SHJjV2EtbUJrUDVwWEg3UG5WMENiY0tva2xHZ3c0dENsaEZqaXRmZE9BSnJRbkhrWFh2Mk1XZkl3M0w2anR4YjY3OXlUQUJqZGR1VWVUNXFIZ01Tc0hZcHdCTXc?oc=5",
-   "ts": "Thu, 10 Dec 2026 02:30:00 GMT"
+   "title": "Vietnam concludes US trade talks as Hanoi fast-tracks a Trump Tower project - AP News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnNNUVhYZnpsQ2lGaVNXcVNxb1doaWhVM1J6N2t3NjFLeFczNDItNXdqTUR1QTlpbXh1cWpKNHJyZWkzWXFJcXVMUnZXMGJoMlZ3RHpNUjREZ010TkV3amRLMEJaVFNKQ2dIbnZSSmFqakI4ZEVlYkg2TzVQbmtvR1ZoU09kUlBpMmxrT1pvS3pHTkxKTnc?oc=5",
+   "ts": "Wed, 09 Dec 2026 16:19:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "EU set to unveil ‘kill switch’ in case of trade war with China - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZGI1RldBRHY5TkhkbEJ0WlVqZ3RCYW1PNEhuQnZPOGxxV21vVERxYlkyVFliX1d3WGdOVGpicS1TdlZyRjBETFZFc3ltTnFMeGd0ZHV6emEyZWdDY0FrNUxTRG5qaHBwNlBuYTlQeVV4SG1UV0Q4M2hRVnczaDlFMWFIVGlYYUNqN2lRT2ZWWFJtYzdVUFlJOGVFVWJ6YXZlOWZF0gGoAUFVX3lxTFBZU2hhMmNnSjcxMFZDZG5rODRBSEN0N05qSlF1WWtOZG1pTWYyalpXZ05YVU1ZWkY3WXh6MkFUTnBrYVRYMjJhd28yX0laU1dNRFNhZ2tUZ0lzNlp5c0pWcVFjYllrYlY5TmZFXzIycVd4ZWNmekRMVldqMWJONTUxVXVxQmw0NnUxZ09GbW1SSk8yQVAyNHc5c1VnYVFZWWpuaENkclZGcQ?oc=5",
-   "ts": "Wed, 09 Dec 2026 04:46:58 GMT"
+   "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’ - The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWkZ6cDlaM2tZTkJ4S3RTeWRpdE5idUgybExnUzlRU1lmTUZybC13eGhyQnZpeVpOa1c5OEl0TEp0UlhtaVQ1U1ZVZzBFc0tpRWF1U3hDUTZaaFJ0M19xeEJYS0Jva19jbk00SHJjV2EtbUJrUDVwWEg3UG5WMENiY0tva2xHZ3c0dENsaEZqaXRmZE9BSnJRbkhrWFh2Mk1XZkl3M0w2anR4YjY3OXlUQUJqZGR1VWVUNXFIZ01Tc0hZcHdCTXc?oc=5",
+   "ts": "Thu, 10 Dec 2026 02:30:00 GMT"
   },
   {
    "src": "gnews",
@@ -383,9 +383,9 @@
   },
   {
    "src": "gnews",
-   "title": "Vietnam concludes US trade talks as Hanoi fast-tracks a Trump Tower project - AP News",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnNNUVhYZnpsQ2lGaVNXcVNxb1doaWhVM1J6N2t3NjFLeFczNDItNXdqTUR1QTlpbXh1cWpKNHJyZWkzWXFJcXVMUnZXMGJoMlZ3RHpNUjREZ010TkV3amRLMEJaVFNKQ2dIbnZSSmFqakI4ZEVlYkg2TzVQbmtvR1ZoU09kUlBpMmxrT1pvS3pHTkxKTnc?oc=5",
-   "ts": "Wed, 09 Dec 2026 16:19:00 GMT"
+   "title": "EU set to unveil ‘kill switch’ in case of trade war with China - Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZGI1RldBRHY5TkhkbEJ0WlVqZ3RCYW1PNEhuQnZPOGxxV21vVERxYlkyVFliX1d3WGdOVGpicS1TdlZyRjBETFZFc3ltTnFMeGd0ZHV6emEyZWdDY0FrNUxTRG5qaHBwNlBuYTlQeVV4SG1UV0Q4M2hRVnczaDlFMWFIVGlYYUNqN2lRT2ZWWFJtYzdVUFlJOGVFVWJ6YXZlOWZF0gGoAUFVX3lxTFBZU2hhMmNnSjcxMFZDZG5rODRBSEN0N05qSlF1WWtOZG1pTWYyalpXZ05YVU1ZWkY3WXh6MkFUTnBrYVRYMjJhd28yX0laU1dNRFNhZ2tUZ0lzNlp5c0pWcVFjYllrYlY5TmZFXzIycVd4ZWNmekRMVldqMWJONTUxVXVxQmw0NnUxZ09GbW1SSk8yQVAyNHc5c1VnYVFZWWpuaENkclZGcQ?oc=5",
+   "ts": "Wed, 09 Dec 2026 04:46:58 GMT"
   },
   {
    "src": "gnews",

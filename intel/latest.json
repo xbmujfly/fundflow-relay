@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-10T14:31:06Z",
+ "ts": "2026-12-10T14:46:03Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -359,9 +359,9 @@
   },
   {
    "src": "gnews",
-   "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
-   "ts": "Tue, 08 Dec 2026 02:44:00 GMT"
+   "title": "China says it will aim for more balanced trade, as another Trump-Xi meet looms - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd3NLclB3cEFuc1RUbnN6UFNibVdQNzl0Z3dHODJUQkVYS2RubnFUanV3ZW1yenRSbDNicEg5bE9laDFkSlMxdWg0SzhVQkRSZzFHWjdlQ1kxaERxZXhjVlIyN3l4OGlMc05qQk51cjBlZ3k1YV9PWnpYVG1IVlZ2Y0gxR2s1WTJJVlhEdDJTblJVZDY1WTBYOHpqcHBDc09LSVV0d3dRT0gtaS1hU043V1NmWERfQ3B3N1E?oc=5",
+   "ts": "Thu, 10 Dec 2026 13:37:43 GMT"
   },
   {
    "src": "gnews",
@@ -419,15 +419,21 @@
   },
   {
    "src": "gnews",
+   "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - Newsday",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81d2RrR20yaU1oZ1NfQjNwOHVpUGdIUFMtOGRCamFPTGpnLXpXVDVxRzBuMVNQM3FCMzBzMXRMdEhNUUtsZzMyaEdaMzRfb2ZMU084NGl6WlU5dVhqaEU4ZWpJRmVqUl9mal82N1Z4ak1QV0ZIZ1MwVA?oc=5",
+   "ts": "Thu, 10 Dec 2026 14:41:45 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Senior member of Trump administration doesn't anticipate Canada-U.S. trade deal before 2027 - CBC",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS3pBR0NPSFVtVkNmWWpRX2R5ZGwyRXBmX3p0Tmt1WFFoNnZRcVdKNDRiWTdqZmJkZExLNHZkTEZQUTlHRTFZYmlXZ05HbTRqYW1DeEhVZTM5UVYwYm5kbnZGVGdyUHNnRmEtQWdvNGZnTkhianBMc0pkNERUSnczUzJwb3lVSVZBb0IxX2ZfMFhWQ1ZrcGNXVzVlTFFUVGhyUU1JQkxoVzRRUjct?oc=5",
    "ts": "Thu, 10 Dec 2026 01:19:05 GMT"
   },
   {
    "src": "gnews",
-   "title": "Americans have rebuked Donald Trump’s tariffs, Australian trade minister says - Politico",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON3pOLWJRRDZaeDlJQmt4QkdUZEdzQzNnTjBYWV9zeHJsWmkybU80VlBuSWFmSGE1Q2ItRldzakE5MlY0TzlzeVdwY05oZHAyQnM2OUVqel9SeFRuNXpoWGZEaG9BNXFhbmVScXc4bmE5WTJUWkg0OXZpU2NwQXhtY0pxZjNXU0s3TXpGNGdxbnVuT0NKS0tMWVpvV21PY09ZLXpfNVRPSks0c0JBUF81QlM4eG1YTkttY2E0dGd6U21DM2M?oc=5",
-   "ts": "Mon, 07 Dec 2026 12:11:00 GMT"
+   "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
+   "ts": "Tue, 08 Dec 2026 02:44:00 GMT"
   },
   {
    "src": "gnews",
@@ -446,12 +452,6 @@
    "title": "Trade surplus momentum: why China’s yuan has further to run in 2027 - South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONU53ZnQ3Q3kxeFdYS0Y3ZHpCYmotVW8xZllJS09MTF9tWURoeTRrRklRSXpLNHpRS3NoOHVxdUtvWk9MbHF3TVhoYlZQZkY1b1dJV0hnS2RfM2R5aDVyclhEQTRZelhjUFplWTJlbzhxZUMxd0U0MDN3Vkt4VW45anM1NTdMUlVzTDZFZkhmYUdraEdxSmdERXg4dXVnS2tGd09rWkpDTDU2MjQzMmZxZ09xWG5TcnYzU0tmS3lLVS1UeTlVUDY3aWRTcW1rN0Q5OFU1OVNiMNIB1wFBVV95cUxPQUlOcHJCT2NQTXZndk8zQzhIWksxaGJTZlpKZmVHRExDaTBJTVpqNW9raThyTDhycWJuYVdmYVZ3YmpJOUhzYklGcTY4aGtCdnpXUlVUczg5Vk92RXJ5Y2ZTMDAxQXRfcVEwSmJxaF9BNFFPaFR0LUtfWWJSUnlfcms0SlZaTGFSU3ZhNFBHUzNxUlRJSG1TOVFtTURIOUI3b3R6T08wRGt6WjktNXVBZ3pEWnNzbmU3SVZ3dEtKSnRuZUJvWHIzN0VFOFhLWEZGVVVEa3ptYw?oc=5",
    "ts": "Thu, 10 Dec 2026 13:00:07 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China Trade Surplus Swells Closer to Record Despite Import Surge - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV25leklid3hSUVF2aXhNMmhzY292M3VQbE84MXhvZ0pWVnEwdndxUDVSS3VRNW5kaDZ6R0RTM3Q1MGJzZ2F5eVVBeUwyMU41SU8wU19HVjRSLXBuU3F1VEhvTmVUazZIaW1GbFdCR2xyakVRZnJuM1dySXVwM1JVUVVPaWpXdDdSZ1pid1dCRUhiTHBSR1k3RFRoLXVhNGNZcjRHWm5jOW4zY3VHa0N4NnVIMFN4QQ?oc=5",
-   "ts": "Tue, 08 Dec 2026 05:06:00 GMT"
   },
   {
    "src": "gnews",

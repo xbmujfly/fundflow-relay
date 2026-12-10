@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-10T00:15:41Z",
+ "ts": "2026-12-10T00:30:46Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -341,6 +341,12 @@
   },
   {
    "src": "gnews",
+   "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rQmRuMXpaNGF2RS1aMDJLRVk2b1VMU3FVNTItVkJBa2hUdFU2STJBd2J0NVlPT3dpOUMwMlNLZ2dJRkpvaTU3N05mTzE5RW9nSXk0YUZOZUcxTFZsMlowNnc2NmdQNmNlUFNmSzU3SdIBdEFVX3lxTFBIa3haUHFSVFlpT2hmVDB1TnoxRThiTDdYNWFIT1ZXU0RrczRRM01TMjljNUN3aVk3ZHU3UXJ2bm50RVhJcnFaVjJTVHNhUzU1WE54Vi1Ud0ZWMl9zb2hKeHQ2RVJNeVZKYXZsVlJkUGpJZWF6?oc=5",
+   "ts": "Thu, 10 Dec 2026 00:10:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "EU arms itself with new powers in case of China trade war - Courthouse News Service",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd3hiRm9KV0ZyN3F6Yjhlblg5N1BIdmRYUm5mZTFRVFhDRHdfMjJYNkl3Q3FnVnE0WmN1YjhrMU1WUThOTVJEX3lDRVIwemRPM2c4VVNzV2lFMHBCNEhOcVZUNjBfWTN0bkRDaklhNXI3bmlUcWlCLVZUUW1QQU5Wd0ltdkdESGxKODRreU9mSzg0VDQ?oc=5",
    "ts": "Wed, 09 Dec 2026 19:21:53 GMT"
@@ -377,12 +383,6 @@
   },
   {
    "src": "gnews",
-   "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rQmRuMXpaNGF2RS1aMDJLRVk2b1VMU3FVNTItVkJBa2hUdFU2STJBd2J0NVlPT3dpOUMwMlNLZ2dJRkpvaTU3N05mTzE5RW9nSXk0YUZOZUcxTFZsMlowNnc2NmdQNmNlUFNmSzU3SQ?oc=5",
-   "ts": "Thu, 10 Dec 2026 00:10:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’ - The Guardian",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWkZ6cDlaM2tZTkJ4S3RTeWRpdE5idUgybExnUzlRU1lmTUZybC13eGhyQnZpeVpOa1c5OEl0TEp0UlhtaVQ1U1ZVZzBFc0tpRWF1U3hDUTZaaFJ0M19xeEJYS0Jva19jbk00SHJjV2EtbUJrUDVwWEg3UG5WMENiY0tva2xHZ3c0dENsaEZqaXRmZE9BSnJRbkhrWFh2Mk1XZkl3M0w2anR4YjY3OXlUQUJqZGR1VWVUNXFIZ01Tc0hZcHdCTXc?oc=5",
    "ts": "Wed, 09 Dec 2026 23:27:00 GMT"
@@ -401,12 +401,6 @@
   },
   {
    "src": "gnews",
-   "title": "Trade Wars Accelerate the Eclipse of Modern Economic Growth - China-US Focus",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU2hyR2NrMlVPVlBxYlBnTnE4bk9RdUdQeHkycDVhdm1Ud214bThOZzZFVXk5X2cxU1FJVEdKNFlYN0k4RHQ5M3lXc1lIRlJsY0oxeGIzU1ctWVBVaHR1Mk9jdlFfUm5MYS1YSktMd2VTdDlFM3VfSnFURHU5UGxZM3RIWlRBS1YzNVJmeFVOc1RDVi1ITHdaNVZyX1VJTEl4cUlERnA5RQ?oc=5",
-   "ts": "Wed, 09 Dec 2026 09:53:54 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
    "ts": "Tue, 08 Dec 2026 06:30:00 GMT"
@@ -416,6 +410,18 @@
    "title": "Europe Tonight: EU unveils China trade shield as Russian oil sneaks past sanctions - Euronews.com",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52M05JZ1VUeUJoLVpYajB4SzV1Y3daVldTazMxSG03eGowemhCZTkya1puR0F1bFdqczJaSTdXMy1xc2VrcU1wRWFHSHVENDgwVXBSa0Fnb0NMT1ZIVkF3QUVGbG05V3luZWVyekxMaW55SkxCX1VqNGFzSQ?oc=5",
    "ts": "Wed, 09 Dec 2026 17:02:44 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trade Wars Accelerate the Eclipse of Modern Economic Growth - China-US Focus",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU2hyR2NrMlVPVlBxYlBnTnE4bk9RdUdQeHkycDVhdm1Ud214bThOZzZFVXk5X2cxU1FJVEdKNFlYN0k4RHQ5M3lXc1lIRlJsY0oxeGIzU1ctWVBVaHR1Mk9jdlFfUm5MYS1YSktMd2VTdDlFM3VfSnFURHU5UGxZM3RIWlRBS1YzNVJmeFVOc1RDVi1ITHdaNVZyX1VJTEl4cUlERnA5RQ?oc=5",
+   "ts": "Wed, 09 Dec 2026 09:53:54 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US Agencies Issue China Business Advisory on Risks Arising from Recent State Council Decrees - Global Sanctions and Export Controls Blog",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb1h5LXdaZTVCNjdxRnpKVEwtNnd5Zi1BdjN4aG9yWk90UXMxeWZScmlfOGxvZEtwNl9mNzBvVHdZX21MZk1xdnlNeHk2MG4xM1Z6N2xSa0g4QV9OSExLRllRM05KWjQ3aUE0bGoxQTBadjdhXzRoVEpMZjRnOEg5UGlIMzdhMmZJU0JJeUE2bmU1QlhPOHlLaDd5dmQ3TTRieXNXeFVOOTFPVWNYQjZNcmxTNTFzNlZsdk9OdGN1MGpGVFZRZENPOEJ6WGxzQQ?oc=5",
+   "ts": "Tue, 08 Dec 2026 16:02:33 GMT"
   },
   {
    "src": "gnews",
@@ -440,12 +446,6 @@
    "title": "EU Targets China and US With Robust New Trade Defense Powers - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWEt5dU14YVBaN0VOZjZjenBleXJHRWFoemVtdi00TXd5eTVCWWpQeXk0T1hhSlVxaEhxdnIwMGpobVVYZDk5cmFubGdTLUlfUXJlc2t5LVlFY01RX3E0ZVljMkpjYm9jODNIVUtrR3pDRWt2V1JWM29xRTI0alJySU5Xa21qc2ozZXE0ZW1DTWV4dVZDZ2ViSTRHb1VhemVvTU0wVnR2UjFEeXhmcURWcw?oc=5",
    "ts": "Wed, 09 Dec 2026 14:24:28 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Vietnam concludes US trade talks as Hanoi fast-tracks a Trump Tower project - AP News",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnNNUVhYZnpsQ2lGaVNXcVNxb1doaWhVM1J6N2t3NjFLeFczNDItNXdqTUR1QTlpbXh1cWpKNHJyZWkzWXFJcXVMUnZXMGJoMlZ3RHpNUjREZ010TkV3amRLMEJaVFNKQ2dIbnZSSmFqakI4ZEVlYkg2TzVQbmtvR1ZoU09kUlBpMmxrT1pvS3pHTkxKTnc?oc=5",
-   "ts": "Wed, 09 Dec 2026 16:19:00 GMT"
   },
   {
    "src": "gnews",

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-10T08:00:43Z",
+ "ts": "2026-12-10T08:15:37Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -371,6 +371,12 @@
   },
   {
    "src": "gnews",
+   "title": "A fix for Trump’s trade agenda: Fair Trade for Working Families - Resilience",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQODI0eGtudmRWVmJYdEF2aTJtWTAwWDNZNURPdVVpQmJjVEFXVmlObnRzdlJRM0s0LVhrLVVuTDR3YXkzZ295cXdXYUdHc3hBbmoxYlEtekVPa1FqeDd5RVZSWUZkOFJHcU5Pc0xGRl9HRXE2Zm5JZS1hNi1HclBBNTdlVzF0NXMwb2M3ZGZpcDB6RkU2dThfM2FLUEFPRWkzWUxKNjh4Q1A5alhZ?oc=5",
+   "ts": "Thu, 10 Dec 2026 08:05:10 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
    "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
@@ -380,12 +386,6 @@
    "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’ - The Guardian",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWkZ6cDlaM2tZTkJ4S3RTeWRpdE5idUgybExnUzlRU1lmTUZybC13eGhyQnZpeVpOa1c5OEl0TEp0UlhtaVQ1U1ZVZzBFc0tpRWF1U3hDUTZaaFJ0M19xeEJYS0Jva19jbk00SHJjV2EtbUJrUDVwWEg3UG5WMENiY0tva2xHZ3c0dENsaEZqaXRmZE9BSnJRbkhrWFh2Mk1XZkl3M0w2anR4YjY3OXlUQUJqZGR1VWVUNXFIZ01Tc0hZcHdCTXc?oc=5",
    "ts": "Thu, 10 Dec 2026 02:30:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "EU targets China and U.S. with robust new trade defense powers - The Japan Times",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWkZUSTFBc3dqclZwQUtEbVpxWG5kVmFzQ3pUZjZhTXVuUFgySWFxNE9XVVNXOTViOGg4RzNxdmdLcWlPa1VTLXJVdGlXTUJvTDJnalRYX3ZQUGR1cEUtRTkzNVFhRTJ4a1pEbWV4QlczelMyNFRCb3JpZU8zN3VPTA?oc=5",
-   "ts": "Thu, 10 Dec 2026 01:51:00 GMT"
   },
   {
    "src": "gnews",
@@ -413,9 +413,9 @@
   },
   {
    "src": "gnews",
-   "title": "Europe Tonight: EU unveils China trade shield as Russian oil sneaks past sanctions - Euronews.com",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52M05JZ1VUeUJoLVpYajB4SzV1Y3daVldTazMxSG03eGowemhCZTkya1puR0F1bFdqczJaSTdXMy1xc2VrcU1wRWFHSHVENDgwVXBSa0Fnb0NMT1ZIVkF3QUVGbG05V3luZWVyekxMaW55SkxCX1VqNGFzSQ?oc=5",
-   "ts": "Wed, 09 Dec 2026 17:02:44 GMT"
+   "title": "EU arms itself with new powers in case of China trade war - Canadian Affairs",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLW9zRlJ5OWZGYUN4anBKeXFadnhGaUo2QTNyN0VxTnBxQ0RNaGFUd2ZUS0szZ0l1WGxKZXZJZm5hUDJ6andxWFA1N1ZQMWVJWUNYUW1ndXE4cUhDRk94Z0pjb2hBZGNnNVprM1BoaGRPeTNuS2hHUmxGOHpwUjRKV0pGdFl1S0JNSlZIYXdLZ3dzclVoaDVyYWIwR01ldXdQVjJHYQ?oc=5",
+   "ts": "Thu, 10 Dec 2026 08:00:00 GMT"
   },
   {
    "src": "gnews",

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-10T00:45:55Z",
+ "ts": "2026-12-10T01:00:44Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -370,12 +371,6 @@
   },
   {
    "src": "gnews",
-   "title": "In the News: Tariff Refunds, Carbon Tax, Transshipment - Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOTRWRHhGYUZockVCZ3ptdGt0MmgweWZTc0NiYjdqSkFXdTVQc3BZQmhscTlMNUJmOHkyVkdyTlFrcmNHWktBd3BNSDQ0b1FwWk9iLVFBT0k2UUVXeGJXazVNTkNsd09RNE8xTzlURDBhRWgxb25YRUJNb3NfWmZyMndrbEpNcTJ2N3ZTNEhGOEJfcGVkUEFUVV9lSUthU1ExS1doeUVOYWU1aGMyUWR6U0hDRERjcGk5RDZXVVktQ0I?oc=5",
-   "ts": "Wed, 09 Dec 2026 20:20:53 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Senior member of Trump administration doesn't anticipate Canada-U.S. trade deal before 2027 - CBC",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS3pBR0NPSFVtVkNmWWpRX2R5ZGwyRXBmX3p0Tmt1WFFoNnZRcVdKNDRiWTdqZmJkZExLNHZkTEZQUTlHRTFZYmlXZ05HbTRqYW1DeEhVZTM5UVYwYm5kbnZGVGdyUHNnRmEtQWdvNGZnTkhianBMc0pkNERUSnczUzJwb3lVSVZBb0IxX2ZfMFhWQ1ZrcGNXVzVlTFFUVGhyUU1JQkxoVzRRUjct?oc=5",
    "ts": "Wed, 09 Dec 2026 23:56:07 GMT"
@@ -388,15 +383,15 @@
   },
   {
    "src": "gnews",
-   "title": "EU Chiefs Plan to Meet China’s Xi at G20 as Trade Tensions Grow - Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDdhTTF5OFJPMnZJbmlfUFh5YWZiT09XWkNySmxIMW53bkVCTmRodHRPSGQzV042UXVfdnhjUUVqN2ZSNXFXNlhhVnFGQUI0TnlMaWFvbW82dFBRWFZ6Qm1vS2F6dDF4YWM3WElHUThzSF9nRHBnd2NsblFwTlIyTzJXdFlVVDJVTnJickQ5Q3dTcmZidnE2LTNTcTRVVkZEa3RrcUNOVkdIYWw4MXI1TWNBWjU?oc=5",
-   "ts": "Wed, 09 Dec 2026 13:45:25 GMT"
+   "title": "Vietnam concludes US trade talks as Hanoi fast-tracks a Trump Tower project - AP News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnNNUVhYZnpsQ2lGaVNXcVNxb1doaWhVM1J6N2t3NjFLeFczNDItNXdqTUR1QTlpbXh1cWpKNHJyZWkzWXFJcXVMUnZXMGJoMlZ3RHpNUjREZ010TkV3amRLMEJaVFNKQ2dIbnZSSmFqakI4ZEVlYkg2TzVQbmtvR1ZoU09kUlBpMmxrT1pvS3pHTkxKTnc?oc=5",
+   "ts": "Wed, 09 Dec 2026 16:19:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
-   "ts": "Tue, 08 Dec 2026 06:30:00 GMT"
+   "title": "EU Chiefs Plan to Meet China’s Xi at G20 as Trade Tensions Grow - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDdhTTF5OFJPMnZJbmlfUFh5YWZiT09XWkNySmxIMW53bkVCTmRodHRPSGQzV042UXVfdnhjUUVqN2ZSNXFXNlhhVnFGQUI0TnlMaWFvbW82dFBRWFZ6Qm1vS2F6dDF4YWM3WElHUThzSF9nRHBnd2NsblFwTlIyTzJXdFlVVDJVTnJickQ5Q3dTcmZidnE2LTNTcTRVVkZEa3RrcUNOVkdIYWw4MXI1TWNBWjU?oc=5",
+   "ts": "Wed, 09 Dec 2026 13:45:25 GMT"
   },
   {
    "src": "gnews",
@@ -412,15 +407,21 @@
   },
   {
    "src": "gnews",
-   "title": "EU Arms Itself With New Powers In Case Of China Trade War - Barron's",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWThaeTBuY0ttcDIwVTdvUDYybFJnY1hrRDVRUVQ2ampNeEZVWW1ENkNwUGx6LURhOFZvdkZaZC1NTEY0b0FjZkQ3VU9jY05vM3A1WkJVcWIxM3VtWWZndXE3dkdlcW9SU2Zsb1BaYXlnUVVnZkpUX3RoRTJrOWl6eHVhTThObm9Sdmp6MjZpcmJYS05Eenl4dV9OcFcydw?oc=5",
-   "ts": "Wed, 09 Dec 2026 10:28:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Europe Tonight: EU unveils China trade shield as Russian oil sneaks past sanctions - Euronews.com",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52M05JZ1VUeUJoLVpYajB4SzV1Y3daVldTazMxSG03eGowemhCZTkya1puR0F1bFdqczJaSTdXMy1xc2VrcU1wRWFHSHVENDgwVXBSa0Fnb0NMT1ZIVkF3QUVGbG05V3luZWVyekxMaW55SkxCX1VqNGFzSQ?oc=5",
    "ts": "Wed, 09 Dec 2026 17:02:44 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "On the political economy of trade liberalisation: tariff versus non-tariff measures - Bruegel",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUtna3dVNzJqZzU0R0hLT0Z1UU9xekZZZkVwa1Y2eXRFSTFSRm5rM0hnY3AtcnZoazJlajRfQWZHSm9iaWZCVl9Obkl6UERWX3BHczRWRDNXaUJhY2Ywd20yQnBGeDU4WmJSeG9KRUlZcmdLRHJOdl9EOTVabm9CR01NU3R6dFBhbTR2eE02VnpQSHBFZFJvcEY0WFctYVltM0R4YXRGYTUySVhtbXNV?oc=5",
+   "ts": "Wed, 09 Dec 2026 08:26:10 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "EU Arms Itself With New Powers In Case Of China Trade War - Barron's",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWThaeTBuY0ttcDIwVTdvUDYybFJnY1hrRDVRUVQ2ampNeEZVWW1ENkNwUGx6LURhOFZvdkZaZC1NTEY0b0FjZkQ3VU9jY05vM3A1WkJVcWIxM3VtWWZndXE3dkdlcW9SU2Zsb1BaYXlnUVVnZkpUX3RoRTJrOWl6eHVhTThObm9Sdmp6MjZpcmJYS05Eenl4dV9OcFcydw?oc=5",
+   "ts": "Wed, 09 Dec 2026 10:28:00 GMT"
   },
   {
    "src": "gnews",
@@ -442,9 +443,9 @@
   },
   {
    "src": "gnews",
-   "title": "Vietnam concludes US trade talks as Hanoi fast-tracks a Trump Tower project - AP News",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnNNUVhYZnpsQ2lGaVNXcVNxb1doaWhVM1J6N2t3NjFLeFczNDItNXdqTUR1QTlpbXh1cWpKNHJyZWkzWXFJcXVMUnZXMGJoMlZ3RHpNUjREZ010TkV3amRLMEJaVFNKQ2dIbnZSSmFqakI4ZEVlYkg2TzVQbmtvR1ZoU09kUlBpMmxrT1pvS3pHTkxKTnc?oc=5",
-   "ts": "Wed, 09 Dec 2026 16:19:00 GMT"
+   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
+   "ts": "Tue, 08 Dec 2026 06:30:00 GMT"
   },
   {
    "src": "gnews",
@@ -457,126 +458,6 @@
    "title": "Poland's Tusk raises Ukraine, trade with China's Xi in Beijing talks - Reuters",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGtlMG9yQlNOWW5uTS1qS3FCRkEtZFlfOTdjZVhGUGRVa3dfclhNT3Q4M3RSQ3NlSHNSVjZ6NWNtX2dOMUo5bV9LVW1rcjY0Q0NzNTVtanVpVFplNkw2YXhXS3p1OHZzdnN0MXVWZWRYZ0N4QWU2TUtOUnpEaEN4cUdIaGQxcW1PQXZqODhlczlkU0xXdjV3dnhvd1V3bVhKaDZiMDg0dUdPVnVOYjkw?oc=5",
    "ts": "Tue, 08 Dec 2026 16:27:32 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "What Next for Mortgage Rates in 2027 After Latest Fed Hike ? | Homes",
-   "url": "https://homenewshere.com/national/homes/article_8364361c-4ea1-5cf9-b12f-83ff512677ea.html",
-   "ts": "20261209T234500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US House votes to avert government shutdown",
-   "url": "https://www.centralwesterndaily.com.au/story/9406498/us-house-votes-to-avert-government-shutdown/",
-   "ts": "20261209T234500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Refilling the Strategic Petroleum Reserves Should Be a Priority",
-   "url": "https://hotair.com/tree-hugging-sister/2026/12/09/refilling-the-strategic-petroleum-reserves-should-be-a-priority-n3821759",
-   "ts": "20261209T234500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Почему Трамп готов оставить Киев без оружия и разведки из - за спора с Конгрессом",
-   "url": "https://www.pnp.ru/politics/pochemu-tramp-gotov-ostavit-kiev-bez-oruzhiya-i-razvedki-iz-za-spora-s-kongressom.html",
-   "ts": "20261209T234500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Missouri lawsuit claims a fertilizer industry cartel is driving up farm and food costs",
-   "url": "http://www.dailyadvance.com/news/national/missouri-lawsuit-claims-a-fertilizer-industry-cartel-is-driving-up-farm-and-food-costs/article_847eab5e-33ea-5d75-b2ab-3785849fabea.html",
-   "ts": "20261209T234500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "How Trump major actions in 2026 reshaped America relationship to the world",
-   "url": "https://www.redriverradio.org/2026-12-09/how-trumps-major-actions-in-2026-reshaped-americas-relationship-to-the-world",
-   "ts": "20261209T234500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Трамп и подкастер Роган убеждали Конгресс спасти коноплю :: Новости дня / ВЗГЛЯД",
-   "url": "https://vz.ru/news/2026/12/10/1486858.html",
-   "ts": "20261209T234500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Fed Raises Rates Amid Inflation Concerns | KFYR 550 AM / 99 . 7 FM",
-   "url": "https://kfyr.iheart.com/content/2026-12-09-fed-raises-rates-amid-inflation-concerns/",
-   "ts": "20261209T234500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Fed Ends 2026 With Rate Hike and Signals Two More Increases for 2027",
-   "url": "https://commercialobserver.com/2026/12/fed-interest-rate-hike-kevin-warsh-trump/",
-   "ts": "20261209T234500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Бюджет США до березня 2027 - загроза шатдауну",
-   "url": "https://zn.ua/ukr/usa/344-holosi-za-palata-predstavnikiv-dala-urjadu-ssha-hroshi-do-19-bereznja.html",
-   "ts": "20261209T234500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Obama Urges Democrats To End Senate Filibuster",
-   "url": "https://powertalk967.iheart.com/content/2026-12-09-obama-urges-democrats-to-end-senate-filibuster/",
-   "ts": "20261209T234500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Federal Ban On THC Products Takes Effect Friday",
-   "url": "https://590kqnt.iheart.com/content/2026-12-09-federal-ban-on-thc-products-takes-effect-friday/",
-   "ts": "20261209T234500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Obama Urges Democrats To End Senate Filibuster",
-   "url": "https://kfiam640.iheart.com/content/2026-12-09-obama-urges-democrats-to-end-senate-filibuster/",
-   "ts": "20261209T234500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "NTD Evening News Full Broadcast ( Dec . 9 ) ",
-   "url": "https://www.theepochtimes.com/epochtv/ntd-evening-news-full-broadcast-dec-9-4-post-6134857",
-   "ts": "20261209T234500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Sri Lanka Quiet Drift towards the US and Israel – Sri Lanka Guardian",
-   "url": "https://slguardian.org/sri-lankas-quiet-drift-towards-the-us-and-israel/",
-   "ts": "20261209T234500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Rubio uderza w Zełenskiego po jego słowach o Trumpie . „ Wyraz niewdzięczności  ",
-   "url": "https://wiadomosci.radiozet.pl/polityka/rubio-uderza-w-zelenskiego-po-jego-slowach-o-trumpie-wyraz-niewdziecznosci",
-   "ts": "20261209T234500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US to  re - engage  over Chagos in new year in bid to resolve dispute , says Rubio",
-   "url": "https://www.gazetteseries.co.uk/news/national/26804826.us-re-engage-chagos-new-year-bid-resolve-dispute-says-rubio/",
-   "ts": "20261209T234500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Rubio denies asking NSC for report on adversaries using influencer show clips",
-   "url": "https://ktxs.com/news/nation-world/rubio-denies-asking-nsc-for-report-on-adversaries-using-carlson-kelly-owens-show-clips-alex-jones-nick-fuentes-russia-china-iran-qatar-israel-trump-rrt",
-   "ts": "20261209T234500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Crypto could soon be in your 401 ( k ) under this new Labor Department rule change",
-   "url": "https://www.aol.com/articles/crypto-could-soon-401-k-225141000.html",
-   "ts": "20261209T234500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US to test space weapon in 2027",
-   "url": "https://news.az/news/us-to-test-space-weapon-in-2027",
-   "ts": "20261209T234500Z"
   }
  ]
 }

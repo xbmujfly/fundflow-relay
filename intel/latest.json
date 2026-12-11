@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T14:46:11Z",
+ "ts": "2026-12-11T15:01:18Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -341,7 +341,7 @@
   },
   {
    "src": "gnews",
-   "title": "Trump Says US Will Extend Its Trade Truce With China - Bloomberg",
+   "title": "Trump Says US Will Extend Its Trade Truce With China - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
    "ts": "Thu, 10 Dec 2026 22:44:15 GMT"
   },
@@ -407,6 +407,12 @@
   },
   {
    "src": "gnews",
+   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
+   "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump says he will extend U.S.-China trade truce - Upper Michigan's Source",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX1Y3SlI5a251QUlvT3FhQUVWdlczQm80aE4tNnBTZThEcWhxRDBLczZTaWNhT0s0c3dIZWRsUWxLWThpSlJhTzNfTUYxcE5oYnNmQVpqV1pzdTBPMjI4MHI2UW5wWHpRa0dPQnQ3TGRmOVBDQTUzTmRzQTdhZ0oteFA5UWZHMkljSXRrTUVoVVVDNXFSSmE4Q3dSb9IBrwFBVV95cUxNNXVMMEh5MXl4WDJJSWRvNnNqeWZMMWNzVlJMbmpuVFl3eUt1bUZFdlEyUVRzcEtYTW1tTzB6VkpENzZZOEpxSFBTTkowaUdIMVVNRzU1TlNxbVpHSVFiSktFQ1BydE8yWHNpRVFPNklkVllId09lcGRGaFJZN1phcWM1MjV2blpjemJjd1ZnZnNWT0xEQUVmOFFvWjA0cnVXNFFTcEVmZDdHS0xSdmYw?oc=5",
    "ts": "Thu, 10 Dec 2026 22:23:00 GMT"
@@ -425,15 +431,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump-Xi Trade Truce: Tech Conflict Puts American Farm Exports at Risk - AgroLatam",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWXZZSEZmSnhMRk5UbmF4WnJHcHo3T244d3h4akpNdHRUOTVVM0ltTHZQdDIxeERPc3lBNXk1Wkl2X0RoVDZ2TGQ1VUpKa0xqUlA1RGdoZ1Y3MHppcWlkZThsYS15bUhGWHJjMGtjS0NUUnlNb190aEtfQ1EtSTdPc2drUGZvTjVKczZiLVdsc0c4U2pSeGxsMGNXSmVITW01WDlzOFdaQTg?oc=5",
-   "ts": "Fri, 11 Dec 2026 12:45:10 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump Says US Will Extend China Trade Truce Ahead of Xi Jinping G20 Meeting in Miami: how 5 outlets framed it - NewsCord",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcUhDQTNPTjhwM25zajJVXzJkaGZwM2FYYkUzemhOS0JmV2ptMHY4eXY3V3VwbFFHVzZDTFhhTThrUHdOVHpPY3BIdWpOem9VRElFYkJXczdqVjJwanlxa2Z3dVdLeXQ5aHktbzQzVlpaaEFzMjRCc3k1eE5IMWdiQnBpa3V4SjBadnU3OVJXc09fSEFnenRWdjFmUFpfMjhUaVd0SkZCSVNJYXZTQ2xrQ3ZXbXI5SkE5VHBjSkRuUklKdEZqZktJWUFaZ0JybkJKTnNmYl8wZ0ZkU01CMXRtY2JPU2kzdFdCX1E?oc=5",
-   "ts": "Fri, 11 Dec 2026 12:40:15 GMT"
+   "title": "Trump says will extend China trade truce - AFP.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84TndkcHVCOEhLanVyekhURk9NdEhhblVYT3VqdldGa0l3N0lMMWl5SlZrTnF6ZHVHaUlhUURuNmJPZU14dThnWWh5TTJmd1J0b0RsU1JDMXVMajBTUjhOR1B2VjdTbVZBaEk0T19RY0o?oc=5",
+   "ts": "Thu, 10 Dec 2026 16:21:48 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "China urges Europe to negotiate over trade as France warns of ‘unsustainable’ deficit - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSWxqZ1Fscmt0ajZPeExJSF9PN05JRW96YzQtTWdHLXhncUZ3RWZaTnhzNkNVQUtNYW52Q1VjRUc1Y21fN0xwWm1rYVctYlp6azJjbnJRV1JXRHc5YVpGQW1VN21ldWo3RzBvbTBySW90ajFJZndoQmdONEN3TzJiSUdWdFozLU5qWWdoUEpyU2ZSdjQ5azZoc3lDWHRxRzlQWVRBbEhlem54Vl8zeVphWElkd1pfTk8xNjJ5YjJWOUFaTUU4U2RyNTZXUmPSAcwBQVVfeXFMUC1aWjY4NTI3Yzc2cm9YQ0tzVG0xalppRjV4TktmVG15Y0Y1ZEFJbW44SXA4ZmZpaGFfakZDRFZSVFBLMk94bnRJeTAtWW9Pdm04Zm5lWVVSbUEzTXNRN0FDNTg1Y3U0MklBbzZVazlGY1AtRC1GNjZNcUlDQ1czY2VfTWl2N0dYYlFUdU9FUTJOY01OS3FfbUlESEhGdTViNmlxemtHUDBlRzVyUzBUdnQwNW94MVN2U3BkS3doOFY1X0NTallabWxWYk5R?oc=5",
-   "ts": "Fri, 11 Dec 2026 07:00:07 GMT"
+   "title": "Trump-Xi Trade Truce: Tech Conflict Puts American Farm Exports at Risk - AgroLatam",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWXZZSEZmSnhMRk5UbmF4WnJHcHo3T244d3h4akpNdHRUOTVVM0ltTHZQdDIxeERPc3lBNXk1Wkl2X0RoVDZ2TGQ1VUpKa0xqUlA1RGdoZ1Y3MHppcWlkZThsYS15bUhGWHJjMGtjS0NUUnlNb190aEtfQ1EtSTdPc2drUGZvTjVKczZiLVdsc0c4U2pSeGxsMGNXSmVITW01WDlzOFdaQTg?oc=5",
+   "ts": "Fri, 11 Dec 2026 12:45:10 GMT"
   }
  ]
 }

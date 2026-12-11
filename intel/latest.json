@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T12:16:11Z",
+ "ts": "2026-12-11T12:31:13Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -347,15 +347,21 @@
   },
   {
    "src": "gnews",
+   "title": "Trump says US will extend trade truce with China - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+   "ts": "Thu, 10 Dec 2026 18:48:06 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump Says US Will Extend Its Trade Truce With China - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
    "ts": "Thu, 10 Dec 2026 22:44:15 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump says US will extend trade truce with China - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
-   "ts": "Thu, 10 Dec 2026 18:48:06 GMT"
+   "title": "Republicans trade blame after Trump agenda fizzles in lame-duck session - The Hill",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jTVpORk5OS0RLZVppcVJCQXpNZmV5N2lqM2NkbGJ0UDVlS0E1azhhemlJT01wSUxPNk1SaEpHSEl0VTdUWmdLR0lVSVRGcWtCNWJWR3hxRmpPS0JodEJKMW42ZkJHbS0zWkVuN0ExS0p6UDJ5anJaWnEwV2XSAYIBQVVfeXFMTXp1UmtETXUwdDl4UWRzcFF6bWpIWnQ5WXhuTVJ5SnJHZGc1cUIzY0pFY29BdGZtMWR5YXgxRm5rUXEyUGxPLTYwejFOTW51SGlBUUhIcHAyUHZRVmVySmVmYTdiUGViNHVOR3ZPanBMQjJibjhxaWk0aWVYRlgzVl9LZw?oc=5",
+   "ts": "Fri, 11 Dec 2026 11:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -368,12 +374,6 @@
    "title": "Trump says US will extend trade truce with China - Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTGc2OS1EbXpQWWFvX3ZGQlczODRDYlhKcGtnQlJwRFBNNlJIMkw1YWZPTXlYX3BYd3lkSnY1emdFeGgtMmtGcmxILU5US2RlLTVHSWtzbGdVbFZzMzdDejFSdFJ2YlBaUzRldUtsRmVzTUx1a2s0ODFhM0wzZkhpdF9QTnV3NWF2MGRLZkYzdDFLYi1j0gGaAUFVX3lxTE0tbFZHVDZ0LWtWb1R3djhoUlBVNWp0T2RhaDZwRE9ZSHdfYW8tYnY4Wm9ET0JFZ01JRnQxeTd1VFMyaEhfQngzOW5NdEtJWUN1NWlqSndsUUo3RVNpM3RFd1hNQlk1Ynl3N0I1TGdlYTM4M2RWb1FtV1FSTkp0bVdNd0UyZDNsTW5nd3BOcktlcnBENTdibmJIeUE?oc=5",
    "ts": "Thu, 10 Dec 2026 16:57:48 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Republicans trade blame after Trump agenda fizzles in lame-duck session - The Hill",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jTVpORk5OS0RLZVppcVJCQXpNZmV5N2lqM2NkbGJ0UDVlS0E1azhhemlJT01wSUxPNk1SaEpHSEl0VTdUWmdLR0lVSVRGcWtCNWJWR3hxRmpPS0JodEJKMW42ZkJHbS0zWkVuN0ExS0p6UDJ5anJaWnEwV2XSAYIBQVVfeXFMTXp1UmtETXUwdDl4UWRzcFF6bWpIWnQ5WXhuTVJ5SnJHZGc1cUIzY0pFY29BdGZtMWR5YXgxRm5rUXEyUGxPLTYwejFOTW51SGlBUUhIcHAyUHZRVmVySmVmYTdiUGViNHVOR3ZPanBMQjJibjhxaWk0aWVYRlgzVl9LZw?oc=5",
-   "ts": "Fri, 11 Dec 2026 11:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -425,6 +425,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump announces trade truce with China will continue beyond Jan. 10 - upi",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc2VsYzNXY2U3ejRtMjFzQ1V4d3BiUTBYelRqRXNPRVlMaWJmMnhCdlVEVWNvbEJkWTZDcncySlZ2UVNWSThPc2VtWF9WTXMyR1p6Z3F4NW5DdllOMEVTZDBsSW1HaWF0NmtLMEdEcFpIeWJHcFBOZS14THE5d0JON3hGekxHYXp6NFN0c2FBU0JWOXPSAZgBQVVfeXFMT1Ywc3F5NDFXNFZMTy1hUjl3dXV1N3UzYzVubDBURWJzU01mYTNieEZQNnNkdjV1ZlBzZ054dkVZRG1GYmI4eVB6emtvdS1pTHNvRlJQMExISmRCWDk4ckZFMjhDd3FpMklIMWlaME9ZTXA5N1lEY3ZaQ0xZT3pGTkxlVXVxMVAwaDU5ZEtnWURPTFVEUTVveFA?oc=5",
+   "ts": "Thu, 10 Dec 2026 20:21:06 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Xi Is Bracing for a Bigger Fight With Trump Beyond Trade Truce - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUluN2xTb185SjRaaExZc25id0lWYVNpQm5TUmg3RWhLbXdVS2lSaFhzcHlmMThadmZObzI0dElzRFhxMEdPaHBvOGdtRWpIaXlXMlkzY0kteFpBYkpjQWJVTlVXSUlXbEYtSnpmZXZfZWlqcE5vSVlqdS1KUTNsQmxUbXphYjFHRXkyOU1NYWozQm16N05abDI3bi1EVDBhOE03OVZKY040VGstckpaVThoTQ?oc=5",
    "ts": "Fri, 11 Dec 2026 10:30:00 GMT"
@@ -449,15 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "Watch Trump Says US to Extend Trade Truce With China - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQzBDeXF1Vk9ZckhseXM3RVE2aGdMQ2NXVlI1TnVXdUF2LV9YMU55amk2SUtGWGFMXzNBeUdwOWlZOFIyQVhubEFaUy1aSlliQnBOd1pSRjRyTlJBWFFKVmNxd2dxLTdBLWE3b29sXzJpNEI3ZmIzSG50eDUwWlFVUGVldmxXUy1qaUJZd0NJWW03cEozQWlJZWRIYWJZNFpKZU5z?oc=5",
-   "ts": "Fri, 11 Dec 2026 07:42:22 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump says China trade truce will continue - Denver Gazette",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaHk2Rk9qWkt0VnlCWXUzZ3YzeXo5UkdRNklGT0pRWW1JY1Z2NnNtX3d1QnZBNGF4T2d4UnZOcFZ4RW41MmdOYm5oTWREejhtN2F3ZjNmM0hvbzFhNGwweWw2VnRPVW9IaDNHb3F3VS1WYnhtOWptamVXdEtnWno0QVhxQkR0dV9LWDlJVg?oc=5",
-   "ts": "Thu, 10 Dec 2026 17:17:19 GMT"
+   "title": "Trump says US will extend trade truce with China - Semafor",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV1F1Z0MzUTZTTTFuc3lxdFp4R2ZkbXJZU3UtVTBlX0RXUTdnZGt1Rnd3eVYwaFlISnJLUVVqbmVrWXJDWVNkVThRVjNZbDNKZWtsLWhaelI2WTE2dUYzVHJDUElid3dXMVNienVhZDU4aWdONnV2TTVyVGZGNjJyQ0YtcnRISWJMZDNheGtpQkpjQ2N6eGc?oc=5",
+   "ts": "Thu, 10 Dec 2026 22:40:00 GMT"
   }
  ]
 }

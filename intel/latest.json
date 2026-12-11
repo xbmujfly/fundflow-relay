@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T02:01:09Z",
+ "ts": "2026-12-11T02:16:23Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -371,6 +371,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - AP News",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
+   "ts": "Thu, 10 Dec 2026 16:55:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump says U.S. will extend its trade truce with China - Farm Progress",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaVh2cVBNZG0xNGpmZlFPTGZyY3JmR3g3eDRHSW1FTVM2eURQVEY2VjhPRWlTaUo4cDJKU3ltUnhEU0o2VTAxVjdSWUZOamRaY1NQUjlrbzdfM1BWQUhzQlM2ZUh2cWQxR05VNGF1M0V2Y2wwRzRWTFZZWENwSzljSF9vZlYtazJDOXJEaFo3WThHbXhzejZTTXZn?oc=5",
    "ts": "Thu, 10 Dec 2026 19:36:37 GMT"
@@ -395,8 +401,14 @@
   },
   {
    "src": "gnews",
-   "title": "Trump says he will extend U.S.-China trade truce - WBAY",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTWpGSmR1QUtwOTlYV0VFZE5BdGg3NF8xY3NERmstYVZRbXBOVlZJM29vTHpkbjhYdEFJcUF2eXlVbVhWVkNNdVN1Q0N0M0dQNXBBRDNqTDMwcGxBS2NWSkl5UWs2QWw3anNQTk1KazVMWDA2azdjbEh2WTRydkxFUExWN2RfbTFEaTNrSER3?oc=5",
+   "title": "Trump Moves To Ban Canada From US Contracts As Trade Deal Drags On - Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2FHYmx4SmxlcnF6Zk5POHpXVjlLMVcxSzd4cXF0UGlqRzdWYURVaWJCeFJOWXF5emlVQi0wZEpMRFhxT0ttd0dueTlVY3VtbkZRSTBGWldNRTdUVmNyNmg1bVdYbTN6cm1FMW1hbmZ0Ymh4NDcyMmxadXM0VlRQd2o1bE9ncmNK?oc=5",
+   "ts": "Thu, 10 Dec 2026 14:01:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump says he will extend U.S.-China trade truce - WSAW",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRmJKb2F6b1VCT0RfTE00WXpNcTJ5YWdhZmVQV3M0TEhCSVl6T0R0YXR2UFVzZElrdXhXX0dUMmFGV0htaUNSdjRSVmZ1dkJrNXFnbmV0ZjJZaUU4aDlOMnlIWEJIa1R6VWNZek5HYWVJZjhNUE1QcDlkQ2VtbmlYcFhIRHNyYzJvUlBRZm1B?oc=5",
    "ts": "Fri, 11 Dec 2026 01:11:00 GMT"
   },
   {
@@ -407,21 +419,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump says U.S. and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - Spectrum News",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPazhrWXppTkIta0twTm5tVTV5QXppMEVWd29uVVc4T05lV0hrUHhEVTc4bE9lN1dKNnRoN0MtWkZwYVMxNnVoT2ZraDBCdV93S3U4Sk9ia3ZHX1lMUFBueVc3MnFIaXJyVjNGYlRsSzJDNUJ4aFRCTDgxSGoyelVlM3VselVkUVJEU1VqT3lRM0JDcGlQWm5SVG5zVQ?oc=5",
-   "ts": "Thu, 10 Dec 2026 14:56:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump says he will extend U.S.-China trade truce - Cleveland 19 News",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORU1uOTdpT2Y0V1ZyOUxSWU5PdDRMa2pjSmw1YUgwNHVWZnN0Q2t5cHBOaGVWS3ozWXhvb0NXeVEyLUlDSDIyQmx3MUgwNkpUdEtYWFB3NW0zUzNObFd2RENRMDlRcjd4UU43ZTF6Nm5pMEJWTG1OQTRURnM4enlfMHRadDdJT19Db28tS2VWLW5acjlnbnFj?oc=5",
-   "ts": "Fri, 11 Dec 2026 01:11:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - KCRA",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaXZFVURvT2F4REFZcWtiWGhWTFBfT2xpcGRKUWpkZEhVMFJ0UTZNRFpVU0lxLTM4QkRZT3R3YzdBaWtrOEhRWHktY3dUQlNUbFR0QlRKZVBxMUJjMDZFcFhHZEtFUElwLTZpaGs0Q295NkRUZzFMb2htMXMwRHByN0ZVYS0tUQ?oc=5",
    "ts": "Thu, 10 Dec 2026 14:58:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump says U.S. and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - Spectrum News",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPazhrWXppTkIta0twTm5tVTV5QXppMEVWd29uVVc4T05lV0hrUHhEVTc4bE9lN1dKNnRoN0MtWkZwYVMxNnVoT2ZraDBCdV93S3U4Sk9ia3ZHX1lMUFBueVc3MnFIaXJyVjNGYlRsSzJDNUJ4aFRCTDgxSGoyelVlM3VselVkUVJEU1VqT3lRM0JDcGlQWm5SVG5zVQ?oc=5",
+   "ts": "Thu, 10 Dec 2026 14:56:00 GMT"
   },
   {
    "src": "gnews",
@@ -431,21 +437,15 @@
   },
   {
    "src": "gnews",
-   "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rQmRuMXpaNGF2RS1aMDJLRVk2b1VMU3FVNTItVkJBa2hUdFU2STJBd2J0NVlPT3dpOUMwMlNLZ2dJRkpvaTU3N05mTzE5RW9nSXk0YUZOZUcxTFZsMlowNnc2NmdQNmNlUFNmSzU3SdIBdEFVX3lxTFBIa3haUHFSVFlpT2hmVDB1TnoxRThiTDdYNWFIT1ZXU0RrczRRM01TMjljNUN3aVk3ZHU3UXJ2bm50RVhJcnFaVjJTVHNhUzU1WE54Vi1Ud0ZWMl9zb2hKeHQ2RVJNeVZKYXZsVlJkUGpJZWF6?oc=5",
-   "ts": "Thu, 10 Dec 2026 00:10:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Testimony From Thomas Bollyky on China’s Dominance in Pharmaceuticals - Council on Foreign Relations",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNEdBYS1VNXlHVWJ2UUdCTFhjY25telc3cXljWnpPZWJ3ak14UWRPOGY3QmNsQ1p0Qk1sOWNZTVRWWlJtX1N3ZV9pRlVtV19ycDRxS2l1ZGg5V0hjTExCRHBDTk4zNXZzSmhfbmtWLUxzRzdreGowRTA5clE1SVRWYS05X25nT3V5a2N5SllRQVc3RjF3S3BFVFBmUkZNQQ?oc=5",
-   "ts": "Thu, 10 Dec 2026 22:04:18 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China says it will aim for more balanced trade, as another Trump-Xi meet looms - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd3NLclB3cEFuc1RUbnN6UFNibVdQNzl0Z3dHODJUQkVYS2RubnFUanV3ZW1yenRSbDNicEg5bE9laDFkSlMxdWg0SzhVQkRSZzFHWjdlQ1kxaERxZXhjVlIyN3l4OGlMc05qQk51cjBlZ3k1YV9PWnpYVG1IVlZ2Y0gxR2s1WTJJVlhEdDJTblJVZDY1WTBYOHpqcHBDc09LSVV0d3dRT0gtaS1hU043V1NmWERfQ3B3N1E?oc=5",
    "ts": "Thu, 10 Dec 2026 20:16:22 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rQmRuMXpaNGF2RS1aMDJLRVk2b1VMU3FVNTItVkJBa2hUdFU2STJBd2J0NVlPT3dpOUMwMlNLZ2dJRkpvaTU3N05mTzE5RW9nSXk0YUZOZUcxTFZsMlowNnc2NmdQNmNlUFNmSzU3SdIBdEFVX3lxTFBIa3haUHFSVFlpT2hmVDB1TnoxRThiTDdYNWFIT1ZXU0RrczRRM01TMjljNUN3aVk3ZHU3UXJ2bm50RVhJcnFaVjJTVHNhUzU1WE54Vi1Ud0ZWMl9zb2hKeHQ2RVJNeVZKYXZsVlJkUGpJZWF6?oc=5",
+   "ts": "Thu, 10 Dec 2026 00:10:00 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "EU set to unveil ‘kill switch’ in case of trade war with China - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZGI1RldBRHY5TkhkbEJ0WlVqZ3RCYW1PNEhuQnZPOGxxV21vVERxYlkyVFliX1d3WGdOVGpicS1TdlZyRjBETFZFc3ltTnFMeGd0ZHV6emEyZWdDY0FrNUxTRG5qaHBwNlBuYTlQeVV4SG1UV0Q4M2hRVnczaDlFMWFIVGlYYUNqN2lRT2ZWWFJtYzdVUFlJOGVFVWJ6YXZlOWZF0gGoAUFVX3lxTFBZU2hhMmNnSjcxMFZDZG5rODRBSEN0N05qSlF1WWtOZG1pTWYyalpXZ05YVU1ZWkY3WXh6MkFUTnBrYVRYMjJhd28yX0laU1dNRFNhZ2tUZ0lzNlp5c0pWcVFjYllrYlY5TmZFXzIycVd4ZWNmekRMVldqMWJONTUxVXVxQmw0NnUxZ09GbW1SSk8yQVAyNHc5c1VnYVFZWWpuaENkclZGcQ?oc=5",
-   "ts": "Wed, 09 Dec 2026 04:46:58 GMT"
+   "title": "Testimony From Thomas Bollyky on China’s Dominance in Pharmaceuticals - Council on Foreign Relations",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNEdBYS1VNXlHVWJ2UUdCTFhjY25telc3cXljWnpPZWJ3ak14UWRPOGY3QmNsQ1p0Qk1sOWNZTVRWWlJtX1N3ZV9pRlVtV19ycDRxS2l1ZGg5V0hjTExCRHBDTk4zNXZzSmhfbmtWLUxzRzdreGowRTA5clE1SVRWYS05X25nT3V5a2N5SllRQVc3RjF3S3BFVFBmUkZNQQ?oc=5",
+   "ts": "Thu, 10 Dec 2026 22:04:18 GMT"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T05:16:13Z",
+ "ts": "2026-12-11T05:31:14Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -364,21 +365,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - AP News",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
-   "ts": "Thu, 10 Dec 2026 16:55:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump says U.S. will extend its trade truce with China - Farm Progress",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaVh2cVBNZG0xNGpmZlFPTGZyY3JmR3g3eDRHSW1FTVM2eURQVEY2VjhPRWlTaUo4cDJKU3ltUnhEU0o2VTAxVjdSWUZOamRaY1NQUjlrbzdfM1BWQUhzQlM2ZUh2cWQxR05VNGF1M0V2Y2wwRzRWTFZZWENwSzljSF9vZlYtazJDOXJEaFo3WThHbXhzejZTTXZn?oc=5",
    "ts": "Thu, 10 Dec 2026 19:36:37 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump says US will extend trade truce with China - Semafor",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV1F1Z0MzUTZTTTFuc3lxdFp4R2ZkbXJZU3UtVTBlX0RXUTdnZGt1Rnd3eVYwaFlISnJLUVVqbmVrWXJDWVNkVThRVjNZbDNKZWtsLWhaelI2WTE2dUYzVHJDUElid3dXMVNienVhZDU4aWdONnV2TTVyVGZGNjJyQ0YtcnRISWJMZDNheGtpQkpjQ2N6eGc?oc=5",
-   "ts": "Thu, 10 Dec 2026 22:40:00 GMT"
+   "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - AP News",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
+   "ts": "Thu, 10 Dec 2026 16:55:00 GMT"
   },
   {
    "src": "gnews",
@@ -394,9 +389,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump says he will extend U.S.-China trade truce - KFYR-TV",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVnJ3S3Z5X2VQcTFKX3JVN1ZsbDRIY0xoaVpvX0oweGdrWkhxNmlJVzYxVTBUSEd3M3QyaHlfaWJYWjZ3bkZYU09hNmtsNFhTSHVfTTdrNmN3OGRVcjNfaTZLWkJ0aC16RUhFTFBuT3oxWnp5MUVWWUpOR2xZSHZBeEpqQkpyRnNCMFEyeWVNN1Y?oc=5",
-   "ts": "Fri, 11 Dec 2026 01:11:00 GMT"
+   "title": "Trump says US will extend trade truce with China - Semafor",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV1F1Z0MzUTZTTTFuc3lxdFp4R2ZkbXJZU3UtVTBlX0RXUTdnZGt1Rnd3eVYwaFlISnJLUVVqbmVrWXJDWVNkVThRVjNZbDNKZWtsLWhaelI2WTE2dUYzVHJDUElid3dXMVNienVhZDU4aWdONnV2TTVyVGZGNjJyQ0YtcnRISWJMZDNheGtpQkpjQ2N6eGc?oc=5",
+   "ts": "Thu, 10 Dec 2026 22:40:00 GMT"
   },
   {
    "src": "gnews",
@@ -406,9 +401,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump Moves To Ban Canada From US Contracts As Trade Deal Drags On - Newsweek",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2FHYmx4SmxlcnF6Zk5POHpXVjlLMVcxSzd4cXF0UGlqRzdWYURVaWJCeFJOWXF5emlVQi0wZEpMRFhxT0ttd0dueTlVY3VtbkZRSTBGWldNRTdUVmNyNmg1bVdYbTN6cm1FMW1hbmZ0Ymh4NDcyMmxadXM0VlRQd2o1bE9ncmNK?oc=5",
-   "ts": "Thu, 10 Dec 2026 14:01:00 GMT"
+   "title": "Trump says he will extend U.S.-China trade truce - KFYR-TV",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVnJ3S3Z5X2VQcTFKX3JVN1ZsbDRIY0xoaVpvX0oweGdrWkhxNmlJVzYxVTBUSEd3M3QyaHlfaWJYWjZ3bkZYU09hNmtsNFhTSHVfTTdrNmN3OGRVcjNfaTZLWkJ0aC16RUhFTFBuT3oxWnp5MUVWWUpOR2xZSHZBeEpqQkpyRnNCMFEyeWVNN1Y?oc=5",
+   "ts": "Fri, 11 Dec 2026 01:11:00 GMT"
   },
   {
    "src": "gnews",
@@ -418,15 +413,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump says U.S., China to extend trade truce past Jan. 10 - Transport Topics",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93SmpEMF9YNlltdGNLMm53VVZkZ3VHVk81TW9MV1h4M2NfNVBJYlJsSGJkSEpzaHVJOGZSa1hrenh5ZkdkSE5aNnVmQ0RKcmpHOVZBNEhYOGhWamtVTHRHbUpvWV9Cek0?oc=5",
-   "ts": "Thu, 10 Dec 2026 14:58:32 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - WKOW",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbjN6Z2tPcHpuWnIxb1VhdlhGOFFEVjNpRC1oVWY2b0VmMUV6WVBDVldtLXJTRDhtdEQ1b1l4OVF1cXBZZElyU0Jqb1p2OWVfeGdsbEJPMWp0ZEYzTC1wbDVGMnZGdFh4b2RIMWliVTdHZVRvM2xmWm5ZeW9YSWxubHI1Uk9Ga3RiNExyVFZ3ZGFmVmJsb0ZoMG0zRGNDYU12NG9qLXJweEV3MktSVDk4Vlc2cFo0M3Q5cVRHZ2c5bmxEemlCT2lSbWJzNWtHZkRLNlpNMlk4bEFwUGplU2dZUzNWU1cwa3E0X0hEa3B2czZWUQ?oc=5",
-   "ts": "Thu, 10 Dec 2026 14:41:00 GMT"
+   "title": "Trump Moves To Ban Canada From US Contracts As Trade Deal Drags On - Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2FHYmx4SmxlcnF6Zk5POHpXVjlLMVcxSzd4cXF0UGlqRzdWYURVaWJCeFJOWXF5emlVQi0wZEpMRFhxT0ttd0dueTlVY3VtbkZRSTBGWldNRTdUVmNyNmg1bVdYbTN6cm1FMW1hbmZ0Ymh4NDcyMmxadXM0VlRQd2o1bE9ncmNK?oc=5",
+   "ts": "Thu, 10 Dec 2026 14:01:00 GMT"
   },
   {
    "src": "gnews",
@@ -436,21 +425,21 @@
   },
   {
    "src": "gnews",
-   "title": "China says it will aim for more balanced trade, as another Trump-Xi meet looms - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd3NLclB3cEFuc1RUbnN6UFNibVdQNzl0Z3dHODJUQkVYS2RubnFUanV3ZW1yenRSbDNicEg5bE9laDFkSlMxdWg0SzhVQkRSZzFHWjdlQ1kxaERxZXhjVlIyN3l4OGlMc05qQk51cjBlZ3k1YV9PWnpYVG1IVlZ2Y0gxR2s1WTJJVlhEdDJTblJVZDY1WTBYOHpqcHBDc09LSVV0d3dRT0gtaS1hU043V1NmWERfQ3B3N1E?oc=5",
-   "ts": "Thu, 10 Dec 2026 20:16:22 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
-   "ts": "Tue, 08 Dec 2026 02:44:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump says U.S. and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - Spectrum News",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPazhrWXppTkIta0twTm5tVTV5QXppMEVWd29uVVc4T05lV0hrUHhEVTc4bE9lN1dKNnRoN0MtWkZwYVMxNnVoT2ZraDBCdV93S3U4Sk9ia3ZHX1lMUFBueVc3MnFIaXJyVjNGYlRsSzJDNUJ4aFRCTDgxSGoyelVlM3VselVkUVJEU1VqT3lRM0JDcGlQWm5SVG5zVQ?oc=5",
    "ts": "Thu, 10 Dec 2026 14:56:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump says U.S., China to extend trade truce past Jan. 10 - Transport Topics",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93SmpEMF9YNlltdGNLMm53VVZkZ3VHVk81TW9MV1h4M2NfNVBJYlJsSGJkSEpzaHVJOGZSa1hrenh5ZkdkSE5aNnVmQ0RKcmpHOVZBNEhYOGhWamtVTHRHbUpvWV9Cek0?oc=5",
+   "ts": "Thu, 10 Dec 2026 14:58:32 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China says it will aim for more balanced trade, as another Trump-Xi meet looms - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd3NLclB3cEFuc1RUbnN6UFNibVdQNzl0Z3dHODJUQkVYS2RubnFUanV3ZW1yenRSbDNicEg5bE9laDFkSlMxdWg0SzhVQkRSZzFHWjdlQ1kxaERxZXhjVlIyN3l4OGlMc05qQk51cjBlZ3k1YV9PWnpYVG1IVlZ2Y0gxR2s1WTJJVlhEdDJTblJVZDY1WTBYOHpqcHBDc09LSVV0d3dRT0gtaS1hU043V1NmWERfQ3B3N1E?oc=5",
+   "ts": "Thu, 10 Dec 2026 20:16:22 GMT"
   },
   {
    "src": "gnews",
@@ -459,124 +448,16 @@
    "ts": "Wed, 09 Dec 2026 04:46:58 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "Millions have lost SNAP benefits . A proposed rule could affect millions more",
-   "url": "https://www.newschannel5.com/life/food-and-drink/millions-have-lost-snap-benefits-a-proposed-rule-could-affect-millions-more",
-   "ts": "20261210T150000Z"
+   "src": "gnews",
+   "title": "The West bet that free trade would change China. Instead, China transformed global trade - DW.com",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGRkdExKTkU0U0xVaGExS21VRklmZDl5VnI5Rk54SDJVTENCeEZsOXNKZTYxcF9oelRqZlJDQm1jVEQzUHpxNFdCa2JLODR4N3RhUGdXcUsyVHFlSzdmS21LVTFRQ2xiekpkUmYwUnVDb0lvby1JMVZsVTJGUTVzcVRLWjdWN3lTbEJXQ2UySVrSAZABQVVfeXFMT0tMZVhFUGNOajI3RXA2ZFVhQW5QOTBLZU03aE0wYjdiZE9adk1kOFZ0dGNncFFrNmctbVNhWS1sV3ljRmtFakhTWWlWaW10SU56WjFjaUVWcDg1Ny0tXzJmbi1pNXJiTXNmMTZkejduWVY5eWFwd3F3cERnS0ZWTGIxVGZ1TTRXRDkzMFZZaVJC?oc=5",
+   "ts": "Thu, 10 Dec 2026 14:43:25 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "The Dems are weaponizing government spending",
-   "url": "https://www.americanthinker.com/blog/2026/12/the-dems-are-weaponizing-government-spending/",
-   "ts": "20261210T150000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Belarus regime is  earning money from the blood of Ukrainians , Tsikhanouskaya says",
-   "url": "https://www.euronews.com/2026/12/10/belarus-regime-is-earning-money-from-the-blood-of-ukrainians-tsikhanouskaya-says",
-   "ts": "20261210T150000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "November Inflation Holds at 3 . 7 % as Cheaper Gas Pulls Prices Down",
-   "url": "https://www.aol.com/articles/november-inflation-holds-3-7-135407000.html",
-   "ts": "20261210T150000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US inflation remains stubbornly high as consumer prices rise",
-   "url": "https://www.aol.com/articles/us-inflation-remains-stubbornly-high-134709000.html",
-   "ts": "20261210T150000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Новоселье и квартал « Загляденье »: как встретить Новый год в новой квартире в пригороде Петербурга - 10 декабря 2026",
-   "url": "https://www.fontanka.ru/2026/12/10/76824213/",
-   "ts": "20261210T150000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "特稿｜从中国入世25年看全球经贸的  中国动能  ",
-   "url": "https://baijiahao.baidu.com/s?id=1884182292328390127",
-   "ts": "20261210T150000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "MAGA Pastor Ousted After Shock Sex Scandal Is Exposed",
-   "url": "https://www.thedailybeast.com/maga-pastor-ousted-after-shock-sex-scandal-is-exposed",
-   "ts": "20261210T150000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Bad Bunny κατά Τραμπ για το τραγούδι του σε βίντεο της ICE : « Μετέτρεψε την κυβέρνηση των ΗΠΑ σε κωμική παράσταση » ",
-   "url": "https://www.efsyn.gr/tehnes/1527716/bad-bunny-kata-tramp-gia-to-tragoydi-toy-se-vinteo-tis-ice-metetrepse-tin-kyvernisi-ton-ipa-se-komiki-parastasi/",
-   "ts": "20261210T150000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Salutequità :  governance tra Stato e Regioni non garantisce diritti pazienti  ",
-   "url": "https://www.lagazzettadelmezzogiorno.it/news/in-salute/2244555/salutequita-governance-tra-stato-e-regioni-non-garantisce-diritti-pazienti.html",
-   "ts": "20261210T150000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  Time  Names Dario Amodei Person Of The Year | Twin Cities News Talk",
-   "url": "https://twincitiesnewstalk.iheart.com/content/2026-12-10-time-names-dario-amodei-person-of-the-year/",
-   "ts": "20261210T150000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Кто стал человеком года по версии журнала Time - 10 декабря 2026",
-   "url": "https://www.fontanka.ru/2026/12/10/76824221/",
-   "ts": "20261210T150000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Трамп назвал условие снятия санкций с одной страны",
-   "url": "https://lenta.ru/news/2026/12/10/tramp-nazval-uslovie-snyatiya-sanktsiy-s-odnoy-strany/",
-   "ts": "20261210T150000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "CNA alerta para dificuldades e projeta crescimento de aproximadamente 2 % do PIB do agronegócio em 2027 - Conexão Tocantins",
-   "url": "https://conexaoto.com.br/2026/12/10/cna-alerta-para-dificuldades-e-projeta-crescimento-de-aproximadamente-2-do-pib-do-agronegocio-em-2027",
-   "ts": "20261210T150000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Ευρώπη : Το τέλος της ψευδαίσθησης της αμερικανικής προστασίας ; ",
-   "url": "https://www.philenews.com/apopsis/paremvaseis-ston-f/article/1807076/i-stratigiki-afipnisi-tis-evropis-to-telos-tis-psevdesthisis-tis-amerikanikis-prostasias/",
-   "ts": "20261210T150000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "POWER SHIFT : Netanyahu Faces Return To Opposition As Eisenkot Government Awaits Swearing - In",
-   "url": "https://www.theyeshivaworld.com/news/israel-news/2635047/power-shift-netanyahu-faces-return-to-opposition-as-eisenkot-government-awaits-swearing-in.html",
-   "ts": "20261210T150000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Nvidia CEO Jensen Huang Takes $1 Salary Amid Scandal",
-   "url": "https://1061fmtalk.iheart.com/content/2026-12-10-nvidia-ceo-jensen-huang-takes-1-salary-amid-scandal/",
-   "ts": "20261210T150000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Daily Gold Trading Report - Thursday , December 10 , 2026",
-   "url": "https://www.investorideas.com/news/2026/mining/12101-daily-gold-trading-report-thursday-december-10-2026.asp",
-   "ts": "20261210T150000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "2 Brilliant Stocks to Buy Now and Hold Forever",
-   "url": "https://www.fool.com/investing/2026/12/10/2-brilliant-stocks-to-buy-now-and-hold-forever/",
-   "ts": "20261210T150000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Τραμπ : Θαυμάζω Τουρκία και Ερντογάν , θα συναντηθώ μαζί του στο Μαϊάμι - Υπό εξέταση μεταφορά των S - 400 στο Ιράκ",
-   "url": "https://www.naftemporiki.gr/kosmos/2201293/tramp-thaymazo-toyrkia-kai-erntogan-tha-synantitho-mazi-toy-sto-maiami-ypo-exetasi-metafora-ton-s-400-sto-irak/",
-   "ts": "20261210T150000Z"
+   "src": "gnews",
+   "title": "Enforcement and Protection Actions for IPR Under Annual Review - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR3pxelhNMkYtU1NsNGpMcEY2VTFMSUt2SGlwZjNjeFNCME45YlRRbm94allobFhWdVJxWGt3TUdXVTRwOVZHR051b3o5RkJXLTJyV2ozRFVjMWNTbm5DWWtzazBFWWd1UFllWV9uQkI0TkZWbzJwNGRBcmxNbkZ0X2tFaEk4RVJyU05JMUtVazBvbGZJSkwwRUdpdDNKMWpmbFVnM09wME01MktJd2lxT05TSmlTLVo0MFRKSG0tdWtZb2xfRC1yaV9TSFZ6Rk0?oc=5",
+   "ts": "Thu, 10 Dec 2026 20:51:33 GMT"
   }
  ]
 }

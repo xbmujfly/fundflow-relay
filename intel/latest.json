@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T11:16:14Z",
+ "ts": "2026-12-11T11:31:15Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -371,6 +371,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - AP News",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
+   "ts": "Thu, 10 Dec 2026 16:55:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump says U.S. will extend its trade truce with China - Farm Progress",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaVh2cVBNZG0xNGpmZlFPTGZyY3JmR3g3eDRHSW1FTVM2eURQVEY2VjhPRWlTaUo4cDJKU3ltUnhEU0o2VTAxVjdSWUZOamRaY1NQUjlrbzdfM1BWQUhzQlM2ZUh2cWQxR05VNGF1M0V2Y2wwRzRWTFZZWENwSzljSF9vZlYtazJDOXJEaFo3WThHbXhzejZTTXZn?oc=5",
    "ts": "Thu, 10 Dec 2026 19:36:37 GMT"
@@ -383,9 +389,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - AP News",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
-   "ts": "Thu, 10 Dec 2026 16:55:00 GMT"
+   "title": "Republicans trade blame after Trump agenda fizzles in lame-duck session - The Hill",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jTVpORk5OS0RLZVppcVJCQXpNZmV5N2lqM2NkbGJ0UDVlS0E1azhhemlJT01wSUxPNk1SaEpHSEl0VTdUWmdLR0lVSVRGcWtCNWJWR3hxRmpPS0JodEJKMW42ZkJHbS0zWkVuN0ExS0p6UDJ5anJaWnEwV2XSAYIBQVVfeXFMTXp1UmtETXUwdDl4UWRzcFF6bWpIWnQ5WXhuTVJ5SnJHZGc1cUIzY0pFY29BdGZtMWR5YXgxRm5rUXEyUGxPLTYwejFOTW51SGlBUUhIcHAyUHZRVmVySmVmYTdiUGViNHVOR3ZPanBMQjJibjhxaWk0aWVYRlgzVl9LZw?oc=5",
+   "ts": "Fri, 11 Dec 2026 11:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump says he will extend U.S.-China trade truce - WIBW",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSThWbEpnS1E4N1RCNk5sYnh0aW5saXlONm9DR2ZYMGVEeUs1dUt5ZzlLcjBIVjk2VWh6T3RqUkJoemhBUG5wVVBfSGFzME1xYkRxU3dzSERwckxEVi1VWUlfSzlRRGNTMEQyY1ZvNUdhd1BkTVViWC1hMG40LVNweVNERjR4Z9IBmgFBVV95cUxQb3RfemstR0hDVXpfYjV2cmV1OEtfUHVNcGhtN0o0dEQxcEhyM0Fvanc5RVhEZFFBcHc3TmdnRHFaMUZHb2ZublhjRnhzRjZPMkM2SFhSRWM3Rk82YXBOcDN3MGdETFpxVWZ4b2hfWTZpQnhvdHM0UFF0bDFIV3BVdmxuWG9PQkNUV2xIWVlsZXRFT2o1bHlLNTFR?oc=5",
+   "ts": "Thu, 10 Dec 2026 22:23:00 GMT"
   },
   {
    "src": "gnews",
@@ -398,24 +410,6 @@
    "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
    "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump says he will extend U.S.-China trade truce - WIBW",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSThWbEpnS1E4N1RCNk5sYnh0aW5saXlONm9DR2ZYMGVEeUs1dUt5ZzlLcjBIVjk2VWh6T3RqUkJoemhBUG5wVVBfSGFzME1xYkRxU3dzSERwckxEVi1VWUlfSzlRRGNTMEQyY1ZvNUdhd1BkTVViWC1hMG40LVNweVNERjR4Z9IBmgFBVV95cUxQb3RfemstR0hDVXpfYjV2cmV1OEtfUHVNcGhtN0o0dEQxcEhyM0Fvanc5RVhEZFFBcHc3TmdnRHFaMUZHb2ZublhjRnhzRjZPMkM2SFhSRWM3Rk82YXBOcDN3MGdETFpxVWZ4b2hfWTZpQnhvdHM0UFF0bDFIV3BVdmxuWG9PQkNUV2xIWVlsZXRFT2o1bHlLNTFR?oc=5",
-   "ts": "Thu, 10 Dec 2026 22:23:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Pres. Trump announces extension of U.S.-China trade truce ahead of meeting with China's Xi Jinping - KERN Radio",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGpVdWtFNmlWdGZWUEowT2JqTmRnWTROWGdjdkFiTEhoaWdVb0dTVUR1NjhKT3VFcjBYRFNLMHdVb1ZuN0NKRHVuNEhBRHRPWElvVEN0U2hfbnY1MWVfZkxrWlBsRnA0T0JyZzg1cUp3WkllM2ZXbmpnUGpZWmVnMTNXM2VpWWF0Y0QyX1VIS1BaZFJ6NXNlS1JnQ3VWQWVsODU0aDdxekp6bVZzd3ZmZ3NxeWc2c2d3N3ppTHduaU0zYVQtZ09Ga3NNM3luZw?oc=5",
-   "ts": "Fri, 11 Dec 2026 11:12:31 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump announces trade truce with China will continue beyond Jan. 10 - upi",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc2VsYzNXY2U3ejRtMjFzQ1V4d3BiUTBYelRqRXNPRVlMaWJmMnhCdlVEVWNvbEJkWTZDcncySlZ2UVNWSThPc2VtWF9WTXMyR1p6Z3F4NW5DdllOMEVTZDBsSW1HaWF0NmtLMEdEcFpIeWJHcFBOZS14THE5d0JON3hGekxHYXp6NFN0c2FBU0JWOXPSAZgBQVVfeXFMT1Ywc3F5NDFXNFZMTy1hUjl3dXV1N3UzYzVubDBURWJzU01mYTNieEZQNnNkdjV1ZlBzZ054dkVZRG1GYmI4eVB6emtvdS1pTHNvRlJQMExISmRCWDk4ckZFMjhDd3FpMklIMWlaME9ZTXA5N1lEY3ZaQ0xZT3pGTkxlVXVxMVAwaDU5ZEtnWURPTFVEUTVveFA?oc=5",
-   "ts": "Thu, 10 Dec 2026 20:21:06 GMT"
   },
   {
    "src": "gnews",
@@ -434,6 +428,12 @@
    "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow - Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWWNmZE1hVFFvM2dEMXkwMzJGNEttUzhyWmY0cUdYNHlDZ2lnTXRTNVVYVzFGZlB3WnNhZV9RTjZ3aUdGWFNGcWpQNF9weTdpdUk4T3o1NTU5U244U0UxczY3a2dHRWlFRHNQQ1o4LTlkdGd4aGcwSDhvNGtKZEZodmVOLWRQZmREYjZPWngxcEw2TUFCSGhCUTlGWmd4d1RFZWVkNl96Y0FSTWpoVVNnVk91QmI3WknSAbwBQVVfeXFMUHE4M0R6clFmeGh0dUN3TnRGdDRPS0ZpNmlFNVpkMlNMUzFDSGNJc2Q4QzZPUjJzYms4WC1qRE5sRG9ZYjdwc1FabWk4eDNvSjZwdkpQaVdkYlZjeFhlbFB0RHl1MHAxZUk1M2JXdWd0MWdWU2ppNE90dUd2Njl5MFd0S1pJSkFyX29jaEVmRXctZWlMTWV5SHFEV0VWRXBHVGt2cHl1QkduZE91dTlnVGhPbFRYM1ZvNENjblM?oc=5",
    "ts": "Thu, 10 Dec 2026 05:13:56 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
+   "ts": "Tue, 08 Dec 2026 06:30:00 GMT"
   },
   {
    "src": "gnews",

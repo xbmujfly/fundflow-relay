@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T07:16:11Z",
+ "ts": "2026-12-11T07:31:13Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -371,15 +371,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump says U.S. will extend its trade truce with China - Farm Progress",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaVh2cVBNZG0xNGpmZlFPTGZyY3JmR3g3eDRHSW1FTVM2eURQVEY2VjhPRWlTaUo4cDJKU3ltUnhEU0o2VTAxVjdSWUZOamRaY1NQUjlrbzdfM1BWQUhzQlM2ZUh2cWQxR05VNGF1M0V2Y2wwRzRWTFZZWENwSzljSF9vZlYtazJDOXJEaFo3WThHbXhzejZTTXZn?oc=5",
-   "ts": "Thu, 10 Dec 2026 19:36:37 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - AP News",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
    "ts": "Thu, 10 Dec 2026 15:05:06 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump says U.S. will extend its trade truce with China - Farm Progress",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaVh2cVBNZG0xNGpmZlFPTGZyY3JmR3g3eDRHSW1FTVM2eURQVEY2VjhPRWlTaUo4cDJKU3ltUnhEU0o2VTAxVjdSWUZOamRaY1NQUjlrbzdfM1BWQUhzQlM2ZUh2cWQxR05VNGF1M0V2Y2wwRzRWTFZZWENwSzljSF9vZlYtazJDOXJEaFo3WThHbXhzejZTTXZn?oc=5",
+   "ts": "Thu, 10 Dec 2026 19:36:37 GMT"
   },
   {
    "src": "gnews",
@@ -389,13 +389,7 @@
   },
   {
    "src": "gnews",
-   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
-   "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "‘Trade is like water’: Why U.S. tariffs haven’t stopped China’s $1.16 trillion export machine, per FedEx’s Asia chief - Fortune",
+   "title": "‘Trade is like water’: FedEx’s Asia president on why tariffs haven’t slowed China’s export machine - Fortune",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVEk2aU44OU1rMHotYTJQeDJhUDdnbkpMZlUwRnA5WWhXYVl4Q242T2Z6RjN1ZTdkaTZDYUphZ1J4REp5ZEFXNFlwMWExT29LR3BYU3JYcmpqbTc4MmRDd21LcDhDZlNwQk80OUsyd00yWkRnNFNVNEh2SVRwRUNNeXIxQzVRLTBpRXFmck5UQQ?oc=5",
    "ts": "Fri, 11 Dec 2026 05:15:00 GMT"
   },
@@ -407,9 +401,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump says U.S. will extend its trade truce with China - The Japan Times",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQTllamt0MXRuQU50a2lpc3k0aUNtWWxNYkE0d3VJS2k0SWRTV1pOZE40bEJ2bWJ5aURJTEt4dm5Yb3ZacnV6cnlNOWlMbEpHLS1oTDlZcG9BVkVra1Q4Unl2UkRldTYyVk5TQjdyOXJjMWlQSEQ1TnJWS3JHaXRLQ2g3TFVRMjBq?oc=5",
-   "ts": "Fri, 11 Dec 2026 01:19:00 GMT"
+   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
+   "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
   },
   {
    "src": "gnews",
@@ -425,15 +419,21 @@
   },
   {
    "src": "gnews",
-   "title": "Trump pledges to extend China trade truce ahead of G20 - Hong Kong Free Press HKFP",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORjV3MnZvWHk0YnhlNkp6Z1EzdENIUjljbG5fLXVmeDZkMnp5OGtHY3BIVUNaTVVvbl9uRjZ2VEp3ZDQ5ak5fTzRuQU1abFBzZFpQYkV6RzRyUk40ZUhfWnRjRDBhMHhzc3Z0alJTRE9acUhLUE9xYi1DQ1NCY1ZoUWo2RkMtVnpCRWpFYVRiYkJSSlU?oc=5",
-   "ts": "Fri, 11 Dec 2026 03:38:01 GMT"
+   "title": "Trump says he will extend U.S.-China trade truce - NewsChannel 10",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbmpJOVpYcndDcDhFNWRvaUdfNGNWLVpDMVdneGtMM2dGZ3F3aFA4R1JmYmdaazFpSjYweXkzVldUZWdZQ2lfNVZlQlZtWWIyekpyWVdrNk1BMlBRajR2RkhFLTlQRXBlY21GTG9HekxqNHpwb2pjdlFVaFpzTm9kWERmWUVtY2l0UnB3VDFHNXFYRVp0Z00weUlB?oc=5",
+   "ts": "Fri, 11 Dec 2026 01:11:00 GMT"
   },
   {
    "src": "gnews",
    "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India - CNBC",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rQmRuMXpaNGF2RS1aMDJLRVk2b1VMU3FVNTItVkJBa2hUdFU2STJBd2J0NVlPT3dpOUMwMlNLZ2dJRkpvaTU3N05mTzE5RW9nSXk0YUZOZUcxTFZsMlowNnc2NmdQNmNlUFNmSzU3SdIBdEFVX3lxTFBIa3haUHFSVFlpT2hmVDB1TnoxRThiTDdYNWFIT1ZXU0RrczRRM01TMjljNUN3aVk3ZHU3UXJ2bm50RVhJcnFaVjJTVHNhUzU1WE54Vi1Ud0ZWMl9zb2hKeHQ2RVJNeVZKYXZsVlJkUGpJZWF6?oc=5",
    "ts": "Thu, 10 Dec 2026 00:10:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump pledges to extend China trade truce ahead of G20 - Hong Kong Free Press HKFP",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORjV3MnZvWHk0YnhlNkp6Z1EzdENIUjljbG5fLXVmeDZkMnp5OGtHY3BIVUNaTVVvbl9uRjZ2VEp3ZDQ5ak5fTzRuQU1abFBzZFpQYkV6RzRyUk40ZUhfWnRjRDBhMHhzc3Z0alJTRE9acUhLUE9xYi1DQ1NCY1ZoUWo2RkMtVnpCRWpFYVRiYkJSSlU?oc=5",
+   "ts": "Fri, 11 Dec 2026 03:38:01 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "EU set to unveil ‘kill switch’ in case of trade war with China - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZGI1RldBRHY5TkhkbEJ0WlVqZ3RCYW1PNEhuQnZPOGxxV21vVERxYlkyVFliX1d3WGdOVGpicS1TdlZyRjBETFZFc3ltTnFMeGd0ZHV6emEyZWdDY0FrNUxTRG5qaHBwNlBuYTlQeVV4SG1UV0Q4M2hRVnczaDlFMWFIVGlYYUNqN2lRT2ZWWFJtYzdVUFlJOGVFVWJ6YXZlOWZF0gGoAUFVX3lxTFBZU2hhMmNnSjcxMFZDZG5rODRBSEN0N05qSlF1WWtOZG1pTWYyalpXZ05YVU1ZWkY3WXh6MkFUTnBrYVRYMjJhd28yX0laU1dNRFNhZ2tUZ0lzNlp5c0pWcVFjYllrYlY5TmZFXzIycVd4ZWNmekRMVldqMWJONTUxVXVxQmw0NnUxZ09GbW1SSk8yQVAyNHc5c1VnYVFZWWpuaENkclZGcQ?oc=5",
-   "ts": "Wed, 09 Dec 2026 04:46:58 GMT"
+   "title": "Trump says U.S., China to extend trade truce past Jan. 10 - Transport Topics",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93SmpEMF9YNlltdGNLMm53VVZkZ3VHVk81TW9MV1h4M2NfNVBJYlJsSGJkSEpzaHVJOGZSa1hrenh5ZkdkSE5aNnVmQ0RKcmpHOVZBNEhYOGhWamtVTHRHbUpvWV9Cek0?oc=5",
+   "ts": "Thu, 10 Dec 2026 14:58:32 GMT"
   }
  ]
 }

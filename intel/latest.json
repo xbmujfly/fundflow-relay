@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T02:16:23Z",
+ "ts": "2026-12-11T02:31:12Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
   }
  },
  "items": [
@@ -401,21 +401,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump Moves To Ban Canada From US Contracts As Trade Deal Drags On - Newsweek",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2FHYmx4SmxlcnF6Zk5POHpXVjlLMVcxSzd4cXF0UGlqRzdWYURVaWJCeFJOWXF5emlVQi0wZEpMRFhxT0ttd0dueTlVY3VtbkZRSTBGWldNRTdUVmNyNmg1bVdYbTN6cm1FMW1hbmZ0Ymh4NDcyMmxadXM0VlRQd2o1bE9ncmNK?oc=5",
-   "ts": "Thu, 10 Dec 2026 14:01:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump says he will extend U.S.-China trade truce - WSAW",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRmJKb2F6b1VCT0RfTE00WXpNcTJ5YWdhZmVQV3M0TEhCSVl6T0R0YXR2UFVzZElrdXhXX0dUMmFGV0htaUNSdjRSVmZ1dkJrNXFnbmV0ZjJZaUU4aDlOMnlIWEJIa1R6VWNZek5HYWVJZjhNUE1QcDlkQ2VtbmlYcFhIRHNyYzJvUlBRZm1B?oc=5",
-   "ts": "Fri, 11 Dec 2026 01:11:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump says U.S. will extend its trade truce with China - The Japan Times",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQTllamt0MXRuQU50a2lpc3k0aUNtWWxNYkE0d3VJS2k0SWRTV1pOZE40bEJ2bWJ5aURJTEt4dm5Yb3ZacnV6cnlNOWlMbEpHLS1oTDlZcG9BVkVra1Q4Unl2UkRldTYyVk5TQjdyOXJjMWlQSEQ1TnJWS3JHaXRLQ2g3TFVRMjBq?oc=5",
    "ts": "Fri, 11 Dec 2026 01:19:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump Moves To Ban Canada From US Contracts As Trade Deal Drags On - Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2FHYmx4SmxlcnF6Zk5POHpXVjlLMVcxSzd4cXF0UGlqRzdWYURVaWJCeFJOWXF5emlVQi0wZEpMRFhxT0ttd0dueTlVY3VtbkZRSTBGWldNRTdUVmNyNmg1bVdYbTN6cm1FMW1hbmZ0Ymh4NDcyMmxadXM0VlRQd2o1bE9ncmNK?oc=5",
+   "ts": "Thu, 10 Dec 2026 14:01:00 GMT"
   },
   {
    "src": "gnews",
@@ -425,15 +419,21 @@
   },
   {
    "src": "gnews",
-   "title": "Trump says U.S. and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - Spectrum News",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPazhrWXppTkIta0twTm5tVTV5QXppMEVWd29uVVc4T05lV0hrUHhEVTc4bE9lN1dKNnRoN0MtWkZwYVMxNnVoT2ZraDBCdV93S3U4Sk9ia3ZHX1lMUFBueVc3MnFIaXJyVjNGYlRsSzJDNUJ4aFRCTDgxSGoyelVlM3VselVkUVJEU1VqT3lRM0JDcGlQWm5SVG5zVQ?oc=5",
-   "ts": "Thu, 10 Dec 2026 14:56:00 GMT"
+   "title": "Trump says he will extend U.S.-China trade truce - Cleveland 19 News",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORU1uOTdpT2Y0V1ZyOUxSWU5PdDRMa2pjSmw1YUgwNHVWZnN0Q2t5cHBOaGVWS3ozWXhvb0NXeVEyLUlDSDIyQmx3MUgwNkpUdEtYWFB3NW0zUzNObFd2RENRMDlRcjd4UU43ZTF6Nm5pMEJWTG1OQTRURnM4enlfMHRadDdJT19Db28tS2VWLW5acjlnbnFj?oc=5",
+   "ts": "Fri, 11 Dec 2026 01:11:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "Enforcement and Protection Actions for IPR Under Annual Review - Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR3pxelhNMkYtU1NsNGpMcEY2VTFMSUt2SGlwZjNjeFNCME45YlRRbm94allobFhWdVJxWGt3TUdXVTRwOVZHR051b3o5RkJXLTJyV2ozRFVjMWNTbm5DWWtzazBFWWd1UFllWV9uQkI0TkZWbzJwNGRBcmxNbkZ0X2tFaEk4RVJyU05JMUtVazBvbGZJSkwwRUdpdDNKMWpmbFVnM09wME01MktJd2lxT05TSmlTLVo0MFRKSG0tdWtZb2xfRC1yaV9TSFZ6Rk0?oc=5",
-   "ts": "Thu, 10 Dec 2026 20:51:33 GMT"
+   "title": "Trump says he will extend U.S.-China trade truce - WECT",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRnEtVzA1c1U0OF82NHdhTXQ3YndkaFBRLXc0cE5tSUJnbUo0cGZ2ZjhNLXRLaHJmZjRPRVV3allCUlF5MVo3dDB6S1FaUUxDeFZfTEM4Z0Q5alVWX202aWFBYXZjT1Z5Uk5wck1vSHRCZkNJTVdVamhUYWZZTDd3MEJhdDA1UGd2SS1pVm5B?oc=5",
+   "ts": "Fri, 11 Dec 2026 01:11:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump says U.S. and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - Spectrum News",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPazhrWXppTkIta0twTm5tVTV5QXppMEVWd29uVVc4T05lV0hrUHhEVTc4bE9lN1dKNnRoN0MtWkZwYVMxNnVoT2ZraDBCdV93S3U4Sk9ia3ZHX1lMUFBueVc3MnFIaXJyVjNGYlRsSzJDNUJ4aFRCTDgxSGoyelVlM3VselVkUVJEU1VqT3lRM0JDcGlQWm5SVG5zVQ?oc=5",
+   "ts": "Thu, 10 Dec 2026 14:56:00 GMT"
   },
   {
    "src": "gnews",
@@ -443,15 +443,15 @@
   },
   {
    "src": "gnews",
-   "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rQmRuMXpaNGF2RS1aMDJLRVk2b1VMU3FVNTItVkJBa2hUdFU2STJBd2J0NVlPT3dpOUMwMlNLZ2dJRkpvaTU3N05mTzE5RW9nSXk0YUZOZUcxTFZsMlowNnc2NmdQNmNlUFNmSzU3SdIBdEFVX3lxTFBIa3haUHFSVFlpT2hmVDB1TnoxRThiTDdYNWFIT1ZXU0RrczRRM01TMjljNUN3aVk3ZHU3UXJ2bm50RVhJcnFaVjJTVHNhUzU1WE54Vi1Ud0ZWMl9zb2hKeHQ2RVJNeVZKYXZsVlJkUGpJZWF6?oc=5",
-   "ts": "Thu, 10 Dec 2026 00:10:00 GMT"
+   "title": "Enforcement and Protection Actions for IPR Under Annual Review - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR3pxelhNMkYtU1NsNGpMcEY2VTFMSUt2SGlwZjNjeFNCME45YlRRbm94allobFhWdVJxWGt3TUdXVTRwOVZHR051b3o5RkJXLTJyV2ozRFVjMWNTbm5DWWtzazBFWWd1UFllWV9uQkI0TkZWbzJwNGRBcmxNbkZ0X2tFaEk4RVJyU05JMUtVazBvbGZJSkwwRUdpdDNKMWpmbFVnM09wME01MktJd2lxT05TSmlTLVo0MFRKSG0tdWtZb2xfRC1yaV9TSFZ6Rk0?oc=5",
+   "ts": "Thu, 10 Dec 2026 20:51:33 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump says he will extend U.S.-China trade truce - WECT",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRnEtVzA1c1U0OF82NHdhTXQ3YndkaFBRLXc0cE5tSUJnbUo0cGZ2ZjhNLXRLaHJmZjRPRVV3allCUlF5MVo3dDB6S1FaUUxDeFZfTEM4Z0Q5alVWX202aWFBYXZjT1Z5Uk5wck1vSHRCZkNJTVdVamhUYWZZTDd3MEJhdDA1UGd2SS1pVm5B?oc=5",
-   "ts": "Fri, 11 Dec 2026 01:11:00 GMT"
+   "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rQmRuMXpaNGF2RS1aMDJLRVk2b1VMU3FVNTItVkJBa2hUdFU2STJBd2J0NVlPT3dpOUMwMlNLZ2dJRkpvaTU3N05mTzE5RW9nSXk0YUZOZUcxTFZsMlowNnc2NmdQNmNlUFNmSzU3SdIBdEFVX3lxTFBIa3haUHFSVFlpT2hmVDB1TnoxRThiTDdYNWFIT1ZXU0RrczRRM01TMjljNUN3aVk3ZHU3UXJ2bm50RVhJcnFaVjJTVHNhUzU1WE54Vi1Ud0ZWMl9zb2hKeHQ2RVJNeVZKYXZsVlJkUGpJZWF6?oc=5",
+   "ts": "Thu, 10 Dec 2026 00:10:00 GMT"
   },
   {
    "src": "gnews",

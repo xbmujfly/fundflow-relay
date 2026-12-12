@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-12T04:16:10Z",
+ "ts": "2026-12-12T04:31:13Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -359,15 +358,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump says US will extend trade truce with China - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
-   "ts": "Thu, 10 Dec 2026 18:48:06 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China silent on Trump's promise to extend trade truce ahead of Xi's touchdown on US soil - Fox News",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUU05aldjcXEzRFRJb0JQZ3loR1Y5RVQ3XzRMYXROZDBpRDlEY1l4N3k2TzloQ25acWg5amJ2c1d5WTQxaTdwUFpfUEVzRktVa2p2bGxucS1Na0MyVjBzNFVhNUY1U1JZUVJxb0dfU2g0UHpFQUk0Z1g1QkQ2Wlpic0V5UzNLdnBXLV9BblI0VS1YYkRlMDByMlp2S0FjTEJYcHJUdHRxZ9IBrAFBVV95cUxNY2VueWpRSDRBSENwNW91ZlZwdjZieXljbU1jaE9MX0E1OWRYNFdzWjlOTk52REhlMXhCeTlOSVhqSFJpYVRWX1VNUHZPQ1g0NVZSYVN6RjZueFdkZWFpaEVEekl5WVVUYzI5dXJkMklGZ2RHWTVEc08tNW10dWdLNE5wR0VKWFpEUngwU3BUQmtsaUtyUm9UQ1F5R0lNSkJjeElnaU9mbW5sUkpq?oc=5",
    "ts": "Fri, 11 Dec 2026 18:11:22 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump says US will extend trade truce with China - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+   "ts": "Thu, 10 Dec 2026 18:48:06 GMT"
   },
   {
    "src": "gnews",
@@ -389,6 +388,12 @@
   },
   {
    "src": "gnews",
+   "title": "Fragile U.S.-China trade truce looms over G20 - Washington Times",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOHBOVm1JRGJ4QkZrZzNSY2hSVzBadlM0NThad1VHeHBSYWxGZDFxX0NsVktNSW9Qc3VUeUQtYV9MVGpoZzdKc01YWUhKYVpnTnBpVnNtMGNfaE9PenNiYmw4bGl4bi1zN2RKdERCSTlocUFJOV9wY2JqTU14c0ZxUDVKVGpkdG4wSDQzWVl3NHQwUQ?oc=5",
+   "ts": "Fri, 11 Dec 2026 20:14:30 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump says US will extend trade truce with China - Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTGc2OS1EbXpQWWFvX3ZGQlczODRDYlhKcGtnQlJwRFBNNlJIMkw1YWZPTXlYX3BYd3lkSnY1emdFeGgtMmtGcmxILU5US2RlLTVHSWtzbGdVbFZzMzdDejFSdFJ2YlBaUzRldUtsRmVzTUx1a2s0ODFhM0wzZkhpdF9QTnV3NWF2MGRLZkYzdDFLYi1j0gGaAUFVX3lxTE0tbFZHVDZ0LWtWb1R3djhoUlBVNWp0T2RhaDZwRE9ZSHdfYW8tYnY4Wm9ET0JFZ01JRnQxeTd1VFMyaEhfQngzOW5NdEtJWUN1NWlqSndsUUo3RVNpM3RFd1hNQlk1Ynl3N0I1TGdlYTM4M2RWb1FtV1FSTkp0bVdNd0UyZDNsTW5nd3BOcktlcnBENTdibmJIeUE?oc=5",
    "ts": "Thu, 10 Dec 2026 16:57:48 GMT"
@@ -398,12 +403,6 @@
    "title": "China confirms Xi’s G-20 trip, declines to say if trade truce with the U.S. will be extended - Los Angeles Times",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPelN6V242QXBaOWJyRXhhRkd3SzNLRDJyZWYydk1NbWxyQlZIc0Q3TzBDVzhHMkN2cEhvSUZlMnVjVDYzQlJ6ZVB5Zk5ZYjYyMFFEZU11cnJQOXlKYXZGQm9uRXI3Y2dJWXM1NVp1NUtfTEhXNUdkOTRDRFJDeXI2eGJoNHRfb0JDWW03bUdkVkNoVjZmdVFjblBFcmhqZUNtTk9DVzc3Y0ZBcXB0Ukxldnc1cF9udzYzTlM0VlBYZmxRVElIbUJBNXJ1RWY5QVU2WHMyXw?oc=5",
    "ts": "Fri, 11 Dec 2026 18:42:29 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Fragile U.S.-China trade truce looms over G20 - Washington Times",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOHBOVm1JRGJ4QkZrZzNSY2hSVzBadlM0NThad1VHeHBSYWxGZDFxX0NsVktNSW9Qc3VUeUQtYV9MVGpoZzdKc01YWUhKYVpnTnBpVnNtMGNfaE9PenNiYmw4bGl4bi1zN2RKdERCSTlocUFJOV9wY2JqTU14c0ZxUDVKVGpkdG4wSDQzWVl3NHQwUQ?oc=5",
-   "ts": "Fri, 11 Dec 2026 20:14:30 GMT"
   },
   {
    "src": "gnews",
@@ -425,9 +424,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump Says America And China Will Extend Their Trade Truce. Xi Is Heading To Florida, But Beijing Isn't Making The Same Promise. - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTWJTaGF0dDdwcG4zdnZEbkp0djVnRk9VZmQ5X2MwdF9MT1hsSXM2cmtUcDJNMTdVa09uajY5Uy1kVGE3andlZVV1UzBRcTdQTkNwU3NOM1hDRkZWR3hQbHc1Z3JvckFzMjhOV1FxWWFDemJxUjFoSnoyVU5Xd1ZxWk8zcWNlMDNpRWEzdU5jVFFxWEFsdTF2N0sxUEE?oc=5",
-   "ts": "Fri, 11 Dec 2026 21:04:34 GMT"
+   "title": "Trump says U.S. will extend its trade truce with China - Farm Progress",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaVh2cVBNZG0xNGpmZlFPTGZyY3JmR3g3eDRHSW1FTVM2eURQVEY2VjhPRWlTaUo4cDJKU3ltUnhEU0o2VTAxVjdSWUZOamRaY1NQUjlrbzdfM1BWQUhzQlM2ZUh2cWQxR05VNGF1M0V2Y2wwRzRWTFZZWENwSzljSF9vZlYtazJDOXJEaFo3WThHbXhzejZTTXZn?oc=5",
+   "ts": "Thu, 10 Dec 2026 19:36:37 GMT"
   },
   {
    "src": "gnews",
@@ -458,6 +457,126 @@
    "title": "Ahead of Xi-Trump meeting, US trade chief slams China over excess capacity - South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNanQ1TGV0U3VSdlhDOWNDeVEteS16X010aUtzNHR4aG95NWVVay01LTB4YW0wdlotU1Yzb3FUbUFqMWZZdnU3cXE0NFcxNkx1TFRHeUZ5SlVoVzJHMXZ1a1VIajczY1hBNHJWWFFpUHNXemFhMDVWR2xta2N1RWt0Nm1HbjlXMWF6bWtaTVZuMjVfT1N6aVRVRy1Zc1M2alFqTzhweGVtNHhiMlFJS215b29hdkNfRnI0V0hRQWZVU2kxMGR2V3fSAcYBQVVfeXFMT2ZQWWh3NEZGMUZaeC13b2hxWVdXb3hmOWpwQ0ExWGRMZ3dxTEplZS1tbnU2U2ZpX3NDZ1Q1ZzNzRmRRbkZESUNTeGZTX1BTWU5NQlF1NEVxa1pLM1U3Rm9ZZ1gzWjNGbnNYZFIyUHdEUnRvYzRSazlHdDBTdjJ5ZWNONkRFR0MxbmNfb1J6Q09PQTU1Tm96QUstUHh6X0xVSDFuT1JoRC1TbmZpbTRrUTljUnJ3dVpMNXNMUWhWOEZtcGVYN0tR?oc=5",
    "ts": "Fri, 11 Dec 2026 18:59:20 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Could California Pull the Plug on AI ? Gavin Newsom Signs New Executive Order",
+   "url": "https://ivn.us/gavin-newsom-california-ai-shutdown-executive-order/",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "For nine days , millions of Americans have been locked out of their retirement accounts",
+   "url": "https://www.wgcu.org/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "In election focused on affordability , voters in this California city doubled a soda tax",
+   "url": "https://www.capradio.org/articles/2026/12/11/in-election-focused-on-affordability-voters-in-this-california-city-doubled-a-soda-tax/",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Supreme Court to weigh challenge to nationwide horse racing anti - doping law",
+   "url": "https://www.wboc.com/news/national/supreme-court-to-weigh-challenge-to-nationwide-horse-racing-anti-doping-law/article_fd210e8b-3640-5a8a-a1c6-0ff3a9e64688.html",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Tech stocks stage mild recovery Friday , Nasdaq notches up 254 points",
+   "url": "http://www.newyorktelegraph.com/news/279498587/tech-stocks-stage-mild-recovery-friday-nasdaq-notches-up-254-points",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Обмен пленными - Уиткофф назвал вероятные сроки",
+   "url": "https://glavred.info/world/krupneyshiy-obmen-plennymi-mezhdu-ukrainoy-i-rf-uitkoff-nazval-sroki-10820273.html",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "PM Modi four - nation tour LIVE : Modi set to address diaspora rally at Toronto Rogers Centre",
+   "url": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Tech stocks stage mild recovery Friday , Nasdaq notches up 254 points",
+   "url": "http://www.bostonstar.com/news/279498587/tech-stocks-stage-mild-recovery-friday-nasdaq-notches-up-254-points",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "For nine days , millions of Americans have been locked out of their retirement accounts",
+   "url": "https://www.wvasfm.org/business/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "뉴욕증시 , 기술주 반등 · 에너지주 급락에 혼조⋯나스닥 1 . 1 % ↑ [ 종합 ] ",
+   "url": "https://www.etoday.co.kr/news/view/2660010",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Is CBD Now Illegal ? What the Federal Hemp Ban Means for Consumers",
+   "url": "https://ivn.us/is-cbd-illegal-federal-hemp-ban/",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Medi - Cal is changing in 2027 . 5 things you need to know about the new rules",
+   "url": "https://www.capradio.org/articles/2026/12/11/medi-cal-is-changing-in-2027-5-things-you-need-to-know-about-the-new-rules/",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  The View  Calls Out UFC CEO for Criticizing Knick Refusal to Visit WH",
+   "url": "https://radaronline.com/p/the-view-hosts-dana-white-criticized-ny-knicks-refusal-visit-white-house/",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  We believe this was a targeted attack  says Milwaukee Police Chief",
+   "url": "https://www.koaa.com/us-news/crime/police-respond-to-milwaukee-islamic-center-shooting-multiple-victims-possible",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  很不寻常 ！ 盖茨批特朗普插手英伟达董事会 ， 指黄仁勋并非不可替代 - CFi . CN 中财网",
+   "url": "http://www.cfi.net.cn/p20261212000236.html",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "同舟共济 破浪前行 _ 今日关注 _ 天津政务网",
+   "url": "https://www.tj.gov.cn/sy/jrgz/202612/t20261212_7686480.html",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Israel new prime minister faces test of repairing ties with Washington",
+   "url": "https://kpic.com/news/nation-world/israels-new-prime-minister-faces-test-of-repairing-ties-with-washington-president-donald-trump",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Montana woman reflects on pioneering America cashmere industry",
+   "url": "https://www.ktvh.com/news/montana-ag-network/from-goat-to-garment-montana-woman-reflects-on-pioneering-americas-cashmere-industry",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response",
+   "url": "https://www.wvgazettemail.com/ap/international/kyiv-car-bomb-kills-a-senior-ukrainian-commander-in-an-attack-russians-say-was-an/article_79090ca4-6d9c-5bae-8253-21e6522d786f.html",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump orders federal review of cybersecurity posture in face of new AI attacks",
+   "url": "https://www.wtvr.com/science-and-tech/data-privacy-and-cybersecurity/trump-orders-federal-review-of-cybersecurity-posture-as-ai-attacks-test-systems-nationwide",
+   "ts": "20261212T013000Z"
   }
  ]
 }

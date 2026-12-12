@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-12T07:01:14Z",
+ "ts": "2026-12-12T07:16:16Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
   }
  },
  "items": [
@@ -343,19 +343,13 @@
    "src": "gnews",
    "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War - The New York Times",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Qc0RqWEhwUTJ5Q2xlYXlRQTR2ZE5IREZQZ0tVcXJibm5zRGhFa3ROeGE4SDkybDNYN0dpdWR0YjM4WkItOUVweE9IUmF6TGJ1RlRWTC1SeC1SUFhXSFQ3MXFvbS1rSmpwMVl4M3AtZHhjQ2o5OXY2azNsLVc?oc=5",
-   "ts": "Fri, 11 Dec 2026 18:29:48 GMT"
+   "ts": "Fri, 11 Dec 2026 16:05:51 GMT"
   },
   {
    "src": "gnews",
    "title": "Trump says US to extend trade truce with China - Politico",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QUHd5eVdwNGhTWDJxUVhpVVJTX1BQMG4yc2pmbHFhUVVBaWdtamt1T3NNSXl2cU9TR3YwZWhlY2lGbWV5T2xabDFoVURCSV9NTUF5dE5PRHpBZ21uVFhJcEFKdXRaUHU0Ym5tbzNIRUVqLWJxd3ZTLUIwWDFfQQ?oc=5",
    "ts": "Thu, 10 Dec 2026 16:08:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "AI Buildout Pushes US Trade Deficit to Post-Tariff High - Global Finance Magazine",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVXF0ZFNwUnM3SE93VEZqOXBPVTd2TGxzUWc0U3hSdldfQlNrb3RaelN0UlpNd2prMDlWa1NmSXMzNV9SbUpFaWF2R2N4dEt6WkJraXFzU0dWeGk4WENBakl4S3JjaVcyS1MzN2Q0QjY3MlJJMmZrWS15VU5Xcm5QTk5OVEVmSEhYWXdDVk10b0JXMzJDYVR2Z0J6YW9TMWI4VElmYw?oc=5",
-   "ts": "Fri, 11 Dec 2026 22:16:58 GMT"
   },
   {
    "src": "gnews",
@@ -395,15 +389,15 @@
   },
   {
    "src": "gnews",
-   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
-   "ts": "Tue, 08 Dec 2026 06:30:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Facing the New China Shock - Paul Krugman | Substack",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCZDUzWnFCQWxMemlMYXRHcEE2dFhjSmtJbU82aXN2VzNPakJBb0N3TnAwcThWa0trcGZaRk1sMnFIcF9UR05HeDU3Xzg0REdDZzhLVEtiMWRHMlpKVDhwR2pDZlpwekNFOUF1TUVR?oc=5",
    "ts": "Fri, 11 Dec 2026 11:30:54 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
+   "ts": "Tue, 08 Dec 2026 06:30:00 GMT"
   },
   {
    "src": "gnews",
@@ -413,21 +407,27 @@
   },
   {
    "src": "gnews",
+   "title": "Republicans trade blame after Trump agenda fizzles in lame-duck session - The Hill",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jTVpORk5OS0RLZVppcVJCQXpNZmV5N2lqM2NkbGJ0UDVlS0E1azhhemlJT01wSUxPNk1SaEpHSEl0VTdUWmdLR0lVSVRGcWtCNWJWR3hxRmpPS0JodEJKMW42ZkJHbS0zWkVuN0ExS0p6UDJ5anJaWnEwV2XSAYIBQVVfeXFMTXp1UmtETXUwdDl4UWRzcFF6bWpIWnQ5WXhuTVJ5SnJHZGc1cUIzY0pFY29BdGZtMWR5YXgxRm5rUXEyUGxPLTYwejFOTW51SGlBUUhIcHAyUHZRVmVySmVmYTdiUGViNHVOR3ZPanBMQjJibjhxaWk0aWVYRlgzVl9LZw?oc=5",
+   "ts": "Fri, 11 Dec 2026 11:00:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "EU to unveil tools to fight back in case of China trade war - AFP.com",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96VTJfbk9OQVNYT2d0Vm9OUzYtQ09icEhYeldpcm45Rmd4OGtWVHBGMkUtbmotVENUcVB6LVhjd1ZTSUFFUWIxR2NoS1dFUjdlaGVxR3p0YVRwcWFTSjhaWWRGNHZ4a0NMVnA3YzBMX19sYWZQZDRhQ1dB?oc=5",
    "ts": "Wed, 09 Dec 2026 11:08:07 GMT"
   },
   {
    "src": "gnews",
-   "title": "China confirms Xi’s G-20 trip, declines to say if trade truce with the U.S. will be extended - Los Angeles Times",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPelN6V242QXBaOWJyRXhhRkd3SzNLRDJyZWYydk1NbWxyQlZIc0Q3TzBDVzhHMkN2cEhvSUZlMnVjVDYzQlJ6ZVB5Zk5ZYjYyMFFEZU11cnJQOXlKYXZGQm9uRXI3Y2dJWXM1NVp1NUtfTEhXNUdkOTRDRFJDeXI2eGJoNHRfb0JDWW03bUdkVkNoVjZmdVFjblBFcmhqZUNtTk9DVzc3Y0ZBcXB0Ukxldnc1cF9udzYzTlM0VlBYZmxRVElIbUJBNXJ1RWY5QVU2WHMyXw?oc=5",
-   "ts": "Fri, 11 Dec 2026 18:42:29 GMT"
+   "title": "Trump says US will extend trade truce with China - Semafor",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV1F1Z0MzUTZTTTFuc3lxdFp4R2ZkbXJZU3UtVTBlX0RXUTdnZGt1Rnd3eVYwaFlISnJLUVVqbmVrWXJDWVNkVThRVjNZbDNKZWtsLWhaelI2WTE2dUYzVHJDUElid3dXMVNienVhZDU4aWdONnV2TTVyVGZGNjJyQ0YtcnRISWJMZDNheGtpQkpjQ2N6eGc?oc=5",
+   "ts": "Thu, 10 Dec 2026 22:40:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "Republicans trade blame after Trump agenda fizzles in lame-duck session - The Hill",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jTVpORk5OS0RLZVppcVJCQXpNZmV5N2lqM2NkbGJ0UDVlS0E1azhhemlJT01wSUxPNk1SaEpHSEl0VTdUWmdLR0lVSVRGcWtCNWJWR3hxRmpPS0JodEJKMW42ZkJHbS0zWkVuN0ExS0p6UDJ5anJaWnEwV2XSAYIBQVVfeXFMTXp1UmtETXUwdDl4UWRzcFF6bWpIWnQ5WXhuTVJ5SnJHZGc1cUIzY0pFY29BdGZtMWR5YXgxRm5rUXEyUGxPLTYwejFOTW51SGlBUUhIcHAyUHZRVmVySmVmYTdiUGViNHVOR3ZPanBMQjJibjhxaWk0aWVYRlgzVl9LZw?oc=5",
-   "ts": "Fri, 11 Dec 2026 11:00:00 GMT"
+   "title": "Trump says U.S. will extend its trade truce with China - Farm Progress",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaVh2cVBNZG0xNGpmZlFPTGZyY3JmR3g3eDRHSW1FTVM2eURQVEY2VjhPRWlTaUo4cDJKU3ltUnhEU0o2VTAxVjdSWUZOamRaY1NQUjlrbzdfM1BWQUhzQlM2ZUh2cWQxR05VNGF1M0V2Y2wwRzRWTFZZWENwSzljSF9vZlYtazJDOXJEaFo3WThHbXhzejZTTXZn?oc=5",
+   "ts": "Thu, 10 Dec 2026 19:36:37 GMT"
   },
   {
    "src": "gnews",
@@ -437,15 +437,15 @@
   },
   {
    "src": "gnews",
-   "title": "Xi Is Bracing for a Bigger Fight With Trump Beyond Trade Truce - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUluN2xTb185SjRaaExZc25id0lWYVNpQm5TUmg3RWhLbXdVS2lSaFhzcHlmMThadmZObzI0dElzRFhxMEdPaHBvOGdtRWpIaXlXMlkzY0kteFpBYkpjQWJVTlVXSUlXbEYtSnpmZXZfZWlqcE5vSVlqdS1KUTNsQmxUbXphYjFHRXkyOU1NYWozQm16N05abDI3bi1EVDBhOE03OVZKY040VGstckpaVThoTQ?oc=5",
-   "ts": "Fri, 11 Dec 2026 10:30:00 GMT"
+   "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - AP News",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
+   "ts": "Thu, 10 Dec 2026 16:55:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "EU arms itself with new powers in case of China trade war - AFP.com",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05WFRZR2lnN2szRHVNSHZvUFRreE1wcUw5dDJrRWFZbDRoOUg3ZnlwZllRUmUyR1hBVG1tU2xaZ3NOYTdZcWtrOVZEMlZwQzJObHd5a2pIT3F5eDlsYjQ2b09KTWJja0RiTTdzell2dDZzaVlndG1NVA?oc=5",
-   "ts": "Wed, 09 Dec 2026 17:03:45 GMT"
+   "title": "Xi Is Bracing for a Bigger Fight With Trump Beyond Trade Truce - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUluN2xTb185SjRaaExZc25id0lWYVNpQm5TUmg3RWhLbXdVS2lSaFhzcHlmMThadmZObzI0dElzRFhxMEdPaHBvOGdtRWpIaXlXMlkzY0kteFpBYkpjQWJVTlVXSUlXbEYtSnpmZXZfZWlqcE5vSVlqdS1KUTNsQmxUbXphYjFHRXkyOU1NYWozQm16N05abDI3bi1EVDBhOE03OVZKY040VGstckpaVThoTQ?oc=5",
+   "ts": "Fri, 11 Dec 2026 10:30:00 GMT"
   },
   {
    "src": "gnews",

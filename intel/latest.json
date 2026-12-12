@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-12T12:00:52Z",
+ "ts": "2026-12-12T12:15:45Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "URLError: <urlopen error timed out>"
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -383,21 +383,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump and Xi at G-20: What to Watch as U.S.-China Trade Truce Nears Jan. 10 Expiration - Barron's",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX0VJQmNpZHJmQ3QyQlM1a25Ddi1Ic3BlUHFQYkFFZ1JyQUhqaFNGQllsc3I1STdSY2duM3piSkdHTFdiNTNOYXlIcXFKM3BYOGxNWTNrblhGaFZaaUgzR1UtRWRuZ2o0V0NnYTMzVE5HSkF2aVVNZ25jSUUxMmdLRGl6U3d0cDA?oc=5",
-   "ts": "Sat, 12 Dec 2026 11:39:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump says US will extend trade truce with China - Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTGc2OS1EbXpQWWFvX3ZGQlczODRDYlhKcGtnQlJwRFBNNlJIMkw1YWZPTXlYX3BYd3lkSnY1emdFeGgtMmtGcmxILU5US2RlLTVHSWtzbGdVbFZzMzdDejFSdFJ2YlBaUzRldUtsRmVzTUx1a2s0ODFhM0wzZkhpdF9QTnV3NWF2MGRLZkYzdDFLYi1j0gGaAUFVX3lxTE0tbFZHVDZ0LWtWb1R3djhoUlBVNWp0T2RhaDZwRE9ZSHdfYW8tYnY4Wm9ET0JFZ01JRnQxeTd1VFMyaEhfQngzOW5NdEtJWUN1NWlqSndsUUo3RVNpM3RFd1hNQlk1Ynl3N0I1TGdlYTM4M2RWb1FtV1FSTkp0bVdNd0UyZDNsTW5nd3BOcktlcnBENTdibmJIeUE?oc=5",
    "ts": "Thu, 10 Dec 2026 16:57:48 GMT"
   },
   {
    "src": "gnews",
-   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
-   "ts": "Tue, 08 Dec 2026 06:30:00 GMT"
+   "title": "Trump and Xi at G-20: What to Watch as U.S.-China Trade Truce Nears Jan. 10 Expiration - Barron's",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX0VJQmNpZHJmQ3QyQlM1a25Ddi1Ic3BlUHFQYkFFZ1JyQUhqaFNGQllsc3I1STdSY2duM3piSkdHTFdiNTNOYXlIcXFKM3BYOGxNWTNrblhGaFZaaUgzR1UtRWRuZ2o0V0NnYTMzVE5HSkF2aVVNZ25jSUUxMmdLRGl6U3d0cDA?oc=5",
+   "ts": "Sat, 12 Dec 2026 11:39:00 GMT"
   },
   {
    "src": "gnews",
@@ -419,15 +413,27 @@
   },
   {
    "src": "gnews",
-   "title": "Anwar hails China’s 'fairer' trade as Malaysia opens a major Beijing-backed rail link - Oskaloosa Herald",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPd2dlWDdkTU5sOVhYMlQxdHJqcEhNSVlXZUhRMy1ENnh6dEFqdWJmUEVocm84SzdPeHV5LWZ3d3dOSWhFdkVWRUotei14bktfX0YwOW00V1BsVndreUlvcjZyZmRqVkxkb2MxTzhpZmtKdE02cjhRMjBBeHdhQWhxZDg5UTAyWTBBX2xvSlAxU2NhTkxCVWU1bEpvazlQX1NRT3Y0TVVQMzdqNUNCMGVkenhvSm9hemZYdzlnNEtJRW96TDg1WXpxVTBjLVpLRkRXWUp6dlhDWHE4bDhrZnJsX0U5cHUyclEtNnhDNkk3X1FLTGVPaUdWUnpFUVpQbllkTEgyVXNESkJqZw?oc=5",
-   "ts": "Sat, 12 Dec 2026 09:02:30 GMT"
+   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
+   "ts": "Tue, 08 Dec 2026 06:30:00 GMT"
   },
   {
    "src": "gnews",
    "title": "Facing the New China Shock - Paul Krugman | Substack",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCZDUzWnFCQWxMemlMYXRHcEE2dFhjSmtJbU82aXN2VzNPakJBb0N3TnAwcThWa0trcGZaRk1sMnFIcF9UR05HeDU3Xzg0REdDZzhLVEtiMWRHMlpKVDhwR2pDZlpwekNFOUF1TUVR?oc=5",
    "ts": "Fri, 11 Dec 2026 11:30:54 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "EU to unveil tools to fight back in case of China trade war - AFP.com",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96VTJfbk9OQVNYT2d0Vm9OUzYtQ09icEhYeldpcm45Rmd4OGtWVHBGMkUtbmotVENUcVB6LVhjd1ZTSUFFUWIxR2NoS1dFUjdlaGVxR3p0YVRwcWFTSjhaWWRGNHZ4a0NMVnA3YzBMX19sYWZQZDRhQ1dB?oc=5",
+   "ts": "Wed, 09 Dec 2026 11:08:07 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rQmRuMXpaNGF2RS1aMDJLRVk2b1VMU3FVNTItVkJBa2hUdFU2STJBd2J0NVlPT3dpOUMwMlNLZ2dJRkpvaTU3N05mTzE5RW9nSXk0YUZOZUcxTFZsMlowNnc2NmdQNmNlUFNmSzU3SdIBdEFVX3lxTFBIa3haUHFSVFlpT2hmVDB1TnoxRThiTDdYNWFIT1ZXU0RrczRRM01TMjljNUN3aVk3ZHU3UXJ2bm50RVhJcnFaVjJTVHNhUzU1WE54Vi1Ud0ZWMl9zb2hKeHQ2RVJNeVZKYXZsVlJkUGpJZWF6?oc=5",
+   "ts": "Thu, 10 Dec 2026 00:10:00 GMT"
   },
   {
    "src": "gnews",
@@ -452,12 +458,6 @@
    "title": "Ahead of Xi-Trump meeting, US trade chief slams China over excess capacity - South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNanQ1TGV0U3VSdlhDOWNDeVEteS16X010aUtzNHR4aG95NWVVay01LTB4YW0wdlotU1Yzb3FUbUFqMWZZdnU3cXE0NFcxNkx1TFRHeUZ5SlVoVzJHMXZ1a1VIajczY1hBNHJWWFFpUHNXemFhMDVWR2xta2N1RWt0Nm1HbjlXMWF6bWtaTVZuMjVfT1N6aVRVRy1Zc1M2alFqTzhweGVtNHhiMlFJS215b29hdkNfRnI0V0hRQWZVU2kxMGR2V3fSAcYBQVVfeXFMT2ZQWWh3NEZGMUZaeC13b2hxWVdXb3hmOWpwQ0ExWGRMZ3dxTEplZS1tbnU2U2ZpX3NDZ1Q1ZzNzRmRRbkZESUNTeGZTX1BTWU5NQlF1NEVxa1pLM1U3Rm9ZZ1gzWjNGbnNYZFIyUHdEUnRvYzRSazlHdDBTdjJ5ZWNONkRFR0MxbmNfb1J6Q09PQTU1Tm96QUstUHh6X0xVSDFuT1JoRC1TbmZpbTRrUTljUnJ3dVpMNXNMUWhWOEZtcGVYN0tR?oc=5",
    "ts": "Fri, 11 Dec 2026 18:59:20 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "EU to unveil tools to fight back in case of China trade war - AFP.com",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96VTJfbk9OQVNYT2d0Vm9OUzYtQ09icEhYeldpcm45Rmd4OGtWVHBGMkUtbmotVENUcVB6LVhjd1ZTSUFFUWIxR2NoS1dFUjdlaGVxR3p0YVRwcWFTSjhaWWRGNHZ4a0NMVnA3YzBMX19sYWZQZDRhQ1dB?oc=5",
-   "ts": "Wed, 09 Dec 2026 11:08:07 GMT"
   }
  ]
 }

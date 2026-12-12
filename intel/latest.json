@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-12T00:01:11Z",
+ "ts": "2026-12-12T00:16:09Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -425,21 +425,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump says he will extend U.S.-China trade truce - Gray TV",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTE1pR1lVT3E2TWFGM1h6b0xVRXRpZXY4WktFelQ0bWZJLW1tdUNXWnlHNXdaQUVnVEJndDdISnlKRm4yWERuMDl1Z3ZLTFdaMkZBZVN3ODQ1Nmg4T0gtdXV4N1ZCTEQ4Qmd5ZU54ekdvbTRXTW9sc0dFYW1scXBTQ2lzOUxZaHR6Q1hRbElZQ2VIQzYxUmpYQ1Zn?oc=5",
-   "ts": "Fri, 11 Dec 2026 01:11:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "‘Trade is like water’: FedEx’s Asia president on why tariffs haven’t slowed China’s export machine - Fortune",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVEk2aU44OU1rMHotYTJQeDJhUDdnbkpMZlUwRnA5WWhXYVl4Q242T2Z6RjN1ZTdkaTZDYUphZ1J4REp5ZEFXNFlwMWExT29LR3BYU3JYcmpqbTc4MmRDd21LcDhDZlNwQk80OUsyd00yWkRnNFNVNEh2SVRwRUNNeXIxQzVRLTBpRXFmck5UQQ?oc=5",
-   "ts": "Fri, 11 Dec 2026 05:15:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Xi Is Bracing for a Bigger Fight With Trump Beyond Trade Truce - Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUluN2xTb185SjRaaExZc25id0lWYVNpQm5TUmg3RWhLbXdVS2lSaFhzcHlmMThadmZObzI0dElzRFhxMEdPaHBvOGdtRWpIaXlXMlkzY0kteFpBYkpjQWJVTlVXSUlXbEYtSnpmZXZfZWlqcE5vSVlqdS1KUTNsQmxUbXphYjFHRXkyOU1NYWozQm16N05abDI3bi1EVDBhOE03OVZKY040VGstckpaVThoTQ?oc=5",
-   "ts": "Fri, 11 Dec 2026 10:30:00 GMT"
+   "title": "Xi to Attend Miami G20; Trump Says China Trade Truce Will be Extended - The Common Sense",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV24yRnJCWkZVYzNPNDh6bTNidjgzQmhzSHVGRF9jSFR0cWpUeFg4MGZxT2lZWi05X3AyS0JuOFhuaWZnbklqSm9zMExWaFI4UDlrMUZtMmdaZlFySFpqMVVrMndjZFQyZXRjQVNfZnBtNTdNNkN1UkNZWVVvU2thVVdaTVVsUWpDcHpSamJpT1RCM2ZlVU81dkctM0c?oc=5",
+   "ts": "Fri, 11 Dec 2026 12:33:19 GMT"
   },
   {
    "src": "gnews",
@@ -449,9 +437,21 @@
   },
   {
    "src": "gnews",
+   "title": "Xi Is Bracing for a Bigger Fight With Trump Beyond Trade Truce - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUluN2xTb185SjRaaExZc25id0lWYVNpQm5TUmg3RWhLbXdVS2lSaFhzcHlmMThadmZObzI0dElzRFhxMEdPaHBvOGdtRWpIaXlXMlkzY0kteFpBYkpjQWJVTlVXSUlXbEYtSnpmZXZfZWlqcE5vSVlqdS1KUTNsQmxUbXphYjFHRXkyOU1NYWozQm16N05abDI3bi1EVDBhOE03OVZKY040VGstckpaVThoTQ?oc=5",
+   "ts": "Fri, 11 Dec 2026 10:30:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves - The New York Times",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObHh0dDRjTE5GbkdDYmVOb0dJd2hPcGwwOG1BRnRxT3VBRUtOVUNpNEhndWRwSVVyRHhPSm8xbXRuZzBPZ1k3cXdxdFN0Ykw2QjBZZGdnU05FYXFsa0JaaVRzc1pDZjNrZXV6VmhwV1lSZWRBRW5TOE42OExGOFJhVlZjYmdodDRvZ0Jn?oc=5",
    "ts": "Fri, 11 Dec 2026 18:38:08 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - AP News",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
+   "ts": "Thu, 10 Dec 2026 16:55:00 GMT"
   },
   {
    "src": "gnews",

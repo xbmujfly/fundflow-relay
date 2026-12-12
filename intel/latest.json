@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-12T08:46:12Z",
+ "ts": "2026-12-12T09:01:12Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -343,13 +343,19 @@
    "src": "gnews",
    "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War - The New York Times",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Qc0RqWEhwUTJ5Q2xlYXlRQTR2ZE5IREZQZ0tVcXJibm5zRGhFa3ROeGE4SDkybDNYN0dpdWR0YjM4WkItOUVweE9IUmF6TGJ1RlRWTC1SeC1SUFhXSFQ3MXFvbS1rSmpwMVl4M3AtZHhjQ2o5OXY2azNsLVc?oc=5",
-   "ts": "Fri, 11 Dec 2026 16:05:51 GMT"
+   "ts": "Fri, 11 Dec 2026 18:29:48 GMT"
   },
   {
    "src": "gnews",
    "title": "Trump says US to extend trade truce with China - Politico",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QUHd5eVdwNGhTWDJxUVhpVVJTX1BQMG4yc2pmbHFhUVVBaWdtamt1T3NNSXl2cU9TR3YwZWhlY2lGbWV5T2xabDFoVURCSV9NTUF5dE5PRHpBZ21uVFhJcEFKdXRaUHU0Ym5tbzNIRUVqLWJxd3ZTLUIwWDFfQQ?oc=5",
    "ts": "Thu, 10 Dec 2026 17:02:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China silent on Trump's promise to extend trade truce ahead of Xi's touchdown on US soil - Fox News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUU05aldjcXEzRFRJb0JQZ3loR1Y5RVQ3XzRMYXROZDBpRDlEY1l4N3k2TzloQ25acWg5amJ2c1d5WTQxaTdwUFpfUEVzRktVa2p2bGxucS1Na0MyVjBzNFVhNUY1U1JZUVJxb0dfU2g0UHpFQUk0Z1g1QkQ2Wlpic0V5UzNLdnBXLV9BblI0VS1YYkRlMDByMlp2S0FjTEJYcHJUdHRxZ9IBrAFBVV95cUxNY2VueWpRSDRBSENwNW91ZlZwdjZieXljbU1jaE9MX0E1OWRYNFdzWjlOTk52REhlMXhCeTlOSVhqSFJpYVRWX1VNUHZPQ1g0NVZSYVN6RjZueFdkZWFpaEVEekl5WVVUYzI5dXJkMklGZ2RHWTVEc08tNW10dWdLNE5wR0VKWFpEUngwU3BUQmtsaUtyUm9UQ1F5R0lNSkJjeElnaU9mbW5sUkpq?oc=5",
+   "ts": "Fri, 11 Dec 2026 18:11:22 GMT"
   },
   {
    "src": "gnews",
@@ -362,12 +368,6 @@
    "title": "Trump Says US Will Extend Its Trade Truce With China - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
    "ts": "Thu, 10 Dec 2026 22:44:15 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China silent on Trump's promise to extend trade truce ahead of Xi's touchdown on US soil - Fox News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUU05aldjcXEzRFRJb0JQZ3loR1Y5RVQ3XzRMYXROZDBpRDlEY1l4N3k2TzloQ25acWg5amJ2c1d5WTQxaTdwUFpfUEVzRktVa2p2bGxucS1Na0MyVjBzNFVhNUY1U1JZUVJxb0dfU2g0UHpFQUk0Z1g1QkQ2Wlpic0V5UzNLdnBXLV9BblI0VS1YYkRlMDByMlp2S0FjTEJYcHJUdHRxZ9IBrAFBVV95cUxNY2VueWpRSDRBSENwNW91ZlZwdjZieXljbU1jaE9MX0E1OWRYNFdzWjlOTk52REhlMXhCeTlOSVhqSFJpYVRWX1VNUHZPQ1g0NVZSYVN6RjZueFdkZWFpaEVEekl5WVVUYzI5dXJkMklGZ2RHWTVEc08tNW10dWdLNE5wR0VKWFpEUngwU3BUQmtsaUtyUm9UQ1F5R0lNSkJjeElnaU9mbW5sUkpq?oc=5",
-   "ts": "Fri, 11 Dec 2026 18:11:22 GMT"
   },
   {
    "src": "gnews",
@@ -389,6 +389,18 @@
   },
   {
    "src": "gnews",
+   "title": "Fragile U.S.-China trade truce looms over G20 - Washington Times",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOHBOVm1JRGJ4QkZrZzNSY2hSVzBadlM0NThad1VHeHBSYWxGZDFxX0NsVktNSW9Qc3VUeUQtYV9MVGpoZzdKc01YWUhKYVpnTnBpVnNtMGNfaE9PenNiYmw4bGl4bi1zN2RKdERCSTlocUFJOV9wY2JqTU14c0ZxUDVKVGpkdG4wSDQzWVl3NHQwUQ?oc=5",
+   "ts": "Fri, 11 Dec 2026 20:14:30 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China’s Top Trade Negotiator on Record Surplus: “We Want to Buy, but They Won’t Sell” - The China-Global South Project",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPemxNcWNtMlI5U0tUTGhleDduR1RGNUdGdU5yenlEYXU4c2g1Sm56YVR6SGxNbmlHVFVQLUJ3UG9reHZiZ2NhN1lYbXllNk9wbU51RE5FcTU4VjFzYVh2T3dkVEY4N25WN0NnNS1fdFFwSElZMU5IX3VOREhhNFlncldZU0NmRmVUWDF5LTZfWGdZTlE?oc=5",
+   "ts": "Sat, 12 Dec 2026 08:43:50 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Facing the New China Shock - Paul Krugman | Substack",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCZDUzWnFCQWxMemlMYXRHcEE2dFhjSmtJbU82aXN2VzNPakJBb0N3TnAwcThWa0trcGZaRk1sMnFIcF9UR05HeDU3Xzg0REdDZzhLVEtiMWRHMlpKVDhwR2pDZlpwekNFOUF1TUVR?oc=5",
    "ts": "Fri, 11 Dec 2026 11:30:54 GMT"
@@ -401,27 +413,15 @@
   },
   {
    "src": "gnews",
-   "title": "Fragile U.S.-China trade truce looms over G20 - Washington Times",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOHBOVm1JRGJ4QkZrZzNSY2hSVzBadlM0NThad1VHeHBSYWxGZDFxX0NsVktNSW9Qc3VUeUQtYV9MVGpoZzdKc01YWUhKYVpnTnBpVnNtMGNfaE9PenNiYmw4bGl4bi1zN2RKdERCSTlocUFJOV9wY2JqTU14c0ZxUDVKVGpkdG4wSDQzWVl3NHQwUQ?oc=5",
-   "ts": "Fri, 11 Dec 2026 20:14:30 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China confirms Xi’s G-20 trip, declines to say if trade truce with the U.S. will be extended - Los Angeles Times",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPelN6V242QXBaOWJyRXhhRkd3SzNLRDJyZWYydk1NbWxyQlZIc0Q3TzBDVzhHMkN2cEhvSUZlMnVjVDYzQlJ6ZVB5Zk5ZYjYyMFFEZU11cnJQOXlKYXZGQm9uRXI3Y2dJWXM1NVp1NUtfTEhXNUdkOTRDRFJDeXI2eGJoNHRfb0JDWW03bUdkVkNoVjZmdVFjblBFcmhqZUNtTk9DVzc3Y0ZBcXB0Ukxldnc1cF9udzYzTlM0VlBYZmxRVElIbUJBNXJ1RWY5QVU2WHMyXw?oc=5",
-   "ts": "Fri, 11 Dec 2026 18:42:29 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump says U.S. will extend its trade truce with China - Farm Progress",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaVh2cVBNZG0xNGpmZlFPTGZyY3JmR3g3eDRHSW1FTVM2eURQVEY2VjhPRWlTaUo4cDJKU3ltUnhEU0o2VTAxVjdSWUZOamRaY1NQUjlrbzdfM1BWQUhzQlM2ZUh2cWQxR05VNGF1M0V2Y2wwRzRWTFZZWENwSzljSF9vZlYtazJDOXJEaFo3WThHbXhzejZTTXZn?oc=5",
    "ts": "Thu, 10 Dec 2026 19:36:37 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump says US will extend trade truce with China - Semafor",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV1F1Z0MzUTZTTTFuc3lxdFp4R2ZkbXJZU3UtVTBlX0RXUTdnZGt1Rnd3eVYwaFlISnJLUVVqbmVrWXJDWVNkVThRVjNZbDNKZWtsLWhaelI2WTE2dUYzVHJDUElid3dXMVNienVhZDU4aWdONnV2TTVyVGZGNjJyQ0YtcnRISWJMZDNheGtpQkpjQ2N6eGc?oc=5",
-   "ts": "Thu, 10 Dec 2026 22:40:00 GMT"
+   "title": "China confirms Xi’s G-20 trip, declines to say if trade truce with the U.S. will be extended - Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPelN6V242QXBaOWJyRXhhRkd3SzNLRDJyZWYydk1NbWxyQlZIc0Q3TzBDVzhHMkN2cEhvSUZlMnVjVDYzQlJ6ZVB5Zk5ZYjYyMFFEZU11cnJQOXlKYXZGQm9uRXI3Y2dJWXM1NVp1NUtfTEhXNUdkOTRDRFJDeXI2eGJoNHRfb0JDWW03bUdkVkNoVjZmdVFjblBFcmhqZUNtTk9DVzc3Y0ZBcXB0Ukxldnc1cF9udzYzTlM0VlBYZmxRVElIbUJBNXJ1RWY5QVU2WHMyXw?oc=5",
+   "ts": "Fri, 11 Dec 2026 18:42:29 GMT"
   },
   {
    "src": "gnews",

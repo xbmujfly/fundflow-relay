@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-13T04:45:43Z",
+ "ts": "2026-12-13T05:00:44Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -365,15 +365,15 @@
   },
   {
    "src": "gnews",
-   "title": "Mark Carney Beats Donald Trump to Landmark Free Trade Deal With India - Newsweek",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFdUandmZjM1TWlrZGhiU05IZ09JMHVCMGJ3TjRHTXMtNzNaY1RYRnpmLXFIeGJuaTRZWmd4QnlfQTlDWkNha0ZxTlRpMHJXN0RSVXBCUUhUZWc3c25RUDhUT3NSQW1samt0bVRacVJFOGg2Vnc5RW43WUppaUdRQUNva3FMaFBvb2c?oc=5",
-   "ts": "Sat, 12 Dec 2026 21:58:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War - The New York Times",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Qc0RqWEhwUTJ5Q2xlYXlRQTR2ZE5IREZQZ0tVcXJibm5zRGhFa3ROeGE4SDkybDNYN0dpdWR0YjM4WkItOUVweE9IUmF6TGJ1RlRWTC1SeC1SUFhXSFQ3MXFvbS1rSmpwMVl4M3AtZHhjQ2o5OXY2azNsLVc?oc=5",
    "ts": "Fri, 11 Dec 2026 16:05:51 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Mark Carney Beats Donald Trump to Landmark Free Trade Deal With India - Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFdUandmZjM1TWlrZGhiU05IZ09JMHVCMGJ3TjRHTXMtNzNaY1RYRnpmLXFIeGJuaTRZWmd4QnlfQTlDWkNha0ZxTlRpMHJXN0RSVXBCUUhUZWc3c25RUDhUT3NSQW1samt0bVRacVJFOGg2Vnc5RW43WUppaUdRQUNva3FMaFBvb2c?oc=5",
+   "ts": "Sat, 12 Dec 2026 21:58:00 GMT"
   },
   {
    "src": "gnews",
@@ -383,27 +383,21 @@
   },
   {
    "src": "gnews",
-   "title": "Modi arrives in Ottawa as Trump’s trade war draws Canada and India closer - Boston Herald",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUHR2MlpPaXNHdUZuaGMwZm1SUERjZEdoWUI2WTByT3RFelpZdEh4cXBJNDdSZ2tQSG9RaXk4MEdEbnI4OVNBdkxST2psb2gtZFQzS3A4a1pmNGVaZmNaMWR3UUpOOFZhdkZXSnRGY1RjbUlTNk12RGtOTUx5TGlKd3hKSk5Cdmo5T0MzbTFPVm1qQzRwdkZjSDRhWnM1YUhELTM3QmtoMVE4QVVxNHZLTkdsUQ?oc=5",
-   "ts": "Sat, 12 Dec 2026 18:46:31 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "David Sacks Warns Of 'Very High Chance' Of US-China Trade War In 2027 — 'People Are Sleeping' - Benzinga",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLUlfMW1vNlZIcW5BZTUxVG1SU3Q0S3hzUGEtWUtad3NkZXpwYWpUZlRYTWt4c1VPdUtjMDdLZVJPbmNTMkdMR3FKd1RzaWVFckt6V2N5UFlDa0p5RXJJbEs3cTJGYm1PbGZtRjVUREVxZFZiWjl5b1U4aHU2RUYtXy1oSFpqLVJONFNIR0xKcTF6NXRPa0tQN2NnOFBCLVJnOFRQYlhpLTYzTFN4N092Tg?oc=5",
    "ts": "Sun, 13 Dec 2026 03:02:13 GMT"
   },
   {
    "src": "gnews",
-   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
-   "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US plays down expectations for Trump and Xi's G20 dinner - AFP.com",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FeFQxbmNRVDFIZ1pVajNZYVhlY21jNUc0QlVET0JZVUc0X0pHNmhUeVZMWWJfR0ppR0FTdjdXSUhEOEo4VEFKcl9paVNpUjFNM3BKN25YMl83el9tQTZCZ0swUzdkVUVlbmlaY0YxR2FRZlpqdWlteEhUaE9XZ1k?oc=5",
    "ts": "Sun, 13 Dec 2026 00:50:03 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
+   "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
   },
   {
    "src": "gnews",
@@ -425,6 +419,12 @@
   },
   {
    "src": "gnews",
+   "title": "Facing the New China Shock - Paul Krugman | Substack",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCZDUzWnFCQWxMemlMYXRHcEE2dFhjSmtJbU82aXN2VzNPakJBb0N3TnAwcThWa0trcGZaRk1sMnFIcF9UR05HeDU3Xzg0REdDZzhLVEtiMWRHMlpKVDhwR2pDZlpwekNFOUF1TUVR?oc=5",
+   "ts": "Fri, 11 Dec 2026 11:30:54 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump says US will extend trade truce with China - Reuters",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
    "ts": "Thu, 10 Dec 2026 18:48:06 GMT"
@@ -434,6 +434,12 @@
    "title": "Trump's tariff war fuels Canada’s reset with India - Politico",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOemw1TW9uaUd5alp2eHdFdXJ1U2J4REMwd1hSbFdCVDBIQXhpOWg1N1hLZ3E2N0ZDTnJwNGpGVHhRek0wYmFkWk1RTnhWM2xKakEzZXJLal9CVzRzR04zT3VqUnJnTmJyRks5NlpfQlZ4T2pSZUVLWFNodkFrMGVCaXl3ZXJIbFI2N2QtSFNpM3BYZw?oc=5",
    "ts": "Sat, 12 Dec 2026 19:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump says will extend China trade truce - AFP.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84TndkcHVCOEhLanVyekhURk9NdEhhblVYT3VqdldGa0l3N0lMMWl5SlZrTnF6ZHVHaUlhUURuNmJPZU14dThnWWh5TTJmd1J0b0RsU1JDMXVMajBTUjhOR1B2VjdTbVZBaEk0T19RY0o?oc=5",
+   "ts": "Thu, 10 Dec 2026 16:21:48 GMT"
   },
   {
    "src": "gnews",
@@ -452,12 +458,6 @@
    "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
    "ts": "Tue, 08 Dec 2026 02:44:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - AP News",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
-   "ts": "Thu, 10 Dec 2026 16:55:00 GMT"
   }
  ]
 }

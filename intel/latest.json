@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-13T09:45:52Z",
+ "ts": "2026-12-13T10:00:45Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -377,6 +376,18 @@
   },
   {
    "src": "gnews",
+   "title": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam - AP News",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmtVYmdubzRUc0dudDM4bDNCRHZObmJQckxHeUV0SUhhWk1PUndmNWpYcDdlVzYxMkpTSW5rTC1MdGlEd2ZaM0kyQi1WQmE3bm5uN3k1MmloTTVaSHRQZWQydTRnQlI3NXRfdmxiZ1VvUzlwcnI3R2lmaEYwVVdkWFhaMnRxSEhVa1hjQXFMNUt3bl91MTctYU01cmR3RmRJTEh3?oc=5",
+   "ts": "Sat, 12 Dec 2026 17:34:46 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Mark Carney Beats Donald Trump to Landmark Free Trade Deal With India - Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFdUandmZjM1TWlrZGhiU05IZ09JMHVCMGJ3TjRHTXMtNzNaY1RYRnpmLXFIeGJuaTRZWmd4QnlfQTlDWkNha0ZxTlRpMHJXN0RSVXBCUUhUZWc3c25RUDhUT3NSQW1samt0bVRacVJFOGg2Vnc5RW43WUppaUdRQUNva3FMaFBvb2c?oc=5",
+   "ts": "Sat, 12 Dec 2026 21:58:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump, Xi to seek stability ahead of rockier 2027 - AFP.com",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50SzBRam54SVV3WUdLdnNqUFFYcGE2YktuQThHd2Q4ZE1RNXpfQ3BGYUNmaGI4OXY3cWFPME9PZVJnOUR4Rkt2a3FqMUx4WkN4eV9pQlN3RkpPUEpqSG5LWnBXOV95UkZwQlVqNEtHX202eFE?oc=5",
    "ts": "Sun, 13 Dec 2026 04:03:48 GMT"
@@ -389,33 +400,21 @@
   },
   {
    "src": "gnews",
-   "title": "Mark Carney Beats Donald Trump to Landmark Free Trade Deal With India - Newsweek",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFdUandmZjM1TWlrZGhiU05IZ09JMHVCMGJ3TjRHTXMtNzNaY1RYRnpmLXFIeGJuaTRZWmd4QnlfQTlDWkNha0ZxTlRpMHJXN0RSVXBCUUhUZWc3c25RUDhUT3NSQW1samt0bVRacVJFOGg2Vnc5RW43WUppaUdRQUNva3FMaFBvb2c?oc=5",
-   "ts": "Sat, 12 Dec 2026 21:58:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam - AP News",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmtVYmdubzRUc0dudDM4bDNCRHZObmJQckxHeUV0SUhhWk1PUndmNWpYcDdlVzYxMkpTSW5rTC1MdGlEd2ZaM0kyQi1WQmE3bm5uN3k1MmloTTVaSHRQZWQydTRnQlI3NXRfdmxiZ1VvUzlwcnI3R2lmaEYwVVdkWFhaMnRxSEhVa1hjQXFMNUt3bl91MTctYU01cmR3RmRJTEh3?oc=5",
-   "ts": "Sat, 12 Dec 2026 17:34:46 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "David Sacks Warns Of 'Very High Chance' Of US-China Trade War In 2027 — 'People Are Sleeping' - Benzinga",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLUlfMW1vNlZIcW5BZTUxVG1SU3Q0S3hzUGEtWUtad3NkZXpwYWpUZlRYTWt4c1VPdUtjMDdLZVJPbmNTMkdMR3FKd1RzaWVFckt6V2N5UFlDa0p5RXJJbEs3cTJGYm1PbGZtRjVUREVxZFZiWjl5b1U4aHU2RUYtXy1oSFpqLVJONFNIR0xKcTF6NXRPa0tQN2NnOFBCLVJnOFRQYlhpLTYzTFN4N092Tg?oc=5",
    "ts": "Sun, 13 Dec 2026 03:02:13 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump says he will extend U.S.-China trade truce - Gray TV",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTE1pR1lVT3E2TWFGM1h6b0xVRXRpZXY4WktFelQ0bWZJLW1tdUNXWnlHNXdaQUVnVEJndDdISnlKRm4yWERuMDl1Z3ZLTFdaMkZBZVN3ODQ1Nmg4T0gtdXV4N1ZCTEQ4Qmd5ZU54ekdvbTRXTW9sc0dFYW1scXBTQ2lzOUxZaHR6Q1hRbElZQ2VIQzYxUmpYQ1Zn?oc=5",
-   "ts": "Fri, 11 Dec 2026 01:11:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China silent on Trump's promise to extend trade truce ahead of Xi's touchdown on US soil - Fox News",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUU05aldjcXEzRFRJb0JQZ3loR1Y5RVQ3XzRMYXROZDBpRDlEY1l4N3k2TzloQ25acWg5amJ2c1d5WTQxaTdwUFpfUEVzRktVa2p2bGxucS1Na0MyVjBzNFVhNUY1U1JZUVJxb0dfU2g0UHpFQUk0Z1g1QkQ2Wlpic0V5UzNLdnBXLV9BblI0VS1YYkRlMDByMlp2S0FjTEJYcHJUdHRxZ9IBrAFBVV95cUxNY2VueWpRSDRBSENwNW91ZlZwdjZieXljbU1jaE9MX0E1OWRYNFdzWjlOTk52REhlMXhCeTlOSVhqSFJpYVRWX1VNUHZPQ1g0NVZSYVN6RjZueFdkZWFpaEVEekl5WVVUYzI5dXJkMklGZ2RHWTVEc08tNW10dWdLNE5wR0VKWFpEUngwU3BUQmtsaUtyUm9UQ1F5R0lNSkJjeElnaU9mbW5sUkpq?oc=5",
    "ts": "Fri, 11 Dec 2026 18:11:22 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Modi arrives in Ottawa as Trump’s trade war draws Canada and India closer - WHEC.com",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb196em9GTXdMcmNJanNWUHAxUnhTdVBLTDU4NFA0OXhWZVBMOTd1T3FNX09iM2xxXzNMVndscnhWQkpLdlZURm5nS1lubGQxak5fY2pvTGwyb0dPYnZDVUJVRnZxUEFzTks5VFdsQWNjakJ2SVhsU3cxTHFCVVRvenpYOXlIUVF0bnZsOFQtSHFya2tCdVd5Nm1idkFBN253MGJrQnBxNDVrZw?oc=5",
+   "ts": "Sat, 12 Dec 2026 18:54:26 GMT"
   },
   {
    "src": "gnews",
@@ -437,12 +436,6 @@
   },
   {
    "src": "gnews",
-   "title": "Canada seals India trade deal after China outreach, as Trump tariff threat looms - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjRkZUFoMGpma3F0TGdENFAzOXQzcHZ6WEkyVWpZZmprVGpnTl9PRWZRNDAxNmNvMEN5UFRoMEdFODlpV0k4UjdpbnBUOGFWSDNndUY5THF3d00tWXdDbHJIWFlyYVJZQ2lkbk5MOXE2bXFPRTBGenFEZGFkanhhaDJnMERLc2VOMHJHRFE5UXRRQW92dks4MUVURkp4TzdSTVNTaVBCWjlxZThDcU5zSDh5bVd4elUwZERFUm9TQ0VLUdIBwgFBVV95cUxONTVYSWlxRTQzQWNSZzZ4VTZJVS1tMEozYkRWNnBEQ1JPTnVLVHF2UmNiTmRyQk04eml5UWZyVGVsZWhSa1ZFOVl0V2dCbHVlN213SVBpaVU0QlFMSHpBWUg0NTBxQzRZRF9ISlpWcVZrSndaT1I1WG8zcFl5Q2hrX1JTTnBBVHNVelctaVA2eTFZc3R5ZnczVmFMLTRmLUN3Z3habTdTMk5lOXpiQzVqTUNTSjk0TXdPLS1OU1RjNkJZUQ?oc=5",
-   "ts": "Sun, 13 Dec 2026 01:53:10 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
    "ts": "Tue, 08 Dec 2026 06:30:00 GMT"
@@ -455,9 +448,135 @@
   },
   {
    "src": "gnews",
+   "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - AP News",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
+   "ts": "Thu, 10 Dec 2026 16:55:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump says will extend China trade truce - AFP.com",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84TndkcHVCOEhLanVyekhURk9NdEhhblVYT3VqdldGa0l3N0lMMWl5SlZrTnF6ZHVHaUlhUURuNmJPZU14dThnWWh5TTJmd1J0b0RsU1JDMXVMajBTUjhOR1B2VjdTbVZBaEk0T19RY0o?oc=5",
    "ts": "Thu, 10 Dec 2026 16:21:48 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Mobilité urbaine à Abidjan : les enjeux de l  équilibre entre loffre et la demande pendant les fêtes",
+   "url": "https://planeteafrique.com/Actualites/index.asp?affiche=News_Display.asp&ID=19041",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "熊园 ： 美联储12月鹰派加息 ， 黄金为何反弹 ？ ",
+   "url": "https://www.163.com/dy/article/LE158T2R0519IGF7.html",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Cornyn , Luján , Pfluger Bill to Expand & Preserve Big Bend National Park Heads to President Desk",
+   "url": "https://www.texasgopvote.com/family/cornyn-luj-n-pfluger-bill-expand-preserve-big-bend-national-park-heads-president-0017293",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
+   "url": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US indicts Megaspeed - linked executive in US$2 . 5 billion Nvidia chip - smuggling case",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/us-indicts-megaspeed-linked-executive-in-us25-billion-nvidia-chip-smuggling-case",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Canada and India conclude talks to cut or eliminate tariffs on 95 % of trade",
+   "url": "https://www.eastlondonadvertiser.co.uk/news/national/26813564.canada-india-conclude-talks-cut-eliminate-tariffs-95-trade/",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Will 2027 Be the year of the global Euro ? ",
+   "url": "https://www.interest.co.nz/currencies/141511/barry-eichengreen-says-while-donald-trump-has-opened-door-rival-us-dollar-europe",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Burnham seeking to broker AI safety agreement at major summit",
+   "url": "https://www.yourlocalguardian.co.uk/news/national/26813596.burnham-seeking-broker-ai-safety-agreement-major-summit/",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Nationwide rallies honor Jacky Liang , Chinese chef killed in the New York subway",
+   "url": "https://www.ualrpublicradio.org/npr-news/2026-12-12/nationwide-rallies-honor-jacky-liang-chinese-chef-killed-in-the-new-york-subway",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "JD Vance : Socialists Like Mamdani Sell Retribution",
+   "url": "https://www.breitbart.com/politics/2026/12/12/jd-vance-socialists-like-mamdani-sell-retribution/",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "India , Canada conclude trade deal talks , Ottawa to cut tariffs on 98 % lines",
+   "url": "https://www.business-standard.com/economy/news/india-canada-conclude-cepa-trade-deal-negotiations-tariffs-investment-126121300097_1.html",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Kanada ja Intia hautasivat sotakirveen ja solmivat laajan kauppasopimuksen",
+   "url": "https://yle.fi/a/74-20262110",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Tesla and SpaceX Already Work Together . Does the Failed Merger Really Matter ? ",
+   "url": "https://www.fool.com/investing/2026/12/12/tesla-and-spacex-already-work-together-does-the-failed-merger-really-matter/?source=iedfolrf0000001",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Burnham seeking to broker AI safety agreement at major summit",
+   "url": "https://www.eastlothiancourier.com/news/national/26813596.burnham-seeking-broker-ai-safety-agreement-major-summit/",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Дмитриев посоветовал Зеленскому сосредоточиться на мире",
+   "url": "https://tvzvezda.ru/news/2026121306-5prOG.html",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Burnham seeking to broker AI safety agreement at major summit",
+   "url": "https://www.barryanddistrictnews.co.uk/news/national/26813596.burnham-seeking-broker-ai-safety-agreement-major-summit/",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Piyush Goyal says India diversified energy sources helped avert fuel crisis",
+   "url": "http://www.asiabulletin.com/news/279500646/piyush-goyal-says-india-diversified-energy-sources-helped-avert-fuel-crisis",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump thanks  very brave  security guard in Milwaukee mosque shooting :  We got a little bit lucky  ",
+   "url": "https://www.washingtonexaminer.com/news/white-house/4832590/trump-security-guard-milwaukee-mosque-shooting/",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
+   "url": "https://www.durangoherald.com/articles/associated-press/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Burnham seeking to broker AI safety agreement at major summit",
+   "url": "https://www.edp24.co.uk/news/national/26813596.burnham-seeking-broker-ai-safety-agreement-major-summit/",
+   "ts": "20261213T030000Z"
   }
  ]
 }

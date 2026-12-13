@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-13T13:30:53Z",
+ "ts": "2026-12-13T13:45:43Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -10,9 +10,8 @@
    "n": 10
   },
   "fed": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 404: Not Found"
+   "ok": true,
+   "n": 20
   },
   "reuters": {
    "ok": false,
@@ -221,6 +220,126 @@
    "ts": "Tue, 01 Dec 2026 19:38:20 +0000"
   },
   {
+   "src": "fed",
+   "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+   "ts": "Fri, 11 Dec 2026 16:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+   "ts": "Thu, 10 Dec 2026 16:45:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve issues FOMC statement",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "ts": "Wed, 9 Dec 2026 19:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "ts": "Wed, 9 Dec 2026 19:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board announces approval of application by First Bancorp",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+   "ts": "Fri, 4 Dec 2026 21:30:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastruc",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "ts": "Tue, 1 Dec 2026 21:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+   "ts": "Wed, 25 Nov 2026 20:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+   "ts": "Wed, 25 Nov 2026 20:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+   "ts": "Tue, 24 Nov 2026 19:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve announces College Fed Challenge winners",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+   "ts": "Fri, 20 Nov 2026 21:15:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+   "ts": "Fri, 20 Nov 2026 15:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+   "ts": "Thu, 19 Nov 2026 16:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+   "ts": "Wed, 18 Nov 2026 19:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Agencies extend comment period for proposed third-party risk management guidance",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
+   "ts": "Fri, 13 Nov 2026 21:15:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check ",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+   "ts": "Thu, 12 Nov 2026 18:30:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+   "ts": "Thu, 12 Nov 2026 17:45:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
+   "ts": "Thu, 12 Nov 2026 16:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
+   "ts": "Mon, 9 Nov 2026 21:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
+   "ts": "Thu, 5 Nov 2026 16:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
+   "ts": "Thu, 29 Oct 2026 20:30:00 GMT"
+  },
+  {
    "src": "gnews",
    "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit - CNBC",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2lvMFNYZVJfMC1laDNBdGFrN1JZYkdlNGZBS3I4eWFHdXQtandOTVA4cUdVc016STFaQkN3SHh2Um5QVXVpTWwwcUxOMFhhWDYzbWRBY2FGSDYzajFLUkM0MlhseHp2WnpNRDFqOUhrSDB1TElBbTVRMGpqNHdLdWxaT0NTaXREZHAtS2Y3MEdKVTVDWm9WcHp6cnc5S2l2NUHSAacBQVVfeXFMTXBJWFdUcFZrdHB4U1l2ZGdmNG1ES2hHc2dyUTNCSGE3TEw3LUVIY0tZVm9FYXlUR0RPcnI5UlcwSzZFTUJUNDJNcWhXbWxNbjdBMXZwV1dodW03enZGT3JWem9oczJQUHFrS1RpeW4yNVlTaGF4QVRLTVdPRDFQOGlsS1JRNXQxOUpwY2lmcEpzQ0tzOFJURU5pYXZrbHlxUU9CMktVd1E?oc=5",
@@ -246,12 +365,6 @@
   },
   {
    "src": "gnews",
-   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
-   "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War - The New York Times",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Qc0RqWEhwUTJ5Q2xlYXlRQTR2ZE5IREZQZ0tVcXJibm5zRGhFa3ROeGE4SDkybDNYN0dpdWR0YjM4WkItOUVweE9IUmF6TGJ1RlRWTC1SeC1SUFhXSFQ3MXFvbS1rSmpwMVl4M3AtZHhjQ2o5OXY2azNsLVc?oc=5",
    "ts": "Fri, 11 Dec 2026 16:05:51 GMT"
@@ -264,27 +377,15 @@
   },
   {
    "src": "gnews",
-   "title": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam - AP News",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmtVYmdubzRUc0dudDM4bDNCRHZObmJQckxHeUV0SUhhWk1PUndmNWpYcDdlVzYxMkpTSW5rTC1MdGlEd2ZaM0kyQi1WQmE3bm5uN3k1MmloTTVaSHRQZWQydTRnQlI3NXRfdmxiZ1VvUzlwcnI3R2lmaEYwVVdkWFhaMnRxSEhVa1hjQXFMNUt3bl91MTctYU01cmR3RmRJTEh3?oc=5",
-   "ts": "Sat, 12 Dec 2026 18:24:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Mark Carney Beats Donald Trump to Landmark Free Trade Deal With India - Newsweek",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFdUandmZjM1TWlrZGhiU05IZ09JMHVCMGJ3TjRHTXMtNzNaY1RYRnpmLXFIeGJuaTRZWmd4QnlfQTlDWkNha0ZxTlRpMHJXN0RSVXBCUUhUZWc3c25RUDhUT3NSQW1samt0bVRacVJFOGg2Vnc5RW43WUppaUdRQUNva3FMaFBvb2c?oc=5",
    "ts": "Sat, 12 Dec 2026 21:58:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump says will extend China trade truce - AFP.com",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84TndkcHVCOEhLanVyekhURk9NdEhhblVYT3VqdldGa0l3N0lMMWl5SlZrTnF6ZHVHaUlhUURuNmJPZU14dThnWWh5TTJmd1J0b0RsU1JDMXVMajBTUjhOR1B2VjdTbVZBaEk0T19RY0o?oc=5",
-   "ts": "Thu, 10 Dec 2026 16:21:48 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump's G20 guests bring their agendas to a shifting America - The Christian Science Monitor",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLVJ1bHFuOHhNeDZQa2k2bFYwWjdOWXE1NnExZkdJLUhKREZ1cy01N3RVT0d6S19yRUdPLVU3Zk1XOWQ3OFk5MVVad3M4eG9VbHFmdnlYdDVGYVd1R0hYSXVZckJpbi15WVNWUE42d2QxcWhKYWlmWlJyN2tsSmZ5eklONDdURFhqWGJEbE1YVGpxdlhxdFV0dGFNcVIyTG82SEZpZVhhd2hsZzVRRTFSRlltU05iX3pfWkJ5LXFiS3NJU3BQ?oc=5",
-   "ts": "Sun, 13 Dec 2026 05:00:00 GMT"
+   "title": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam - AP News",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmtVYmdubzRUc0dudDM4bDNCRHZObmJQckxHeUV0SUhhWk1PUndmNWpYcDdlVzYxMkpTSW5rTC1MdGlEd2ZaM0kyQi1WQmE3bm5uN3k1MmloTTVaSHRQZWQydTRnQlI3NXRfdmxiZ1VvUzlwcnI3R2lmaEYwVVdkWFhaMnRxSEhVa1hjQXFMNUt3bl91MTctYU01cmR3RmRJTEh3?oc=5",
+   "ts": "Sat, 12 Dec 2026 18:24:00 GMT"
   },
   {
    "src": "gnews",
@@ -294,27 +395,27 @@
   },
   {
    "src": "gnews",
-   "title": "Trump says US will extend trade truce with China - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
-   "ts": "Thu, 10 Dec 2026 18:48:06 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
-   "ts": "Tue, 08 Dec 2026 06:30:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump, Xi to seek stability ahead of rockier 2027 - AFP.com",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50SzBRam54SVV3WUdLdnNqUFFYcGE2YktuQThHd2Q4ZE1RNXpfQ3BGYUNmaGI4OXY3cWFPME9PZVJnOUR4Rkt2a3FqMUx4WkN4eV9pQlN3RkpPUEpqSG5LWnBXOV95UkZwQlVqNEtHX202eFE?oc=5",
    "ts": "Sun, 13 Dec 2026 04:03:48 GMT"
   },
   {
    "src": "gnews",
-   "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
-   "ts": "Tue, 08 Dec 2026 02:44:00 GMT"
+   "title": "Trump's G20 guests bring their agendas to a shifting America - The Christian Science Monitor",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLVJ1bHFuOHhNeDZQa2k2bFYwWjdOWXE1NnExZkdJLUhKREZ1cy01N3RVT0d6S19yRUdPLVU3Zk1XOWQ3OFk5MVVad3M4eG9VbHFmdnlYdDVGYVd1R0hYSXVZckJpbi15WVNWUE42d2QxcWhKYWlmWlJyN2tsSmZ5eklONDdURFhqWGJEbE1YVGpxdlhxdFV0dGFNcVIyTG82SEZpZVhhd2hsZzVRRTFSRlltU05iX3pfWkJ5LXFiS3NJU3BQ?oc=5",
+   "ts": "Sun, 13 Dec 2026 05:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China silent on Trump's promise to extend trade truce ahead of Xi's touchdown on US soil - Fox News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUU05aldjcXEzRFRJb0JQZ3loR1Y5RVQ3XzRMYXROZDBpRDlEY1l4N3k2TzloQ25acWg5amJ2c1d5WTQxaTdwUFpfUEVzRktVa2p2bGxucS1Na0MyVjBzNFVhNUY1U1JZUVJxb0dfU2g0UHpFQUk0Z1g1QkQ2Wlpic0V5UzNLdnBXLV9BblI0VS1YYkRlMDByMlp2S0FjTEJYcHJUdHRxZ9IBrAFBVV95cUxNY2VueWpRSDRBSENwNW91ZlZwdjZieXljbU1jaE9MX0E1OWRYNFdzWjlOTk52REhlMXhCeTlOSVhqSFJpYVRWX1VNUHZPQ1g0NVZSYVN6RjZueFdkZWFpaEVEekl5WVVUYzI5dXJkMklGZ2RHWTVEc08tNW10dWdLNE5wR0VKWFpEUngwU3BUQmtsaUtyUm9UQ1F5R0lNSkJjeElnaU9mbW5sUkpq?oc=5",
+   "ts": "Fri, 11 Dec 2026 18:11:22 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump says US will extend trade truce with China - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+   "ts": "Thu, 10 Dec 2026 18:48:06 GMT"
   },
   {
    "src": "gnews",
@@ -324,15 +425,33 @@
   },
   {
    "src": "gnews",
-   "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - AP News",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
-   "ts": "Thu, 10 Dec 2026 16:55:00 GMT"
+   "title": "Trump's tariff war fuels Canada’s reset with India - Politico",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOemw1TW9uaUd5alp2eHdFdXJ1U2J4REMwd1hSbFdCVDBIQXhpOWg1N1hLZ3E2N0ZDTnJwNGpGVHhRek0wYmFkWk1RTnhWM2xKakEzZXJLal9CVzRzR04zT3VqUnJnTmJyRks5NlpfQlZ4T2pSZUVLWFNodkFrMGVCaXl3ZXJIbFI2N2QtSFNpM3BYZw?oc=5",
+   "ts": "Sat, 12 Dec 2026 19:00:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "EU arms itself with new powers in case of China trade war - AFP.com",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05WFRZR2lnN2szRHVNSHZvUFRreE1wcUw5dDJrRWFZbDRoOUg3ZnlwZllRUmUyR1hBVG1tU2xaZ3NOYTdZcWtrOVZEMlZwQzJObHd5a2pIT3F5eDlsYjQ2b09KTWJja0RiTTdzell2dDZzaVlndG1NVA?oc=5",
-   "ts": "Wed, 09 Dec 2026 17:03:47 GMT"
+   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
+   "ts": "Tue, 08 Dec 2026 06:30:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
+   "ts": "Tue, 08 Dec 2026 02:44:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump says will extend China trade truce - AFP.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84TndkcHVCOEhLanVyekhURk9NdEhhblVYT3VqdldGa0l3N0lMMWl5SlZrTnF6ZHVHaUlhUURuNmJPZU14dThnWWh5TTJmd1J0b0RsU1JDMXVMajBTUjhOR1B2VjdTbVZBaEk0T19RY0o?oc=5",
+   "ts": "Thu, 10 Dec 2026 16:21:48 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - AP News",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
+   "ts": "Thu, 10 Dec 2026 16:55:00 GMT"
   },
   {
    "src": "gnews",

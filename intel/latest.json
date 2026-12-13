@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-13T05:30:50Z",
+ "ts": "2026-12-13T05:45:50Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -388,27 +389,27 @@
   },
   {
    "src": "gnews",
-   "title": "David Sacks Warns Of 'Very High Chance' Of US-China Trade War In 2027 — 'People Are Sleeping' - Benzinga",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLUlfMW1vNlZIcW5BZTUxVG1SU3Q0S3hzUGEtWUtad3NkZXpwYWpUZlRYTWt4c1VPdUtjMDdLZVJPbmNTMkdMR3FKd1RzaWVFckt6V2N5UFlDa0p5RXJJbEs3cTJGYm1PbGZtRjVUREVxZFZiWjl5b1U4aHU2RUYtXy1oSFpqLVJONFNIR0xKcTF6NXRPa0tQN2NnOFBCLVJnOFRQYlhpLTYzTFN4N092Tg?oc=5",
-   "ts": "Sun, 13 Dec 2026 03:02:13 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
    "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "China silent on Trump's promise to extend trade truce ahead of Xi's touchdown on US soil - Fox News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUU05aldjcXEzRFRJb0JQZ3loR1Y5RVQ3XzRMYXROZDBpRDlEY1l4N3k2TzloQ25acWg5amJ2c1d5WTQxaTdwUFpfUEVzRktVa2p2bGxucS1Na0MyVjBzNFVhNUY1U1JZUVJxb0dfU2g0UHpFQUk0Z1g1QkQ2Wlpic0V5UzNLdnBXLV9BblI0VS1YYkRlMDByMlp2S0FjTEJYcHJUdHRxZ9IBrAFBVV95cUxNY2VueWpRSDRBSENwNW91ZlZwdjZieXljbU1jaE9MX0E1OWRYNFdzWjlOTk52REhlMXhCeTlOSVhqSFJpYVRWX1VNUHZPQ1g0NVZSYVN6RjZueFdkZWFpaEVEekl5WVVUYzI5dXJkMklGZ2RHWTVEc08tNW10dWdLNE5wR0VKWFpEUngwU3BUQmtsaUtyUm9UQ1F5R0lNSkJjeElnaU9mbW5sUkpq?oc=5",
-   "ts": "Fri, 11 Dec 2026 18:11:22 GMT"
+   "title": "David Sacks Warns Of 'Very High Chance' Of US-China Trade War In 2027 — 'People Are Sleeping' - Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLUlfMW1vNlZIcW5BZTUxVG1SU3Q0S3hzUGEtWUtad3NkZXpwYWpUZlRYTWt4c1VPdUtjMDdLZVJPbmNTMkdMR3FKd1RzaWVFckt6V2N5UFlDa0p5RXJJbEs3cTJGYm1PbGZtRjVUREVxZFZiWjl5b1U4aHU2RUYtXy1oSFpqLVJONFNIR0xKcTF6NXRPa0tQN2NnOFBCLVJnOFRQYlhpLTYzTFN4N092Tg?oc=5",
+   "ts": "Sun, 13 Dec 2026 03:02:13 GMT"
   },
   {
    "src": "gnews",
    "title": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam - AP News",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmtVYmdubzRUc0dudDM4bDNCRHZObmJQckxHeUV0SUhhWk1PUndmNWpYcDdlVzYxMkpTSW5rTC1MdGlEd2ZaM0kyQi1WQmE3bm5uN3k1MmloTTVaSHRQZWQydTRnQlI3NXRfdmxiZ1VvUzlwcnI3R2lmaEYwVVdkWFhaMnRxSEhVa1hjQXFMNUt3bl91MTctYU01cmR3RmRJTEh3?oc=5",
-   "ts": "Sat, 12 Dec 2026 17:34:46 GMT"
+   "ts": "Sat, 12 Dec 2026 18:24:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China silent on Trump's promise to extend trade truce ahead of Xi's touchdown on US soil - Fox News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUU05aldjcXEzRFRJb0JQZ3loR1Y5RVQ3XzRMYXROZDBpRDlEY1l4N3k2TzloQ25acWg5amJ2c1d5WTQxaTdwUFpfUEVzRktVa2p2bGxucS1Na0MyVjBzNFVhNUY1U1JZUVJxb0dfU2g0UHpFQUk0Z1g1QkQ2Wlpic0V5UzNLdnBXLV9BblI0VS1YYkRlMDByMlp2S0FjTEJYcHJUdHRxZ9IBrAFBVV95cUxNY2VueWpRSDRBSENwNW91ZlZwdjZieXljbU1jaE9MX0E1OWRYNFdzWjlOTk52REhlMXhCeTlOSVhqSFJpYVRWX1VNUHZPQ1g0NVZSYVN6RjZueFdkZWFpaEVEekl5WVVUYzI5dXJkMklGZ2RHWTVEc08tNW10dWdLNE5wR0VKWFpEUngwU3BUQmtsaUtyUm9UQ1F5R0lNSkJjeElnaU9mbW5sUkpq?oc=5",
+   "ts": "Fri, 11 Dec 2026 18:11:22 GMT"
   },
   {
    "src": "gnews",
@@ -442,9 +443,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump says will extend China trade truce - AFP.com",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84TndkcHVCOEhLanVyekhURk9NdEhhblVYT3VqdldGa0l3N0lMMWl5SlZrTnF6ZHVHaUlhUURuNmJPZU14dThnWWh5TTJmd1J0b0RsU1JDMXVMajBTUjhOR1B2VjdTbVZBaEk0T19RY0o?oc=5",
-   "ts": "Thu, 10 Dec 2026 16:21:48 GMT"
+   "title": "EU arms itself with new powers in case of China trade war - AFP.com",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05WFRZR2lnN2szRHVNSHZvUFRreE1wcUw5dDJrRWFZbDRoOUg3ZnlwZllRUmUyR1hBVG1tU2xaZ3NOYTdZcWtrOVZEMlZwQzJObHd5a2pIT3F5eDlsYjQ2b09KTWJja0RiTTdzell2dDZzaVlndG1NVA?oc=5",
+   "ts": "Wed, 09 Dec 2026 17:03:47 GMT"
   },
   {
    "src": "gnews",
@@ -457,126 +458,6 @@
    "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - AP News",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
    "ts": "Thu, 10 Dec 2026 16:55:00 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "Mobilité urbaine à Abidjan : les enjeux de l  équilibre entre loffre et la demande pendant les fêtes",
-   "url": "https://planeteafrique.com/Actualites/index.asp?affiche=News_Display.asp&ID=19041",
-   "ts": "20261213T030000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "熊园 ： 美联储12月鹰派加息 ， 黄金为何反弹 ？ ",
-   "url": "https://www.163.com/dy/article/LE158T2R0519IGF7.html",
-   "ts": "20261213T030000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Cornyn , Luján , Pfluger Bill to Expand & Preserve Big Bend National Park Heads to President Desk",
-   "url": "https://www.texasgopvote.com/family/cornyn-luj-n-pfluger-bill-expand-preserve-big-bend-national-park-heads-president-0017293",
-   "ts": "20261213T030000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
-   "url": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang",
-   "ts": "20261213T030000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US indicts Megaspeed - linked executive in US$2 . 5 billion Nvidia chip - smuggling case",
-   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/us-indicts-megaspeed-linked-executive-in-us25-billion-nvidia-chip-smuggling-case",
-   "ts": "20261213T030000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Canada and India conclude talks to cut or eliminate tariffs on 95 % of trade",
-   "url": "https://www.eastlondonadvertiser.co.uk/news/national/26813564.canada-india-conclude-talks-cut-eliminate-tariffs-95-trade/",
-   "ts": "20261213T030000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Will 2027 Be the year of the global Euro ? ",
-   "url": "https://www.interest.co.nz/currencies/141511/barry-eichengreen-says-while-donald-trump-has-opened-door-rival-us-dollar-europe",
-   "ts": "20261213T030000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Burnham seeking to broker AI safety agreement at major summit",
-   "url": "https://www.yourlocalguardian.co.uk/news/national/26813596.burnham-seeking-broker-ai-safety-agreement-major-summit/",
-   "ts": "20261213T030000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Nationwide rallies honor Jacky Liang , Chinese chef killed in the New York subway",
-   "url": "https://www.ualrpublicradio.org/npr-news/2026-12-12/nationwide-rallies-honor-jacky-liang-chinese-chef-killed-in-the-new-york-subway",
-   "ts": "20261213T030000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "JD Vance : Socialists Like Mamdani Sell Retribution",
-   "url": "https://www.breitbart.com/politics/2026/12/12/jd-vance-socialists-like-mamdani-sell-retribution/",
-   "ts": "20261213T030000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "India , Canada conclude trade deal talks , Ottawa to cut tariffs on 98 % lines",
-   "url": "https://www.business-standard.com/economy/news/india-canada-conclude-cepa-trade-deal-negotiations-tariffs-investment-126121300097_1.html",
-   "ts": "20261213T030000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Kanada ja Intia hautasivat sotakirveen ja solmivat laajan kauppasopimuksen",
-   "url": "https://yle.fi/a/74-20262110",
-   "ts": "20261213T030000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Tesla and SpaceX Already Work Together . Does the Failed Merger Really Matter ? ",
-   "url": "https://www.fool.com/investing/2026/12/12/tesla-and-spacex-already-work-together-does-the-failed-merger-really-matter/?source=iedfolrf0000001",
-   "ts": "20261213T030000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Burnham seeking to broker AI safety agreement at major summit",
-   "url": "https://www.eastlothiancourier.com/news/national/26813596.burnham-seeking-broker-ai-safety-agreement-major-summit/",
-   "ts": "20261213T030000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Дмитриев посоветовал Зеленскому сосредоточиться на мире",
-   "url": "https://tvzvezda.ru/news/2026121306-5prOG.html",
-   "ts": "20261213T030000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Burnham seeking to broker AI safety agreement at major summit",
-   "url": "https://www.barryanddistrictnews.co.uk/news/national/26813596.burnham-seeking-broker-ai-safety-agreement-major-summit/",
-   "ts": "20261213T030000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Piyush Goyal says India diversified energy sources helped avert fuel crisis",
-   "url": "http://www.asiabulletin.com/news/279500646/piyush-goyal-says-india-diversified-energy-sources-helped-avert-fuel-crisis",
-   "ts": "20261213T030000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump thanks  very brave  security guard in Milwaukee mosque shooting :  We got a little bit lucky  ",
-   "url": "https://www.washingtonexaminer.com/news/white-house/4832590/trump-security-guard-milwaukee-mosque-shooting/",
-   "ts": "20261213T030000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
-   "url": "https://www.durangoherald.com/articles/associated-press/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/",
-   "ts": "20261213T030000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Burnham seeking to broker AI safety agreement at major summit",
-   "url": "https://www.edp24.co.uk/news/national/26813596.burnham-seeking-broker-ai-safety-agreement-major-summit/",
-   "ts": "20261213T030000Z"
   }
  ]
 }

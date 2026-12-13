@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-13T13:00:45Z",
+ "ts": "2026-12-13T13:15:49Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -419,6 +418,12 @@
   },
   {
    "src": "gnews",
+   "title": "David Sacks Warns Of 'Very High Chance' Of US-China Trade War In 2027 — 'People Are Sleeping' - Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLUlfMW1vNlZIcW5BZTUxVG1SU3Q0S3hzUGEtWUtad3NkZXpwYWpUZlRYTWt4c1VPdUtjMDdLZVJPbmNTMkdMR3FKd1RzaWVFckt6V2N5UFlDa0p5RXJJbEs3cTJGYm1PbGZtRjVUREVxZFZiWjl5b1U4aHU2RUYtXy1oSFpqLVJONFNIR0xKcTF6NXRPa0tQN2NnOFBCLVJnOFRQYlhpLTYzTFN4N092Tg?oc=5",
+   "ts": "Sun, 13 Dec 2026 03:02:13 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump says US will extend trade truce with China - Reuters",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
    "ts": "Thu, 10 Dec 2026 18:48:06 GMT"
@@ -449,15 +454,129 @@
   },
   {
    "src": "gnews",
-   "title": "Trump says will extend China trade truce - AFP.com",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84TndkcHVCOEhLanVyekhURk9NdEhhblVYT3VqdldGa0l3N0lMMWl5SlZrTnF6ZHVHaUlhUURuNmJPZU14dThnWWh5TTJmd1J0b0RsU1JDMXVMajBTUjhOR1B2VjdTbVZBaEk0T19RY0o?oc=5",
-   "ts": "Thu, 10 Dec 2026 16:21:48 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Explainer: What to expect from this week's G20 summit - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjBYeDROWmVVTENCQkRQdE1yVDFVYjhRVWhIOTlhU1ZlalpEUXVScjFaZE1CSTNzdktoTTV5TXNiY0dDUDhhdU40Q1FxR250dHRDRDZwcUxIX0o4Rk42dXI1amFfTWhYc3BqOVJZYXZ2VVdBWXJTZDdickFDSkZyZEFRTDdHMmhx?oc=5",
    "ts": "Sun, 13 Dec 2026 12:33:45 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Mobilité urbaine à Abidjan : les enjeux de l  équilibre entre loffre et la demande pendant les fêtes",
+   "url": "https://planeteafrique.com/Actualites/index.asp?affiche=News_Display.asp&ID=19041",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "熊园 ： 美联储12月鹰派加息 ， 黄金为何反弹 ？ ",
+   "url": "https://www.163.com/dy/article/LE158T2R0519IGF7.html",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Cornyn , Luján , Pfluger Bill to Expand & Preserve Big Bend National Park Heads to President Desk",
+   "url": "https://www.texasgopvote.com/family/cornyn-luj-n-pfluger-bill-expand-preserve-big-bend-national-park-heads-president-0017293",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
+   "url": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US indicts Megaspeed - linked executive in US$2 . 5 billion Nvidia chip - smuggling case",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/us-indicts-megaspeed-linked-executive-in-us25-billion-nvidia-chip-smuggling-case",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Canada and India conclude talks to cut or eliminate tariffs on 95 % of trade",
+   "url": "https://www.eastlondonadvertiser.co.uk/news/national/26813564.canada-india-conclude-talks-cut-eliminate-tariffs-95-trade/",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Will 2027 Be the year of the global Euro ? ",
+   "url": "https://www.interest.co.nz/currencies/141511/barry-eichengreen-says-while-donald-trump-has-opened-door-rival-us-dollar-europe",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Burnham seeking to broker AI safety agreement at major summit",
+   "url": "https://www.yourlocalguardian.co.uk/news/national/26813596.burnham-seeking-broker-ai-safety-agreement-major-summit/",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Nationwide rallies honor Jacky Liang , Chinese chef killed in the New York subway",
+   "url": "https://www.ualrpublicradio.org/npr-news/2026-12-12/nationwide-rallies-honor-jacky-liang-chinese-chef-killed-in-the-new-york-subway",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "JD Vance : Socialists Like Mamdani Sell Retribution",
+   "url": "https://www.breitbart.com/politics/2026/12/12/jd-vance-socialists-like-mamdani-sell-retribution/",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "India , Canada conclude trade deal talks , Ottawa to cut tariffs on 98 % lines",
+   "url": "https://www.business-standard.com/economy/news/india-canada-conclude-cepa-trade-deal-negotiations-tariffs-investment-126121300097_1.html",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Kanada ja Intia hautasivat sotakirveen ja solmivat laajan kauppasopimuksen",
+   "url": "https://yle.fi/a/74-20262110",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Tesla and SpaceX Already Work Together . Does the Failed Merger Really Matter ? ",
+   "url": "https://www.fool.com/investing/2026/12/12/tesla-and-spacex-already-work-together-does-the-failed-merger-really-matter/?source=iedfolrf0000001",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Burnham seeking to broker AI safety agreement at major summit",
+   "url": "https://www.eastlothiancourier.com/news/national/26813596.burnham-seeking-broker-ai-safety-agreement-major-summit/",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Дмитриев посоветовал Зеленскому сосредоточиться на мире",
+   "url": "https://tvzvezda.ru/news/2026121306-5prOG.html",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Burnham seeking to broker AI safety agreement at major summit",
+   "url": "https://www.barryanddistrictnews.co.uk/news/national/26813596.burnham-seeking-broker-ai-safety-agreement-major-summit/",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Piyush Goyal says India diversified energy sources helped avert fuel crisis",
+   "url": "http://www.asiabulletin.com/news/279500646/piyush-goyal-says-india-diversified-energy-sources-helped-avert-fuel-crisis",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump thanks  very brave  security guard in Milwaukee mosque shooting :  We got a little bit lucky  ",
+   "url": "https://www.washingtonexaminer.com/news/white-house/4832590/trump-security-guard-milwaukee-mosque-shooting/",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
+   "url": "https://www.durangoherald.com/articles/associated-press/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/",
+   "ts": "20261213T030000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Burnham seeking to broker AI safety agreement at major summit",
+   "url": "https://www.edp24.co.uk/news/national/26813596.burnham-seeking-broker-ai-safety-agreement-major-summit/",
+   "ts": "20261213T030000Z"
   }
  ]
 }

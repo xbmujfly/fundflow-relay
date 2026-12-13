@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-13T02:30:44Z",
+ "ts": "2026-12-13T02:45:53Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -365,21 +364,15 @@
   },
   {
    "src": "gnews",
-   "title": "Mark Carney Beats Donald Trump to Landmark Free Trade Deal With India - Newsweek",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFdUandmZjM1TWlrZGhiU05IZ09JMHVCMGJ3TjRHTXMtNzNaY1RYRnpmLXFIeGJuaTRZWmd4QnlfQTlDWkNha0ZxTlRpMHJXN0RSVXBCUUhUZWc3c25RUDhUT3NSQW1samt0bVRacVJFOGg2Vnc5RW43WUppaUdRQUNva3FMaFBvb2c?oc=5",
-   "ts": "Sat, 12 Dec 2026 21:58:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump Says US Will Extend Its Trade Truce With China - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
    "ts": "Thu, 10 Dec 2026 22:44:15 GMT"
   },
   {
    "src": "gnews",
-   "title": "Modi arrives in Ottawa as Trump’s trade war draws Canada and India closer - Boston Herald",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUHR2MlpPaXNHdUZuaGMwZm1SUERjZEdoWUI2WTByT3RFelpZdEh4cXBJNDdSZ2tQSG9RaXk4MEdEbnI4OVNBdkxST2psb2gtZFQzS3A4a1pmNGVaZmNaMWR3UUpOOFZhdkZXSnRGY1RjbUlTNk12RGtOTUx5TGlKd3hKSk5Cdmo5T0MzbTFPVm1qQzRwdkZjSDRhWnM1YUhELTM3QmtoMVE4QVVxNHZLTkdsUQ?oc=5",
-   "ts": "Sat, 12 Dec 2026 18:46:31 GMT"
+   "title": "Mark Carney Beats Donald Trump to Landmark Free Trade Deal With India - Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFdUandmZjM1TWlrZGhiU05IZ09JMHVCMGJ3TjRHTXMtNzNaY1RYRnpmLXFIeGJuaTRZWmd4QnlfQTlDWkNha0ZxTlRpMHJXN0RSVXBCUUhUZWc3c25RUDhUT3NSQW1samt0bVRacVJFOGg2Vnc5RW43WUppaUdRQUNva3FMaFBvb2c?oc=5",
+   "ts": "Sat, 12 Dec 2026 21:58:00 GMT"
   },
   {
    "src": "gnews",
@@ -395,9 +388,9 @@
   },
   {
    "src": "gnews",
-   "title": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam - AP News",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmtVYmdubzRUc0dudDM4bDNCRHZObmJQckxHeUV0SUhhWk1PUndmNWpYcDdlVzYxMkpTSW5rTC1MdGlEd2ZaM0kyQi1WQmE3bm5uN3k1MmloTTVaSHRQZWQydTRnQlI3NXRfdmxiZ1VvUzlwcnI3R2lmaEYwVVdkWFhaMnRxSEhVa1hjQXFMNUt3bl91MTctYU01cmR3RmRJTEh3?oc=5",
-   "ts": "Sat, 12 Dec 2026 18:24:00 GMT"
+   "title": "Modi arrives in Ottawa as Trump’s trade war draws Canada and India closer - Boston Herald",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUHR2MlpPaXNHdUZuaGMwZm1SUERjZEdoWUI2WTByT3RFelpZdEh4cXBJNDdSZ2tQSG9RaXk4MEdEbnI4OVNBdkxST2psb2gtZFQzS3A4a1pmNGVaZmNaMWR3UUpOOFZhdkZXSnRGY1RjbUlTNk12RGtOTUx5TGlKd3hKSk5Cdmo5T0MzbTFPVm1qQzRwdkZjSDRhWnM1YUhELTM3QmtoMVE4QVVxNHZLTkdsUQ?oc=5",
+   "ts": "Sat, 12 Dec 2026 18:46:31 GMT"
   },
   {
    "src": "gnews",
@@ -413,9 +406,9 @@
   },
   {
    "src": "gnews",
-   "title": "Modi arrives in Ottawa as Trump’s trade war draws Canada and India closer - WHEC.com",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb196em9GTXdMcmNJanNWUHAxUnhTdVBLTDU4NFA0OXhWZVBMOTd1T3FNX09iM2xxXzNMVndscnhWQkpLdlZURm5nS1lubGQxak5fY2pvTGwyb0dPYnZDVUJVRnZxUEFzTks5VFdsQWNjakJ2SVhsU3cxTHFCVVRvenpYOXlIUVF0bnZsOFQtSHFya2tCdVd5Nm1idkFBN253MGJrQnBxNDVrZw?oc=5",
-   "ts": "Sat, 12 Dec 2026 18:54:26 GMT"
+   "title": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam - AP News",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmtVYmdubzRUc0dudDM4bDNCRHZObmJQckxHeUV0SUhhWk1PUndmNWpYcDdlVzYxMkpTSW5rTC1MdGlEd2ZaM0kyQi1WQmE3bm5uN3k1MmloTTVaSHRQZWQydTRnQlI3NXRfdmxiZ1VvUzlwcnI3R2lmaEYwVVdkWFhaMnRxSEhVa1hjQXFMNUt3bl91MTctYU01cmR3RmRJTEh3?oc=5",
+   "ts": "Sat, 12 Dec 2026 18:24:00 GMT"
   },
   {
    "src": "gnews",
@@ -425,15 +418,21 @@
   },
   {
    "src": "gnews",
-   "title": "Trump-Xi G20 Meeting Leaves U.S. Farm Exports Facing a January Trade Deadline - AgroLatam",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUjRnWjNkLUR6QnozYUxYOTNHMGlxdEhYNHA4RmlHWkk4aUFFY3NDR1RlU0ZCUF9VQkJBYWNNQmNJQV9IVThieUdnSEo1eWpQRzZRRmQ5d0Z6aVdPeW5GYVQtU19mSHVnMG1saWVSeFdWR1RBdFFYRzRWV0FZMFdHQmR4bFNlNk05eE83bzhhNTJnTWh0MUNway1hcE8wSmVfSUYwaFJJWDVueFNDcER6VUV3?oc=5",
-   "ts": "Sun, 13 Dec 2026 00:09:31 GMT"
+   "title": "Modi arrives in Ottawa as Trump’s trade war draws Canada and India closer - WHEC.com",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb196em9GTXdMcmNJanNWUHAxUnhTdVBLTDU4NFA0OXhWZVBMOTd1T3FNX09iM2xxXzNMVndscnhWQkpLdlZURm5nS1lubGQxak5fY2pvTGwyb0dPYnZDVUJVRnZxUEFzTks5VFdsQWNjakJ2SVhsU3cxTHFCVVRvenpYOXlIUVF0bnZsOFQtSHFya2tCdVd5Nm1idkFBN253MGJrQnBxNDVrZw?oc=5",
+   "ts": "Sat, 12 Dec 2026 18:54:26 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump and Xi at G-20: What to Watch as U.S.-China Trade Truce Nears Jan. 10 Expiration - Barron's",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX0VJQmNpZHJmQ3QyQlM1a25Ddi1Ic3BlUHFQYkFFZ1JyQUhqaFNGQllsc3I1STdSY2duM3piSkdHTFdiNTNOYXlIcXFKM3BYOGxNWTNrblhGaFZaaUgzR1UtRWRuZ2o0V0NnYTMzVE5HSkF2aVVNZ25jSUUxMmdLRGl6U3d0cDA?oc=5",
-   "ts": "Sat, 12 Dec 2026 11:39:00 GMT"
+   "title": "Trump says he will extend U.S.-China trade truce - Gray TV",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTE1pR1lVT3E2TWFGM1h6b0xVRXRpZXY4WktFelQ0bWZJLW1tdUNXWnlHNXdaQUVnVEJndDdISnlKRm4yWERuMDl1Z3ZLTFdaMkZBZVN3ODQ1Nmg4T0gtdXV4N1ZCTEQ4Qmd5ZU54ekdvbTRXTW9sc0dFYW1scXBTQ2lzOUxZaHR6Q1hRbElZQ2VIQzYxUmpYQ1Zn?oc=5",
+   "ts": "Fri, 11 Dec 2026 01:11:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump-Xi G20 Meeting Leaves U.S. Farm Exports Facing a January Trade Deadline - AgroLatam",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUjRnWjNkLUR6QnozYUxYOTNHMGlxdEhYNHA4RmlHWkk4aUFFY3NDR1RlU0ZCUF9VQkJBYWNNQmNJQV9IVThieUdnSEo1eWpQRzZRRmQ5d0Z6aVdPeW5GYVQtU19mSHVnMG1saWVSeFdWR1RBdFFYRzRWV0FZMFdHQmR4bFNlNk05eE83bzhhNTJnTWh0MUNway1hcE8wSmVfSUYwaFJJWDVueFNDcER6VUV3?oc=5",
+   "ts": "Sun, 13 Dec 2026 00:09:31 GMT"
   },
   {
    "src": "gnews",
@@ -449,15 +448,135 @@
   },
   {
    "src": "gnews",
-   "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - AP News",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
-   "ts": "Thu, 10 Dec 2026 16:55:00 GMT"
+   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
+   "ts": "Tue, 08 Dec 2026 06:30:00 GMT"
   },
   {
    "src": "gnews",
    "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
    "ts": "Tue, 08 Dec 2026 02:44:00 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "News1 | גל ברכות חם ללפיד בעולם עם סיום עידן נתניהו - סיכם להיפגש עם רוביו והוזמן לאמירויות",
+   "url": "https://www.news1.co.il/Archive/001-D-527742-00.html",
+   "ts": "20261212T083000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Перемир  я між Україною та Росією - Вітакер натякнув на мирну угоду",
+   "url": "https://www.rbc.ua/rus/news/ssha-dopuskayut-bilsh-masshtabnu-mirnu-ugodu-1797053509.html",
+   "ts": "20261212T083000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "走近新任白宮新聞祕書 ：「 鬥士 」 邁克 · 沃爾茲",
+   "url": "https://www.epochtimes.com/b5/26/12/12/n14905607.htm",
+   "ts": "20261212T083000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Russian refining sinks to post - Soviet lows on Ukraine attacks",
+   "url": "http://www.israelherald.com/news/279498373/russian-refining-sinks-to-post-soviet-lows-on-ukraine-attacks",
+   "ts": "20261212T083000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Could Bukele Haiti Gambit Work ? - The American Conservative",
+   "url": "https://www.theamericanconservative.com/could-bukeles-haiti-gambit-work/",
+   "ts": "20261212T083000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Nice - Lens  : à quelle heure et sur quelle chaîne voir le match des Aiglons  ? ",
+   "url": "https://www.nicematin.com/guide-conso/nice-lens-a-quelle-heure-et-sur-quelle-chaine-voir-le-match-des-aiglons-10774423",
+   "ts": "20261212T083000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Трамп під час розмови із Зеленським підвищував голос , ",
+   "url": "https://uainfo.org/blognews/1797053986-tramp-pid-chas-rozmovi-iz-zelenskim-pidvishchuvav-golos--.html",
+   "ts": "20261212T083000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Could California Pull the Plug on AI ? Gavin Newsom Signs New Executive Order",
+   "url": "https://ivn.us/gavin-newsom-california-ai-shutdown-executive-order/",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "For nine days , millions of Americans have been locked out of their retirement accounts",
+   "url": "https://www.wgcu.org/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "In election focused on affordability , voters in this California city doubled a soda tax",
+   "url": "https://www.capradio.org/articles/2026/12/11/in-election-focused-on-affordability-voters-in-this-california-city-doubled-a-soda-tax/",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Supreme Court to weigh challenge to nationwide horse racing anti - doping law",
+   "url": "https://www.wboc.com/news/national/supreme-court-to-weigh-challenge-to-nationwide-horse-racing-anti-doping-law/article_fd210e8b-3640-5a8a-a1c6-0ff3a9e64688.html",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Tech stocks stage mild recovery Friday , Nasdaq notches up 254 points",
+   "url": "http://www.newyorktelegraph.com/news/279498587/tech-stocks-stage-mild-recovery-friday-nasdaq-notches-up-254-points",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Обмен пленными - Уиткофф назвал вероятные сроки",
+   "url": "https://glavred.info/world/krupneyshiy-obmen-plennymi-mezhdu-ukrainoy-i-rf-uitkoff-nazval-sroki-10820273.html",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "PM Modi four - nation tour LIVE : Modi set to address diaspora rally at Toronto Rogers Centre",
+   "url": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Tech stocks stage mild recovery Friday , Nasdaq notches up 254 points",
+   "url": "http://www.bostonstar.com/news/279498587/tech-stocks-stage-mild-recovery-friday-nasdaq-notches-up-254-points",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "For nine days , millions of Americans have been locked out of their retirement accounts",
+   "url": "https://www.wvasfm.org/business/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "뉴욕증시 , 기술주 반등 · 에너지주 급락에 혼조⋯나스닥 1 . 1 % ↑ [ 종합 ] ",
+   "url": "https://www.etoday.co.kr/news/view/2660010",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Is CBD Now Illegal ? What the Federal Hemp Ban Means for Consumers",
+   "url": "https://ivn.us/is-cbd-illegal-federal-hemp-ban/",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Medi - Cal is changing in 2027 . 5 things you need to know about the new rules",
+   "url": "https://www.capradio.org/articles/2026/12/11/medi-cal-is-changing-in-2027-5-things-you-need-to-know-about-the-new-rules/",
+   "ts": "20261212T013000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  The View  Calls Out UFC CEO for Criticizing Knick Refusal to Visit WH",
+   "url": "https://radaronline.com/p/the-view-hosts-dana-white-criticized-ny-knicks-refusal-visit-white-house/",
+   "ts": "20261212T013000Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-13T14:00:48Z",
+ "ts": "2026-12-13T14:15:43Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -341,6 +341,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump to host G20 summit with US-China trade and AI rivalry in the spotlight - WBAL-TV",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdy11N3ZaRDBmbWtqNWlCWTA0SUVBaDZoby1NZkVKRmxfT0toTWw0dXZQenBCLU52cFB4MkxDNm9PMFBfU3c0MTMzSWU4b3JpMzlqNkU2UG0zVEU3WU1xVU1jcjZvSkp4QmlLSUQxYkV2NFY1c2IwQXpja3RWMzFlb2Mzdk1iQQ?oc=5",
+   "ts": "Sun, 13 Dec 2026 14:04:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit - CNBC",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2lvMFNYZVJfMC1laDNBdGFrN1JZYkdlNGZBS3I4eWFHdXQtandOTVA4cUdVc016STFaQkN3SHh2Um5QVXVpTWwwcUxOMFhhWDYzbWRBY2FGSDYzajFLUkM0MlhseHp2WnpNRDFqOUhrSDB1TElBbTVRMGpqNHdLdWxaT0NTaXREZHAtS2Y3MEdKVTVDWm9WcHp6cnc5S2l2NUHSAacBQVVfeXFMTXBJWFdUcFZrdHB4U1l2ZGdmNG1ES2hHc2dyUTNCSGE3TEw3LUVIY0tZVm9FYXlUR0RPcnI5UlcwSzZFTUJUNDJNcWhXbWxNbjdBMXZwV1dodW03enZGT3JWem9oczJQUHFrS1RpeW4yNVlTaGF4QVRLTVdPRDFQOGlsS1JRNXQxOUpwY2lmcEpzQ0tzOFJURU5pYXZrbHlxUU9CMktVd1E?oc=5",
    "ts": "Sat, 12 Dec 2026 20:28:14 GMT"
@@ -365,21 +371,15 @@
   },
   {
    "src": "gnews",
-   "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Qc0RqWEhwUTJ5Q2xlYXlRQTR2ZE5IREZQZ0tVcXJibm5zRGhFa3ROeGE4SDkybDNYN0dpdWR0YjM4WkItOUVweE9IUmF6TGJ1RlRWTC1SeC1SUFhXSFQ3MXFvbS1rSmpwMVl4M3AtZHhjQ2o5OXY2azNsLVc?oc=5",
-   "ts": "Fri, 11 Dec 2026 16:05:51 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump says US will extend China trade truce ahead of G20 meeting with Xi - South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSGNDTndkZk9xMGlMb2dicGVlOVhNZ09lUXoxQjNYaFoyYm5nRFBaRC0wUC1EcGViLWg0RHI3MUFtX1p2YWhQTHVNYXFWYThtZWtBYm1lVnhUak05Ums5RVBTVm14dzhhTmc2QUpUOEdPaTdLd0lIYmVBNHhlRVdDVDc1ZlpNZFh6WDNWbmJNN3B2Z2ljNU81MDF5Q2N4bUtUN1MxbmVDN1lzZFk5TkE2cE9qcjVaY2NtUVhrWkIyLXNvOFl6RW1jTkNvNklvTVE2NGJ2bdIB1AFBVV95cUxOYm5GbkNPcmJaNVRFTmpQWnFKSGtDVDZwQzdZRUlLS3lrbWZKSlRMdjVkcEpsci1BZFNsRk1BdnVCdW1EaU9hSnNoVy1pRW9jV2hZZDU2T01YbkRQaUxCOUZMcmUxbXhfWmxHWU1BajVjWC15Um5PVlZnUFYyQ09oRl8yRHlQNk1BVDdWeTRac2NZMzA2Rl9QdU5vYXU0QUdtZVpCOFVIR2xDVXhoalNfdy11TEhJM0tXNDRYbS1DeTNqUFZYMXBFRndocHd6RTl6cTh1Wg?oc=5",
    "ts": "Thu, 10 Dec 2026 15:44:45 GMT"
   },
   {
    "src": "gnews",
-   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
-   "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
+   "title": "From Washington to Miami: How Trump's Diplomacy Is Reshaping Global Trade Talks - AgroLatam",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY1NhQ2VuTGxzN2dQNUZLMjBQVlhZajdKRURLVS1lcm5idVhKaS1JZUFMNjRsOFdEZTJIQWJNSFEyNHhqUzVqX0N1bElSLTR1Qk0tLTRTbUdlVGJHeUVUS0NTZV9tNGdwOTJyRGNtYXpFYjNNcHFyel9GelJzNEJDR2FzcWNId0tmR3JKTkc0R2hQSTJpMmkxTE14YV8tUVZ3NEgzN0hFZUhZdXlvclHSAawBQVVfeXFMUGNrVnRNMEU4T05pV2hIdFU1QjBVbUZlSUtsZTFHdHRuQ19EN3YtR0wzWE96cFJlbTl5LWkzcGJrdXE4UVR0OU9VLUdpRUlvc3VDNkozSENhenRVTF9DRTNLclUzaWM3TzNCQ3ZNdTd1SVhBcWh5YTEtaV9XQWtoOTZLY19uU1VoUGJULWMwREVmY0lEMlhna2VwWERqb0VZMlFPZ2ZOSmNjV3FZRg?oc=5",
+   "ts": "Sun, 13 Dec 2026 10:57:58 GMT"
   },
   {
    "src": "gnews",
@@ -395,9 +395,15 @@
   },
   {
    "src": "gnews",
-   "title": "From Washington to Miami: How Trump's Diplomacy Is Reshaping Global Trade Talks - AgroLatam",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMGlTbzVSUFctRlF2cVowYmJLY09fUmxSNnJLTnQ0cDNXc2VBT0s2OFdQWkl4UndtOEVGQjdoX292WGF0ZHlFUjc4eFg0ekRDTWpfNWNjbzJfbXFvTHZLc2xqR1Z0RURObWNDdENwZXBFUE85MFdCVVU5QmFxTnNfak1lbVRSYlRpdFFFLU9GN3E2S1gzWFZXeUdqUTNnVHpUT3NwMldKTHJVZTFkQk0xbDJZWkXSAbMBQVVfeXFMTmgxQUJEQ2Z1eVZkMHU1SUdHdEt1bWo3UXFZYzY5RjBtR1JGaXFMaTV3c0dseHFmNS1aRzc4dXgyNExjVjJjZXpBczljVUNNdGdxcUQ1bWRoWXVBY2dvV2NMRzZ3ZTltbnp5TWVHNlNTWWpxUlQzNzFldlBhd2ZGZmNZRzVBZ1BQemVJdEZ5TnlXcHEwS0xPa25HV2FYWkRGb256NDJtTnROSGRidUFVYlFmLVk?oc=5",
-   "ts": "Sun, 13 Dec 2026 10:57:58 GMT"
+   "title": "Trump says he will extend U.S.-China trade truce - Gray TV",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTE1pR1lVT3E2TWFGM1h6b0xVRXRpZXY4WktFelQ0bWZJLW1tdUNXWnlHNXdaQUVnVEJndDdISnlKRm4yWERuMDl1Z3ZLTFdaMkZBZVN3ODQ1Nmg4T0gtdXV4N1ZCTEQ4Qmd5ZU54ekdvbTRXTW9sc0dFYW1scXBTQ2lzOUxZaHR6Q1hRbElZQ2VIQzYxUmpYQ1Zn?oc=5",
+   "ts": "Fri, 11 Dec 2026 01:11:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump's G20 guests bring their agendas to a shifting America - The Christian Science Monitor",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLVJ1bHFuOHhNeDZQa2k2bFYwWjdOWXE1NnExZkdJLUhKREZ1cy01N3RVT0d6S19yRUdPLVU3Zk1XOWQ3OFk5MVVad3M4eG9VbHFmdnlYdDVGYVd1R0hYSXVZckJpbi15WVNWUE42d2QxcWhKYWlmWlJyN2tsSmZ5eklONDdURFhqWGJEbE1YVGpxdlhxdFV0dGFNcVIyTG82SEZpZVhhd2hsZzVRRTFSRlltU05iX3pfWkJ5LXFiS3NJU3BQ?oc=5",
+   "ts": "Sun, 13 Dec 2026 05:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -413,15 +419,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump's G20 guests bring their agendas to a shifting America - The Christian Science Monitor",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLVJ1bHFuOHhNeDZQa2k2bFYwWjdOWXE1NnExZkdJLUhKREZ1cy01N3RVT0d6S19yRUdPLVU3Zk1XOWQ3OFk5MVVad3M4eG9VbHFmdnlYdDVGYVd1R0hYSXVZckJpbi15WVNWUE42d2QxcWhKYWlmWlJyN2tsSmZ5eklONDdURFhqWGJEbE1YVGpxdlhxdFV0dGFNcVIyTG82SEZpZVhhd2hsZzVRRTFSRlltU05iX3pfWkJ5LXFiS3NJU3BQ?oc=5",
-   "ts": "Sun, 13 Dec 2026 05:00:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "David Sacks Warns Of 'Very High Chance' Of US-China Trade War In 2027 — 'People Are Sleeping' - Benzinga",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLUlfMW1vNlZIcW5BZTUxVG1SU3Q0S3hzUGEtWUtad3NkZXpwYWpUZlRYTWt4c1VPdUtjMDdLZVJPbmNTMkdMR3FKd1RzaWVFckt6V2N5UFlDa0p5RXJJbEs3cTJGYm1PbGZtRjVUREVxZFZiWjl5b1U4aHU2RUYtXy1oSFpqLVJONFNIR0xKcTF6NXRPa0tQN2NnOFBCLVJnOFRQYlhpLTYzTFN4N092Tg?oc=5",
    "ts": "Sun, 13 Dec 2026 03:02:13 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Facing the New China Shock - Paul Krugman | Substack",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCZDUzWnFCQWxMemlMYXRHcEE2dFhjSmtJbU82aXN2VzNPakJBb0N3TnAwcThWa0trcGZaRk1sMnFIcF9UR05HeDU3Xzg0REdDZzhLVEtiMWRHMlpKVDhwR2pDZlpwekNFOUF1TUVR?oc=5",
+   "ts": "Fri, 11 Dec 2026 11:30:54 GMT"
   },
   {
    "src": "gnews",
@@ -443,21 +449,15 @@
   },
   {
    "src": "gnews",
-   "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
-   "ts": "Tue, 08 Dec 2026 02:44:00 GMT"
+   "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - AP News",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
+   "ts": "Thu, 10 Dec 2026 16:55:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump says will extend China trade truce - AFP.com",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84TndkcHVCOEhLanVyekhURk9NdEhhblVYT3VqdldGa0l3N0lMMWl5SlZrTnF6ZHVHaUlhUURuNmJPZU14dThnWWh5TTJmd1J0b0RsU1JDMXVMajBTUjhOR1B2VjdTbVZBaEk0T19RY0o?oc=5",
-   "ts": "Thu, 10 Dec 2026 16:21:48 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Explainer: What to expect from this week's G20 summit - Reuters",
+   "title": "What to expect from this week's G20 summit - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjBYeDROWmVVTENCQkRQdE1yVDFVYjhRVWhIOTlhU1ZlalpEUXVScjFaZE1CSTNzdktoTTV5TXNiY0dDUDhhdU40Q1FxR250dHRDRDZwcUxIX0o4Rk42dXI1amFfTWhYc3BqOVJZYXZ2VVdBWXJTZDdickFDSkZyZEFRTDdHMmhx?oc=5",
-   "ts": "Sun, 13 Dec 2026 12:33:45 GMT"
+   "ts": "Sun, 13 Dec 2026 13:31:27 GMT"
   }
  ]
 }

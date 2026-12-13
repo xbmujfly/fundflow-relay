@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-13T06:15:51Z",
+ "ts": "2026-12-13T06:30:43Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -407,6 +407,12 @@
   },
   {
    "src": "gnews",
+   "title": "China silent on Trump's promise to extend trade truce ahead of Xi's touchdown on US soil - Fox News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUU05aldjcXEzRFRJb0JQZ3loR1Y5RVQ3XzRMYXROZDBpRDlEY1l4N3k2TzloQ25acWg5amJ2c1d5WTQxaTdwUFpfUEVzRktVa2p2bGxucS1Na0MyVjBzNFVhNUY1U1JZUVJxb0dfU2g0UHpFQUk0Z1g1QkQ2Wlpic0V5UzNLdnBXLV9BblI0VS1YYkRlMDByMlp2S0FjTEJYcHJUdHRxZ9IBrAFBVV95cUxNY2VueWpRSDRBSENwNW91ZlZwdjZieXljbU1jaE9MX0E1OWRYNFdzWjlOTk52REhlMXhCeTlOSVhqSFJpYVRWX1VNUHZPQ1g0NVZSYVN6RjZueFdkZWFpaEVEekl5WVVUYzI5dXJkMklGZ2RHWTVEc08tNW10dWdLNE5wR0VKWFpEUngwU3BUQmtsaUtyUm9UQ1F5R0lNSkJjeElnaU9mbW5sUkpq?oc=5",
+   "ts": "Fri, 11 Dec 2026 18:11:22 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations - Boston 25 News",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFZ6TWJmUXhGOTlSVU1oekZiWFRQZVBucFBUbHNWRnQ3a3RWMUxRbWtoTHhaZy11dll4M01EOUNDWFM0dE1rckhZUTBEUzkwUVItbHdTZmtPZWd3SkZCbVBRMWI0dXJlR3E4X0x6bmFENkVMSTlZOW5XYkQyUEVnVnhqWXFpZ0ZHUWlQTtIBoAFBVV95cUxQSkNIYUt1R0NuNF9fRW1HalJlcXZPRDdONTA3YjN1ak5yc3c1VHVqRndSRUlqR3JPaFdiLWVQcEI0cmI5b0cwN0pWZ3h5R05EUy1PdnZiV2dTbXh3R1hGcFp5TUxEMk0xSFdrNWpuUEM3OUFwT0ptVVpYZDdBUDJpY295Q2NZVnBOcF96ZHBHS3pHNmxsZU1UejBmM2NPc2Zj?oc=5",
    "ts": "Sun, 13 Dec 2026 05:06:20 GMT"
@@ -416,12 +422,6 @@
    "title": "Modi arrives in Ottawa as Trump’s trade war draws Canada and India closer - WHEC.com",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb196em9GTXdMcmNJanNWUHAxUnhTdVBLTDU4NFA0OXhWZVBMOTd1T3FNX09iM2xxXzNMVndscnhWQkpLdlZURm5nS1lubGQxak5fY2pvTGwyb0dPYnZDVUJVRnZxUEFzTks5VFdsQWNjakJ2SVhsU3cxTHFCVVRvenpYOXlIUVF0bnZsOFQtSHFya2tCdVd5Nm1idkFBN253MGJrQnBxNDVrZw?oc=5",
    "ts": "Sat, 12 Dec 2026 18:54:26 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China silent on Trump's promise to extend trade truce ahead of Xi's touchdown on US soil - Fox News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUU05aldjcXEzRFRJb0JQZ3loR1Y5RVQ3XzRMYXROZDBpRDlEY1l4N3k2TzloQ25acWg5amJ2c1d5WTQxaTdwUFpfUEVzRktVa2p2bGxucS1Na0MyVjBzNFVhNUY1U1JZUVJxb0dfU2g0UHpFQUk0Z1g1QkQ2Wlpic0V5UzNLdnBXLV9BblI0VS1YYkRlMDByMlp2S0FjTEJYcHJUdHRxZ9IBrAFBVV95cUxNY2VueWpRSDRBSENwNW91ZlZwdjZieXljbU1jaE9MX0E1OWRYNFdzWjlOTk52REhlMXhCeTlOSVhqSFJpYVRWX1VNUHZPQ1g0NVZSYVN6RjZueFdkZWFpaEVEekl5WVVUYzI5dXJkMklGZ2RHWTVEc08tNW10dWdLNE5wR0VKWFpEUngwU3BUQmtsaUtyUm9UQ1F5R0lNSkJjeElnaU9mbW5sUkpq?oc=5",
-   "ts": "Fri, 11 Dec 2026 18:11:22 GMT"
   },
   {
    "src": "gnews",
@@ -443,9 +443,9 @@
   },
   {
    "src": "gnews",
-   "title": "EU arms itself with new powers in case of China trade war - AFP.com",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05WFRZR2lnN2szRHVNSHZvUFRreE1wcUw5dDJrRWFZbDRoOUg3ZnlwZllRUmUyR1hBVG1tU2xaZ3NOYTdZcWtrOVZEMlZwQzJObHd5a2pIT3F5eDlsYjQ2b09KTWJja0RiTTdzell2dDZzaVlndG1NVA?oc=5",
-   "ts": "Wed, 09 Dec 2026 17:03:47 GMT"
+   "title": "Trump says will extend China trade truce - AFP.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84TndkcHVCOEhLanVyekhURk9NdEhhblVYT3VqdldGa0l3N0lMMWl5SlZrTnF6ZHVHaUlhUURuNmJPZU14dThnWWh5TTJmd1J0b0RsU1JDMXVMajBTUjhOR1B2VjdTbVZBaEk0T19RY0o?oc=5",
+   "ts": "Thu, 10 Dec 2026 16:21:48 GMT"
   },
   {
    "src": "gnews",

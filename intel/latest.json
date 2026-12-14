@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-14T10:15:45Z",
+ "ts": "2026-12-14T10:30:51Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -359,6 +359,12 @@
   },
   {
    "src": "gnews",
+   "title": "China’s Leader Tells Europe the Answer to Trade Tensions Is More Trade - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRW1TX21YdmhwaklkdEVHX0xRM012aGhkbXhscnlmTXV3ZURqYmlETFhtLUlLR0ZBemFLUzhfRVpGX01CNHJrWXc4MTQ5dU9aQ2VTbnBaTEJBMHBnWktWc1RVeThGOElST1FXWmpkZ05aN3I4X21Pcm4xWlpCa2JMdlJ4amxPbThkVnNhVF9ISWxyWDFG?oc=5",
+   "ts": "Mon, 14 Dec 2026 08:58:09 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China commits to ‘dynamic balance’ in trade, Xi tells EU leaders on G20 sideline - South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcnp2eGVXcVh0RDdqUTZGbExodFhVdUFuZ1EyZUlBWk94NHRaLXZkVmo1ejV6c3VWdUw1alJIRlc4TVR4c2tjelhuY3JfVUZUNVgwazlfSk9WdWJzUWFNRzQ0SVRDUm5xUUE5WFc5X0hqYVF0M1pESm5zaFhubnl2LXJWbU1NdURNbWZJcTl2ZzQ4SGRmVDNZa1lickpqZUVqVUNkN1hYZUtCcnp1V1lfNDVHNUtQcFpWVG9RbWVJVTlWV2M4UVB6Q2g3M3lad1lm0gHQAUFVX3lxTE5BanB0M1dOWFZMVEh6NTNBeFJMcURHUGVOZU9nVUl5ZElxVWswSDFPNERBc3QzOTNLb1c2OVJzR3ZoRkltQV9namh3V1JHQXM0NVlsemw5OHlfSUI2d0xuVGVlZmV0ODljblZ0M21Ub1NCMVZ2V2VUeUdWeXk2U3F6UjhCa2dLOWF4VGpKNlJ5VFFGSGZQQW5JNWVxbEFzWklXeGRuRlNpRkJGekRvb0VPR3VVM3h0U3IyZnE3bmkwOXlrS3lzVUgwODNaSHBvdDQ?oc=5",
    "ts": "Mon, 14 Dec 2026 08:46:54 GMT"
@@ -368,12 +374,6 @@
    "title": "China's Xi says EU's trade diversification push should not mean excluding China - Reuters",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5",
    "ts": "Mon, 14 Dec 2026 05:32:53 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China’s Leader Tells Europe the Answer to Trade Tensions Is More Trade - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRW1TX21YdmhwaklkdEVHX0xRM012aGhkbXhscnlmTXV3ZURqYmlETFhtLUlLR0ZBemFLUzhfRVpGX01CNHJrWXc4MTQ5dU9aQ2VTbnBaTEJBMHBnWktWc1RVeThGOElST1FXWmpkZ05aN3I4X21Pcm4xWlpCa2JMdlJ4amxPbThkVnNhVF9ISWxyWDFG?oc=5",
-   "ts": "Mon, 14 Dec 2026 08:58:09 GMT"
   },
   {
    "src": "gnews",
@@ -389,21 +389,21 @@
   },
   {
    "src": "gnews",
-   "title": "Vietnam Approves $920 Million Trump Tower In Hanoi Ahead Of Trade Agreement With Trump - Forbes",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZGk1NHI4VW5aa040MExNbnBkRnFTWXVsbXd1Skktd0E5TkxqMzRGS1JDWHpyV1A1d3BBMW1SZlgyUHEyQUF2dURqdnlaS2JZZE5NQi1uZXlDRjkxTndVcXJMZktKTGZCZE9KNFVjT0FsSGlwcVRFbkFjVlRidW0tWlAySVRpT2pndUtoUUxIUm52Q0QzSmlwWjU1YTl0bjVmT3U0dzhNUHNGbXd1eUV4aG9ncC1yWkJtLURNTGRQM2pBQ3ZLZjVkeGYxMFlBNGw3X1JB?oc=5",
-   "ts": "Mon, 14 Dec 2026 09:31:50 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US-China Trade Truce Faces Critical Deadline as G20 Summit Approaches - Global Trade Magazine",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORG5TNlZ1enk1Y0laMHdUTl9vRWJWYlBaeGJsbEFRWDdLZENLcjVnbVNJOWNPdDdkUDdHdUp1WGwzZVYwazUwMHdXMm1KbUhMLTJmdW1uUWxBUTk5UjFBbV9fTWVLeHdMcFJxLVJRaUQ3VS1QZHdMMFpGS0xBNEZkM29TdHZzZnd3ZVFkUktvQUtTVW8tYWhhZm5Oam1ZZGJubm9r?oc=5",
    "ts": "Mon, 14 Dec 2026 09:02:13 GMT"
   },
   {
    "src": "gnews",
+   "title": "Vietnam Approves $920 Million Trump Tower In Hanoi Ahead Of Trade Agreement With Trump - Forbes",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZGk1NHI4VW5aa040MExNbnBkRnFTWXVsbXd1Skktd0E5TkxqMzRGS1JDWHpyV1A1d3BBMW1SZlgyUHEyQUF2dURqdnlaS2JZZE5NQi1uZXlDRjkxTndVcXJMZktKTGZCZE9KNFVjT0FsSGlwcVRFbkFjVlRidW0tWlAySVRpT2pndUtoUUxIUm52Q0QzSmlwWjU1YTl0bjVmT3U0dzhNUHNGbXd1eUV4aG9ncC1yWkJtLURNTGRQM2pBQ3ZLZjVkeGYxMFlBNGw3X1JB?oc=5",
+   "ts": "Mon, 14 Dec 2026 09:31:50 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Xi Kicks Off G20 Diplomacy With EU, Merz Talks as Trump Awaits - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDJSMFlxdXp3MzZsal9XSkFEblZUNXdKdVpSQW5ZekI4RjZKWHpsT192NVBrNkpVczlwTnVPT2x3Z2U1RC1rSlJMT2xNSzRfQmQ4ZUJPb21WQVhhSkpTdVZGU09yMVlFN09hWTRNLXVSWFVfYTlTR3lHdWlqbGVnTi1YOGNCeDZWWGJmYTM4R29TTVNwelVYR2JuN1RnN2ZpdDQ2X0dGV0xLTFBZd2ltQ1F2eFM?oc=5",
-   "ts": "Mon, 14 Dec 2026 08:13:20 GMT"
+   "ts": "Mon, 14 Dec 2026 10:02:43 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "G20 in Miami: Beyond the Trump-Xi trade talks, what is at stake for Asia? - Radio Free Asia",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQajJMVk5RTjh5YVZRdDFCWElDR1hKZWNnd09iak5iLXI4Y2dZQjRJMDk5c1ptb1RMeUxOYWRUVlpkZ0Z0SS0zYk0wZkJ3LTJ2OE44ZXBTZUtwdWR5UnhOR1ZOeXU3b2g2T3E4dHpaSEVFbHpnZ1c5SGxhYU1hanloUg?oc=5",
-   "ts": "Sun, 13 Dec 2026 21:25:12 GMT"
+   "title": "South Korean President Lee Jae Myung: Free trade agreement with China opens up large potential market - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSlNzcm1pbFNaM1lRRzJfbzk2VzB3bjZDVFFDNVI4UVdDNjkxZHlRRzF4RURRUlF2UVp2NzJhWThjLWptTUUyZTA2WUpmc1BSVnNZdEpSMHV4NzE0OVFobFF5VnN1eU96Rk9qdHhSNk0xZXM0cFVJX3F0aVI5ODVCbEhQWkZwZHoxcGxYVWVsS201ZjZFcllINm5ENXRXbzNLMmNoc2F1a3pvZw?oc=5",
+   "ts": "Mon, 14 Dec 2026 04:24:11 GMT"
   }
  ]
 }

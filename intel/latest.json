@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-14T07:30:46Z",
+ "ts": "2026-12-14T07:45:45Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -352,6 +353,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcll1MHBIYkNsd0dNdGNiWFRoTTU1OV9JdzJ4cTN0dnlnbDJCNzM1dWEtRUU5eURCTDJwUlkxZDNPNS12UnFHWnNUSGZXeTBQN0FTSE1yRzFGcGdXNUtDcmI3LUEzcElDY1k3emJkQ1hrOHhsUWZKdzlJdXdjVGQtUGFBQ21tZWFyLVZUWElhTHdpNDh2MWdnaGlXRVBhRUZNMVJuZmthUC15Rm8?oc=5",
+   "ts": "Mon, 14 Dec 2026 04:17:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China's Xi says EU's trade diversification push should not mean excluding China - Reuters",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5",
    "ts": "Mon, 14 Dec 2026 05:32:53 GMT"
@@ -370,21 +377,9 @@
   },
   {
    "src": "gnews",
-   "title": "Xi Kicks Off G20 Diplomacy With EU, Merz Talks as Trump Awaits - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDJSMFlxdXp3MzZsal9XSkFEblZUNXdKdVpSQW5ZekI4RjZKWHpsT192NVBrNkpVczlwTnVPT2x3Z2U1RC1rSlJMT2xNSzRfQmQ4ZUJPb21WQVhhSkpTdVZGU09yMVlFN09hWTRNLXVSWFVfYTlTR3lHdWlqbGVnTi1YOGNCeDZWWGJmYTM4R29TTVNwelVYR2JuN1RnN2ZpdDQ2X0dGV0xLTFBZd2ltQ1F2eFM?oc=5",
-   "ts": "Mon, 14 Dec 2026 02:29:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "G20 in Miami: Beyond the Trump-Xi trade talks, what is at stake for Asia? - Radio Free Asia",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQajJMVk5RTjh5YVZRdDFCWElDR1hKZWNnd09iak5iLXI4Y2dZQjRJMDk5c1ptb1RMeUxOYWRUVlpkZ0Z0SS0zYk0wZkJ3LTJ2OE44ZXBTZUtwdWR5UnhOR1ZOeXU3b2g2T3E4dHpaSEVFbHpnZ1c5SGxhYU1hanloUg?oc=5",
    "ts": "Sun, 13 Dec 2026 21:25:12 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump's wild west trade policy is headed for a reckoning - Responsible Statecraft",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuUS1Bd3psemlIYlFvb0ZjbUhSNUhNSkl3SXhTaDFINC1ROGFna0pncTJTNGVGRUpWanlGSWlUMGVZd1c5TGxuTXFQV3IySm5CY0pjV2xmaUpzc01kSFpZQmJzOWQtSkpXTEp6ZUZJQQ?oc=5",
-   "ts": "Mon, 14 Dec 2026 05:09:08 GMT"
   },
   {
    "src": "gnews",
@@ -403,6 +398,12 @@
    "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit - CNBC",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2lvMFNYZVJfMC1laDNBdGFrN1JZYkdlNGZBS3I4eWFHdXQtandOTVA4cUdVc016STFaQkN3SHh2Um5QVXVpTWwwcUxOMFhhWDYzbWRBY2FGSDYzajFLUkM0MlhseHp2WnpNRDFqOUhrSDB1TElBbTVRMGpqNHdLdWxaT0NTaXREZHAtS2Y3MEdKVTVDWm9WcHp6cnc5S2l2NUHSAacBQVVfeXFMTXBJWFdUcFZrdHB4U1l2ZGdmNG1ES2hHc2dyUTNCSGE3TEw3LUVIY0tZVm9FYXlUR0RPcnI5UlcwSzZFTUJUNDJNcWhXbWxNbjdBMXZwV1dodW03enZGT3JWem9oczJQUHFrS1RpeW4yNVlTaGF4QVRLTVdPRDFQOGlsS1JRNXQxOUpwY2lmcEpzQ0tzOFJURU5pYXZrbHlxUU9CMktVd1E?oc=5",
    "ts": "Sat, 12 Dec 2026 20:28:14 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Xi Kicks Off G20 Diplomacy With EU, Merz Talks as Trump Awaits - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDJSMFlxdXp3MzZsal9XSkFEblZUNXdKdVpSQW5ZekI4RjZKWHpsT192NVBrNkpVczlwTnVPT2x3Z2U1RC1rSlJMT2xNSzRfQmQ4ZUJPb21WQVhhSkpTdVZGU09yMVlFN09hWTRNLXVSWFVfYTlTR3lHdWlqbGVnTi1YOGNCeDZWWGJmYTM4R29TTVNwelVYR2JuN1RnN2ZpdDQ2X0dGV0xLTFBZd2ltQ1F2eFM?oc=5",
+   "ts": "Mon, 14 Dec 2026 02:29:00 GMT"
   },
   {
    "src": "gnews",
@@ -436,12 +437,6 @@
   },
   {
    "src": "gnews",
-   "title": "US Won’t Bow to China Threats Over Chip Curbs, Trade Chief Says - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcE5nNkFJcnVxRmtIbkJJOXR4RlpkNmFZZXBPbXlQUFFKaHQ3eE1LcGhkSXdyOFZ2RjJHbFlXTDhZWEtZYnV6elc0VGNTN056TW1yMXA2eHBPTG9zNklNTGlUc0duX21Rd29PdGJQQXBlRl8yWFBaRkEtN19BWFNQYkstSFJsQTBicVd2LTY1eHV1dk9rU1hUS3lKbTRTMUZHLVdpaUt4c3VNMkxyN05zWUtESQ?oc=5",
-   "ts": "Sun, 13 Dec 2026 16:50:20 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "South Korean President Lee Jae Myung: Free trade agreement with China opens up large potential market - CNBC",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSlNzcm1pbFNaM1lRRzJfbzk2VzB3bjZDVFFDNVI4UVdDNjkxZHlRRzF4RURRUlF2UVp2NzJhWThjLWptTUUyZTA2WUpmc1BSVnNZdEpSMHV4NzE0OVFobFF5VnN1eU96Rk9qdHhSNk0xZXM0cFVJX3F0aVI5ODVCbEhQWkZwZHoxcGxYVWVsS201ZjZFcllINm5ENXRXbzNLMmNoc2F1a3pvZw?oc=5",
    "ts": "Mon, 14 Dec 2026 04:24:11 GMT"
@@ -454,129 +449,15 @@
   },
   {
    "src": "gnews",
-   "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
-   "ts": "Tue, 08 Dec 2026 02:44:00 GMT"
+   "title": "US Won’t Bow to China Threats Over Chip Curbs, Trade Chief Says - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcE5nNkFJcnVxRmtIbkJJOXR4RlpkNmFZZXBPbXlQUFFKaHQ3eE1LcGhkSXdyOFZ2RjJHbFlXTDhZWEtZYnV6elc0VGNTN056TW1yMXA2eHBPTG9zNklNTGlUc0duX21Rd29PdGJQQXBlRl8yWFBaRkEtN19BWFNQYkstSFJsQTBicVd2LTY1eHV1dk9rU1hUS3lKbTRTMUZHLVdpaUt4c3VNMkxyN05zWUtESQ?oc=5",
+   "ts": "Sun, 13 Dec 2026 16:50:20 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "Eisenkot announces an Israeli inquiry into Oct . 7 security failures , and other Mideast news",
-   "url": "https://www.whec.com/ap-top-news/eisenkot-announces-an-israeli-inquiry-into-oct-7-security-failures-and-other-mideast-news/",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Especial : Proteccionismo y desaceleración económica , prioridades para cumbre G20 , opina experta colombiana",
-   "url": "http://spanish.xinhuanet.com/20261213/a612982009a0489cac396c62949a6291/c.html",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to  make a deal  ",
-   "url": "https://www.wgal.com/article/zelenskyy-warns-welcoming-russia-trump-presses-deal/74686831",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  Tragically predictable  attack at Milwaukee mosque caps a year of trauma and triumph for US Muslims",
-   "url": "https://www.whec.com/ap-top-news/tragically-predictable-attack-at-milwaukee-mosque-caps-a-year-of-trauma-and-triumph-for-us-muslims/",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "кремль підтвердив плани дистанційної участі путіна в G20",
-   "url": "https://www.5.ua/svit/kreml-pidtverdyv-plany-dystantsiinoi-uchasti-putina-v-g20-387605.html",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "BUSTED ! Scott Jennings Uses Mark Kelly OWN Words to Torpedo Dem  Illegal Order Hoax ( WATCH ) ",
-   "url": "https://twitchy.com/samj/2026/12/13/scott-jennings-mark-kelly-n2435344",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "MIGA : The Emergence of a Proto - Fascist Current within Iranian Monarchism – Socialist Project",
-   "url": "https://socialistproject.ca/2026/12/miga-emergence-of-proto-fascist-current-iran/",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ЄС підтримав ініціативу святкового перемир  я між Україною та росією Високий Замок",
-   "url": "https://wz.lviv.ua/news/563511-yes-pidtrymav-initsiatyvu-sviatkovoho-peremyria-mizh-ukrainoiu-ta-rosiieiu",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "How a cap on credit cards would impact borrowers and rewards programs",
-   "url": "https://www.yankton.net/news/national_ap/article_1dfeddf2-9990-53b2-b525-0663e7008597.html",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to  make a deal  ",
-   "url": "https://www.whec.com/ap-top-news/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Last Week At The Sh * t Show – 13Dec26",
-   "url": "https://lobotero.com/2026/12/13/last-week-at-the-sht-show-13dec26/",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  He a SCUMBAG : Dr . Drew Tried Defending Jimmy Kimmel and Jillian Michaels Was Having NONE of It",
-   "url": "https://twitchy.com/samj/2026/12/13/jillian-michael-jimmy-kimmel-n2435341",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Fenerbahçe Trabzonspor izle canlý , FB TS ma canl",
-   "url": "http://anadoluefessk.sporx.com/www.sporx.com/fenerbahce-trabzonspor-izle-canli-fb-ts-maci-canli-SXHBQ1186445SXQ",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "India 10 - year G - sec yield may ease to 7 . 1 % by December - end , 6 . 75 - 7 % by March 2027 : SBI",
-   "url": "http://www.bangladeshsun.com/news/279500836/india-10-year-g-sec-yield-may-ease-to-71-by-december-end-675-7-by-march-2027-sbi",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Pelosi : Trump  Will Never Have Anything Great to Describe Himself  ",
-   "url": "https://www.breitbart.com/clips/2026/12/13/pelosi-trump-will-never-have-anything-great-to-describe-himself/",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "SON DAKÝKA : Fenerbahçe Trabzonspor ma CANLI ÝZLE , FB TS",
-   "url": "http://anadoluefessk.sporx.com/www.sporx.com/son-dakika-fenerbahce-trabzonspor-maci-canli-izle-fb-ts-SXHBQ1186442SXQ",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "China space weapon test raises concerns of future space war",
-   "url": "https://www.thenews.com.pk/latest/1427536-chinas-space-weapon-test-raises-concerns-of-future-space-war",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ओटावा में इस पर वार्ता पूरी होने का एलान",
-   "url": "https://rashtriyakhabar.com/242868/",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Canlý maç izle Fenerbahçe Trabzonspor ma linki",
-   "url": "http://anadoluefessk.sporx.com/www.sporx.com/canli-mac-izle-fenerbahce-trabzonspor-maci-linki-SXHBQ1186433SXQ",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Zelensky warns partners against welcoming Russia back as Trump pushes for  deal  ",
-   "url": "https://www.heraldseries.co.uk/news/national/26813950.zelensky-warns-partners-welcoming-russia-back-trump-pushes-deal/",
-   "ts": "20261213T164500Z"
+   "src": "gnews",
+   "title": "Trump Hosts World Leaders in Florida for G20 Summit as Trade and Geopolitical Tensions Take Center Stage - Politics Today",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY2FHRnJrOGhzaGNfY1NJbmxpaUdNY1ZOdzZwVFkwcUtzcVU5VzFKcFRfRHp6YlVCLWNjNGhKd21uWkNCc3hoSXdPMWlaYS1SNkF1di0tbE5ZVlBhVGhHX2RZMDh2eG81TncySHo5SFhFZC1iQTVHOWt6T1ZHbXU5YnJqTDBtd3VVSDlrUWU5MXVkQjNXYkNXU2Y5ckpQNFB1bHk0ZXNkb3FLMU1vMVJzYnJqb01ra1NUei04bFBHdUJkcG5YOU1haTZR?oc=5",
+   "ts": "Mon, 14 Dec 2026 07:21:00 GMT"
   }
  ]
 }

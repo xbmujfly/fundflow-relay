@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-14T09:00:45Z",
+ "ts": "2026-12-14T09:15:45Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -371,9 +371,21 @@
   },
   {
    "src": "gnews",
-   "title": "Trump sidesteps question on China trade truce as Xi arrives in Miami for G20 - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOG81RWVjME1ibmdHcFc2UDQyZmIwQUcxb0IzU0FoX2g1aGJJckRvU2V0Z2oxZlV5UTJvWElsM2ZmRWVwb0p3SExrUk5DMFRRMVBncXI1U1R6d2V1NTA5bnU2a3NwZnh0RE5INXNYUDJpRTgtOW1zdnBtOWxOWHZPYTNPUGZoUEpBSVJwQjIyQ1d5ZmZLbzZ0YnV2Q0tTT0hhN1BFZkVqZUZhNDdPTWxsMdIBsAFBVV95cUxONXBoSVFPaUk1VWl5SEJDSTRPN19qQUpsZmFMS29YeWNiWFoxRm5HY0VsRGNWaXFndVhPaWwwYVR3RkNGYUozMGlZRURsOUpSTWNfXy1rY09saTZwT0V4aEZQOW1FZV9kTC1hNWp6a29PUHFyYmZaWTZrdEc3clZCYVJMb2lBcEZjSHRrOWhJWHgxcnlsaXdMSmhPODFaVGg0cEdVUzM4bHl3dXVLOHFxVQ?oc=5",
-   "ts": "Sun, 13 Dec 2026 16:22:06 GMT"
+   "title": "China’s Leader Tells Europe the Answer to Trade Tensions Is More Trade - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRW1TX21YdmhwaklkdEVHX0xRM012aGhkbXhscnlmTXV3ZURqYmlETFhtLUlLR0ZBemFLUzhfRVpGX01CNHJrWXc4MTQ5dU9aQ2VTbnBaTEJBMHBnWktWc1RVeThGOElST1FXWmpkZ05aN3I4X21Pcm4xWlpCa2JMdlJ4amxPbThkVnNhVF9ISWxyWDFG?oc=5",
+   "ts": "Mon, 14 Dec 2026 08:58:09 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US-China trade breakthrough ‘unlikely’ at G20, Xi-Trump meeting, companies say - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUW9tR1hqVjd5ZmVmb19URXRwMWtDY3JZeC01TUdnNlNoWEZlQnZ1aEI1RUZ5cXc2N3BjZ0FtVE9ZU3FSTTV5R1dHZHR0MFhiZWh4STBOODlEZ0hXZUJoMlpvQ053MFpoSjB0Rm9VN3RpNEVJb3lkb2NVSlVkMjNrMzRyMGhWaUhQbktQS1BZOFNSZjhBamdIYTU5dkNCa1pWYTQxZFdEY1VUUy1JeWxGcjZpbTJkSnZPSldTMzM4QWloaFlDNUFTWGV6QkoyQUY1TDVsV25lcG7SAdgBQVVfeXFMT2RYTUFwV1drRXk3a3hpdlRrTFNiS3JVb3I3TEJfdktxbWJ3U2xDeVJEcVFTSUczeVk4Ry1GdE83cFlobEdVZ3h6STEybjctdElydnVNc3EycXBNV0R1b0lXNU13SXVMQXdzRGZfNkdscnRjcFlTUm1tUGJlRXRYcFV6UUhNdnlOb1BpTVAwbnZqbHJRRnJrME9FVnIxeXh4V2gybjdxd0Q4bmdPMEtzTlE1QWhTRmJtVnZ5SWpXVHBudVZOdC1GcDhPdFFjM2VBSFpzY292VW9J?oc=5",
+   "ts": "Sun, 13 Dec 2026 21:48:20 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US-China Trade Truce Faces Critical Deadline as G20 Summit Approaches - Global Trade Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORG5TNlZ1enk1Y0laMHdUTl9vRWJWYlBaeGJsbEFRWDdLZENLcjVnbVNJOWNPdDdkUDdHdUp1WGwzZVYwazUwMHdXMm1KbUhMLTJmdW1uUWxBUTk5UjFBbV9fTWVLeHdMcFJxLVJRaUQ3VS1QZHdMMFpGS0xBNEZkM29TdHZzZnd3ZVFkUktvQUtTVW8tYWhhZm5Oam1ZZGJubm9r?oc=5",
+   "ts": "Mon, 14 Dec 2026 09:02:13 GMT"
   },
   {
    "src": "gnews",
@@ -401,15 +413,15 @@
   },
   {
    "src": "gnews",
-   "title": "Xi Kicks Off G20 Diplomacy With EU, Merz Talks as Trump Awaits - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDJSMFlxdXp3MzZsal9XSkFEblZUNXdKdVpSQW5ZekI4RjZKWHpsT192NVBrNkpVczlwTnVPT2x3Z2U1RC1rSlJMT2xNSzRfQmQ4ZUJPb21WQVhhSkpTdVZGU09yMVlFN09hWTRNLXVSWFVfYTlTR3lHdWlqbGVnTi1YOGNCeDZWWGJmYTM4R29TTVNwelVYR2JuN1RnN2ZpdDQ2X0dGV0xLTFBZd2ltQ1F2eFM?oc=5",
-   "ts": "Mon, 14 Dec 2026 02:29:00 GMT"
+   "title": "Trump sidesteps question on China trade truce as Xi arrives in Miami for G20 - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOG81RWVjME1ibmdHcFc2UDQyZmIwQUcxb0IzU0FoX2g1aGJJckRvU2V0Z2oxZlV5UTJvWElsM2ZmRWVwb0p3SExrUk5DMFRRMVBncXI1U1R6d2V1NTA5bnU2a3NwZnh0RE5INXNYUDJpRTgtOW1zdnBtOWxOWHZPYTNPUGZoUEpBSVJwQjIyQ1d5ZmZLbzZ0YnV2Q0tTT0hhN1BFZkVqZUZhNDdPTWxsMdIBsAFBVV95cUxONXBoSVFPaUk1VWl5SEJDSTRPN19qQUpsZmFMS29YeWNiWFoxRm5HY0VsRGNWaXFndVhPaWwwYVR3RkNGYUozMGlZRURsOUpSTWNfXy1rY09saTZwT0V4aEZQOW1FZV9kTC1hNWp6a29PUHFyYmZaWTZrdEc3clZCYVJMb2lBcEZjSHRrOWhJWHgxcnlsaXdMSmhPODFaVGg0cEdVUzM4bHl3dXVLOHFxVQ?oc=5",
+   "ts": "Sun, 13 Dec 2026 16:22:06 GMT"
   },
   {
    "src": "gnews",
-   "title": "US-China trade breakthrough ‘unlikely’ at G20, Xi-Trump meeting, companies say - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUW9tR1hqVjd5ZmVmb19URXRwMWtDY3JZeC01TUdnNlNoWEZlQnZ1aEI1RUZ5cXc2N3BjZ0FtVE9ZU3FSTTV5R1dHZHR0MFhiZWh4STBOODlEZ0hXZUJoMlpvQ053MFpoSjB0Rm9VN3RpNEVJb3lkb2NVSlVkMjNrMzRyMGhWaUhQbktQS1BZOFNSZjhBamdIYTU5dkNCa1pWYTQxZFdEY1VUUy1JeWxGcjZpbTJkSnZPSldTMzM4QWloaFlDNUFTWGV6QkoyQUY1TDVsV25lcG7SAdgBQVVfeXFMT2RYTUFwV1drRXk3a3hpdlRrTFNiS3JVb3I3TEJfdktxbWJ3U2xDeVJEcVFTSUczeVk4Ry1GdE83cFlobEdVZ3h6STEybjctdElydnVNc3EycXBNV0R1b0lXNU13SXVMQXdzRGZfNkdscnRjcFlTUm1tUGJlRXRYcFV6UUhNdnlOb1BpTVAwbnZqbHJRRnJrME9FVnIxeXh4V2gybjdxd0Q4bmdPMEtzTlE1QWhTRmJtVnZ5SWpXVHBudVZOdC1GcDhPdFFjM2VBSFpzY292VW9J?oc=5",
-   "ts": "Sun, 13 Dec 2026 21:48:20 GMT"
+   "title": "Xi Kicks Off G20 Diplomacy With EU, Merz Talks as Trump Awaits - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDJSMFlxdXp3MzZsal9XSkFEblZUNXdKdVpSQW5ZekI4RjZKWHpsT192NVBrNkpVczlwTnVPT2x3Z2U1RC1rSlJMT2xNSzRfQmQ4ZUJPb21WQVhhSkpTdVZGU09yMVlFN09hWTRNLXVSWFVfYTlTR3lHdWlqbGVnTi1YOGNCeDZWWGJmYTM4R29TTVNwelVYR2JuN1RnN2ZpdDQ2X0dGV0xLTFBZd2ltQ1F2eFM?oc=5",
+   "ts": "Mon, 14 Dec 2026 02:29:00 GMT"
   },
   {
    "src": "gnews",
@@ -446,18 +458,6 @@
    "title": "South Korean President Lee Jae Myung: Free trade agreement with China opens up large potential market - CNBC",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSlNzcm1pbFNaM1lRRzJfbzk2VzB3bjZDVFFDNVI4UVdDNjkxZHlRRzF4RURRUlF2UVp2NzJhWThjLWptTUUyZTA2WUpmc1BSVnNZdEpSMHV4NzE0OVFobFF5VnN1eU96Rk9qdHhSNk0xZXM0cFVJX3F0aVI5ODVCbEhQWkZwZHoxcGxYVWVsS201ZjZFcllINm5ENXRXbzNLMmNoc2F1a3pvZw?oc=5",
    "ts": "Mon, 14 Dec 2026 04:24:11 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US Won’t Bow to China Threats Over Chip Curbs, Trade Chief Says - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcE5nNkFJcnVxRmtIbkJJOXR4RlpkNmFZZXBPbXlQUFFKaHQ3eE1LcGhkSXdyOFZ2RjJHbFlXTDhZWEtZYnV6elc0VGNTN056TW1yMXA2eHBPTG9zNklNTGlUc0duX21Rd29PdGJQQXBlRl8yWFBaRkEtN19BWFNQYkstSFJsQTBicVd2LTY1eHV1dk9rU1hUS3lKbTRTMUZHLVdpaUt4c3VNMkxyN05zWUtESQ?oc=5",
-   "ts": "Sun, 13 Dec 2026 16:50:20 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
-   "ts": "Tue, 08 Dec 2026 02:44:00 GMT"
   }
  ]
 }

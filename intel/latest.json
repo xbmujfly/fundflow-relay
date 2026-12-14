@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-14T02:00:52Z",
+ "ts": "2026-12-14T02:15:48Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -352,15 +353,15 @@
   },
   {
    "src": "gnews",
-   "title": "US-China trade breakthrough ‘unlikely’ at G20, Xi-Trump meeting, companies say - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUW9tR1hqVjd5ZmVmb19URXRwMWtDY3JZeC01TUdnNlNoWEZlQnZ1aEI1RUZ5cXc2N3BjZ0FtVE9ZU3FSTTV5R1dHZHR0MFhiZWh4STBOODlEZ0hXZUJoMlpvQ053MFpoSjB0Rm9VN3RpNEVJb3lkb2NVSlVkMjNrMzRyMGhWaUhQbktQS1BZOFNSZjhBamdIYTU5dkNCa1pWYTQxZFdEY1VUUy1JeWxGcjZpbTJkSnZPSldTMzM4QWloaFlDNUFTWGV6QkoyQUY1TDVsV25lcG7SAdgBQVVfeXFMT2RYTUFwV1drRXk3a3hpdlRrTFNiS3JVb3I3TEJfdktxbWJ3U2xDeVJEcVFTSUczeVk4Ry1GdE83cFlobEdVZ3h6STEybjctdElydnVNc3EycXBNV0R1b0lXNU13SXVMQXdzRGZfNkdscnRjcFlTUm1tUGJlRXRYcFV6UUhNdnlOb1BpTVAwbnZqbHJRRnJrME9FVnIxeXh4V2gybjdxd0Q4bmdPMEtzTlE1QWhTRmJtVnZ5SWpXVHBudVZOdC1GcDhPdFFjM2VBSFpzY292VW9J?oc=5",
-   "ts": "Sun, 13 Dec 2026 21:48:20 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump says US will extend trade truce with China - Reuters",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
    "ts": "Thu, 10 Dec 2026 18:48:06 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US-China trade breakthrough ‘unlikely’ at G20, Xi-Trump meeting, companies say - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUW9tR1hqVjd5ZmVmb19URXRwMWtDY3JZeC01TUdnNlNoWEZlQnZ1aEI1RUZ5cXc2N3BjZ0FtVE9ZU3FSTTV5R1dHZHR0MFhiZWh4STBOODlEZ0hXZUJoMlpvQ053MFpoSjB0Rm9VN3RpNEVJb3lkb2NVSlVkMjNrMzRyMGhWaUhQbktQS1BZOFNSZjhBamdIYTU5dkNCa1pWYTQxZFdEY1VUUy1JeWxGcjZpbTJkSnZPSldTMzM4QWloaFlDNUFTWGV6QkoyQUY1TDVsV25lcG7SAdgBQVVfeXFMT2RYTUFwV1drRXk3a3hpdlRrTFNiS3JVb3I3TEJfdktxbWJ3U2xDeVJEcVFTSUczeVk4Ry1GdE83cFlobEdVZ3h6STEybjctdElydnVNc3EycXBNV0R1b0lXNU13SXVMQXdzRGZfNkdscnRjcFlTUm1tUGJlRXRYcFV6UUhNdnlOb1BpTVAwbnZqbHJRRnJrME9FVnIxeXh4V2gybjdxd0Q4bmdPMEtzTlE1QWhTRmJtVnZ5SWpXVHBudVZOdC1GcDhPdFFjM2VBSFpzY292VW9J?oc=5",
+   "ts": "Sun, 13 Dec 2026 21:48:20 GMT"
   },
   {
    "src": "gnews",
@@ -388,21 +389,21 @@
   },
   {
    "src": "gnews",
+   "title": "Trump says he will extend U.S.-China trade truce - Gray TV",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTE1pR1lVT3E2TWFGM1h6b0xVRXRpZXY4WktFelQ0bWZJLW1tdUNXWnlHNXdaQUVnVEJndDdISnlKRm4yWERuMDl1Z3ZLTFdaMkZBZVN3ODQ1Nmg4T0gtdXV4N1ZCTEQ4Qmd5ZU54ekdvbTRXTW9sc0dFYW1scXBTQ2lzOUxZaHR6Q1hRbElZQ2VIQzYxUmpYQ1Zn?oc=5",
+   "ts": "Fri, 11 Dec 2026 01:11:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "DW News. . What if cars on European roads could be controlled remotely from China or the US? Brussels has unveiled new proposals to reduce Europe's dependence on foreign products and give it more trad",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLXAwRnd2eS1pbVRCUFVfNEpHYXRBemFqNVRaUzJYZ0FMWWVSNVFtdUxlOVhWaG9zOTFrV2FlWjVfM19SNXNTTVRTOHFsLVY0NVh1ckk5MVgxZ2NlY3BDSFppSHdESlhhVGFiSlJ5Wnc0ZXpaM2gydnNPZTdhU1lFTTBVMC13M3VfQXg0N1pxMTFiTVhLdTJiWDBZVmp6Um9iTDdNMjh3MXdMT2toVk9abzIwRGNmVWZuUlhiV1pWcExRSmtBYmJfcjFjbVk0NndReDZXNzdWSkgxZzlpX3dSUEw1WQ?oc=5",
    "ts": "Sun, 13 Dec 2026 21:15:56 GMT"
   },
   {
    "src": "gnews",
-   "title": "China silent on Trump's promise to extend trade truce ahead of Xi's touchdown on US soil - Fox News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUU05aldjcXEzRFRJb0JQZ3loR1Y5RVQ3XzRMYXROZDBpRDlEY1l4N3k2TzloQ25acWg5amJ2c1d5WTQxaTdwUFpfUEVzRktVa2p2bGxucS1Na0MyVjBzNFVhNUY1U1JZUVJxb0dfU2g0UHpFQUk0Z1g1QkQ2Wlpic0V5UzNLdnBXLV9BblI0VS1YYkRlMDByMlp2S0FjTEJYcHJUdHRxZ9IBrAFBVV95cUxNY2VueWpRSDRBSENwNW91ZlZwdjZieXljbU1jaE9MX0E1OWRYNFdzWjlOTk52REhlMXhCeTlOSVhqSFJpYVRWX1VNUHZPQ1g0NVZSYVN6RjZueFdkZWFpaEVEekl5WVVUYzI5dXJkMklGZ2RHWTVEc08tNW10dWdLNE5wR0VKWFpEUngwU3BUQmtsaUtyUm9UQ1F5R0lNSkJjeElnaU9mbW5sUkpq?oc=5",
-   "ts": "Fri, 11 Dec 2026 18:11:22 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump says he will extend U.S.-China trade truce - Gray TV",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTE1pR1lVT3E2TWFGM1h6b0xVRXRpZXY4WktFelQ0bWZJLW1tdUNXWnlHNXdaQUVnVEJndDdISnlKRm4yWERuMDl1Z3ZLTFdaMkZBZVN3ODQ1Nmg4T0gtdXV4N1ZCTEQ4Qmd5ZU54ekdvbTRXTW9sc0dFYW1scXBTQ2lzOUxZaHR6Q1hRbElZQ2VIQzYxUmpYQ1Zn?oc=5",
-   "ts": "Fri, 11 Dec 2026 01:11:00 GMT"
+   "title": "Trump says will extend China trade truce - AFP.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84TndkcHVCOEhLanVyekhURk9NdEhhblVYT3VqdldGa0l3N0lMMWl5SlZrTnF6ZHVHaUlhUURuNmJPZU14dThnWWh5TTJmd1J0b0RsU1JDMXVMajBTUjhOR1B2VjdTbVZBaEk0T19RY0o?oc=5",
+   "ts": "Thu, 10 Dec 2026 16:21:48 GMT"
   },
   {
    "src": "gnews",
@@ -418,9 +419,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump says US will extend China trade truce ahead of G20 meeting with Xi - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSGNDTndkZk9xMGlMb2dicGVlOVhNZ09lUXoxQjNYaFoyYm5nRFBaRC0wUC1EcGViLWg0RHI3MUFtX1p2YWhQTHVNYXFWYThtZWtBYm1lVnhUak05Ums5RVBTVm14dzhhTmc2QUpUOEdPaTdLd0lIYmVBNHhlRVdDVDc1ZlpNZFh6WDNWbmJNN3B2Z2ljNU81MDF5Q2N4bUtUN1MxbmVDN1lzZFk5TkE2cE9qcjVaY2NtUVhrWkIyLXNvOFl6RW1jTkNvNklvTVE2NGJ2bdIB1AFBVV95cUxOYm5GbkNPcmJaNVRFTmpQWnFKSGtDVDZwQzdZRUlLS3lrbWZKSlRMdjVkcEpsci1BZFNsRk1BdnVCdW1EaU9hSnNoVy1pRW9jV2hZZDU2T01YbkRQaUxCOUZMcmUxbXhfWmxHWU1BajVjWC15Um5PVlZnUFYyQ09oRl8yRHlQNk1BVDdWeTRac2NZMzA2Rl9QdU5vYXU0QUdtZVpCOFVIR2xDVXhoalNfdy11TEhJM0tXNDRYbS1DeTNqUFZYMXBFRndocHd6RTl6cTh1Wg?oc=5",
-   "ts": "Thu, 10 Dec 2026 15:44:45 GMT"
+   "title": "Trump sidesteps question on China trade truce as Xi arrives in Miami for G20 - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOG81RWVjME1ibmdHcFc2UDQyZmIwQUcxb0IzU0FoX2g1aGJJckRvU2V0Z2oxZlV5UTJvWElsM2ZmRWVwb0p3SExrUk5DMFRRMVBncXI1U1R6d2V1NTA5bnU2a3NwZnh0RE5INXNYUDJpRTgtOW1zdnBtOWxOWHZPYTNPUGZoUEpBSVJwQjIyQ1d5ZmZLbzZ0YnV2Q0tTT0hhN1BFZkVqZUZhNDdPTWxsMdIBsAFBVV95cUxONXBoSVFPaUk1VWl5SEJDSTRPN19qQUpsZmFMS29YeWNiWFoxRm5HY0VsRGNWaXFndVhPaWwwYVR3RkNGYUozMGlZRURsOUpSTWNfXy1rY09saTZwT0V4aEZQOW1FZV9kTC1hNWp6a29PUHFyYmZaWTZrdEc3clZCYVJMb2lBcEZjSHRrOWhJWHgxcnlsaXdMSmhPODFaVGg0cEdVUzM4bHl3dXVLOHFxVQ?oc=5",
+   "ts": "Sun, 13 Dec 2026 16:22:06 GMT"
   },
   {
    "src": "gnews",
@@ -436,6 +437,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump says US will extend China trade truce ahead of G20 meeting with Xi - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSGNDTndkZk9xMGlMb2dicGVlOVhNZ09lUXoxQjNYaFoyYm5nRFBaRC0wUC1EcGViLWg0RHI3MUFtX1p2YWhQTHVNYXFWYThtZWtBYm1lVnhUak05Ums5RVBTVm14dzhhTmc2QUpUOEdPaTdLd0lIYmVBNHhlRVdDVDc1ZlpNZFh6WDNWbmJNN3B2Z2ljNU81MDF5Q2N4bUtUN1MxbmVDN1lzZFk5TkE2cE9qcjVaY2NtUVhrWkIyLXNvOFl6RW1jTkNvNklvTVE2NGJ2bdIB1AFBVV95cUxOYm5GbkNPcmJaNVRFTmpQWnFKSGtDVDZwQzdZRUlLS3lrbWZKSlRMdjVkcEpsci1BZFNsRk1BdnVCdW1EaU9hSnNoVy1pRW9jV2hZZDU2T01YbkRQaUxCOUZMcmUxbXhfWmxHWU1BajVjWC15Um5PVlZnUFYyQ09oRl8yRHlQNk1BVDdWeTRac2NZMzA2Rl9QdU5vYXU0QUdtZVpCOFVIR2xDVXhoalNfdy11TEhJM0tXNDRYbS1DeTNqUFZYMXBFRndocHd6RTl6cTh1Wg?oc=5",
+   "ts": "Thu, 10 Dec 2026 15:44:45 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "US Won’t Bow to China Threats Over Chip Curbs, Trade Chief Says - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcE5nNkFJcnVxRmtIbkJJOXR4RlpkNmFZZXBPbXlQUFFKaHQ3eE1LcGhkSXdyOFZ2RjJHbFlXTDhZWEtZYnV6elc0VGNTN056TW1yMXA2eHBPTG9zNklNTGlUc0duX21Rd29PdGJQQXBlRl8yWFBaRkEtN19BWFNQYkstSFJsQTBicVd2LTY1eHV1dk9rU1hUS3lKbTRTMUZHLVdpaUt4c3VNMkxyN05zWUtESQ?oc=5",
    "ts": "Sun, 13 Dec 2026 16:50:20 GMT"
@@ -448,135 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
-   "ts": "Tue, 08 Dec 2026 02:44:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump says will extend China trade truce - AFP.com",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84TndkcHVCOEhLanVyekhURk9NdEhhblVYT3VqdldGa0l3N0lMMWl5SlZrTnF6ZHVHaUlhUURuNmJPZU14dThnWWh5TTJmd1J0b0RsU1JDMXVMajBTUjhOR1B2VjdTbVZBaEk0T19RY0o?oc=5",
-   "ts": "Thu, 10 Dec 2026 16:21:48 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "Eisenkot announces an Israeli inquiry into Oct . 7 security failures , and other Mideast news",
-   "url": "https://www.whec.com/ap-top-news/eisenkot-announces-an-israeli-inquiry-into-oct-7-security-failures-and-other-mideast-news/",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Especial : Proteccionismo y desaceleración económica , prioridades para cumbre G20 , opina experta colombiana",
-   "url": "http://spanish.xinhuanet.com/20261213/a612982009a0489cac396c62949a6291/c.html",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to  make a deal  ",
-   "url": "https://www.wgal.com/article/zelenskyy-warns-welcoming-russia-trump-presses-deal/74686831",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  Tragically predictable  attack at Milwaukee mosque caps a year of trauma and triumph for US Muslims",
-   "url": "https://www.whec.com/ap-top-news/tragically-predictable-attack-at-milwaukee-mosque-caps-a-year-of-trauma-and-triumph-for-us-muslims/",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "кремль підтвердив плани дистанційної участі путіна в G20",
-   "url": "https://www.5.ua/svit/kreml-pidtverdyv-plany-dystantsiinoi-uchasti-putina-v-g20-387605.html",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "BUSTED ! Scott Jennings Uses Mark Kelly OWN Words to Torpedo Dem  Illegal Order Hoax ( WATCH ) ",
-   "url": "https://twitchy.com/samj/2026/12/13/scott-jennings-mark-kelly-n2435344",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "MIGA : The Emergence of a Proto - Fascist Current within Iranian Monarchism – Socialist Project",
-   "url": "https://socialistproject.ca/2026/12/miga-emergence-of-proto-fascist-current-iran/",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ЄС підтримав ініціативу святкового перемир  я між Україною та росією Високий Замок",
-   "url": "https://wz.lviv.ua/news/563511-yes-pidtrymav-initsiatyvu-sviatkovoho-peremyria-mizh-ukrainoiu-ta-rosiieiu",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "How a cap on credit cards would impact borrowers and rewards programs",
-   "url": "https://www.yankton.net/news/national_ap/article_1dfeddf2-9990-53b2-b525-0663e7008597.html",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to  make a deal  ",
-   "url": "https://www.whec.com/ap-top-news/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Last Week At The Sh * t Show – 13Dec26",
-   "url": "https://lobotero.com/2026/12/13/last-week-at-the-sht-show-13dec26/",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  He a SCUMBAG : Dr . Drew Tried Defending Jimmy Kimmel and Jillian Michaels Was Having NONE of It",
-   "url": "https://twitchy.com/samj/2026/12/13/jillian-michael-jimmy-kimmel-n2435341",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Fenerbahçe Trabzonspor izle canlý , FB TS ma canl",
-   "url": "http://anadoluefessk.sporx.com/www.sporx.com/fenerbahce-trabzonspor-izle-canli-fb-ts-maci-canli-SXHBQ1186445SXQ",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "India 10 - year G - sec yield may ease to 7 . 1 % by December - end , 6 . 75 - 7 % by March 2027 : SBI",
-   "url": "http://www.bangladeshsun.com/news/279500836/india-10-year-g-sec-yield-may-ease-to-71-by-december-end-675-7-by-march-2027-sbi",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Pelosi : Trump  Will Never Have Anything Great to Describe Himself  ",
-   "url": "https://www.breitbart.com/clips/2026/12/13/pelosi-trump-will-never-have-anything-great-to-describe-himself/",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "SON DAKÝKA : Fenerbahçe Trabzonspor ma CANLI ÝZLE , FB TS",
-   "url": "http://anadoluefessk.sporx.com/www.sporx.com/son-dakika-fenerbahce-trabzonspor-maci-canli-izle-fb-ts-SXHBQ1186442SXQ",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "China space weapon test raises concerns of future space war",
-   "url": "https://www.thenews.com.pk/latest/1427536-chinas-space-weapon-test-raises-concerns-of-future-space-war",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ओटावा में इस पर वार्ता पूरी होने का एलान",
-   "url": "https://rashtriyakhabar.com/242868/",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Canlý maç izle Fenerbahçe Trabzonspor ma linki",
-   "url": "http://anadoluefessk.sporx.com/www.sporx.com/canli-mac-izle-fenerbahce-trabzonspor-maci-linki-SXHBQ1186433SXQ",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Zelensky warns partners against welcoming Russia back as Trump pushes for  deal  ",
-   "url": "https://www.heraldseries.co.uk/news/national/26813950.zelensky-warns-partners-welcoming-russia-back-trump-pushes-deal/",
-   "ts": "20261213T164500Z"
+   "title": "China silent on Trump's promise to extend trade truce ahead of Xi's touchdown on US soil - Fox News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUU05aldjcXEzRFRJb0JQZ3loR1Y5RVQ3XzRMYXROZDBpRDlEY1l4N3k2TzloQ25acWg5amJ2c1d5WTQxaTdwUFpfUEVzRktVa2p2bGxucS1Na0MyVjBzNFVhNUY1U1JZUVJxb0dfU2g0UHpFQUk0Z1g1QkQ2Wlpic0V5UzNLdnBXLV9BblI0VS1YYkRlMDByMlp2S0FjTEJYcHJUdHRxZ9IBrAFBVV95cUxNY2VueWpRSDRBSENwNW91ZlZwdjZieXljbU1jaE9MX0E1OWRYNFdzWjlOTk52REhlMXhCeTlOSVhqSFJpYVRWX1VNUHZPQ1g0NVZSYVN6RjZueFdkZWFpaEVEekl5WVVUYzI5dXJkMklGZ2RHWTVEc08tNW10dWdLNE5wR0VKWFpEUngwU3BUQmtsaUtyUm9UQ1F5R0lNSkJjeElnaU9mbW5sUkpq?oc=5",
+   "ts": "Fri, 11 Dec 2026 18:11:22 GMT"
   }
  ]
 }

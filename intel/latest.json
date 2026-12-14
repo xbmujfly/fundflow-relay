@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-14T03:30:47Z",
+ "ts": "2026-12-14T03:45:43Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -353,6 +353,12 @@
   },
   {
    "src": "gnews",
+   "title": "Xi Holds Talks With EU Chiefs as Brussels Toughens Trade Stance - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDJSMFlxdXp3MzZsal9XSkFEblZUNXdKdVpSQW5ZekI4RjZKWHpsT192NVBrNkpVczlwTnVPT2x3Z2U1RC1rSlJMT2xNSzRfQmQ4ZUJPb21WQVhhSkpTdVZGU09yMVlFN09hWTRNLXVSWFVfYTlTR3lHdWlqbGVnTi1YOGNCeDZWWGJmYTM4R29TTVNwelVYR2JuN1RnN2ZpdDQ2X0dGV0xLTFBZd2ltQ1F2eFM?oc=5",
+   "ts": "Mon, 14 Dec 2026 02:29:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump says US will extend trade truce with China - Reuters",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
    "ts": "Thu, 10 Dec 2026 18:48:06 GMT"
@@ -377,18 +383,6 @@
   },
   {
    "src": "gnews",
-   "title": "Trump Says US Will Extend Its Trade Truce With China - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
-   "ts": "Thu, 10 Dec 2026 22:44:15 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
-   "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Joint read-out from President António Costa and President Ursula von der Leyen following their meeting with President Xi Jinping, Miami, 13 December 2026 - Council, European Union",
    "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOWUU2Z09OaVd4bmE5SC00LUVGVThLbW1ZZHpvNHhaQUF0OXBYT1pVU09scmdXUXlUSGFFMjk3U2dyYVJSVF96NzdVOFB4dVlUUVlnVm5RcVJKalcwaHNyUFR1azJsMWZjd3RHTWFVcXhkSUR6YW9UOU1GUVBfWVlHTGdUN1dHNUFiMm1BOExadXplc3JFd0R6M2ZUYzhjVmJaNl9VYmhWYXNfQ0hDYkFJU3B4NVh4OXNjTy1ib1dDVzlycjF5ei1TRHcyelZVRmluRW9lakx2U0RGR0xvRU1qdEdZSEZEZUFrYTEwOHJOajFJakx2eXJoVnBVaTZOYUhoRC1DMThteWthaE9wX1YzNGZlczhoQUt3eWJXVWt4YVhOU1IxbVlDTXVYV1otRHRBWkl6Tnp6VHNXem9vd29Xaw?oc=5",
    "ts": "Mon, 14 Dec 2026 00:29:13 GMT"
@@ -407,21 +401,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
-   "ts": "Sat, 12 Dec 2026 20:00:32 GMT"
+   "title": "China's Xi says EU's trade diversification push should not mean excluding China - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5",
+   "ts": "Mon, 14 Dec 2026 03:27:14 GMT"
   },
   {
    "src": "gnews",
-   "title": "Xi Holds Talks With EU Chiefs as Brussels Toughens Trade Stance - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDJSMFlxdXp3MzZsal9XSkFEblZUNXdKdVpSQW5ZekI4RjZKWHpsT192NVBrNkpVczlwTnVPT2x3Z2U1RC1rSlJMT2xNSzRfQmQ4ZUJPb21WQVhhSkpTdVZGU09yMVlFN09hWTRNLXVSWFVfYTlTR3lHdWlqbGVnTi1YOGNCeDZWWGJmYTM4R29TTVNwelVYR2JuN1RnN2ZpdDQ2X0dGV0xLTFBZd2ltQ1F2eFM?oc=5",
-   "ts": "Mon, 14 Dec 2026 00:07:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3Fra2lfZkx4YU5Ub3JwNUIwSDhMXzhFR1dTYkc5cC1tWnBQWUkzcHFxclcyVUt5azhTTXdOdGpJQkpPMXBTLTFiak5HYmlTM1lmanZkSGhaMkxuZHJEaFBHZEUxMTB2bG1PdGJha3YtZ0FVQ2NjSnFYQVdxclFXSG9yMTN3M19UNTdncFV6RzVwUVhEOWZaWnl4WXBqbEZ6MmRHODlsNmFhblFoaUVudDk3WGExd1lrdGRR?oc=5",
-   "ts": "Mon, 14 Dec 2026 01:18:41 GMT"
+   "title": "Trump Says US Will Extend Its Trade Truce With China - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
+   "ts": "Thu, 10 Dec 2026 22:44:15 GMT"
   },
   {
    "src": "gnews",
@@ -431,15 +419,21 @@
   },
   {
    "src": "gnews",
+   "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
+   "ts": "Sat, 12 Dec 2026 20:00:32 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump says US will extend China trade truce ahead of G20 meeting with Xi - South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSGNDTndkZk9xMGlMb2dicGVlOVhNZ09lUXoxQjNYaFoyYm5nRFBaRC0wUC1EcGViLWg0RHI3MUFtX1p2YWhQTHVNYXFWYThtZWtBYm1lVnhUak05Ums5RVBTVm14dzhhTmc2QUpUOEdPaTdLd0lIYmVBNHhlRVdDVDc1ZlpNZFh6WDNWbmJNN3B2Z2ljNU81MDF5Q2N4bUtUN1MxbmVDN1lzZFk5TkE2cE9qcjVaY2NtUVhrWkIyLXNvOFl6RW1jTkNvNklvTVE2NGJ2bdIB1AFBVV95cUxOYm5GbkNPcmJaNVRFTmpQWnFKSGtDVDZwQzdZRUlLS3lrbWZKSlRMdjVkcEpsci1BZFNsRk1BdnVCdW1EaU9hSnNoVy1pRW9jV2hZZDU2T01YbkRQaUxCOUZMcmUxbXhfWmxHWU1BajVjWC15Um5PVlZnUFYyQ09oRl8yRHlQNk1BVDdWeTRac2NZMzA2Rl9QdU5vYXU0QUdtZVpCOFVIR2xDVXhoalNfdy11TEhJM0tXNDRYbS1DeTNqUFZYMXBFRndocHd6RTl6cTh1Wg?oc=5",
    "ts": "Thu, 10 Dec 2026 15:44:45 GMT"
   },
   {
    "src": "gnews",
-   "title": "What to expect from this week's G20 summit - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjBYeDROWmVVTENCQkRQdE1yVDFVYjhRVWhIOTlhU1ZlalpEUXVScjFaZE1CSTNzdktoTTV5TXNiY0dDUDhhdU40Q1FxR250dHRDRDZwcUxIX0o4Rk42dXI1amFfTWhYc3BqOVJZYXZ2VVdBWXJTZDdickFDSkZyZEFRTDdHMmhx?oc=5",
-   "ts": "Sun, 13 Dec 2026 16:48:50 GMT"
+   "title": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3Fra2lfZkx4YU5Ub3JwNUIwSDhMXzhFR1dTYkc5cC1tWnBQWUkzcHFxclcyVUt5azhTTXdOdGpJQkpPMXBTLTFiak5HYmlTM1lmanZkSGhaMkxuZHJEaFBHZEUxMTB2bG1PdGJha3YtZ0FVQ2NjSnFYQVdxclFXSG9yMTN3M19UNTdncFV6RzVwUVhEOWZaWnl4WXBqbEZ6MmRHODlsNmFhblFoaUVudDk3WGExd1lrdGRR?oc=5",
+   "ts": "Mon, 14 Dec 2026 01:18:41 GMT"
   },
   {
    "src": "gnews",
@@ -449,15 +443,21 @@
   },
   {
    "src": "gnews",
+   "title": "What to expect from this week's G20 summit - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjBYeDROWmVVTENCQkRQdE1yVDFVYjhRVWhIOTlhU1ZlalpEUXVScjFaZE1CSTNzdktoTTV5TXNiY0dDUDhhdU40Q1FxR250dHRDRDZwcUxIX0o4Rk42dXI1amFfTWhYc3BqOVJZYXZ2VVdBWXJTZDdickFDSkZyZEFRTDdHMmhx?oc=5",
+   "ts": "Sun, 13 Dec 2026 16:48:50 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
    "ts": "Tue, 08 Dec 2026 02:44:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "DW News. . What if cars on European roads could be controlled remotely from China or the US? Brussels has unveiled new proposals to reduce Europe's dependence on foreign products and give it more trad",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLXAwRnd2eS1pbVRCUFVfNEpHYXRBemFqNVRaUzJYZ0FMWWVSNVFtdUxlOVhWaG9zOTFrV2FlWjVfM19SNXNTTVRTOHFsLVY0NVh1ckk5MVgxZ2NlY3BDSFppSHdESlhhVGFiSlJ5Wnc0ZXpaM2gydnNPZTdhU1lFTTBVMC13M3VfQXg0N1pxMTFiTVhLdTJiWDBZVmp6Um9iTDdNMjh3MXdMT2toVk9abzIwRGNmVWZuUlhiV1pWcExRSmtBYmJfcjFjbVk0NndReDZXNzdWSkgxZzlpX3dSUEw1WQ?oc=5",
-   "ts": "Sun, 13 Dec 2026 21:15:56 GMT"
+   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
+   "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
   }
  ]
 }

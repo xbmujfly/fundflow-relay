@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-14T05:00:47Z",
+ "ts": "2026-12-14T05:15:45Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -383,9 +383,9 @@
   },
   {
    "src": "gnews",
-   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
-   "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
+   "title": "Trump's wild west trade policy is headed for a reckoning - Responsible Statecraft",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuUS1Bd3psemlIYlFvb0ZjbUhSNUhNSkl3SXhTaDFINC1ROGFna0pncTJTNGVGRUpWanlGSWlUMGVZd1c5TGxuTXFQV3IySm5CY0pjV2xmaUpzc01kSFpZQmJzOWQtSkpXTEp6ZUZJQQ?oc=5",
+   "ts": "Mon, 14 Dec 2026 05:10:00 GMT"
   },
   {
    "src": "gnews",
@@ -407,21 +407,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcll1MHBIYkNsd0dNdGNiWFRoTTU1OV9JdzJ4cTN0dnlnbDJCNzM1dWEtRUU5eURCTDJwUlkxZDNPNS12UnFHWnNUSGZXeTBQN0FTSE1yRzFGcGdXNUtDcmI3LUEzcElDY1k3emJkQ1hrOHhsUWZKdzlJdXdjVGQtUGFBQ21tZWFyLVZUWElhTHdpNDh2MWdnaGlXRVBhRUZNMVJuZmthUC15Rm8?oc=5",
-   "ts": "Mon, 14 Dec 2026 04:17:00 GMT"
+   "title": "Trump Says US Will Extend Its Trade Truce With China - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
+   "ts": "Thu, 10 Dec 2026 22:44:15 GMT"
   },
   {
    "src": "gnews",
    "title": "South Korean President Lee Jae Myung: Free trade agreement with China opens up large potential market - CNBC",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSlNzcm1pbFNaM1lRRzJfbzk2VzB3bjZDVFFDNVI4UVdDNjkxZHlRRzF4RURRUlF2UVp2NzJhWThjLWptTUUyZTA2WUpmc1BSVnNZdEpSMHV4NzE0OVFobFF5VnN1eU96Rk9qdHhSNk0xZXM0cFVJX3F0aVI5ODVCbEhQWkZwZHoxcGxYVWVsS201ZjZFcllINm5ENXRXbzNLMmNoc2F1a3pvZw?oc=5",
    "ts": "Mon, 14 Dec 2026 04:24:11 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump Says US Will Extend Its Trade Truce With China - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
-   "ts": "Thu, 10 Dec 2026 22:44:15 GMT"
   },
   {
    "src": "gnews",
@@ -437,15 +431,21 @@
   },
   {
    "src": "gnews",
+   "title": "US Won’t Bow to China Threats Over Chip Curbs, Trade Chief Says - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcE5nNkFJcnVxRmtIbkJJOXR4RlpkNmFZZXBPbXlQUFFKaHQ3eE1LcGhkSXdyOFZ2RjJHbFlXTDhZWEtZYnV6elc0VGNTN056TW1yMXA2eHBPTG9zNklNTGlUc0duX21Rd29PdGJQQXBlRl8yWFBaRkEtN19BWFNQYkstSFJsQTBicVd2LTY1eHV1dk9rU1hUS3lKbTRTMUZHLVdpaUt4c3VNMkxyN05zWUtESQ?oc=5",
+   "ts": "Sun, 13 Dec 2026 16:50:20 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "What to expect from this week's G20 summit - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjBYeDROWmVVTENCQkRQdE1yVDFVYjhRVWhIOTlhU1ZlalpEUXVScjFaZE1CSTNzdktoTTV5TXNiY0dDUDhhdU40Q1FxR250dHRDRDZwcUxIX0o4Rk42dXI1amFfTWhYc3BqOVJZYXZ2VVdBWXJTZDdickFDSkZyZEFRTDdHMmhx?oc=5",
    "ts": "Sun, 13 Dec 2026 16:48:50 GMT"
   },
   {
    "src": "gnews",
-   "title": "US Won’t Bow to China Threats Over Chip Curbs, Trade Chief Says - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcE5nNkFJcnVxRmtIbkJJOXR4RlpkNmFZZXBPbXlQUFFKaHQ3eE1LcGhkSXdyOFZ2RjJHbFlXTDhZWEtZYnV6elc0VGNTN056TW1yMXA2eHBPTG9zNklNTGlUc0duX21Rd29PdGJQQXBlRl8yWFBaRkEtN19BWFNQYkstSFJsQTBicVd2LTY1eHV1dk9rU1hUS3lKbTRTMUZHLVdpaUt4c3VNMkxyN05zWUtESQ?oc=5",
-   "ts": "Sun, 13 Dec 2026 16:50:20 GMT"
+   "title": "China commits to ‘dynamic balance’ in trade, Xi tells EU leaders on G20 sideline - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcnp2eGVXcVh0RDdqUTZGbExodFhVdUFuZ1EyZUlBWk94NHRaLXZkVmo1ejV6c3VWdUw1alJIRlc4TVR4c2tjelhuY3JfVUZUNVgwazlfSk9WdWJzUWFNRzQ0SVRDUm5xUUE5WFc5X0hqYVF0M1pESm5zaFhubnl2LXJWbU1NdURNbWZJcTl2ZzQ4SGRmVDNZa1lickpqZUVqVUNkN1hYZUtCcnp1V1lfNDVHNUtQcFpWVG9RbWVJVTlWV2M4UVB6Q2g3M3lad1lm0gHQAUFVX3lxTE5BanB0M1dOWFZMVEh6NTNBeFJMcURHUGVOZU9nVUl5ZElxVWswSDFPNERBc3QzOTNLb1c2OVJzR3ZoRkltQV9namh3V1JHQXM0NVlsemw5OHlfSUI2d0xuVGVlZmV0ODljblZ0M21Ub1NCMVZ2V2VUeUdWeXk2U3F6UjhCa2dLOWF4VGpKNlJ5VFFGSGZQQW5JNWVxbEFzWklXeGRuRlNpRkJGekRvb0VPR3VVM3h0U3IyZnE3bmkwOXlrS3lzVUgwODNaSHBvdDQ?oc=5",
+   "ts": "Mon, 14 Dec 2026 04:37:09 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "Joint read-out from President António Costa and President Ursula von der Leyen following their meeting with President Xi Jinping, Miami, 13 December 2026 - Council, European Union",
-   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOWUU2Z09OaVd4bmE5SC00LUVGVThLbW1ZZHpvNHhaQUF0OXBYT1pVU09scmdXUXlUSGFFMjk3U2dyYVJSVF96NzdVOFB4dVlUUVlnVm5RcVJKalcwaHNyUFR1azJsMWZjd3RHTWFVcXhkSUR6YW9UOU1GUVBfWVlHTGdUN1dHNUFiMm1BOExadXplc3JFd0R6M2ZUYzhjVmJaNl9VYmhWYXNfQ0hDYkFJU3B4NVh4OXNjTy1ib1dDVzlycjF5ei1TRHcyelZVRmluRW9lakx2U0RGR0xvRU1qdEdZSEZEZUFrYTEwOHJOajFJakx2eXJoVnBVaTZOYUhoRC1DMThteWthaE9wX1YzNGZlczhoQUt3eWJXVWt4YVhOU1IxbVlDTXVYV1otRHRBWkl6Tnp6VHNXem9vd29Xaw?oc=5",
-   "ts": "Mon, 14 Dec 2026 00:29:13 GMT"
+   "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
+   "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
   }
  ]
 }

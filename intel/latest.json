@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-14T23:15:41Z",
+ "ts": "2026-12-14T23:30:42Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
   }
  },
  "items": [
@@ -347,6 +347,18 @@
   },
   {
    "src": "gnews",
+   "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd3RibGlMTGc1UEpsbVJobDRrcWFjRWF5ZlBZdlV0aGdLcW5qc3RQUFJSMnVlWmdEaTZKelN6YUpqbFVDWmQ1VlY0ajNGbXpnbDF1TV85M0E1OVFGODRzc1dRS2c5YzI4VHI1a1NSVTJYeTlxVnJ1X1VqNThYdldKc0lGaURlUWFCV0xBT0k0V1ZfMXdvZFpFSw?oc=5",
+   "ts": "Mon, 14 Dec 2026 19:19:28 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20 - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMWlvaFlKWGFLS3hhVVpINnowMHdyc0tBS0NxUWVvUDltZ19QRjBLazl0VFZjdlpfdWF0aDlaekpVd2xqWE1FWXhvTzZXVV94MnlvRTd2T1FHbktyVE1Zb0lQWjdfRXRpQzhzaEg2V1Z2OTc0NnI0VVhOVWRmWkV6Z3dEOA?oc=5",
+   "ts": "Mon, 14 Dec 2026 19:18:48 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "The U.S.-China Board of Trade: A Legal Explainer - Lawfare",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjE5b05IRFJqdXBzblZMSTNGYk9iV1VwbVBoWThyeGFzRUZLeU9DLUtqMjRWRWU5MHYzeXV3a1V1R0otRVB3cTV0MHZyRHJ2X0E0WFFpSmxSbE5ocldja0h1TWEtTEFCdGlibGxlLURRNHpOMWdSZ3dMRVQ4bHBkVHh0V3RDRm5yUlNGdUpn?oc=5",
    "ts": "Mon, 14 Dec 2026 19:04:37 GMT"
@@ -371,12 +383,6 @@
   },
   {
    "src": "gnews",
-   "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd3RibGlMTGc1UEpsbVJobDRrcWFjRWF5ZlBZdlV0aGdLcW5qc3RQUFJSMnVlWmdEaTZKelN6YUpqbFVDWmQ1VlY0ajNGbXpnbDF1TV85M0E1OVFGODRzc1dRS2c5YzI4VHI1a1NSVTJYeTlxVnJ1X1VqNThYdldKc0lGaURlUWFCV0xBT0k0V1ZfMXdvZFpFSw?oc=5",
-   "ts": "Mon, 14 Dec 2026 19:19:28 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "G20 summit kicks off in Miami, with a Vietnam trade deal expected and another Trump-Xi meeting - Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYnlHdV9ENGVGTlphcnlPWHFpTk1JQVRibWR6NjRuNjRaeVdha2xad0IyU053VzdFRzZxOGZhWUwxeFFYOFlIcmFfWk1uNVNuUW11UEpSRmRIeEsxcUNDVUFWdDBRTWZKUjdiM2ZUVGprWHZrMkZkWGJVMXdmSFh0bnZTZ19GMDJZRnFCSGh1TTVSUlBSSUtGZWpJNHAzV0U3X2JZN1UwNk1PbC1qZGFqN2dPMHN1c1hGOXFnYlBnb1RwTFNEa3VaQzN4b2tJUE1MVmpsWDlHbHE5dlBmX3lWeUtNYm4?oc=5",
    "ts": "Mon, 14 Dec 2026 17:01:21 GMT"
@@ -386,12 +392,6 @@
    "title": "Mexico and U.S. fail to reach trade deal ahead of G20 - PBS",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2NfdmM4NDNiZkJEMzFsQ0JUdjFBeFoybE9VODdkeE9kWFVOdXIyZkdxNXpMMVFHeFk2YktIMnRnSU9BcFBQT3ZRVDd5cVVNWUowR3RoUnVqbDNVaXVqOER3azRFRUN2Vmh2THJrbk1CRmxISVVHcXcyMnNpNmZBeWJHVGo5dFhMQzMwVGVZTkrSAZYBQVVfeXFMTWx2dEs0b00tR1RYVTNwT2lqZUNHU3B6MXJkSHFtNXVnYUhNb1B5Mmh0VGgzSm4zZ0JmWDVJSDBqYnA0ZlBFaFJfZU5zaGhrMnJNbmtfOTFKWlJFcFFsNHRPS2NHUVFnQXhxTHdOUkhUcVdNSzVXazFIRHVXRlZhMFBTUVRLUWE5MnVOWE43bDZaRE45RWtn?oc=5",
    "ts": "Mon, 14 Dec 2026 19:11:10 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Xi Warns Europe Not to Try to Cut China Out - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRW1TX21YdmhwaklkdEVHX0xRM012aGhkbXhscnlmTXV3ZURqYmlETFhtLUlLR0ZBemFLUzhfRVpGX01CNHJrWXc4MTQ5dU9aQ2VTbnBaTEJBMHBnWktWc1RVeThGOElST1FXWmpkZ05aN3I4X21Pcm4xWlpCa2JMdlJ4amxPbThkVnNhVF9ISWxyWDFG?oc=5",
-   "ts": "Mon, 14 Dec 2026 08:58:09 GMT"
   },
   {
    "src": "gnews",
@@ -419,9 +419,9 @@
   },
   {
    "src": "gnews",
-   "title": "At G20, Trump eyes China trade truce as wars in Ukraine and Iran keep some leaders home - MS NOW",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOEdYc1ZNbW1GeGhLLXhpaF9Wa0h5bWNrUlBZR085eS1zeFBKQnBhbGhHeHF0OVpQQVFFOVNjS1JIeGNLcXpCTFI0amNDQnp6QVZnNEhabzJsSkU2cW85blRqV3A2ZnNGaF95T1BzUGp1b3hlY0pITE5QSy1DSjNDMklKYUNuNXdNQnJoZllITDFrWWlj?oc=5",
-   "ts": "Mon, 14 Dec 2026 10:00:00 GMT"
+   "title": "Xi Warns Europe Not to Try to Cut China Out - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRW1TX21YdmhwaklkdEVHX0xRM012aGhkbXhscnlmTXV3ZURqYmlETFhtLUlLR0ZBemFLUzhfRVpGX01CNHJrWXc4MTQ5dU9aQ2VTbnBaTEJBMHBnWktWc1RVeThGOElST1FXWmpkZ05aN3I4X21Pcm4xWlpCa2JMdlJ4amxPbThkVnNhVF9ISWxyWDFG?oc=5",
+   "ts": "Mon, 14 Dec 2026 08:58:09 GMT"
   },
   {
    "src": "gnews",
@@ -437,15 +437,15 @@
   },
   {
    "src": "gnews",
-   "title": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20 - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMWlvaFlKWGFLS3hhVVpINnowMHdyc0tBS0NxUWVvUDltZ19QRjBLazl0VFZjdlpfdWF0aDlaekpVd2xqWE1FWXhvTzZXVV94MnlvRTd2T1FHbktyVE1Zb0lQWjdfRXRpQzhzaEg2V1Z2OTc0NnI0VVhOVWRmWkV6Z3dEOA?oc=5",
-   "ts": "Mon, 14 Dec 2026 10:03:39 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit - CNBC",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2lvMFNYZVJfMC1laDNBdGFrN1JZYkdlNGZBS3I4eWFHdXQtandOTVA4cUdVc016STFaQkN3SHh2Um5QVXVpTWwwcUxOMFhhWDYzbWRBY2FGSDYzajFLUkM0MlhseHp2WnpNRDFqOUhrSDB1TElBbTVRMGpqNHdLdWxaT0NTaXREZHAtS2Y3MEdKVTVDWm9WcHp6cnc5S2l2NUHSAacBQVVfeXFMTXBJWFdUcFZrdHB4U1l2ZGdmNG1ES2hHc2dyUTNCSGE3TEw3LUVIY0tZVm9FYXlUR0RPcnI5UlcwSzZFTUJUNDJNcWhXbWxNbjdBMXZwV1dodW03enZGT3JWem9oczJQUHFrS1RpeW4yNVlTaGF4QVRLTVdPRDFQOGlsS1JRNXQxOUpwY2lmcEpzQ0tzOFJURU5pYXZrbHlxUU9CMktVd1E?oc=5",
    "ts": "Sat, 12 Dec 2026 20:28:14 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump, Vietnamese president Lam sign trade agreement - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYTc5U3RfN1lKRjVWR3EwTjB5bnJfVnI5NlpOcm5uUkZtcGNKWEFnNGxqdHBkMmxPU1R1Q040Vlp5MVJnNXF1Zmpsc21HanpJQk5mNEVYUTg1VURVNVR5WXVCYklxb2diT1JwRnhxbVI4cW1GNzhiMmpESWVockRDR3NUXzVxN2xBZnZTenFIRHA1QTVVaHREbXZzVHB6Sm82bHc?oc=5",
+   "ts": "Mon, 14 Dec 2026 21:44:59 GMT"
   },
   {
    "src": "gnews",

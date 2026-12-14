@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-14T15:45:45Z",
+ "ts": "2026-12-14T23:00:43Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -167,6 +167,18 @@
   },
   {
    "src": "ustr",
+   "title": "Ambassador Greer Issues Statement on the U.S.-India Bilateral Trade Agreement",
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement",
+   "ts": "Mon, 14 Dec 2026 22:53:34 +0000"
+  },
+  {
+   "src": "ustr",
+   "title": "The United States Leads Group of Trading Partners in Calling for Greater Transparency at the World Trade Organization",
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-leads-group-trading-partners-calling-greater-transparency-world-trade-organization",
+   "ts": "Mon, 14 Dec 2026 16:47:23 +0000"
+  },
+  {
+   "src": "ustr",
    "title": "USTR Makes Determinations in Section 301 Investigation of Mexico Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and",
    "ts": "Sat, 12 Dec 2026 04:56:30 +0000"
@@ -206,18 +218,6 @@
    "title": "Iraq",
    "url": "https://ustr.gov/countries-regions/europe-middle-east/middle-east-and-north-africa/iraq",
    "ts": "Tue, 01 Dec 2026 19:43:56 +0000"
-  },
-  {
-   "src": "ustr",
-   "title": "Serbia",
-   "url": "https://ustr.gov/countries-regions/europe-middle-east/europe/serbia",
-   "ts": "Tue, 01 Dec 2026 19:41:02 +0000"
-  },
-  {
-   "src": "ustr",
-   "title": "North Macedonia",
-   "url": "https://ustr.gov/countries-regions/europe-middle-east/europe/north-macedonia",
-   "ts": "Tue, 01 Dec 2026 19:38:20 +0000"
   },
   {
    "src": "fed",
@@ -341,9 +341,33 @@
   },
   {
    "src": "gnews",
+   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
+   "ts": "Mon, 14 Dec 2026 16:01:57 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "The U.S.-China Board of Trade: A Legal Explainer - Lawfare",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjE5b05IRFJqdXBzblZMSTNGYk9iV1VwbVBoWThyeGFzRUZLeU9DLUtqMjRWRWU5MHYzeXV3a1V1R0otRVB3cTV0MHZyRHJ2X0E0WFFpSmxSbE5ocldja0h1TWEtTEFCdGlibGxlLURRNHpOMWdSZ3dMRVQ4bHBkVHh0V3RDRm5yUlNGdUpn?oc=5",
+   "ts": "Mon, 14 Dec 2026 19:04:37 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Vietnam Approves $920 Million Trump Tower In Hanoi Ahead Of Trade Agreement With Trump - Forbes",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZGk1NHI4VW5aa040MExNbnBkRnFTWXVsbXd1Skktd0E5TkxqMzRGS1JDWHpyV1A1d3BBMW1SZlgyUHEyQUF2dURqdnlaS2JZZE5NQi1uZXlDRjkxTndVcXJMZktKTGZCZE9KNFVjT0FsSGlwcVRFbkFjVlRidW0tWlAySVRpT2pndUtoUUxIUm52Q0QzSmlwWjU1YTl0bjVmT3U0dzhNUHNGbXd1eUV4aG9ncC1yWkJtLURNTGRQM2pBQ3ZLZjVkeGYxMFlBNGw3X1JB?oc=5",
+   "ts": "Mon, 14 Dec 2026 09:31:50 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Xi Warns Europe Not to Try to Cut China Out - The New York Times",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRW1TX21YdmhwaklkdEVHX0xRM012aGhkbXhscnlmTXV3ZURqYmlETFhtLUlLR0ZBemFLUzhfRVpGX01CNHJrWXc4MTQ5dU9aQ2VTbnBaTEJBMHBnWktWc1RVeThGOElST1FXWmpkZ05aN3I4X21Pcm4xWlpCa2JMdlJ4amxPbThkVnNhVF9ISWxyWDFG?oc=5",
    "ts": "Mon, 14 Dec 2026 12:40:46 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd3RibGlMTGc1UEpsbVJobDRrcWFjRWF5ZlBZdlV0aGdLcW5qc3RQUFJSMnVlWmdEaTZKelN6YUpqbFVDWmQ1VlY0ajNGbXpnbDF1TV85M0E1OVFGODRzc1dRS2c5YzI4VHI1a1NSVTJYeTlxVnJ1X1VqNThYdldKc0lGaURlUWFCV0xBT0k0V1ZfMXdvZFpFSw?oc=5",
+   "ts": "Mon, 14 Dec 2026 19:19:28 GMT"
   },
   {
    "src": "gnews",
@@ -353,9 +377,15 @@
   },
   {
    "src": "gnews",
-   "title": "China's Xi says EU's trade diversification push should not mean excluding China - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5",
-   "ts": "Mon, 14 Dec 2026 05:32:53 GMT"
+   "title": "G20 summit kicks off in Miami, with a Vietnam trade deal expected and another Trump-Xi meeting - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYnlHdV9ENGVGTlphcnlPWHFpTk1JQVRibWR6NjRuNjRaeVdha2xad0IyU053VzdFRzZxOGZhWUwxeFFYOFlIcmFfWk1uNVNuUW11UEpSRmRIeEsxcUNDVUFWdDBRTWZKUjdiM2ZUVGprWHZrMkZkWGJVMXdmSFh0bnZTZ19GMDJZRnFCSGh1TTVSUlBSSUtGZWpJNHAzV0U3X2JZN1UwNk1PbC1qZGFqN2dPMHN1c1hGOXFnYlBnb1RwTFNEa3VaQzN4b2tJUE1MVmpsWDlHbHE5dlBmX3lWeUtNYm4?oc=5",
+   "ts": "Mon, 14 Dec 2026 17:01:21 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Soybean farmers eye progress in U.S.-China trade talks - Brownfield Ag News",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWNHRDQzQnZ1UDdaMlZYaG0tUWh6WUpmaWVQM1I1X09yWmJHelZQcGpBa3ZFZmxuQkRfa1dNc3BIRWpHSWVwSHdUZVg0bzJRYmZyVGNkSWJYZlJWODZIZmhIWEhubmRNMzJ0M1JnWjEzd0k5VUtEeFdhOXAxaU5WTF9PdG5SZzRfbTRBNkN4X01TZw?oc=5",
+   "ts": "Mon, 14 Dec 2026 22:39:31 GMT"
   },
   {
    "src": "gnews",
@@ -365,51 +395,33 @@
   },
   {
    "src": "gnews",
-   "title": "Xi Concedes EU Trade Imbalances as G20 Diplomacy Begins - Bloomberg",
+   "title": "Trump signs trade deal with Vietnam - The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWpsS2R5cndyWEc4ZmdHRDFxcmhVam9jaUVJQVhhNVA5N2FMbUZvXzZwR0NSSXFDT0JzX0tWejljTHgxS1ozRl93bmVidjZNeUF1MlVoanRPTXEyNFBoMVQxekVubm9aYU1JVmZPRnF5a2Q4TDFaZzhKY1VZV0NWNTRCRTExTUxfUzFBa041N18?oc=5",
+   "ts": "Mon, 14 Dec 2026 21:56:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Xi Concedes EU Trade Imbalances as G20 Diplomacy Begins - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDJSMFlxdXp3MzZsal9XSkFEblZUNXdKdVpSQW5ZekI4RjZKWHpsT192NVBrNkpVczlwTnVPT2x3Z2U1RC1rSlJMT2xNSzRfQmQ4ZUJPb21WQVhhSkpTdVZGU09yMVlFN09hWTRNLXVSWFVfYTlTR3lHdWlqbGVnTi1YOGNCeDZWWGJmYTM4R29TTVNwelVYR2JuN1RnN2ZpdDQ2X0dGV0xLTFBZd2ltQ1F2eFM?oc=5",
    "ts": "Mon, 14 Dec 2026 12:12:36 GMT"
   },
   {
    "src": "gnews",
-   "title": "China commits to ‘dynamic balance’ in trade, Xi tells EU leaders on G20 sideline - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcnp2eGVXcVh0RDdqUTZGbExodFhVdUFuZ1EyZUlBWk94NHRaLXZkVmo1ejV6c3VWdUw1alJIRlc4TVR4c2tjelhuY3JfVUZUNVgwazlfSk9WdWJzUWFNRzQ0SVRDUm5xUUE5WFc5X0hqYVF0M1pESm5zaFhubnl2LXJWbU1NdURNbWZJcTl2ZzQ4SGRmVDNZa1lickpqZUVqVUNkN1hYZUtCcnp1V1lfNDVHNUtQcFpWVG9RbWVJVTlWV2M4UVB6Q2g3M3lad1lm0gHQAUFVX3lxTE5BanB0M1dOWFZMVEh6NTNBeFJMcURHUGVOZU9nVUl5ZElxVWswSDFPNERBc3QzOTNLb1c2OVJzR3ZoRkltQV9namh3V1JHQXM0NVlsemw5OHlfSUI2d0xuVGVlZmV0ODljblZ0M21Ub1NCMVZ2V2VUeUdWeXk2U3F6UjhCa2dLOWF4VGpKNlJ5VFFGSGZQQW5JNWVxbEFzWklXeGRuRlNpRkJGekRvb0VPR3VVM3h0U3IyZnE3bmkwOXlrS3lzVUgwODNaSHBvdDQ?oc=5",
-   "ts": "Mon, 14 Dec 2026 04:37:09 GMT"
+   "title": "Trump hosting global leaders, including Xi Jinping, for G20 summit at his Florida resort - ABC11 News",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM2dfY281TWRzeWlNLXhiRkdIV1FjMHpGMENRYVo4a3hGTC1qNHR4aC1WNEpyZUlpUXVsZEE0azdRNUlSSlZ6NHEzYlFiLXpKTzAwb01MeWxDSzVMM1ZHNHZIOEVYTUp6TWd1TkhTYkViMWpINXd1RzhyTm00WkxNLTB0Y0tFQWw3NmNQd3FGTnAyLTdNdE1HMkVSbXo5RHpValdTR1hOOHJ3Z1JIUG1CSDlPTlMxYW9zX01LVHlB?oc=5",
+   "ts": "Mon, 14 Dec 2026 16:36:29 GMT"
   },
   {
    "src": "gnews",
-   "title": "At G20, Trump eyes China trade truce as wars in Ukraine and Iran keep some leaders home - MS NOW",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOEdYc1ZNbW1GeGhLLXhpaF9Wa0h5bWNrUlBZR085eS1zeFBKQnBhbGhHeHF0OVpQQVFFOVNjS1JIeGNLcXpCTFI0amNDQnp6QVZnNEhabzJsSkU2cW85blRqV3A2ZnNGaF95T1BzUGp1b3hlY0pITE5QSy1DSjNDMklKYUNuNXdNQnJoZllITDFrWWlj?oc=5",
-   "ts": "Mon, 14 Dec 2026 10:00:00 GMT"
+   "title": "China's Xi calls for 'unfettered trade' as G20 summit opens in Florida - PBS",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVWFhUzZDcEc1NUFYN0RGY2JjQV9kZlhTX3dwM2pWQU45b0VrVkpEMzhyLVlqRnNJb2Z2WDN3cERzOEU2cFFDeFYzUDJNcG1iOWl0WWpWQkxtdGF5dU5uM2dsNkhCUlFyTHZNOEFCenY0d0k0N2FsQWt4cVprMEY3TGtTci12QUZ0TnVLVDQ1eHFXLTBMd2o2Q3JmTTRJMkZoZUM1RVlrcl8?oc=5",
+   "ts": "Mon, 14 Dec 2026 15:56:48 GMT"
   },
   {
    "src": "gnews",
-   "title": "G20 summit kicks off in Miami, with a Vietnam trade deal expected and another Trump-Xi meeting - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYnlHdV9ENGVGTlphcnlPWHFpTk1JQVRibWR6NjRuNjRaeVdha2xad0IyU053VzdFRzZxOGZhWUwxeFFYOFlIcmFfWk1uNVNuUW11UEpSRmRIeEsxcUNDVUFWdDBRTWZKUjdiM2ZUVGprWHZrMkZkWGJVMXdmSFh0bnZTZ19GMDJZRnFCSGh1TTVSUlBSSUtGZWpJNHAzV0U3X2JZN1UwNk1PbC1qZGFqN2dPMHN1c1hGOXFnYlBnb1RwTFNEa3VaQzN4b2tJUE1MVmpsWDlHbHE5dlBmX3lWeUtNYm4?oc=5",
-   "ts": "Mon, 14 Dec 2026 15:30:22 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump brings world leaders onto his home turf with trade fights and old feuds far from settled - Fox News",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPak5NQnZXQWhJb0V6SVY3dEpDMmNjd1pVRkJ6RWcwLVowSXhnajlHcXJOdllGSkNjcE1Da1N5NWVHcnRiT2F4UG9pZlRpRmxuR0N3T0ZFRU03eXN3SEhrSDNPVExNeUtBd0RLaTZxQ0JWUHZmYjhQN01feVdzM0VqZUVZSFNIaGxfTVZhZnFYOGFIdzh6bkJ6QjVNWGtaM3hqU1VIdGxYRUdJQlNwbUlydVN3eGVGV2k0QUE?oc=5",
-   "ts": "Mon, 14 Dec 2026 11:00:03 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump expects China trade truce extension at G20 as Beijing stays silent - Fox Business",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vS1lxdWRJS2dZbWJUMnRJbENWX050M2xqcXQ4TnR2TXh1SGsyb0NUQ2VWSXh2b0l1S3dCZnBrdC1vcV9vZTUyQVVvYnk0NTVfclhRcUh0QUU0VzQ?oc=5",
-   "ts": "Mon, 14 Dec 2026 13:53:02 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US-China Trade Truce Faces Critical Deadline as G20 Summit Approaches - Global Trade Magazine",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORG5TNlZ1enk1Y0laMHdUTl9vRWJWYlBaeGJsbEFRWDdLZENLcjVnbVNJOWNPdDdkUDdHdUp1WGwzZVYwazUwMHdXMm1KbUhMLTJmdW1uUWxBUTk5UjFBbV9fTWVLeHdMcFJxLVJRaUQ3VS1QZHdMMFpGS0xBNEZkM29TdHZzZnd3ZVFkUktvQUtTVW8tYWhhZm5Oam1ZZGJubm9r?oc=5",
-   "ts": "Mon, 14 Dec 2026 09:02:13 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump sees trade, war and peace on agenda at G20 summit in Florida - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
-   "ts": "Mon, 14 Dec 2026 15:01:17 GMT"
+   "title": "China's Xi says EU's trade diversification push should not mean excluding China - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5",
+   "ts": "Mon, 14 Dec 2026 05:32:53 GMT"
   },
   {
    "src": "gnews",
@@ -419,21 +431,21 @@
   },
   {
    "src": "gnews",
+   "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods - AP News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1g0Wl9JNVpCcFpuUTR2SEgyTGtoSXQ0NEhLSzdBWUdtcmEwdjd2LWh3bTY3MnhCSUIxN1pNZzlMVklsajNJdnc5TnZwOVFqTURMYVIzQ0syLV92RHNzQjFZV04tWHBXTFhXcmVfNlZhbmdOdlNpQ3VNZU1IZGV6bkFVZGRBTUVBZllKcVozc0dXR1J4enc?oc=5",
+   "ts": "Mon, 14 Dec 2026 22:10:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit - CNBC",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2lvMFNYZVJfMC1laDNBdGFrN1JZYkdlNGZBS3I4eWFHdXQtandOTVA4cUdVc016STFaQkN3SHh2Um5QVXVpTWwwcUxOMFhhWDYzbWRBY2FGSDYzajFLUkM0MlhseHp2WnpNRDFqOUhrSDB1TElBbTVRMGpqNHdLdWxaT0NTaXREZHAtS2Y3MEdKVTVDWm9WcHp6cnc5S2l2NUHSAacBQVVfeXFMTXBJWFdUcFZrdHB4U1l2ZGdmNG1ES2hHc2dyUTNCSGE3TEw3LUVIY0tZVm9FYXlUR0RPcnI5UlcwSzZFTUJUNDJNcWhXbWxNbjdBMXZwV1dodW03enZGT3JWem9oczJQUHFrS1RpeW4yNVlTaGF4QVRLTVdPRDFQOGlsS1JRNXQxOUpwY2lmcEpzQ0tzOFJURU5pYXZrbHlxUU9CMktVd1E?oc=5",
    "ts": "Sat, 12 Dec 2026 20:28:14 GMT"
   },
   {
    "src": "gnews",
-   "title": "EU Claims a Win as Xi Admits China Surplus Problem - Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY2EzNVJnSWtHZnJaX3BaNVJSN1Z0SGdyd1V0RHo2b0RGT19KUFNDOGFGSlBDaEFTY0ZxczlYX2NYdDdtb3ZtbEtYZC1ZMWo0dXB0SDJzZUVCcjh5RUE2Z2d6MWliSkdzdGZrWm1Fa1lmcDczOGZpbFI0RHExTEM1QkhvZ0hkdWxqQ1lENEJoTFNXRTlQRVVjWmxOTnRJRm50VVBiVEZTVXpsTGRvblFKV05nSzFKVjVZMmtJbg?oc=5",
-   "ts": "Mon, 14 Dec 2026 14:00:14 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US-China trade breakthrough ‘unlikely’ at G20, Xi-Trump meeting, companies say - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUW9tR1hqVjd5ZmVmb19URXRwMWtDY3JZeC01TUdnNlNoWEZlQnZ1aEI1RUZ5cXc2N3BjZ0FtVE9ZU3FSTTV5R1dHZHR0MFhiZWh4STBOODlEZ0hXZUJoMlpvQ053MFpoSjB0Rm9VN3RpNEVJb3lkb2NVSlVkMjNrMzRyMGhWaUhQbktQS1BZOFNSZjhBamdIYTU5dkNCa1pWYTQxZFdEY1VUUy1JeWxGcjZpbTJkSnZPSldTMzM4QWloaFlDNUFTWGV6QkoyQUY1TDVsV25lcG7SAdgBQVVfeXFMT2RYTUFwV1drRXk3a3hpdlRrTFNiS3JVb3I3TEJfdktxbWJ3U2xDeVJEcVFTSUczeVk4Ry1GdE83cFlobEdVZ3h6STEybjctdElydnVNc3EycXBNV0R1b0lXNU13SXVMQXdzRGZfNkdscnRjcFlTUm1tUGJlRXRYcFV6UUhNdnlOb1BpTVAwbnZqbHJRRnJrME9FVnIxeXh4V2gybjdxd0Q4bmdPMEtzTlE1QWhTRmJtVnZ5SWpXVHBudVZOdC1GcDhPdFFjM2VBSFpzY292VW9J?oc=5",
-   "ts": "Sun, 13 Dec 2026 21:48:20 GMT"
+   "title": "Wheat Extends Drop on Argentina Outlook, Ukraine ‘Holiday’ Truce - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVllqVFZFSUFuWFd6a0JGYkxERkJxNTJXTHdKX0lTN2lRcDVPM1VXUGZ5ZUtNYkN3SENrc0c3RFN2MWk5TWpfemtmSlhZNGRJUXVqTThxbmQ0MDRiRkZZWVBKSzVQT1JwR3BoZG5hZmhrMjFLZmRBNlhVRXpsd3VqdnFhTU9IUW52VE5kTUc5OFpFS2JROWZGclZPS0h2bm0zek4tamRrNU1rWGh4Q0lCV2h3?oc=5",
+   "ts": "Mon, 14 Dec 2026 19:49:56 GMT"
   },
   {
    "src": "gnews",
@@ -443,21 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump Says US Will Extend Its Trade Truce With China - Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
-   "ts": "Thu, 10 Dec 2026 22:44:15 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff - Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZU5SZ3N0M3VpYmM3aFExbGx1Z0J0MEk5OUpvU1JyOG9ZSGdiV2E1WVo0X0V3dm8zTFVrNW81Z3RqaVFEaGM5aEphaDN6bXlSUmFxU1ZlMzlJblViLUV0NFNRWG1GUkJ6SzJlSXRZc0xSUnFtWW05M2hxWUpaZ3lTVWlhLW5jT1RsYlZlNGVVRVN6M1ZBWVFJOGhiYXpkNmZVR0F3bFZuQzByNF9Fb2paMWJHYU5DOG8?oc=5",
-   "ts": "Mon, 14 Dec 2026 05:06:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump and Xi to meet in Florida on Tuesday as U.S.-China trade tensions persist - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS3pEMFJLUExaRDVNWGRjNC1uZ1dEdHBUZTNNYzJ0WWRRQnR6NEItMWxjMVhRYjNmMDk4aGk1TWlyTWtucVhESnpQR3NJeTNpWndxVlpZOFBmdDJXTkpkUnRQRGZQSGE1aVVNMkNqMEtTdFBhenJzTk5RY1lTb0dMOHVQS2hGVEQ2NGI4eUkzdW9BYWdLM05HV0tR?oc=5",
-   "ts": "Mon, 14 Dec 2026 06:52:00 GMT"
+   "title": "Western leaders denounce Putin over Ukraine at Trump's G20 - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
+   "ts": "Mon, 14 Dec 2026 22:04:09 GMT"
   }
  ]
 }

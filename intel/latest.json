@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-14T06:15:56Z",
+ "ts": "2026-12-14T06:31:04Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -418,9 +419,9 @@
   },
   {
    "src": "gnews",
-   "title": "What to expect from this week's G20 summit - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjBYeDROWmVVTENCQkRQdE1yVDFVYjhRVWhIOTlhU1ZlalpEUXVScjFaZE1CSTNzdktoTTV5TXNiY0dDUDhhdU40Q1FxR250dHRDRDZwcUxIX0o4Rk42dXI1amFfTWhYc3BqOVJZYXZ2VVdBWXJTZDdickFDSkZyZEFRTDdHMmhx?oc=5",
-   "ts": "Sun, 13 Dec 2026 16:48:50 GMT"
+   "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
+   "ts": "Sat, 12 Dec 2026 20:00:32 GMT"
   },
   {
    "src": "gnews",
@@ -436,9 +437,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
-   "ts": "Sat, 12 Dec 2026 20:00:32 GMT"
+   "title": "What to expect from this week's G20 summit - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjBYeDROWmVVTENCQkRQdE1yVDFVYjhRVWhIOTlhU1ZlalpEUXVScjFaZE1CSTNzdktoTTV5TXNiY0dDUDhhdU40Q1FxR250dHRDRDZwcUxIX0o4Rk42dXI1amFfTWhYc3BqOVJZYXZ2VVdBWXJTZDdickFDSkZyZEFRTDdHMmhx?oc=5",
+   "ts": "Sun, 13 Dec 2026 16:48:50 GMT"
   },
   {
    "src": "gnews",
@@ -457,126 +458,6 @@
    "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
    "ts": "Tue, 08 Dec 2026 02:52:00 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "Eisenkot announces an Israeli inquiry into Oct . 7 security failures , and other Mideast news",
-   "url": "https://www.whec.com/ap-top-news/eisenkot-announces-an-israeli-inquiry-into-oct-7-security-failures-and-other-mideast-news/",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Especial : Proteccionismo y desaceleración económica , prioridades para cumbre G20 , opina experta colombiana",
-   "url": "http://spanish.xinhuanet.com/20261213/a612982009a0489cac396c62949a6291/c.html",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to  make a deal  ",
-   "url": "https://www.wgal.com/article/zelenskyy-warns-welcoming-russia-trump-presses-deal/74686831",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  Tragically predictable  attack at Milwaukee mosque caps a year of trauma and triumph for US Muslims",
-   "url": "https://www.whec.com/ap-top-news/tragically-predictable-attack-at-milwaukee-mosque-caps-a-year-of-trauma-and-triumph-for-us-muslims/",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "кремль підтвердив плани дистанційної участі путіна в G20",
-   "url": "https://www.5.ua/svit/kreml-pidtverdyv-plany-dystantsiinoi-uchasti-putina-v-g20-387605.html",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "BUSTED ! Scott Jennings Uses Mark Kelly OWN Words to Torpedo Dem  Illegal Order Hoax ( WATCH ) ",
-   "url": "https://twitchy.com/samj/2026/12/13/scott-jennings-mark-kelly-n2435344",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "MIGA : The Emergence of a Proto - Fascist Current within Iranian Monarchism – Socialist Project",
-   "url": "https://socialistproject.ca/2026/12/miga-emergence-of-proto-fascist-current-iran/",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ЄС підтримав ініціативу святкового перемир  я між Україною та росією Високий Замок",
-   "url": "https://wz.lviv.ua/news/563511-yes-pidtrymav-initsiatyvu-sviatkovoho-peremyria-mizh-ukrainoiu-ta-rosiieiu",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "How a cap on credit cards would impact borrowers and rewards programs",
-   "url": "https://www.yankton.net/news/national_ap/article_1dfeddf2-9990-53b2-b525-0663e7008597.html",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to  make a deal  ",
-   "url": "https://www.whec.com/ap-top-news/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Last Week At The Sh * t Show – 13Dec26",
-   "url": "https://lobotero.com/2026/12/13/last-week-at-the-sht-show-13dec26/",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  He a SCUMBAG : Dr . Drew Tried Defending Jimmy Kimmel and Jillian Michaels Was Having NONE of It",
-   "url": "https://twitchy.com/samj/2026/12/13/jillian-michael-jimmy-kimmel-n2435341",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Fenerbahçe Trabzonspor izle canlý , FB TS ma canl",
-   "url": "http://anadoluefessk.sporx.com/www.sporx.com/fenerbahce-trabzonspor-izle-canli-fb-ts-maci-canli-SXHBQ1186445SXQ",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "India 10 - year G - sec yield may ease to 7 . 1 % by December - end , 6 . 75 - 7 % by March 2027 : SBI",
-   "url": "http://www.bangladeshsun.com/news/279500836/india-10-year-g-sec-yield-may-ease-to-71-by-december-end-675-7-by-march-2027-sbi",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Pelosi : Trump  Will Never Have Anything Great to Describe Himself  ",
-   "url": "https://www.breitbart.com/clips/2026/12/13/pelosi-trump-will-never-have-anything-great-to-describe-himself/",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "SON DAKÝKA : Fenerbahçe Trabzonspor ma CANLI ÝZLE , FB TS",
-   "url": "http://anadoluefessk.sporx.com/www.sporx.com/son-dakika-fenerbahce-trabzonspor-maci-canli-izle-fb-ts-SXHBQ1186442SXQ",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "China space weapon test raises concerns of future space war",
-   "url": "https://www.thenews.com.pk/latest/1427536-chinas-space-weapon-test-raises-concerns-of-future-space-war",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ओटावा में इस पर वार्ता पूरी होने का एलान",
-   "url": "https://rashtriyakhabar.com/242868/",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Canlý maç izle Fenerbahçe Trabzonspor ma linki",
-   "url": "http://anadoluefessk.sporx.com/www.sporx.com/canli-mac-izle-fenerbahce-trabzonspor-maci-linki-SXHBQ1186433SXQ",
-   "ts": "20261213T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Zelensky warns partners against welcoming Russia back as Trump pushes for  deal  ",
-   "url": "https://www.heraldseries.co.uk/news/national/26813950.zelensky-warns-partners-welcoming-russia-back-trump-pushes-deal/",
-   "ts": "20261213T164500Z"
   }
  ]
 }

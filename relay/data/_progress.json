@@ -1,13 +1,12 @@
 {
- "date": "2026-12-11",
- "rows": 5567,
+ "date": "2026-12-14",
+ "rows": 5467,
  "total": 5567,
  "pages_total": 56,
  "pages_ok": [
   1,
   2,
   3,
-  4,
   5,
   6,
   7,
@@ -61,8 +60,10 @@
   55,
   56
  ],
- "pages_missing": [],
- "run_added": 0,
+ "pages_missing": [
+  4
+ ],
+ "run_added": 5467,
  "parts": 56,
- "built_at": "2026-12-12T10:48:24+08:00"
+ "built_at": "2026-12-14T15:42:54+08:00"
 }

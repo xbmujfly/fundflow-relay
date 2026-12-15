@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-15T04:15:41Z",
+ "ts": "2026-12-15T04:30:43Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -353,15 +353,15 @@
   },
   {
    "src": "gnews",
-   "title": "The U.S.-China Board of Trade: A Legal Explainer - Lawfare",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjE5b05IRFJqdXBzblZMSTNGYk9iV1VwbVBoWThyeGFzRUZLeU9DLUtqMjRWRWU5MHYzeXV3a1V1R0otRVB3cTV0MHZyRHJ2X0E0WFFpSmxSbE5ocldja0h1TWEtTEFCdGlibGxlLURRNHpOMWdSZ3dMRVQ4bHBkVHh0V3RDRm5yUlNGdUpn?oc=5",
-   "ts": "Mon, 14 Dec 2026 19:07:26 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump Signs Trade Deal With Vietnam After Trump Tower Approved In Hanoi - Forbes",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMkZvOGctTjlVdERUSFROZC1wS1dEeDlNalNxSGlITTU4OHpjOEJhbW90TGxET1JaSlc4RkoyVDVHZ1pKcTMxRE5UUDBsYWZkU2IyRkVqcWktZVZVcWJKcDJhMXBtaEw0ZHNiY0VXa2xVZjUzWmU0eWNhVWtOQUc1dnBVREw1NVlKT2ZJVlNWME5Ta09rNDB6VjdrUi00bUZaSDluczE2T3gtQm1ILUdBR3RaNVJjYUFCRFFPUU5DUl9Udw?oc=5",
    "ts": "Tue, 15 Dec 2026 01:11:18 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "The U.S.-China Board of Trade: A Legal Explainer - Lawfare",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjE5b05IRFJqdXBzblZMSTNGYk9iV1VwbVBoWThyeGFzRUZLeU9DLUtqMjRWRWU5MHYzeXV3a1V1R0otRVB3cTV0MHZyRHJ2X0E0WFFpSmxSbE5ocldja0h1TWEtTEFCdGlibGxlLURRNHpOMWdSZ3dMRVQ4bHBkVHh0V3RDRm5yUlNGdUpn?oc=5",
+   "ts": "Mon, 14 Dec 2026 19:07:26 GMT"
   },
   {
    "src": "gnews",
@@ -371,15 +371,15 @@
   },
   {
    "src": "gnews",
-   "title": "Soybean farmers eye progress in U.S.-China trade talks - Brownfield Ag News",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWNHRDQzQnZ1UDdaMlZYaG0tUWh6WUpmaWVQM1I1X09yWmJHelZQcGpBa3ZFZmxuQkRfa1dNc3BIRWpHSWVwSHdUZVg0bzJRYmZyVGNkSWJYZlJWODZIZmhIWEhubmRNMzJ0M1JnWjEzd0k5VUtEeFdhOXAxaU5WTF9PdG5SZzRfbTRBNkN4X01TZw?oc=5",
-   "ts": "Mon, 14 Dec 2026 22:48:09 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump signs trade deal with Vietnam - The Washington Post",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWpsS2R5cndyWEc4ZmdHRDFxcmhVam9jaUVJQVhhNVA5N2FMbUZvXzZwR0NSSXFDT0JzX0tWejljTHgxS1ozRl93bmVidjZNeUF1MlVoanRPTXEyNFBoMVQxekVubm9aYU1JVmZPRnF5a2Q4TDFaZzhKY1VZV0NWNTRCRTExTUxfUzFBa041N18?oc=5",
    "ts": "Tue, 15 Dec 2026 03:21:34 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Soybean farmers eye progress in U.S.-China trade talks - Brownfield Ag News",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWNHRDQzQnZ1UDdaMlZYaG0tUWh6WUpmaWVQM1I1X09yWmJHelZQcGpBa3ZFZmxuQkRfa1dNc3BIRWpHSWVwSHdUZVg0bzJRYmZyVGNkSWJYZlJWODZIZmhIWEhubmRNMzJ0M1JnWjEzd0k5VUtEeFdhOXAxaU5WTF9PdG5SZzRfbTRBNkN4X01TZw?oc=5",
+   "ts": "Mon, 14 Dec 2026 22:48:09 GMT"
   },
   {
    "src": "gnews",
@@ -419,12 +419,6 @@
   },
   {
    "src": "gnews",
-   "title": "President Trump & Vietnamese Leader Sign Trade Agreement at G20 Summit - C-SPAN",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd2xaNDVnWDV1cmRRbVI1X3hReUNMV2hjTE9za3U3NVV3aWcwUks0bFY2UXZQbDVVNWlqZVBZTWoxOGFseGZ6RWxsOEZCM2kwRVpXZ3ZkRnV3VTM5SkZadEZacUZfR1ZuMk04V1R5S0RvOE9qSWUxamM5bVNUaWNMQkRRbGwxQ1d1SXlFTkUzRG05Y09YRlZhZm1Zdm4tdzBuU3otclRIN25MaFlWck5McEY5b1hvOGN6TmRjbU9jWno0QQ?oc=5",
-   "ts": "Mon, 14 Dec 2026 20:31:29 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China's economy limps towards year-end as trade risks mount - Reuters",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSDdwVFN3WnZXeTc2ajUtbFZ6RE95LVpCQzVLZDRiUUdJMEp3N2h2dnpiNGQxRVNjQ0w1dG5mNlkxSEw5dDRVY0tWeUFuUEp2U1NYdTIzeXdIclZmVWlTaXZiYVRocklScWNRSUdQajRVXzZob3lCaDd5aXUzTFA2YWp2UlVFRnhPei14SmR3bTRyTjRKTlRTNFRzaWVhS0tBaHM3YTFvcnByTk55?oc=5",
    "ts": "Tue, 15 Dec 2026 02:31:28 GMT"
@@ -443,15 +437,21 @@
   },
   {
    "src": "gnews",
+   "title": "G20 summit kicks off in Miami, with a Vietnam trade deal expected and another Trump-Xi meeting - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYnlHdV9ENGVGTlphcnlPWHFpTk1JQVRibWR6NjRuNjRaeVdha2xad0IyU053VzdFRzZxOGZhWUwxeFFYOFlIcmFfWk1uNVNuUW11UEpSRmRIeEsxcUNDVUFWdDBRTWZKUjdiM2ZUVGprWHZrMkZkWGJVMXdmSFh0bnZTZ19GMDJZRnFCSGh1TTVSUlBSSUtGZWpJNHAzV0U3X2JZN1UwNk1PbC1qZGFqN2dPMHN1c1hGOXFnYlBnb1RwTFNEa3VaQzN4b2tJUE1MVmpsWDlHbHE5dlBmX3lWeUtNYm4?oc=5",
+   "ts": "Mon, 14 Dec 2026 17:01:21 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20 - The New York Times",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMWlvaFlKWGFLS3hhVVpINnowMHdyc0tBS0NxUWVvUDltZ19QRjBLazl0VFZjdlpfdWF0aDlaekpVd2xqWE1FWXhvTzZXVV94MnlvRTd2T1FHbktyVE1Zb0lQWjdfRXRpQzhzaEg2V1Z2OTc0NnI0VVhOVWRmWkV6Z3dEOA?oc=5",
    "ts": "Mon, 14 Dec 2026 19:18:48 GMT"
   },
   {
    "src": "gnews",
-   "title": "G20 summit kicks off in Miami, with a Vietnam trade deal expected and another Trump-Xi meeting - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYnlHdV9ENGVGTlphcnlPWHFpTk1JQVRibWR6NjRuNjRaeVdha2xad0IyU053VzdFRzZxOGZhWUwxeFFYOFlIcmFfWk1uNVNuUW11UEpSRmRIeEsxcUNDVUFWdDBRTWZKUjdiM2ZUVGprWHZrMkZkWGJVMXdmSFh0bnZTZ19GMDJZRnFCSGh1TTVSUlBSSUtGZWpJNHAzV0U3X2JZN1UwNk1PbC1qZGFqN2dPMHN1c1hGOXFnYlBnb1RwTFNEa3VaQzN4b2tJUE1MVmpsWDlHbHE5dlBmX3lWeUtNYm4?oc=5",
-   "ts": "Mon, 14 Dec 2026 17:01:21 GMT"
+   "title": "Trump, Vietnamese President Lam sign trade agreement at G20 summit - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYTc5U3RfN1lKRjVWR3EwTjB5bnJfVnI5NlpOcm5uUkZtcGNKWEFnNGxqdHBkMmxPU1R1Q040Vlp5MVJnNXF1Zmpsc21HanpJQk5mNEVYUTg1VURVNVR5WXVCYklxb2diT1JwRnhxbVI4cW1GNzhiMmpESWVockRDR3NUXzVxN2xBZnZTenFIRHA1QTVVaHREbXZzVHB6Sm82bHc?oc=5",
+   "ts": "Mon, 14 Dec 2026 22:12:37 GMT"
   },
   {
    "src": "gnews",

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-15T07:30:50Z",
+ "ts": "2026-12-15T07:45:43Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -341,9 +341,21 @@
   },
   {
    "src": "gnews",
+   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
+   "ts": "Mon, 14 Dec 2026 16:01:57 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit - Reuters",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd3RibGlMTGc1UEpsbVJobDRrcWFjRWF5ZlBZdlV0aGdLcW5qc3RQUFJSMnVlWmdEaTZKelN6YUpqbFVDWmQ1VlY0ajNGbXpnbDF1TV85M0E1OVFGODRzc1dRS2c5YzI4VHI1a1NSVTJYeTlxVnJ1X1VqNThYdldKc0lGaURlUWFCV0xBT0k0V1ZfMXdvZFpFSw?oc=5",
    "ts": "Mon, 14 Dec 2026 19:19:28 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX041TkdpSHlpdExTWVVBM3BYN3k4Qlh4SEVkTUJuLW5aLUQ0TDFmdm9WZFZsclFoaW81Q3RxbkhVQzU5dkJ6Y3IxeGxMLWI5N05fZVpMRlBrWXl3cURGS0VJWmthWUFBaUQ4cUlhN2RtUmlUYVBWd2tKemk0U2tMR0hpSHJLT29HNkhDSHJBeDJKd3NETnZYVGlSZDBEMkJKdHkwUGpISGI4UQ?oc=5",
+   "ts": "Tue, 15 Dec 2026 05:18:00 GMT"
   },
   {
    "src": "gnews",
@@ -359,21 +371,9 @@
   },
   {
    "src": "gnews",
-   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
-   "ts": "Mon, 14 Dec 2026 16:01:57 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX041TkdpSHlpdExTWVVBM3BYN3k4Qlh4SEVkTUJuLW5aLUQ0TDFmdm9WZFZsclFoaW81Q3RxbkhVQzU5dkJ6Y3IxeGxMLWI5N05fZVpMRlBrWXl3cURGS0VJWmthWUFBaUQ4cUlhN2RtUmlUYVBWd2tKemk0U2tMR0hpSHJLT29HNkhDSHJBeDJKd3NETnZYVGlSZDBEMkJKdHkwUGpISGI4UQ?oc=5",
-   "ts": "Tue, 15 Dec 2026 05:18:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump signs trade deal with Vietnam - The Washington Post",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWpsS2R5cndyWEc4ZmdHRDFxcmhVam9jaUVJQVhhNVA5N2FMbUZvXzZwR0NSSXFDT0JzX0tWejljTHgxS1ozRl93bmVidjZNeUF1MlVoanRPTXEyNFBoMVQxekVubm9aYU1JVmZPRnF5a2Q4TDFaZzhKY1VZV0NWNTRCRTExTUxfUzFBa041N18?oc=5",
-   "ts": "Tue, 15 Dec 2026 06:23:02 GMT"
+   "ts": "Tue, 15 Dec 2026 07:05:00 GMT"
   },
   {
    "src": "gnews",
@@ -386,6 +386,12 @@
    "title": "Soybean farmers eye progress in U.S.-China trade talks - Brownfield Ag News",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWNHRDQzQnZ1UDdaMlZYaG0tUWh6WUpmaWVQM1I1X09yWmJHelZQcGpBa3ZFZmxuQkRfa1dNc3BIRWpHSWVwSHdUZVg0bzJRYmZyVGNkSWJYZlJWODZIZmhIWEhubmRNMzJ0M1JnWjEzd0k5VUtEeFdhOXAxaU5WTF9PdG5SZzRfbTRBNkN4X01TZw?oc=5",
    "ts": "Mon, 14 Dec 2026 22:59:37 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump signs 2 trade deals, Putin addresses world leaders as Day 1 of G20 summit wraps up in Doral - WSVN",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9mTTlTZWRKWXNGcFFCVWtIZFJMem8yeXEtbzVLeXB2cVUtbjZzSkN5Y1gyaV8zM3ZSeVEtTGZiZmhQSWNnb09fYURNNzRRamdtYzUwMVNnNEVOY3JpeXJGV3B6Qk1mdUE1V3JpSEFfOFJXbWtpNDZDVg?oc=5",
+   "ts": "Tue, 15 Dec 2026 03:38:41 GMT"
   },
   {
    "src": "gnews",
@@ -407,6 +413,12 @@
   },
   {
    "src": "gnews",
+   "title": "US and India announce trade deal at G20 - The Hill",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNM3pKTkExa0xXWEtMeS1oT3ExaGMzUWVHOHFMdzczMUQxVWQyUmpmcUhiRkFBN0tRVFRkUkM0QklfN2U5UUExY2xkX0h2VXNPN2J2WGRFTWx5Y0tBaFpSTzVLazgwNUw1TWZ1TVA5Wk9UaGFaSm9QOWhnejQwRFZfQ2x30gGHAUFVX3lxTFBNRzBmV25zRGpNUnQtT0JvWk1BYVZmX0NHc29FSmZRVG43emllQ29xVjJVbGZVamo0RHNDVk5PYWoyS1RxRDlDMjZjZmFhYTc3R2F3dnp5WWduVERvT3NBQjFVNXN0STNxdjVYSHNhYTVZX3ZGaV9vejRhc0dmR3dsUVRlTHF0VQ?oc=5",
+   "ts": "Tue, 15 Dec 2026 00:17:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Vietnam Approves $920 Million Trump Tower In Hanoi Ahead Of Trade Agreement With Trump - Forbes",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZGk1NHI4VW5aa040MExNbnBkRnFTWXVsbXd1Skktd0E5TkxqMzRGS1JDWHpyV1A1d3BBMW1SZlgyUHEyQUF2dURqdnlaS2JZZE5NQi1uZXlDRjkxTndVcXJMZktKTGZCZE9KNFVjT0FsSGlwcVRFbkFjVlRidW0tWlAySVRpT2pndUtoUUxIUm52Q0QzSmlwWjU1YTl0bjVmT3U0dzhNUHNGbXd1eUV4aG9ncC1yWkJtLURNTGRQM2pBQ3ZLZjVkeGYxMFlBNGw3X1JB?oc=5",
    "ts": "Mon, 14 Dec 2026 09:31:50 GMT"
@@ -419,27 +431,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump signs 2 trade deals, Putin addresses world leaders as Day 1 of G20 summit wraps up in Doral - WSVN",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9mTTlTZWRKWXNGcFFCVWtIZFJMem8yeXEtbzVLeXB2cVUtbjZzSkN5Y1gyaV8zM3ZSeVEtTGZiZmhQSWNnb09fYURNNzRRamdtYzUwMVNnNEVOY3JpeXJGV3B6Qk1mdUE1V3JpSEFfOFJXbWtpNDZDVg?oc=5",
-   "ts": "Tue, 15 Dec 2026 03:38:41 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US and India announce trade deal at G20 - The Hill",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNM3pKTkExa0xXWEtMeS1oT3ExaGMzUWVHOHFMdzczMUQxVWQyUmpmcUhiRkFBN0tRVFRkUkM0QklfN2U5UUExY2xkX0h2VXNPN2J2WGRFTWx5Y0tBaFpSTzVLazgwNUw1TWZ1TVA5Wk9UaGFaSm9QOWhnejQwRFZfQ2x30gGHAUFVX3lxTFBNRzBmV25zRGpNUnQtT0JvWk1BYVZmX0NHc29FSmZRVG43emllQ29xVjJVbGZVamo0RHNDVk5PYWoyS1RxRDlDMjZjZmFhYTc3R2F3dnp5WWduVERvT3NBQjFVNXN0STNxdjVYSHNhYTVZX3ZGaV9vejRhc0dmR3dsUVRlTHF0VQ?oc=5",
-   "ts": "Tue, 15 Dec 2026 00:17:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China's economy limps towards year-end as trade risks mount - Reuters",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSDdwVFN3WnZXeTc2ajUtbFZ6RE95LVpCQzVLZDRiUUdJMEp3N2h2dnpiNGQxRVNjQ0w1dG5mNlkxSEw5dDRVY0tWeUFuUEp2U1NYdTIzeXdIclZmVWlTaXZiYVRocklScWNRSUdQajRVXzZob3lCaDd5aXUzTFA2YWp2UlVFRnhPei14SmR3bTRyTjRKTlRTNFRzaWVhS0tBaHM3YTFvcnByTk55?oc=5",
    "ts": "Tue, 15 Dec 2026 03:49:19 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Xi Warns Europe Not to Try to Cut China Out - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRW1TX21YdmhwaklkdEVHX0xRM012aGhkbXhscnlmTXV3ZURqYmlETFhtLUlLR0ZBemFLUzhfRVpGX01CNHJrWXc4MTQ5dU9aQ2VTbnBaTEJBMHBnWktWc1RVeThGOElST1FXWmpkZ05aN3I4X21Pcm4xWlpCa2JMdlJ4amxPbThkVnNhVF9ISWxyWDFG?oc=5",
-   "ts": "Mon, 14 Dec 2026 12:40:46 GMT"
   },
   {
    "src": "gnews",
@@ -458,6 +452,12 @@
    "title": "Trump, Xi take centre stage at G20 as trade truce nears expiry - Reuters",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
    "ts": "Tue, 15 Dec 2026 07:07:46 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump says US will extend trade truce with China - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+   "ts": "Thu, 10 Dec 2026 18:48:06 GMT"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-15T11:45:49Z",
+ "ts": "2026-12-15T12:00:49Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -348,7 +349,13 @@
    "src": "gnews",
    "title": "Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats - The New York Times",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMHp2cFExZklxc0FTSmNnOTZaRnExX0swTVJYaGpualpIUHRWNlRBbjB4RGw0TjdEMWVkSzByUl9wczJyck5HQWFGbDNrUlZqSzE1X3BodEo5d1ZOd0RMMGNCRzY5bS1jNm1xdWFJNjV0Q014VlZ2OGlxNVJqQVhHbXFzbDNhcHE1dU1PMndXcFVOTzU0?oc=5",
-   "ts": "Tue, 15 Dec 2026 09:21:45 GMT"
+   "ts": "Tue, 15 Dec 2026 08:45:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "U.S. and Vietnam Sign Trade Deal After Vietnam Approves New Trump Tower - Time Magazine",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkJfYW42d2ZjcUtWaWlvME55SHo2NllETTc2WnNxRXh0TjFEb0ctX190eWxfXzRBdmpaS3FPTll0WmVwYXBxUDc4M1ItcW14TlFaSWgtOW02a2s3VWV3dHFHeG5PQk1VUTVjM1ZyLWVWREtNX3NSMUpKYmc3LTcwcFhyNHptSGxHZUJQZ3l6ZTZUdw?oc=5",
+   "ts": "Tue, 15 Dec 2026 10:30:00 GMT"
   },
   {
    "src": "gnews",
@@ -370,21 +377,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump signs trade deal with Vietnam - The Washington Post",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWpsS2R5cndyWEc4ZmdHRDFxcmhVam9jaUVJQVhhNVA5N2FMbUZvXzZwR0NSSXFDT0JzX0tWejljTHgxS1ozRl93bmVidjZNeUF1MlVoanRPTXEyNFBoMVQxekVubm9aYU1JVmZPRnF5a2Q4TDFaZzhKY1VZV0NWNTRCRTExTUxfUzFBa041N18?oc=5",
-   "ts": "Tue, 15 Dec 2026 07:05:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "G20 summit opens at Trump's golf resort with AI, energy and trade on agenda - PBS",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWnktU3dyODR1MElNUGhWZmJqN294SkpRNUlDUTZSaVNtNHFjRnJUaGE3UzBuMmFJYWM5dlkzVVg1dmMtRmp1TXdnSzJrX0J5LUc3alF2Mm9YTExVTmxVd0l5eG1NMFRIYlgxY05hZ0JobHJIQ2hOTnU4WEt1TWdKMERGUDdndGxaTXFmSEstOU5LSzBkSWdWUmJFRl9sZmp6OUh4S1NtS3U2anc?oc=5",
    "ts": "Mon, 14 Dec 2026 23:55:16 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "The U.S.-China Board of Trade: A Legal Explainer - Lawfare",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjE5b05IRFJqdXBzblZMSTNGYk9iV1VwbVBoWThyeGFzRUZLeU9DLUtqMjRWRWU5MHYzeXV3a1V1R0otRVB3cTV0MHZyRHJ2X0E0WFFpSmxSbE5ocldja0h1TWEtTEFCdGlibGxlLURRNHpOMWdSZ3dMRVQ4bHBkVHh0V3RDRm5yUlNGdUpn?oc=5",
-   "ts": "Mon, 14 Dec 2026 19:07:26 GMT"
   },
   {
    "src": "gnews",
@@ -394,21 +389,21 @@
   },
   {
    "src": "gnews",
+   "title": "The U.S.-China Board of Trade: A Legal Explainer - Lawfare",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjE5b05IRFJqdXBzblZMSTNGYk9iV1VwbVBoWThyeGFzRUZLeU9DLUtqMjRWRWU5MHYzeXV3a1V1R0otRVB3cTV0MHZyRHJ2X0E0WFFpSmxSbE5ocldja0h1TWEtTEFCdGlibGxlLURRNHpOMWdSZ3dMRVQ4bHBkVHh0V3RDRm5yUlNGdUpn?oc=5",
+   "ts": "Mon, 14 Dec 2026 19:07:26 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump signs trade deal with Vietnam - The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWpsS2R5cndyWEc4ZmdHRDFxcmhVam9jaUVJQVhhNVA5N2FMbUZvXzZwR0NSSXFDT0JzX0tWejljTHgxS1ozRl93bmVidjZNeUF1MlVoanRPTXEyNFBoMVQxekVubm9aYU1JVmZPRnF5a2Q4TDFaZzhKY1VZV0NWNTRCRTExTUxfUzFBa041N18?oc=5",
+   "ts": "Tue, 15 Dec 2026 07:05:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump trade chief denies administration went soft on chips to maintain China truce - Politico",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMW1EU2hkQWtlNnREUndEVVhibmd0SGo1ZnpYUXNkTU5UY19RbkE3a196VTdoZXdobEpUQ1pQY01qckkxanVGX3VkV2tnZ2FZUHdLRzJlbXpxWWdldzd0a1dBUDlMamJzQWNFa2M3WTAwcWdlVHVVVk9GeVgzOThvZWFVUHZaWEFhNFFHZjlocDNNdkg5RWNYWDVnbUNjUU9LNGU4VkszVHJvUHRaSldRemd2bTBKTGtBdkFfaEdJY1BoLWNDaVNIVU5ScGhFVHgweTZn?oc=5",
    "ts": "Sun, 13 Dec 2026 17:43:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "U.S. and Vietnam Sign Trade Deal After Vietnam Approves New Trump Tower - Time Magazine",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkJfYW42d2ZjcUtWaWlvME55SHo2NllETTc2WnNxRXh0TjFEb0ctX190eWxfXzRBdmpaS3FPTll0WmVwYXBxUDc4M1ItcW14TlFaSWgtOW02a2s3VWV3dHFHeG5PQk1VUTVjM1ZyLWVWREtNX3NSMUpKYmc3LTcwcFhyNHptSGxHZUJQZ3l6ZTZUdw?oc=5",
-   "ts": "Tue, 15 Dec 2026 10:30:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US, Vietnam Reach Trade Deal Cutting Tariffs on American Goods - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWnFJbXNRUDI2Vl9tS0NZQW5rTUNsSnVRYjVicVYycm9VMmx3SjllNDNyZ2lPRXdydEpjcFU4eHIxM0J5OGEyODRmOTJuMXF6bDJULVhuUjl4V1d2S1BJXzNwZENxY0Z1V2MwMkxlNlIwVFd6VUxhMnJmY0tReTJZZHNqd2JKazlveWdsM2xUTncyVkNxc01PLTJzWlZsS2ZoV2J2a3ZfU3Y1VmREMUtVaV9n?oc=5",
-   "ts": "Tue, 15 Dec 2026 04:33:00 GMT"
   },
   {
    "src": "gnews",
@@ -418,9 +413,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump signs 2 trade deals, Putin addresses world leaders as Day 1 of G20 summit wraps up in Doral - WSVN",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9mTTlTZWRKWXNGcFFCVWtIZFJMem8yeXEtbzVLeXB2cVUtbjZzSkN5Y1gyaV8zM3ZSeVEtTGZiZmhQSWNnb09fYURNNzRRamdtYzUwMVNnNEVOY3JpeXJGV3B6Qk1mdUE1V3JpSEFfOFJXbWtpNDZDVg?oc=5",
-   "ts": "Tue, 15 Dec 2026 03:38:41 GMT"
+   "title": "US, Vietnam Reach Trade Deal Cutting Tariffs on American Goods - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWnFJbXNRUDI2Vl9tS0NZQW5rTUNsSnVRYjVicVYycm9VMmx3SjllNDNyZ2lPRXdydEpjcFU4eHIxM0J5OGEyODRmOTJuMXF6bDJULVhuUjl4V1d2S1BJXzNwZENxY0Z1V2MwMkxlNlIwVFd6VUxhMnJmY0tReTJZZHNqd2JKazlveWdsM2xUTncyVkNxc01PLTJzWlZsS2ZoV2J2a3ZfU3Y1VmREMUtVaV9n?oc=5",
+   "ts": "Tue, 15 Dec 2026 04:33:00 GMT"
   },
   {
    "src": "gnews",
@@ -448,6 +443,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2lvMFNYZVJfMC1laDNBdGFrN1JZYkdlNGZBS3I4eWFHdXQtandOTVA4cUdVc016STFaQkN3SHh2Um5QVXVpTWwwcUxOMFhhWDYzbWRBY2FGSDYzajFLUkM0MlhseHp2WnpNRDFqOUhrSDB1TElBbTVRMGpqNHdLdWxaT0NTaXREZHAtS2Y3MEdKVTVDWm9WcHp6cnc5S2l2NUHSAacBQVVfeXFMTXBJWFdUcFZrdHB4U1l2ZGdmNG1ES2hHc2dyUTNCSGE3TEw3LUVIY0tZVm9FYXlUR0RPcnI5UlcwSzZFTUJUNDJNcWhXbWxNbjdBMXZwV1dodW03enZGT3JWem9oczJQUHFrS1RpeW4yNVlTaGF4QVRLTVdPRDFQOGlsS1JRNXQxOUpwY2lmcEpzQ0tzOFJURU5pYXZrbHlxUU9CMktVd1E?oc=5",
+   "ts": "Sat, 12 Dec 2026 20:28:14 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China's economy limps towards year-end as trade risks mount - Reuters",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSDdwVFN3WnZXeTc2ajUtbFZ6RE95LVpCQzVLZDRiUUdJMEp3N2h2dnpiNGQxRVNjQ0w1dG5mNlkxSEw5dDRVY0tWeUFuUEp2U1NYdTIzeXdIclZmVWlTaXZiYVRocklScWNRSUdQajRVXzZob3lCaDd5aXUzTFA2YWp2UlVFRnhPei14SmR3bTRyTjRKTlRTNFRzaWVhS0tBaHM3YTFvcnByTk55?oc=5",
    "ts": "Tue, 15 Dec 2026 03:49:19 GMT"
@@ -457,126 +458,6 @@
    "title": "Trump says US will extend trade truce with China - Reuters",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
    "ts": "Thu, 10 Dec 2026 18:48:06 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
-   "url": "https://bakersfieldnow.com/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
-   "url": "https://cbs6albany.com/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Putin road to victory runs through the Mar - a - Lago G20",
-   "url": "https://www.businesstimes.com.sg/opinion-features/putins-road-victory-runs-through-mar-lago-g20",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Japan to delay replacing Aegis destroyers as budget pressures bite",
-   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/15/japan-to-delay-replacing-aegis-destroyers-as-budget-pressures-bite",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Yön uutiskooste | Eduskunnassa nestetn perustuslain muuttamisesta , Zelenskyi kiitt G20 - johtajia , jotka haastoivat Venäj sen hyökkäyssodasta",
-   "url": "https://www.aamuposti.fi/uutissuomalainen/10043079",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
-   "url": "https://www.orovillemr.com/2026/12/14/trump-media-merger/",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Yön uutiskooste | Eduskunnassa nestetn perustuslain muuttamisesta , Zelenskyi kiitt G20 - johtajia , jotka haastoivat Venäj sen hyökkäyssodasta",
-   "url": "https://www.kymensanomat.fi/uutissuomalainen/10043079",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "India - US trade agreement : India - US trade deal  protect farmers , sows seeds for bigger export gains",
-   "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-us-trade-deal-protects-farmers-sows-seeds-for-bigger-export-gains/articleshow/136744417.cms",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Nessel looks back at civil cases some successful , some not during 8 years in office",
-   "url": "https://www.wmuk.org/2026-12-14/nessel-looks-back-at-civil-cases-some-successful-some-not-during-8-years-in-office",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump and To Lam sign",
-   "url": "http://www.indiagazette.com/news/279504157/trump-and-to-lam-sign-gold-standard-us-vietnam-trade-deal-vowing-tariff-cuts-and-major-purchases",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Саудовская Аравия покупает F - 35 : сделка на $24 , 3 млрд меняет расклад на Ближнем Востоке",
-   "url": "https://www.9tv.co.il/item/310185",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": " 「 南アフリカ排除 」 の米に批判 ＡＵ議長 、 信頼損なうと指摘 ― Ｇ２０サミット ： 時事ドットコム",
-   "url": "https://www.jiji.com/jc/article?k=2026121500346&g=int",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "首脳もてなし 「 トランプ流 」 豪華邸宅で夕食会 ― Ｇ２０ ： 時事ドットコム",
-   "url": "https://www.jiji.com/jc/article?k=2026121500329&g=int",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Melania Trump , Brigitte Macron and more first ladies at the 2026 G20 Summit in Miami",
-   "url": "https://www.hola.com/us/celebrities/20261214940919/melania-trump-brigitte-macron-first-ladies-g20-summit-miami-photos/",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Трамп : Турция отказалась от систем С - 400 , достигнута договорённость о продаже F - 35",
-   "url": "https://vesti.az/politika/tramp-turciia-otkazalas-ot-sistem-s-400-dostignuta-dogovorennost-o-prodaze-f-35-635303",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Yön uutiskooste | Eduskunnassa nestetn perustuslain muuttamisesta , Zelenskyi kiitt G20 - johtajia , jotka haastoivat Venäj sen hyökkäyssodasta",
-   "url": "https://www.lansi-savo.fi/uutissuomalainen/10043079",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "机构看金市 ： 12月15日 _ 东方财富网",
-   "url": "https://finance.eastmoney.com/a/202612153955597964.html",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
-   "url": "https://www.dailygazette.com/the_recorder/ap/business/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in/article_6a2fefaa-ef24-5b2c-ae82-d69660cdd1b4.html",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "India - US trade deal : How a $500 billion ambition could reshape the fortunes of nearly 50 stocks",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/first-canada-now-india-us-trade-deal-puts-nearly-50-stocks-under-spotlight-as-nations-eye-500-billion-by-2030/articleshow/136745241.cms",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ΗΠΑ : Ο Τραμπ επαινεί τον Μερτς για την ομιλία στη G20",
-   "url": "https://www.sbctv.gr/2026/12/%CE%BF%CE%BC%CE%B9%CE%BB%CE%B9%CE%B1-%CE%BC%CE%B5%CF%81%CF%84%CF%82/",
-   "ts": "20261215T043000Z"
   }
  ]
 }

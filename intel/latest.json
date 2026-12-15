@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-15T14:15:47Z",
+ "ts": "2026-12-15T14:30:42Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -353,6 +353,12 @@
   },
   {
    "src": "gnews",
+   "title": "U.S. and Vietnam Sign Trade Deal After Vietnam Approves New Trump Tower - Time Magazine",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkJfYW42d2ZjcUtWaWlvME55SHo2NllETTc2WnNxRXh0TjFEb0ctX190eWxfXzRBdmpaS3FPTll0WmVwYXBxUDc4M1ItcW14TlFaSWgtOW02a2s3VWV3dHFHeG5PQk1VUTVjM1ZyLWVWREtNX3NSMUpKYmc3LTcwcFhyNHptSGxHZUJQZ3l6ZTZUdw?oc=5",
+   "ts": "Tue, 15 Dec 2026 10:30:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear - WSJ",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX041TkdpSHlpdExTWVVBM3BYN3k4Qlh4SEVkTUJuLW5aLUQ0TDFmdm9WZFZsclFoaW81Q3RxbkhVQzU5dkJ6Y3IxeGxMLWI5N05fZVpMRlBrWXl3cURGS0VJWmthWUFBaUQ4cUlhN2RtUmlUYVBWd2tKemk0U2tMR0hpSHJLT29HNkhDSHJBeDJKd3NETnZYVGlSZDBEMkJKdHkwUGpISGI4UQ?oc=5",
    "ts": "Tue, 15 Dec 2026 05:18:00 GMT"
@@ -362,6 +368,12 @@
    "title": "Morning Call Sheet: Oracle earnings, AI financing and U.S.-China trade - CNBC",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdzJXYnRUVFBka09VUVlTTVZNck9YbGJRLVNHM2RKQ1F5TWV6R3JSV1NfTXJ2RWRJUG54VzJ2allES2U3R0NqdGdFT0M1YzBwVVNYbnNFVFNCZGFkS2IzVlJZdW16WVlGZnhvOTdmazR6emJmdDVyaDFsZkNPRGtrTlc5ZWh4Z2JOR2U1ZS1XSFdhQjlCa0wxMF9aaTlNczVZOGNGSDNJbkc2bGlvMGc?oc=5",
    "ts": "Tue, 15 Dec 2026 12:18:59 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US Trade Chief Greer Says China Trade Truce Headed for Extension - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmo1YlhQRlZYZmtSRWJYdU83VDhzWXh1ZF9kV1ZVb0hselZLZzJrT0Y2ek5GVnJDRzhkNTZwdHBCMFVGd3UySnMtamVMSnZ4VXJIOTFVY0MtR1JRYk9xZm5IR25vTDlGZGlUQUdtSXhlUVoyTTd5aDBCV2FUdlBTb3hIdkFRRFRNTmJxbU9SWE51ODYtbmNMYkU1LUlTT3RGcURMTDVTMnB2cklpbVVERi1uNFVzZw?oc=5",
+   "ts": "Tue, 15 Dec 2026 13:51:38 GMT"
   },
   {
    "src": "gnews",
@@ -389,12 +401,6 @@
   },
   {
    "src": "gnews",
-   "title": "The U.S.-China Board of Trade: A Legal Explainer - Lawfare",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjE5b05IRFJqdXBzblZMSTNGYk9iV1VwbVBoWThyeGFzRUZLeU9DLUtqMjRWRWU5MHYzeXV3a1V1R0otRVB3cTV0MHZyRHJ2X0E0WFFpSmxSbE5ocldja0h1TWEtTEFCdGlibGxlLURRNHpOMWdSZ3dMRVQ4bHBkVHh0V3RDRm5yUlNGdUpn?oc=5",
-   "ts": "Mon, 14 Dec 2026 19:07:26 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump Signs Trade Deal With Vietnam After Trump Tower Approved In Hanoi - Forbes",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMkZvOGctTjlVdERUSFROZC1wS1dEeDlNalNxSGlITTU4OHpjOEJhbW90TGxET1JaSlc4RkoyVDVHZ1pKcTMxRE5UUDBsYWZkU2IyRkVqcWktZVZVcWJKcDJhMXBtaEw0ZHNiY0VXa2xVZjUzWmU0eWNhVWtOQUc1dnBVREw1NVlKT2ZJVlNWME5Ta09rNDB6VjdrUi00bUZaSDluczE2T3gtQm1ILUdBR3RaNVJjYUFCRFFPUU5DUl9Udw?oc=5",
    "ts": "Tue, 15 Dec 2026 01:11:18 GMT"
@@ -407,45 +413,15 @@
   },
   {
    "src": "gnews",
-   "title": "India to buy $500bn of US goods under trade deal: How did they get here? - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWEZTM3o2ZVpzLXNMOTVLZHJLZDl0RGk1UGVBUmlEWFR2Q2E3N3NUWGpnR2RncEgyc1dhYXcwX2JsZjlhQTFyWGlnNE1rSy02RGJmQzJ1X2ljbTRBeXdPdFFZNDM5UGlNWXNWN2hRX2E1V2NDamZwel91REdCZFVCa21hTHc1Z21nSm81TUJYMWp6WEJBZG1qbjRVUWgtVzdfRDB1dG5ROW5xNUlCMHBZQ3cwNUd5QdIBuwFBVV95cUxOa2pkdEZqQ0JUdHVyWEgyUWJ1QWFGdE51Y2tKUTRseHFORVM4N2FrZG1xN2E5Y2JUZzk5dEtaUi1MeE9oMjZrMW5GU2VtQWhlZ2Z6SWNZWXp5Y2NBeUFyS3E3WU1fV3VTaTlmOUhTYkt1SVhlTlVoQ1B5VEJrZlVQcUF5RWpVLXdUOGQ0QzhWM3c1VzMzdmhnZEtnOHlDZEFiTlJCUWRqa0ZQNlhDYkNrVW9aMllEcnJaTkxz?oc=5",
-   "ts": "Tue, 15 Dec 2026 11:29:10 GMT"
+   "title": "The U.S.-China Board of Trade: A Legal Explainer - Lawfare",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjE5b05IRFJqdXBzblZMSTNGYk9iV1VwbVBoWThyeGFzRUZLeU9DLUtqMjRWRWU5MHYzeXV3a1V1R0otRVB3cTV0MHZyRHJ2X0E0WFFpSmxSbE5ocldja0h1TWEtTEFCdGlibGxlLURRNHpOMWdSZ3dMRVQ4bHBkVHh0V3RDRm5yUlNGdUpn?oc=5",
+   "ts": "Mon, 14 Dec 2026 19:07:26 GMT"
   },
   {
    "src": "gnews",
-   "title": "AI Regulation, energy and China trade deal take centre stage at G20 Summit - Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA3M0RFZi1nbk1hdG00cjV2aTlNZndkMVdnSFRtVWZxM3NRVTR1OVZmbUppTlFDTDBOU0NV?oc=5",
-   "ts": "Tue, 15 Dec 2026 08:30:10 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump’s Trade Truce With India Brings Relief, But New Doubts - Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0twVEk2aTdyYnI4V3lSTEpyY1VBcGtfY3dYaXJCNmJRVTQ4dE9Tdk4wOTJ0NlVvMzVDZTUzTXpyZEUtSWhrd25GR1d3eVA3MHJUSEFvME5kZnNWS181aDROYVJ0bG5XTEQ1SEhYYVRQZ0tnUVQ3ZjBRY2Q5cmQxWFlmbDJ0bnRyRFNYWVJHNFRnOGpIV0Vlc2xmbmNTM0FOQTJUVU9jQk1Sa09vVm1z?oc=5",
-   "ts": "Tue, 15 Dec 2026 11:25:29 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "India-US agree to trade deal, targeting $500 bln trade by 2030 - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
-   "ts": "Tue, 15 Dec 2026 10:55:36 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd3pfS0lrdEZObzBkb1FtZDNYM0wycjlkV1VlQUpnMG1vY3J3LXNDOFJrMkN5U2E3WGNZanlMMzY0cFlzMmhNb2tEaDVyNkNUUTVLSU4tdTdzMFlLbC1jSmZQM1Q2LWd0UW9mY3lYQmFGR191aVdUU3dacVhFdmx3T29R0gGHAUFVX3lxTE8wZllUQVo5bFJ1Yl9sSHhQVmtXWm1HSTdDWUxhQXpLQ296TXg3V2p5Q1g4blQxWU12VkpaWG0yRWU3clhsZTBYaDRVZVF1NXZGZW14OVZSR3ZSY2lNTzNkZFJLLWNSTGxaTy1Qam1MazFPRE1xUjV3NGVmTDNONzY4LWFXSEdhUQ?oc=5",
-   "ts": "Tue, 15 Dec 2026 05:34:32 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "The big unknowns in Vietnam’s US trade deal: rates and rules - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcUIwRGlDZXRSdGhaTmhvR0tLc2hIRTNvcjQzSWRGUVVRMExSVFJLRTJ5NUp5X0J1N0xTUHBfM3lFdGxZbmtMalJNRXlMUTYybjFoRlNhejh2ZXRFRDBpQU1kUjZzWGMtR2FOa3h2TTFCTzU1eDdUOVV6YlNUb3dUMVNDNGo2Njlpa2NzM21ueE5tMTZiWnhxR0JfZmIxMDRXR0xIUHlwZk9QRlk2RjJqVEpremhhRHRuTzFZS9IBvAFBVV95cUxOaHdRX3dKUTljMkZFMGlQZkJzSW5pRnpSdDR1b3ZsWXlVLUlBWHZtM3VQanNkdjlnNWh4MEs3MENwSGZvTTRIR1VaM2NMU3ZhZjdQSnRYbElWZkNKendSRDFkUFFxZlVnZnNCcW9yYk1rWDBkTXJ0UnRYUmtPQWVkU2VNaWtPaUhlT29EajZTR0RSd0cwYURxbm05ZFROUDB1aHpFTUU0X0tnUzZZdFRrSUVhYUxlUXFSY3R3NQ?oc=5",
-   "ts": "Tue, 15 Dec 2026 11:08:52 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US, Vietnam Reach Trade Deal Cutting Tariffs on American Goods - Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWnFJbXNRUDI2Vl9tS0NZQW5rTUNsSnVRYjVicVYycm9VMmx3SjllNDNyZ2lPRXdydEpjcFU4eHIxM0J5OGEyODRmOTJuMXF6bDJULVhuUjl4V1d2S1BJXzNwZENxY0Z1V2MwMkxlNlIwVFd6VUxhMnJmY0tReTJZZHNqd2JKazlveWdsM2xUTncyVkNxc01PLTJzWlZsS2ZoV2J2a3ZfU3Y1VmREMUtVaV9n?oc=5",
-   "ts": "Tue, 15 Dec 2026 04:33:00 GMT"
+   "title": "How far has China got in building an alternative monetary system? - Bruegel",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOUJERk0tUWl1aUNxUVB6bURCZU9XaTBQWG9hbXJmTUl3bDZ6Y3BJVThrVGp1bVVKWlRrWl9QQVg2SHNfOHBmZF9zYjRLSGtfQjNqSHVrY2hqdTJkem1VOUlTTGl1Q2NlQ3FvaUNJeE5INGFQWkFuOG90MHA1WGJDeXdRd2llYmFhVnIzSmRYc0FiTURuWkJxLWtvY24?oc=5",
+   "ts": "Tue, 15 Dec 2026 10:08:51 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +431,33 @@
   },
   {
    "src": "gnews",
+   "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd3pfS0lrdEZObzBkb1FtZDNYM0wycjlkV1VlQUpnMG1vY3J3LXNDOFJrMkN5U2E3WGNZanlMMzY0cFlzMmhNb2tEaDVyNkNUUTVLSU4tdTdzMFlLbC1jSmZQM1Q2LWd0UW9mY3lYQmFGR191aVdUU3dacVhFdmx3T29R0gGHAUFVX3lxTE8wZllUQVo5bFJ1Yl9sSHhQVmtXWm1HSTdDWUxhQXpLQ296TXg3V2p5Q1g4blQxWU12VkpaWG0yRWU3clhsZTBYaDRVZVF1NXZGZW14OVZSR3ZSY2lNTzNkZFJLLWNSTGxaTy1Qam1MazFPRE1xUjV3NGVmTDNONzY4LWFXSEdhUQ?oc=5",
+   "ts": "Tue, 15 Dec 2026 05:34:32 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump’s Trade Truce With India Brings Relief, But New Doubts - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0twVEk2aTdyYnI4V3lSTEpyY1VBcGtfY3dYaXJCNmJRVTQ4dE9Tdk4wOTJ0NlVvMzVDZTUzTXpyZEUtSWhrd25GR1d3eVA3MHJUSEFvME5kZnNWS181aDROYVJ0bG5XTEQ1SEhYYVRQZ0tnUVQ3ZjBRY2Q5cmQxWFlmbDJ0bnRyRFNYWVJHNFRnOGpIV0Vlc2xmbmNTM0FOQTJUVU9jQk1Sa09vVm1z?oc=5",
+   "ts": "Tue, 15 Dec 2026 11:25:29 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China's economy limps towards year-end as trade risks mount - Reuters",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSDdwVFN3WnZXeTc2ajUtbFZ6RE95LVpCQzVLZDRiUUdJMEp3N2h2dnpiNGQxRVNjQ0w1dG5mNlkxSEw5dDRVY0tWeUFuUEp2U1NYdTIzeXdIclZmVWlTaXZiYVRocklScWNRSUdQajRVXzZob3lCaDd5aXUzTFA2YWp2UlVFRnhPei14SmR3bTRyTjRKTlRTNFRzaWVhS0tBaHM3YTFvcnByTk55?oc=5",
    "ts": "Tue, 15 Dec 2026 03:49:19 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US, Vietnam Reach Trade Deal Cutting Tariffs on American Goods - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWnFJbXNRUDI2Vl9tS0NZQW5rTUNsSnVRYjVicVYycm9VMmx3SjllNDNyZ2lPRXdydEpjcFU4eHIxM0J5OGEyODRmOTJuMXF6bDJULVhuUjl4V1d2S1BJXzNwZENxY0Z1V2MwMkxlNlIwVFd6VUxhMnJmY0tReTJZZHNqd2JKazlveWdsM2xUTncyVkNxc01PLTJzWlZsS2ZoV2J2a3ZfU3Y1VmREMUtVaV9n?oc=5",
+   "ts": "Tue, 15 Dec 2026 04:33:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump says US will extend trade truce with China - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+   "ts": "Thu, 10 Dec 2026 18:48:06 GMT"
   }
  ]
 }

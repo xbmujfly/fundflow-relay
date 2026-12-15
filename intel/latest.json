@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-15T02:30:47Z",
+ "ts": "2026-12-15T02:45:48Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -359,12 +359,6 @@
   },
   {
    "src": "gnews",
-   "title": "Trump signs trade deal with Vietnam - The Washington Post",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWpsS2R5cndyWEc4ZmdHRDFxcmhVam9jaUVJQVhhNVA5N2FMbUZvXzZwR0NSSXFDT0JzX0tWejljTHgxS1ozRl93bmVidjZNeUF1MlVoanRPTXEyNFBoMVQxekVubm9aYU1JVmZPRnF5a2Q4TDFaZzhKY1VZV0NWNTRCRTExTUxfUzFBa041N18?oc=5",
-   "ts": "Tue, 15 Dec 2026 01:32:54 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "G20 summit opens at Trump's golf resort with AI, energy and trade on agenda - PBS",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWnktU3dyODR1MElNUGhWZmJqN294SkpRNUlDUTZSaVNtNHFjRnJUaGE3UzBuMmFJYWM5dlkzVVg1dmMtRmp1TXdnSzJrX0J5LUc3alF2Mm9YTExVTmxVd0l5eG1NMFRIYlgxY05hZ0JobHJIQ2hOTnU4WEt1TWdKMERGUDdndGxaTXFmSEstOU5LSzBkSWdWUmJFRl9sZmp6OUh4S1NtS3U2anc?oc=5",
    "ts": "Mon, 14 Dec 2026 23:55:16 GMT"
@@ -374,6 +368,12 @@
    "title": "Soybean farmers eye progress in U.S.-China trade talks - Brownfield Ag News",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWNHRDQzQnZ1UDdaMlZYaG0tUWh6WUpmaWVQM1I1X09yWmJHelZQcGpBa3ZFZmxuQkRfa1dNc3BIRWpHSWVwSHdUZVg0bzJRYmZyVGNkSWJYZlJWODZIZmhIWEhubmRNMzJ0M1JnWjEzd0k5VUtEeFdhOXAxaU5WTF9PdG5SZzRfbTRBNkN4X01TZw?oc=5",
    "ts": "Mon, 14 Dec 2026 22:48:09 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump signs trade deal with Vietnam - The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWpsS2R5cndyWEc4ZmdHRDFxcmhVam9jaUVJQVhhNVA5N2FMbUZvXzZwR0NSSXFDT0JzX0tWejljTHgxS1ozRl93bmVidjZNeUF1MlVoanRPTXEyNFBoMVQxekVubm9aYU1JVmZPRnF5a2Q4TDFaZzhKY1VZV0NWNTRCRTExTUxfUzFBa041N18?oc=5",
+   "ts": "Tue, 15 Dec 2026 00:02:54 GMT"
   },
   {
    "src": "gnews",
@@ -407,39 +407,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump Signs Trade Deal With Vietnam After Trump Tower Approved In Hanoi - Forbes",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMkZvOGctTjlVdERUSFROZC1wS1dEeDlNalNxSGlITTU4OHpjOEJhbW90TGxET1JaSlc4RkoyVDVHZ1pKcTMxRE5UUDBsYWZkU2IyRkVqcWktZVZVcWJKcDJhMXBtaEw0ZHNiY0VXa2xVZjUzWmU0eWNhVWtOQUc1dnBVREw1NVlKT2ZJVlNWME5Ta09rNDB6VjdrUi00bUZaSDluczE2T3gtQm1ILUdBR3RaNVJjYUFCRFFPUU5DUl9Udw?oc=5",
-   "ts": "Tue, 15 Dec 2026 01:11:18 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "U.S. Says It Has Reached Trade Deals With India and Vietnam - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMHp2cFExZklxc0FTSmNnOTZaRnExX0swTVJYaGpualpIUHRWNlRBbjB4RGw0TjdEMWVkSzByUl9wczJyck5HQWFGbDNrUlZqSzE1X3BodEo5d1ZOd0RMMGNCRzY5bS1jNm1xdWFJNjV0Q014VlZ2OGlxNVJqQVhHbXFzbDNhcHE1dU1PMndXcFVOTzU0?oc=5",
-   "ts": "Mon, 14 Dec 2026 23:50:01 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump says he will sign trade deal with India after months of negotiations - Yahoo! Finance Canada",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUk5lQm1KVDVzZjlDY1VCaXl6UGtodm1lLW9FOEthOVBIRWpGVzVlMndocUlWSWdOYzdJTjRGVG4tLWZuWnN1SkhVTHlRNzFMcktxQVZGQ0FuODFOZHp5c09aT0RqdUp2NW5vMVViT0M1TTF1anFaTEdYNXd5VDI3Tw?oc=5",
-   "ts": "Mon, 14 Dec 2026 21:08:29 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Mexico and U.S. fail to reach trade deal ahead of G20 - PBS",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2NfdmM4NDNiZkJEMzFsQ0JUdjFBeFoybE9VODdkeE9kWFVOdXIyZkdxNXpMMVFHeFk2YktIMnRnSU9BcFBQT3ZRVDd5cVVNWUowR3RoUnVqbDNVaXVqOER3azRFRUN2Vmh2THJrbk1CRmxISVVHcXcyMnNpNmZBeWJHVGo5dFhMQzMwVGVZTkrSAZYBQVVfeXFMTWx2dEs0b00tR1RYVTNwT2lqZUNHU3B6MXJkSHFtNXVnYUhNb1B5Mmh0VGgzSm4zZ0JmWDVJSDBqYnA0ZlBFaFJfZU5zaGhrMnJNbmtfOTFKWlJFcFFsNHRPS2NHUVFnQXhxTHdOUkhUcVdNSzVXazFIRHVXRlZhMFBTUVRLUWE5MnVOWE43bDZaRE45RWtn?oc=5",
-   "ts": "Mon, 14 Dec 2026 19:11:10 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods - AP News",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1g0Wl9JNVpCcFpuUTR2SEgyTGtoSXQ0NEhLSzdBWUdtcmEwdjd2LWh3bTY3MnhCSUIxN1pNZzlMVklsajNJdnc5TnZwOVFqTURMYVIzQ0syLV92RHNzQjFZV04tWHBXTFhXcmVfNlZhbmdOdlNpQ3VNZU1IZGV6bkFVZGRBTUVBZllKcVozc0dXR1J4enc?oc=5",
-   "ts": "Mon, 14 Dec 2026 22:57:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2lvMFNYZVJfMC1laDNBdGFrN1JZYkdlNGZBS3I4eWFHdXQtandOTVA4cUdVc016STFaQkN3SHh2Um5QVXVpTWwwcUxOMFhhWDYzbWRBY2FGSDYzajFLUkM0MlhseHp2WnpNRDFqOUhrSDB1TElBbTVRMGpqNHdLdWxaT0NTaXREZHAtS2Y3MEdKVTVDWm9WcHp6cnc5S2l2NUHSAacBQVVfeXFMTXBJWFdUcFZrdHB4U1l2ZGdmNG1ES2hHc2dyUTNCSGE3TEw3LUVIY0tZVm9FYXlUR0RPcnI5UlcwSzZFTUJUNDJNcWhXbWxNbjdBMXZwV1dodW03enZGT3JWem9oczJQUHFrS1RpeW4yNVlTaGF4QVRLTVdPRDFQOGlsS1JRNXQxOUpwY2lmcEpzQ0tzOFJURU5pYXZrbHlxUU9CMktVd1E?oc=5",
-   "ts": "Sat, 12 Dec 2026 20:28:14 GMT"
+   "title": "Xi Concedes EU Trade Imbalances as G20 Diplomacy Begins - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDJSMFlxdXp3MzZsal9XSkFEblZUNXdKdVpSQW5ZekI4RjZKWHpsT192NVBrNkpVczlwTnVPT2x3Z2U1RC1rSlJMT2xNSzRfQmQ4ZUJPb21WQVhhSkpTdVZGU09yMVlFN09hWTRNLXVSWFVfYTlTR3lHdWlqbGVnTi1YOGNCeDZWWGJmYTM4R29TTVNwelVYR2JuN1RnN2ZpdDQ2X0dGV0xLTFBZd2ltQ1F2eFM?oc=5",
+   "ts": "Mon, 14 Dec 2026 12:12:36 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +425,39 @@
   },
   {
    "src": "gnews",
+   "title": "Mexico and U.S. fail to reach trade deal ahead of G20 - PBS",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2NfdmM4NDNiZkJEMzFsQ0JUdjFBeFoybE9VODdkeE9kWFVOdXIyZkdxNXpMMVFHeFk2YktIMnRnSU9BcFBQT3ZRVDd5cVVNWUowR3RoUnVqbDNVaXVqOER3azRFRUN2Vmh2THJrbk1CRmxISVVHcXcyMnNpNmZBeWJHVGo5dFhMQzMwVGVZTkrSAZYBQVVfeXFMTWx2dEs0b00tR1RYVTNwT2lqZUNHU3B6MXJkSHFtNXVnYUhNb1B5Mmh0VGgzSm4zZ0JmWDVJSDBqYnA0ZlBFaFJfZU5zaGhrMnJNbmtfOTFKWlJFcFFsNHRPS2NHUVFnQXhxTHdOUkhUcVdNSzVXazFIRHVXRlZhMFBTUVRLUWE5MnVOWE43bDZaRE45RWtn?oc=5",
+   "ts": "Mon, 14 Dec 2026 19:11:10 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods - AP News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1g0Wl9JNVpCcFpuUTR2SEgyTGtoSXQ0NEhLSzdBWUdtcmEwdjd2LWh3bTY3MnhCSUIxN1pNZzlMVklsajNJdnc5TnZwOVFqTURMYVIzQ0syLV92RHNzQjFZV04tWHBXTFhXcmVfNlZhbmdOdlNpQ3VNZU1IZGV6bkFVZGRBTUVBZllKcVozc0dXR1J4enc?oc=5",
+   "ts": "Mon, 14 Dec 2026 22:57:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump says US will extend trade truce with China - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+   "ts": "Thu, 10 Dec 2026 18:48:06 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2lvMFNYZVJfMC1laDNBdGFrN1JZYkdlNGZBS3I4eWFHdXQtandOTVA4cUdVc016STFaQkN3SHh2Um5QVXVpTWwwcUxOMFhhWDYzbWRBY2FGSDYzajFLUkM0MlhseHp2WnpNRDFqOUhrSDB1TElBbTVRMGpqNHdLdWxaT0NTaXREZHAtS2Y3MEdKVTVDWm9WcHp6cnc5S2l2NUHSAacBQVVfeXFMTXBJWFdUcFZrdHB4U1l2ZGdmNG1ES2hHc2dyUTNCSGE3TEw3LUVIY0tZVm9FYXlUR0RPcnI5UlcwSzZFTUJUNDJNcWhXbWxNbjdBMXZwV1dodW03enZGT3JWem9oczJQUHFrS1RpeW4yNVlTaGF4QVRLTVdPRDFQOGlsS1JRNXQxOUpwY2lmcEpzQ0tzOFJURU5pYXZrbHlxUU9CMktVd1E?oc=5",
+   "ts": "Sat, 12 Dec 2026 20:28:14 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump, Vietnamese President Lam sign trade document at G20 summit - Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYTc5U3RfN1lKRjVWR3EwTjB5bnJfVnI5NlpOcm5uUkZtcGNKWEFnNGxqdHBkMmxPU1R1Q040Vlp5MVJnNXF1Zmpsc21HanpJQk5mNEVYUTg1VURVNVR5WXVCYklxb2diT1JwRnhxbVI4cW1GNzhiMmpESWVockRDR3NUXzVxN2xBZnZTenFIRHA1QTVVaHREbXZzVHB6Sm82bHc?oc=5",
    "ts": "Tue, 15 Dec 2026 01:30:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Western leaders denounce Putin over Ukraine at Trump's G20 - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
+   "ts": "Tue, 15 Dec 2026 01:05:42 GMT"
   }
  ]
 }

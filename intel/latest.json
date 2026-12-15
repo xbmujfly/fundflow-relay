@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-15T15:00:45Z",
+ "ts": "2026-12-15T15:15:43Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -352,12 +353,6 @@
   },
   {
    "src": "gnews",
-   "title": "U.S. and Vietnam Sign Trade Deal After Vietnam Approves New Trump Tower - Time Magazine",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkJfYW42d2ZjcUtWaWlvME55SHo2NllETTc2WnNxRXh0TjFEb0ctX190eWxfXzRBdmpaS3FPTll0WmVwYXBxUDc4M1ItcW14TlFaSWgtOW02a2s3VWV3dHFHeG5PQk1VUTVjM1ZyLWVWREtNX3NSMUpKYmc3LTcwcFhyNHptSGxHZUJQZ3l6ZTZUdw?oc=5",
-   "ts": "Tue, 15 Dec 2026 10:30:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear - WSJ",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX041TkdpSHlpdExTWVVBM3BYN3k4Qlh4SEVkTUJuLW5aLUQ0TDFmdm9WZFZsclFoaW81Q3RxbkhVQzU5dkJ6Y3IxeGxMLWI5N05fZVpMRlBrWXl3cURGS0VJWmthWUFBaUQ4cUlhN2RtUmlUYVBWd2tKemk0U2tMR0hpSHJLT29HNkhDSHJBeDJKd3NETnZYVGlSZDBEMkJKdHkwUGpISGI4UQ?oc=5",
    "ts": "Tue, 15 Dec 2026 05:18:00 GMT"
@@ -382,15 +377,21 @@
   },
   {
    "src": "gnews",
-   "title": "Trump signs trade deal with Vietnam - The Washington Post",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWpsS2R5cndyWEc4ZmdHRDFxcmhVam9jaUVJQVhhNVA5N2FMbUZvXzZwR0NSSXFDT0JzX0tWejljTHgxS1ozRl93bmVidjZNeUF1MlVoanRPTXEyNFBoMVQxekVubm9aYU1JVmZPRnF5a2Q4TDFaZzhKY1VZV0NWNTRCRTExTUxfUzFBa041N18?oc=5",
-   "ts": "Tue, 15 Dec 2026 07:05:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump trade chief denies administration went soft on chips to maintain China truce - Politico",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMW1EU2hkQWtlNnREUndEVVhibmd0SGo1ZnpYUXNkTU5UY19RbkE3a196VTdoZXdobEpUQ1pQY01qckkxanVGX3VkV2tnZ2FZUHdLRzJlbXpxWWdldzd0a1dBUDlMamJzQWNFa2M3WTAwcWdlVHVVVk9GeVgzOThvZWFVUHZaWEFhNFFHZjlocDNNdkg5RWNYWDVnbUNjUU9LNGU4VkszVHJvUHRaSldRemd2bTBKTGtBdkFfaEdJY1BoLWNDaVNIVU5ScGhFVHgweTZn?oc=5",
    "ts": "Sun, 13 Dec 2026 17:43:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump signs trade deal with Vietnam - The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWpsS2R5cndyWEc4ZmdHRDFxcmhVam9jaUVJQVhhNVA5N2FMbUZvXzZwR0NSSXFDT0JzX0tWejljTHgxS1ozRl93bmVidjZNeUF1MlVoanRPTXEyNFBoMVQxekVubm9aYU1JVmZPRnF5a2Q4TDFaZzhKY1VZV0NWNTRCRTExTUxfUzFBa041N18?oc=5",
+   "ts": "Tue, 15 Dec 2026 05:00:01 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump Signs Trade Deal With Vietnam After Trump Tower Approved In Hanoi - Forbes",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMkZvOGctTjlVdERUSFROZC1wS1dEeDlNalNxSGlITTU4OHpjOEJhbW90TGxET1JaSlc4RkoyVDVHZ1pKcTMxRE5UUDBsYWZkU2IyRkVqcWktZVZVcWJKcDJhMXBtaEw0ZHNiY0VXa2xVZjUzWmU0eWNhVWtOQUc1dnBVREw1NVlKT2ZJVlNWME5Ta09rNDB6VjdrUi00bUZaSDluczE2T3gtQm1ILUdBR3RaNVJjYUFCRFFPUU5DUl9Udw?oc=5",
+   "ts": "Tue, 15 Dec 2026 01:11:18 GMT"
   },
   {
    "src": "gnews",
@@ -406,9 +407,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump Signs Trade Deal With Vietnam After Trump Tower Approved In Hanoi - Forbes",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMkZvOGctTjlVdERUSFROZC1wS1dEeDlNalNxSGlITTU4OHpjOEJhbW90TGxET1JaSlc4RkoyVDVHZ1pKcTMxRE5UUDBsYWZkU2IyRkVqcWktZVZVcWJKcDJhMXBtaEw0ZHNiY0VXa2xVZjUzWmU0eWNhVWtOQUc1dnBVREw1NVlKT2ZJVlNWME5Ta09rNDB6VjdrUi00bUZaSDluczE2T3gtQm1ILUdBR3RaNVJjYUFCRFFPUU5DUl9Udw?oc=5",
-   "ts": "Tue, 15 Dec 2026 01:11:18 GMT"
+   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
+   "ts": "Mon, 14 Dec 2026 16:01:57 GMT"
   },
   {
    "src": "gnews",
@@ -418,21 +419,15 @@
   },
   {
    "src": "gnews",
-   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
-   "ts": "Mon, 14 Dec 2026 16:01:57 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Soybean farmers eye progress in U.S.-China trade talks - Brownfield Ag News",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWNHRDQzQnZ1UDdaMlZYaG0tUWh6WUpmaWVQM1I1X09yWmJHelZQcGpBa3ZFZmxuQkRfa1dNc3BIRWpHSWVwSHdUZVg0bzJRYmZyVGNkSWJYZlJWODZIZmhIWEhubmRNMzJ0M1JnWjEzd0k5VUtEeFdhOXAxaU5WTF9PdG5SZzRfbTRBNkN4X01TZw?oc=5",
    "ts": "Mon, 14 Dec 2026 22:59:37 GMT"
   },
   {
    "src": "gnews",
-   "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd3RibGlMTGc1UEpsbVJobDRrcWFjRWF5ZlBZdlV0aGdLcW5qc3RQUFJSMnVlWmdEaTZKelN6YUpqbFVDWmQ1VlY0ajNGbXpnbDF1TV85M0E1OVFGODRzc1dRS2c5YzI4VHI1a1NSVTJYeTlxVnJ1X1VqNThYdldKc0lGaURlUWFCV0xBT0k0V1ZfMXdvZFpFSw?oc=5",
-   "ts": "Mon, 14 Dec 2026 19:19:28 GMT"
+   "title": "China's economy limps towards year-end as trade risks mount - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSDdwVFN3WnZXeTc2ajUtbFZ6RE95LVpCQzVLZDRiUUdJMEp3N2h2dnpiNGQxRVNjQ0w1dG5mNlkxSEw5dDRVY0tWeUFuUEp2U1NYdTIzeXdIclZmVWlTaXZiYVRocklScWNRSUdQajRVXzZob3lCaDd5aXUzTFA2YWp2UlVFRnhPei14SmR3bTRyTjRKTlRTNFRzaWVhS0tBaHM3YTFvcnByTk55?oc=5",
+   "ts": "Tue, 15 Dec 2026 03:49:19 GMT"
   },
   {
    "src": "gnews",
@@ -448,135 +443,21 @@
   },
   {
    "src": "gnews",
-   "title": "China's economy limps towards year-end as trade risks mount - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSDdwVFN3WnZXeTc2ajUtbFZ6RE95LVpCQzVLZDRiUUdJMEp3N2h2dnpiNGQxRVNjQ0w1dG5mNlkxSEw5dDRVY0tWeUFuUEp2U1NYdTIzeXdIclZmVWlTaXZiYVRocklScWNRSUdQajRVXzZob3lCaDd5aXUzTFA2YWp2UlVFRnhPei14SmR3bTRyTjRKTlRTNFRzaWVhS0tBaHM3YTFvcnByTk55?oc=5",
-   "ts": "Tue, 15 Dec 2026 03:49:19 GMT"
+   "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd3RibGlMTGc1UEpsbVJobDRrcWFjRWF5ZlBZdlV0aGdLcW5qc3RQUFJSMnVlWmdEaTZKelN6YUpqbFVDWmQ1VlY0ajNGbXpnbDF1TV85M0E1OVFGODRzc1dRS2c5YzI4VHI1a1NSVTJYeTlxVnJ1X1VqNThYdldKc0lGaURlUWFCV0xBT0k0V1ZfMXdvZFpFSw?oc=5",
+   "ts": "Mon, 14 Dec 2026 19:19:28 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US, Vietnam Reach Trade Deal Cutting Tariffs on American Goods - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWnFJbXNRUDI2Vl9tS0NZQW5rTUNsSnVRYjVicVYycm9VMmx3SjllNDNyZ2lPRXdydEpjcFU4eHIxM0J5OGEyODRmOTJuMXF6bDJULVhuUjl4V1d2S1BJXzNwZENxY0Z1V2MwMkxlNlIwVFd6VUxhMnJmY0tReTJZZHNqd2JKazlveWdsM2xUTncyVkNxc01PLTJzWlZsS2ZoV2J2a3ZfU3Y1VmREMUtVaV9n?oc=5",
+   "ts": "Tue, 15 Dec 2026 04:33:00 GMT"
   },
   {
    "src": "gnews",
    "title": "Trump says US will extend trade truce with China - Reuters",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
    "ts": "Thu, 10 Dec 2026 18:48:06 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "Politico : делегации стран ЕС на G20 скрывались при виде российских журналистов",
-   "url": "https://russiatoday.ru/world/news/1723655-delegacii-es-g20-smi",
-   "ts": "20261215T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Ukraine and Russia to hold largest - ever prisoner swap",
-   "url": "https://www.bendigoadvertiser.com.au/story/9410051/ukraine-and-russia-to-hold-largest-ever-prisoner-swap/",
-   "ts": "20261215T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  No commitment , it an intention : Piyush Goyal says $500 bn US purchase plan is for India own good",
-   "url": "http://www.kenyastar.com/news/279504719/no-commitment-it-an-intention-piyush-goyal-says-500-bn-us-purchase-plan-is-for-india-own-good",
-   "ts": "20261215T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "India - US trade deal may boost exports , jobs in labour - intensive sectors : Experts",
-   "url": "https://ianslive.in/india-us-trade-deal-may-boost-exports-jobs-in-labour-intensive-sectors-experts--20261215154539",
-   "ts": "20261215T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "India , US Seal Interim Trade Pact ; Modi Calls It a New Chapter in Bilateral Ties – The Indian Awaaz",
-   "url": "https://theindianawaaz.com/india-us-seal-interim-trade-pact-modi-calls-it-a-new-chapter-in-bilateral-ties/",
-   "ts": "20261215T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "With hundreds of thousands of immigrant detainees , federal officials look to private prison industry",
-   "url": "https://isp.netscape.com:443/news/story/0001/20261215/7f8f3938406304a0e7f1d54678c2d092",
-   "ts": "20261215T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Ramkrishna Forgings shares hit fresh 52 - week high ; here the key trigger",
-   "url": "https://www.moneycontrol.com/news/business/markets/ramkrishna-forgings-shares-hit-fresh-52-week-high-here-s-the-key-trigger-14104549.html",
-   "ts": "20261215T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "India - US trade deal could open Rs 39 lakh crore market for MSMEs , Rs 20 lakh crore for farmers : Vaishnaw",
-   "url": "http://www.russiaherald.com/news/279504928/india-us-trade-deal-could-open-rs-39-lakh-crore-market-for-msmes-rs-20-lakh-crore-for-farmers-vaishnaw",
-   "ts": "20261215T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
-   "url": "https://bakersfieldnow.com/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
-   "url": "https://cbs6albany.com/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Putin road to victory runs through the Mar - a - Lago G20",
-   "url": "https://www.businesstimes.com.sg/opinion-features/putins-road-victory-runs-through-mar-lago-g20",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Japan to delay replacing Aegis destroyers as budget pressures bite",
-   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/15/japan-to-delay-replacing-aegis-destroyers-as-budget-pressures-bite",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Yön uutiskooste | Eduskunnassa nestetn perustuslain muuttamisesta , Zelenskyi kiitt G20 - johtajia , jotka haastoivat Venäj sen hyökkäyssodasta",
-   "url": "https://www.aamuposti.fi/uutissuomalainen/10043079",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
-   "url": "https://www.orovillemr.com/2026/12/14/trump-media-merger/",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Yön uutiskooste | Eduskunnassa nestetn perustuslain muuttamisesta , Zelenskyi kiitt G20 - johtajia , jotka haastoivat Venäj sen hyökkäyssodasta",
-   "url": "https://www.kymensanomat.fi/uutissuomalainen/10043079",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "India - US trade agreement : India - US trade deal  protect farmers , sows seeds for bigger export gains",
-   "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-us-trade-deal-protects-farmers-sows-seeds-for-bigger-export-gains/articleshow/136744417.cms",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Nessel looks back at civil cases some successful , some not during 8 years in office",
-   "url": "https://www.wmuk.org/2026-12-14/nessel-looks-back-at-civil-cases-some-successful-some-not-during-8-years-in-office",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump and To Lam sign",
-   "url": "http://www.indiagazette.com/news/279504157/trump-and-to-lam-sign-gold-standard-us-vietnam-trade-deal-vowing-tariff-cuts-and-major-purchases",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Саудовская Аравия покупает F - 35 : сделка на $24 , 3 млрд меняет расклад на Ближнем Востоке",
-   "url": "https://www.9tv.co.il/item/310185",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": " 「 南アフリカ排除 」 の米に批判 ＡＵ議長 、 信頼損なうと指摘 ― Ｇ２０サミット ： 時事ドットコム",
-   "url": "https://www.jiji.com/jc/article?k=2026121500346&g=int",
-   "ts": "20261215T043000Z"
   }
  ]
 }

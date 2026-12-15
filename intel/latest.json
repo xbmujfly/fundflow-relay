@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-15T08:45:52Z",
+ "ts": "2026-12-15T09:00:44Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -340,9 +340,15 @@
   },
   {
    "src": "gnews",
-   "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd3RibGlMTGc1UEpsbVJobDRrcWFjRWF5ZlBZdlV0aGdLcW5qc3RQUFJSMnVlWmdEaTZKelN6YUpqbFVDWmQ1VlY0ajNGbXpnbDF1TV85M0E1OVFGODRzc1dRS2c5YzI4VHI1a1NSVTJYeTlxVnJ1X1VqNThYdldKc0lGaURlUWFCV0xBT0k0V1ZfMXdvZFpFSw?oc=5",
-   "ts": "Mon, 14 Dec 2026 19:19:28 GMT"
+   "title": "Trump, Xi take centre stage at G20 as trade truce nears expiry - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+   "ts": "Tue, 15 Dec 2026 07:28:39 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
+   "ts": "Mon, 14 Dec 2026 16:01:57 GMT"
   },
   {
    "src": "gnews",
@@ -355,12 +361,6 @@
    "title": "G20 summit opens at Trump's golf resort with AI, energy and trade on agenda - PBS",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWnktU3dyODR1MElNUGhWZmJqN294SkpRNUlDUTZSaVNtNHFjRnJUaGE3UzBuMmFJYWM5dlkzVVg1dmMtRmp1TXdnSzJrX0J5LUc3alF2Mm9YTExVTmxVd0l5eG1NMFRIYlgxY05hZ0JobHJIQ2hOTnU4WEt1TWdKMERGUDdndGxaTXFmSEstOU5LSzBkSWdWUmJFRl9sZmp6OUh4S1NtS3U2anc?oc=5",
    "ts": "Mon, 14 Dec 2026 23:55:16 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
-   "ts": "Mon, 14 Dec 2026 16:01:57 GMT"
   },
   {
    "src": "gnews",
@@ -424,27 +424,27 @@
   },
   {
    "src": "gnews",
-   "title": "Trump, Xi take centre stage at G20 as trade truce nears expiry - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
-   "ts": "Tue, 15 Dec 2026 07:28:39 GMT"
+   "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd3RibGlMTGc1UEpsbVJobDRrcWFjRWF5ZlBZdlV0aGdLcW5qc3RQUFJSMnVlWmdEaTZKelN6YUpqbFVDWmQ1VlY0ajNGbXpnbDF1TV85M0E1OVFGODRzc1dRS2c5YzI4VHI1a1NSVTJYeTlxVnJ1X1VqNThYdldKc0lGaURlUWFCV0xBT0k0V1ZfMXdvZFpFSw?oc=5",
+   "ts": "Mon, 14 Dec 2026 19:19:28 GMT"
   },
   {
    "src": "gnews",
-   "title": "Mexico and U.S. fail to reach trade deal ahead of G20 - PBS",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2NfdmM4NDNiZkJEMzFsQ0JUdjFBeFoybE9VODdkeE9kWFVOdXIyZkdxNXpMMVFHeFk2YktIMnRnSU9BcFBQT3ZRVDd5cVVNWUowR3RoUnVqbDNVaXVqOER3azRFRUN2Vmh2THJrbk1CRmxISVVHcXcyMnNpNmZBeWJHVGo5dFhMQzMwVGVZTkrSAZYBQVVfeXFMTWx2dEs0b00tR1RYVTNwT2lqZUNHU3B6MXJkSHFtNXVnYUhNb1B5Mmh0VGgzSm4zZ0JmWDVJSDBqYnA0ZlBFaFJfZU5zaGhrMnJNbmtfOTFKWlJFcFFsNHRPS2NHUVFnQXhxTHdOUkhUcVdNSzVXazFIRHVXRlZhMFBTUVRLUWE5MnVOWE43bDZaRE45RWtn?oc=5",
-   "ts": "Mon, 14 Dec 2026 19:11:10 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "G20 summit kicks off in Miami, with a Vietnam trade deal expected and another Trump-Xi meeting - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYnlHdV9ENGVGTlphcnlPWHFpTk1JQVRibWR6NjRuNjRaeVdha2xad0IyU053VzdFRzZxOGZhWUwxeFFYOFlIcmFfWk1uNVNuUW11UEpSRmRIeEsxcUNDVUFWdDBRTWZKUjdiM2ZUVGprWHZrMkZkWGJVMXdmSFh0bnZTZ19GMDJZRnFCSGh1TTVSUlBSSUtGZWpJNHAzV0U3X2JZN1UwNk1PbC1qZGFqN2dPMHN1c1hGOXFnYlBnb1RwTFNEa3VaQzN4b2tJUE1MVmpsWDlHbHE5dlBmX3lWeUtNYm4?oc=5",
-   "ts": "Mon, 14 Dec 2026 17:01:21 GMT"
+   "title": "U.S. Says It Has Reached Trade Deals With India and Vietnam - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMHp2cFExZklxc0FTSmNnOTZaRnExX0swTVJYaGpualpIUHRWNlRBbjB4RGw0TjdEMWVkSzByUl9wczJyck5HQWFGbDNrUlZqSzE1X3BodEo5d1ZOd0RMMGNCRzY5bS1jNm1xdWFJNjV0Q014VlZ2OGlxNVJqQVhHbXFzbDNhcHE1dU1PMndXcFVOTzU0?oc=5",
+   "ts": "Mon, 14 Dec 2026 23:50:02 GMT"
   },
   {
    "src": "gnews",
    "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit - CNBC",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2lvMFNYZVJfMC1laDNBdGFrN1JZYkdlNGZBS3I4eWFHdXQtandOTVA4cUdVc016STFaQkN3SHh2Um5QVXVpTWwwcUxOMFhhWDYzbWRBY2FGSDYzajFLUkM0MlhseHp2WnpNRDFqOUhrSDB1TElBbTVRMGpqNHdLdWxaT0NTaXREZHAtS2Y3MEdKVTVDWm9WcHp6cnc5S2l2NUHSAacBQVVfeXFMTXBJWFdUcFZrdHB4U1l2ZGdmNG1ES2hHc2dyUTNCSGE3TEw3LUVIY0tZVm9FYXlUR0RPcnI5UlcwSzZFTUJUNDJNcWhXbWxNbjdBMXZwV1dodW03enZGT3JWem9oczJQUHFrS1RpeW4yNVlTaGF4QVRLTVdPRDFQOGlsS1JRNXQxOUpwY2lmcEpzQ0tzOFJURU5pYXZrbHlxUU9CMktVd1E?oc=5",
    "ts": "Sat, 12 Dec 2026 20:28:14 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "G20 summit kicks off in Miami, with a Vietnam trade deal expected and another Trump-Xi meeting - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYnlHdV9ENGVGTlphcnlPWHFpTk1JQVRibWR6NjRuNjRaeVdha2xad0IyU053VzdFRzZxOGZhWUwxeFFYOFlIcmFfWk1uNVNuUW11UEpSRmRIeEsxcUNDVUFWdDBRTWZKUjdiM2ZUVGprWHZrMkZkWGJVMXdmSFh0bnZTZ19GMDJZRnFCSGh1TTVSUlBSSUtGZWpJNHAzV0U3X2JZN1UwNk1PbC1qZGFqN2dPMHN1c1hGOXFnYlBnb1RwTFNEa3VaQzN4b2tJUE1MVmpsWDlHbHE5dlBmX3lWeUtNYm4?oc=5",
+   "ts": "Mon, 14 Dec 2026 17:01:21 GMT"
   },
   {
    "src": "gnews",

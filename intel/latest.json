@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-15T14:00:48Z",
+ "ts": "2026-12-15T14:15:47Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -353,12 +353,6 @@
   },
   {
    "src": "gnews",
-   "title": "U.S. and Vietnam Sign Trade Deal After Vietnam Approves New Trump Tower - Time Magazine",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkJfYW42d2ZjcUtWaWlvME55SHo2NllETTc2WnNxRXh0TjFEb0ctX190eWxfXzRBdmpaS3FPTll0WmVwYXBxUDc4M1ItcW14TlFaSWgtOW02a2s3VWV3dHFHeG5PQk1VUTVjM1ZyLWVWREtNX3NSMUpKYmc3LTcwcFhyNHptSGxHZUJQZ3l6ZTZUdw?oc=5",
-   "ts": "Tue, 15 Dec 2026 10:30:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear - WSJ",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX041TkdpSHlpdExTWVVBM3BYN3k4Qlh4SEVkTUJuLW5aLUQ0TDFmdm9WZFZsclFoaW81Q3RxbkhVQzU5dkJ6Y3IxeGxMLWI5N05fZVpMRlBrWXl3cURGS0VJWmthWUFBaUQ4cUlhN2RtUmlUYVBWd2tKemk0U2tMR0hpSHJLT29HNkhDSHJBeDJKd3NETnZYVGlSZDBEMkJKdHkwUGpISGI4UQ?oc=5",
    "ts": "Tue, 15 Dec 2026 05:18:00 GMT"
@@ -371,21 +365,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump signs trade deal with Vietnam - The Washington Post",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWpsS2R5cndyWEc4ZmdHRDFxcmhVam9jaUVJQVhhNVA5N2FMbUZvXzZwR0NSSXFDT0JzX0tWejljTHgxS1ozRl93bmVidjZNeUF1MlVoanRPTXEyNFBoMVQxekVubm9aYU1JVmZPRnF5a2Q4TDFaZzhKY1VZV0NWNTRCRTExTUxfUzFBa041N18?oc=5",
-   "ts": "Tue, 15 Dec 2026 07:05:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Could Trump’s India, Vietnam trade deals put pressure on China? - South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkdPMGNWYmxHamc3REtNczB0V0dOOU9NcC01WGlQM2dJS09QazZrYVpDUlFNQjUwdjNQRy1uaUVVRGJRNkhFMmJpbnliY0pkZEhXcjZHN3pxN1J6ZGRubHJEVHUzek9kUEZwWHM0bTNiZXJyQUZlaDY4SXJETmVqc1NmY1JhTTlqZW5faTRVOXFmYVN2NzdnRUhVT1lGQ0tic1NwMU9EZnlRbm52UW1maEF3ZGRjZHgz0gG4AUFVX3lxTE5fbG1mTVNRbW1RdmpJSjZuTWU4YnRJZDRjMFE2WDIwZ1JweGxhM3BhU05SeWN2Y3I3a1o5WlprSGNKOU5tMXlyWHctOTRyc0RzakM4SkhrcXBPYm1CSlNwV1ZTd2FlQ1JhNHBDWWNBcTJ1ZXJsWnJNWlV1ZThtWVpkWTdGLXlSVVlybGFfVlI3ZnhRc3hQMFhhN0M0aGwtUVp2ZFFqaXpGOEhnd3FUbkZrRVN4clNMTC0?oc=5",
    "ts": "Tue, 15 Dec 2026 11:30:09 GMT"
   },
   {
    "src": "gnews",
-   "title": "The U.S.-China Board of Trade: A Legal Explainer - Lawfare",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjE5b05IRFJqdXBzblZMSTNGYk9iV1VwbVBoWThyeGFzRUZLeU9DLUtqMjRWRWU5MHYzeXV3a1V1R0otRVB3cTV0MHZyRHJ2X0E0WFFpSmxSbE5ocldja0h1TWEtTEFCdGlibGxlLURRNHpOMWdSZ3dMRVQ4bHBkVHh0V3RDRm5yUlNGdUpn?oc=5",
-   "ts": "Mon, 14 Dec 2026 19:07:26 GMT"
+   "title": "Trump signs trade deal with Vietnam - The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWpsS2R5cndyWEc4ZmdHRDFxcmhVam9jaUVJQVhhNVA5N2FMbUZvXzZwR0NSSXFDT0JzX0tWejljTHgxS1ozRl93bmVidjZNeUF1MlVoanRPTXEyNFBoMVQxekVubm9aYU1JVmZPRnF5a2Q4TDFaZzhKY1VZV0NWNTRCRTExTUxfUzFBa041N18?oc=5",
+   "ts": "Tue, 15 Dec 2026 07:05:00 GMT"
   },
   {
    "src": "gnews",
@@ -398,6 +386,12 @@
    "title": "G20 summit opens at Trump's golf resort with AI, energy and trade on agenda - PBS",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWnktU3dyODR1MElNUGhWZmJqN294SkpRNUlDUTZSaVNtNHFjRnJUaGE3UzBuMmFJYWM5dlkzVVg1dmMtRmp1TXdnSzJrX0J5LUc3alF2Mm9YTExVTmxVd0l5eG1NMFRIYlgxY05hZ0JobHJIQ2hOTnU4WEt1TWdKMERGUDdndGxaTXFmSEstOU5LSzBkSWdWUmJFRl9sZmp6OUh4S1NtS3U2anc?oc=5",
    "ts": "Mon, 14 Dec 2026 23:55:16 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "The U.S.-China Board of Trade: A Legal Explainer - Lawfare",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjE5b05IRFJqdXBzblZMSTNGYk9iV1VwbVBoWThyeGFzRUZLeU9DLUtqMjRWRWU5MHYzeXV3a1V1R0otRVB3cTV0MHZyRHJ2X0E0WFFpSmxSbE5ocldja0h1TWEtTEFCdGlibGxlLURRNHpOMWdSZ3dMRVQ4bHBkVHh0V3RDRm5yUlNGdUpn?oc=5",
+   "ts": "Mon, 14 Dec 2026 19:07:26 GMT"
   },
   {
    "src": "gnews",
@@ -419,15 +413,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump’s Trade Truce With India Brings Relief, But New Doubts - Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0twVEk2aTdyYnI4V3lSTEpyY1VBcGtfY3dYaXJCNmJRVTQ4dE9Tdk4wOTJ0NlVvMzVDZTUzTXpyZEUtSWhrd25GR1d3eVA3MHJUSEFvME5kZnNWS181aDROYVJ0bG5XTEQ1SEhYYVRQZ0tnUVQ3ZjBRY2Q5cmQxWFlmbDJ0bnRyRFNYWVJHNFRnOGpIV0Vlc2xmbmNTM0FOQTJUVU9jQk1Sa09vVm1z?oc=5",
-   "ts": "Tue, 15 Dec 2026 11:25:29 GMT"
+   "title": "AI Regulation, energy and China trade deal take centre stage at G20 Summit - Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA3M0RFZi1nbk1hdG00cjV2aTlNZndkMVdnSFRtVWZxM3NRVTR1OVZmbUppTlFDTDBOU0NV?oc=5",
+   "ts": "Tue, 15 Dec 2026 08:30:10 GMT"
   },
   {
    "src": "gnews",
-   "title": "Soybean farmers eye progress in U.S.-China trade talks - Brownfield Ag News",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWNHRDQzQnZ1UDdaMlZYaG0tUWh6WUpmaWVQM1I1X09yWmJHelZQcGpBa3ZFZmxuQkRfa1dNc3BIRWpHSWVwSHdUZVg0bzJRYmZyVGNkSWJYZlJWODZIZmhIWEhubmRNMzJ0M1JnWjEzd0k5VUtEeFdhOXAxaU5WTF9PdG5SZzRfbTRBNkN4X01TZw?oc=5",
-   "ts": "Mon, 14 Dec 2026 22:59:37 GMT"
+   "title": "Trump’s Trade Truce With India Brings Relief, But New Doubts - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0twVEk2aTdyYnI4V3lSTEpyY1VBcGtfY3dYaXJCNmJRVTQ4dE9Tdk4wOTJ0NlVvMzVDZTUzTXpyZEUtSWhrd25GR1d3eVA3MHJUSEFvME5kZnNWS181aDROYVJ0bG5XTEQ1SEhYYVRQZ0tnUVQ3ZjBRY2Q5cmQxWFlmbDJ0bnRyRFNYWVJHNFRnOGpIV0Vlc2xmbmNTM0FOQTJUVU9jQk1Sa09vVm1z?oc=5",
+   "ts": "Tue, 15 Dec 2026 11:25:29 GMT"
   },
   {
    "src": "gnews",
@@ -446,6 +440,12 @@
    "title": "The big unknowns in Vietnam’s US trade deal: rates and rules - South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcUIwRGlDZXRSdGhaTmhvR0tLc2hIRTNvcjQzSWRGUVVRMExSVFJLRTJ5NUp5X0J1N0xTUHBfM3lFdGxZbmtMalJNRXlMUTYybjFoRlNhejh2ZXRFRDBpQU1kUjZzWGMtR2FOa3h2TTFCTzU1eDdUOVV6YlNUb3dUMVNDNGo2Njlpa2NzM21ueE5tMTZiWnhxR0JfZmIxMDRXR0xIUHlwZk9QRlk2RjJqVEpremhhRHRuTzFZS9IBvAFBVV95cUxOaHdRX3dKUTljMkZFMGlQZkJzSW5pRnpSdDR1b3ZsWXlVLUlBWHZtM3VQanNkdjlnNWh4MEs3MENwSGZvTTRIR1VaM2NMU3ZhZjdQSnRYbElWZkNKendSRDFkUFFxZlVnZnNCcW9yYk1rWDBkTXJ0UnRYUmtPQWVkU2VNaWtPaUhlT29EajZTR0RSd0cwYURxbm05ZFROUDB1aHpFTUU0X0tnUzZZdFRrSUVhYUxlUXFSY3R3NQ?oc=5",
    "ts": "Tue, 15 Dec 2026 11:08:52 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US, Vietnam Reach Trade Deal Cutting Tariffs on American Goods - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWnFJbXNRUDI2Vl9tS0NZQW5rTUNsSnVRYjVicVYycm9VMmx3SjllNDNyZ2lPRXdydEpjcFU4eHIxM0J5OGEyODRmOTJuMXF6bDJULVhuUjl4V1d2S1BJXzNwZENxY0Z1V2MwMkxlNlIwVFd6VUxhMnJmY0tReTJZZHNqd2JKazlveWdsM2xUTncyVkNxc01PLTJzWlZsS2ZoV2J2a3ZfU3Y1VmREMUtVaV9n?oc=5",
+   "ts": "Tue, 15 Dec 2026 04:33:00 GMT"
   },
   {
    "src": "gnews",

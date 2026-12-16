@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-16T08:45:51Z",
+ "ts": "2026-12-16T09:00:48Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -340,15 +341,15 @@
   },
   {
    "src": "gnews",
-   "title": "G20 leaders diverge from Trump before he dines with Xi - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
-   "ts": "Wed, 16 Dec 2026 05:02:45 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US Trade Chief Greer Says China Trade Truce Headed for Extension - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmo1YlhQRlZYZmtSRWJYdU83VDhzWXh1ZF9kV1ZVb0hselZLZzJrT0Y2ek5GVnJDRzhkNTZwdHBCMFVGd3UySnMtamVMSnZ4VXJIOTFVY0MtR1JRYk9xZm5IR25vTDlGZGlUQUdtSXhlUVoyTTd5aDBCV2FUdlBTb3hIdkFRRFRNTmJxbU9SWE51ODYtbmNMYkU1LUlTT3RGcURMTDVTMnB2cklpbVVERi1uNFVzZw?oc=5",
    "ts": "Wed, 16 Dec 2026 02:27:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "G20 leaders diverge from Trump before he dines with Xi - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+   "ts": "Wed, 16 Dec 2026 05:02:45 GMT"
   },
   {
    "src": "gnews",
@@ -358,15 +359,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump and Xi dine tonight. Trade truce, rare earth exports, and chip regulations may not be on the menu. - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPLUdMTVdQM3J5LVFMZnF0TXVvNUF1U3B1Njc4VWdaeEZoc3pOVWdSak8zZDBKcHpyQjJOZmdoR212a3BwcldWb1lOeFBlNmxmVy1WdER2aXN3aVBMY3p4V2xESEppelQyLTdETFNjd0pBMXBkQWNDcjdzTkNaaWI1dGJqcW1ya1BjOWpjVzdUYUxra3NLSTdFc21XWG5nWXlhSHdGQmg2Vko5aTVvTDZyM3A4OGRYQU51RWJELWZGVnFBTWgyelhNalNGR0VHUHowbnJraWhXejNkTnJsRWh0ejRMcHZNcndyZnJXY3FB?oc=5",
-   "ts": "Tue, 15 Dec 2026 16:11:44 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump Expands US-Backed Trade Corridor Across Caucasus And Central Asia - Radio Free Europe/Radio Liberty",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcXNmSVJLQkstZzZ5eG9LYnBxcm9CX3hHeXVpR0pPSnU5bkt3RHk2NWg2Nk1TOFNqZE8tdlNtZ0dqal9pS0tvZmozUnpOSGR1dTlhNXFlUDJjbzVSdkdPTXRuNXNZc0J5NXB6dkUyQzZzQ2F6Mk8tcFNPbVh3SnJTM0RjZzdNdGpyYWM2Y1h0ONIBkgFBVV95cUxNZFAtRFljeFRTMExPeG1qMkd2NGxkcDF2bGdsQm9IeV9aUGZiUEl3VXlxOUNMeHpmbnVxdVRPa2x1UjlsaU5PV1BOelA5R0ZwZEx1Z19iVmExZllIdGNGd01jUWl5ZGhwUS0xLXhjeGJnRDVBemF4T05fcTlQVXVsR0ZwTWRiR1kwenp5bFpXdmI0Zw?oc=5",
    "ts": "Tue, 15 Dec 2026 18:32:35 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump and Xi dine tonight. Trade truce, rare earth exports, and chip regulations may not be on the menu. - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPLUdMTVdQM3J5LVFMZnF0TXVvNUF1U3B1Njc4VWdaeEZoc3pOVWdSak8zZDBKcHpyQjJOZmdoR212a3BwcldWb1lOeFBlNmxmVy1WdER2aXN3aVBMY3p4V2xESEppelQyLTdETFNjd0pBMXBkQWNDcjdzTkNaaWI1dGJqcW1ya1BjOWpjVzdUYUxra3NLSTdFc21XWG5nWXlhSHdGQmg2Vko5aTVvTDZyM3A4OGRYQU51RWJELWZGVnFBTWgyelhNalNGR0VHUHowbnJraWhXejNkTnJsRWh0ejRMcHZNcndyZnJXY3FB?oc=5",
+   "ts": "Tue, 15 Dec 2026 16:11:44 GMT"
   },
   {
    "src": "gnews",
@@ -388,15 +389,15 @@
   },
   {
    "src": "gnews",
-   "title": "Fact Check Team: US-China trade truce, who has leverage and who's paying the price? - WCYB",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbW9jbEd6RHUzN2FWYUtRMDRlWElKQWxLV0ZUb1djazBGbzRlM3pGQ2d1TFV0NWhuY2l0NFZyTHhQcmlsblBJbGs5a3cxUGVGc2RnSk0wOVBBRklrWmFoazVDd0tiOHdnOEV3MFJpNy1BU1g0RzNhV1FpSGlYaGdLVTNHb1ljbUlrTFpHMDlqM1VyMGJvUHZRQ28xRUVHZGNoaWtLbXhwc19HbUZFNlhRemp3THl0UFVMVzg1MVdETnJ5d1hXemhmYjN2c0FNalRnWDdNYnVaSQ?oc=5",
-   "ts": "Wed, 16 Dec 2026 03:04:04 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump trade chief denies administration went soft on chips to maintain China truce - Politico",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMW1EU2hkQWtlNnREUndEVVhibmd0SGo1ZnpYUXNkTU5UY19RbkE3a196VTdoZXdobEpUQ1pQY01qckkxanVGX3VkV2tnZ2FZUHdLRzJlbXpxWWdldzd0a1dBUDlMamJzQWNFa2M3WTAwcWdlVHVVVk9GeVgzOThvZWFVUHZaWEFhNFFHZjlocDNNdkg5RWNYWDVnbUNjUU9LNGU4VkszVHJvUHRaSldRemd2bTBKTGtBdkFfaEdJY1BoLWNDaVNIVU5ScGhFVHgweTZn?oc=5",
    "ts": "Sun, 13 Dec 2026 17:43:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Fact Check Team: US-China trade truce, who has leverage and who's paying the price? - WKEF",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcmtELUpZT3puLTMxMVlvckZYRWZQOWxsc2NWQVo5bXBibFRyQXhxZEJZd1ZxZ2FOdGhoSVdLM1hERS1PaTh1MXh2R2lrU0p1cktnUzIySDhMV3g1aHZWYkstYm91dHZhUzlHVHc3SGVLR2VtVlNxZU5PcjJISktPMG8yUEZqaUdLd0c3OUhjS0NuRjh1b1BVZjJFazI5Z0Q5cnE0UXlUR2lxOWtZLXNQdkUxYlF0bmdEdEdsYnVJVDZTM0RZVHFwV1pFaVY4SnZ6SEFLVnNQaFhiMWxFUEpLcHFB?oc=5",
+   "ts": "Wed, 16 Dec 2026 00:16:41 GMT"
   },
   {
    "src": "gnews",
@@ -406,9 +407,9 @@
   },
   {
    "src": "gnews",
-   "title": "G20 summit ends in Doral as Trump addresses Cuba, China and Ukraine - NBC 6 South Florida",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMm8waTA4SVlCNVVhd3NFNEZsNmNIN2x1NThId1dyU1ZWOFk0dVRIa1lLekl5bTNOcUppODdwbWhTLTZyNW11XzNxbGUtckxDaXN5VXNyVkI0QnRSU3ZkTnJiTVpSNGlFUzFtbTc5Z3ZkSjR3VVU5UGJLa1hlNk9nUkNIbElmckZCQnJreDMwbW9LOS1ock9wb2gtbUtYYnRpMlVidnBZMEhKdzRnMng5U9IBuAFBVV95cUxOdGI1bXJmellfa1lIQ183WVJBdkJVUUlna2Y2YVVVWkZxR0NmV1RkUTd3YjFGQUk1RGRaYnhZdG5GQVBBUVVQdGhnbHU4amxTeEdPRG9FRFYzUWtPU1NaNjhlSmJPeEdYUTlOVy1UTE12elNHRUtwX2FnNERPZmhiWDJpRGFROWFxamVGYzlQd0dNLW5SR0ZSdTFYV0tlOVhQRWU2UGhOajNNQnpSQ1pDQ2xTR2lsN093?oc=5",
-   "ts": "Wed, 16 Dec 2026 03:48:53 GMT"
+   "title": "China has been prepping for a full-blown trade war with the US, says Economist Andy Xie - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcWtPSURpZGp5Y0hOand4S1dBYVFZeVJLRWdxSVF6MjNMVUxGNHFrZWk0YWJxU2ZlMG9FQVpFRWRUYmFPVHoyTU1zSDlWQ09CY21pMnh5S0diQXNpY2xpcHpEd0l5clJ3OU4wTnU3UFBnRjhlUlBKMGFVaUtFZzdxd1ppaV8xZkcta3RSM0lQR2xGVk5LYURISW8telpKNzRSU3JhTWFCVEY3QQ?oc=5",
+   "ts": "Wed, 16 Dec 2026 03:12:22 GMT"
   },
   {
    "src": "gnews",
@@ -418,15 +419,15 @@
   },
   {
    "src": "gnews",
-   "title": "Watch Trump’s G20 Takeaways: China, Trade and Ukraine - Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVWlUb3FQOW5tOHlobXBJVnhCUXhLV2FZSkI4bS1nZV94NUViU2tlV19xMXVOd1dFWHctX0Y0T2UtSFBrc2QzQ1pfTS0yMDZkaG9mRjZLODBGdjZISEdhMko2NkV1M2VXckNaM215dUlvN25iOGp2ZmNsaWVIXzgtXzFPVkNqRkh1OGxIVnY2aXBBQ2ZwQm1FRGp1TWU4b1Q2VlE?oc=5",
-   "ts": "Wed, 16 Dec 2026 00:08:32 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats - The New York Times",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMHp2cFExZklxc0FTSmNnOTZaRnExX0swTVJYaGpualpIUHRWNlRBbjB4RGw0TjdEMWVkSzByUl9wczJyck5HQWFGbDNrUlZqSzE1X3BodEo5d1ZOd0RMMGNCRzY5bS1jNm1xdWFJNjV0Q014VlZ2OGlxNVJqQVhHbXFzbDNhcHE1dU1PMndXcFVOTzU0?oc=5",
    "ts": "Mon, 14 Dec 2026 23:50:02 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Watch Trump’s G20 Takeaways: China, Trade and Ukraine - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVWlUb3FQOW5tOHlobXBJVnhCUXhLV2FZSkI4bS1nZV94NUViU2tlV19xMXVOd1dFWHctX0Y0T2UtSFBrc2QzQ1pfTS0yMDZkaG9mRjZLODBGdjZISEdhMko2NkV1M2VXckNaM215dUlvN25iOGp2ZmNsaWVIXzgtXzFPVkNqRkh1OGxIVnY2aXBBQ2ZwQm1FRGp1TWU4b1Q2VlE?oc=5",
+   "ts": "Wed, 16 Dec 2026 00:08:32 GMT"
   },
   {
    "src": "gnews",
@@ -436,15 +437,15 @@
   },
   {
    "src": "gnews",
-   "title": "China has been prepping for a full-blown trade war with the US, says Economist Andy Xie - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcWtPSURpZGp5Y0hOand4S1dBYVFZeVJLRWdxSVF6MjNMVUxGNHFrZWk0YWJxU2ZlMG9FQVpFRWRUYmFPVHoyTU1zSDlWQ09CY21pMnh5S0diQXNpY2xpcHpEd0l5clJ3OU4wTnU3UFBnRjhlUlBKMGFVaUtFZzdxd1ppaV8xZkcta3RSM0lQR2xGVk5LYURISW8telpKNzRSU3JhTWFCVEY3QQ?oc=5",
-   "ts": "Wed, 16 Dec 2026 03:12:22 GMT"
+   "title": "The U.S.-China Board of Trade: A Legal Explainer - Lawfare",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjE5b05IRFJqdXBzblZMSTNGYk9iV1VwbVBoWThyeGFzRUZLeU9DLUtqMjRWRWU5MHYzeXV3a1V1R0otRVB3cTV0MHZyRHJ2X0E0WFFpSmxSbE5ocldja0h1TWEtTEFCdGlibGxlLURRNHpOMWdSZ3dMRVQ4bHBkVHh0V3RDRm5yUlNGdUpn?oc=5",
+   "ts": "Mon, 14 Dec 2026 19:07:26 GMT"
   },
   {
    "src": "gnews",
-   "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX041TkdpSHlpdExTWVVBM3BYN3k4Qlh4SEVkTUJuLW5aLUQ0TDFmdm9WZFZsclFoaW81Q3RxbkhVQzU5dkJ6Y3IxeGxMLWI5N05fZVpMRlBrWXl3cURGS0VJWmthWUFBaUQ4cUlhN2RtUmlUYVBWd2tKemk0U2tMR0hpSHJLT29HNkhDSHJBeDJKd3NETnZYVGlSZDBEMkJKdHkwUGpISGI4UQ?oc=5",
-   "ts": "Tue, 15 Dec 2026 05:18:00 GMT"
+   "title": "G20 summit ends in Doral as Trump addresses Cuba, China and Ukraine - NBC 6 South Florida",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMm8waTA4SVlCNVVhd3NFNEZsNmNIN2x1NThId1dyU1ZWOFk0dVRIa1lLekl5bTNOcUppODdwbWhTLTZyNW11XzNxbGUtckxDaXN5VXNyVkI0QnRSU3ZkTnJiTVpSNGlFUzFtbTc5Z3ZkSjR3VVU5UGJLa1hlNk9nUkNIbElmckZCQnJreDMwbW9LOS1ock9wb2gtbUtYYnRpMlVidnBZMEhKdzRnMng5U9IBuAFBVV95cUxOdGI1bXJmellfa1lIQ183WVJBdkJVUUlna2Y2YVVVWkZxR0NmV1RkUTd3YjFGQUk1RGRaYnhZdG5GQVBBUVVQdGhnbHU4amxTeEdPRG9FRFYzUWtPU1NaNjhlSmJPeEdYUTlOVy1UTE12elNHRUtwX2FnNERPZmhiWDJpRGFROWFxamVGYzlQd0dNLW5SR0ZSdTFYV0tlOVhQRWU2UGhOajNNQnpSQ1pDQ2xTR2lsN093?oc=5",
+   "ts": "Wed, 16 Dec 2026 03:48:53 GMT"
   },
   {
    "src": "gnews",
@@ -454,129 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump touts trade deals with India, Vietnam - The Hill",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQWVseVVVajVjWHdGYzNEUkpYelNjOU9BN0lPd0tDSDlsSFpfdEhRbVFYM3laeUxld2NmbnlndjNGWjJlcDUwc2Z4VHNkZXVoczJGUUZGbzh5cDNIdFZYaHYzLXlVQXd4ckF5V05jVHhkUUtVZ2xpYU5KcGlFNEJvbGd5R0NpUUhsSDJ5VlVDYVZHUktxZ2thZGw1aUpyUWNTTFHSAacBQVVfeXFMTm5PR1prcXdHVS1tTk5mUWpMLUhaekFhTlI3MnRDSmNmZGxKdFJDMDFyYjFmUW1UR1p4NDQ3MWkxbklGUnQ4azN3VVZuOThFQzJ1cnIwVmxUTmJmWHo1WTd0RDFxY2Vpdm1wZU94T2dWX215N0pGZmFSRHNlNkJ5N0U3anZTZWJNZXp4cklmZVJCeXVtMHhUVFJWejNYOTBiV3k3ZFBadzg?oc=5",
-   "ts": "Tue, 15 Dec 2026 22:27:00 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "Congres Surendra Rajput demands terms of India - US trade deal be made public",
-   "url": "http://www.texasguardian.com/news/279506757/congress-surendra-rajput-demands-terms-of-india-us-trade-deal-be-made-public",
-   "ts": "20261216T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Leak of united kingdom ambassador note on Trump could lead to criminal sanctions – Burnham",
-   "url": "https://www.times-series.co.uk/news/national/26821881.leak-uk-ambassadors-note-trump-lead-criminal-sanctions---burnham/",
-   "ts": "20261216T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "President Aliyev uses Miami G20 platform to outline Azerbaijan global energy ambitions",
-   "url": "https://www.azernews.az/analysis/269317.html",
-   "ts": "20261216T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Китай и США договорились о сотрудничестве по чипам",
-   "url": "https://www.interfax.ru/world/1135946",
-   "ts": "20261216T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "G20 : Donald Trump gives Xi Jinping the VIP treatment , but comes up empty",
-   "url": "https://www.afr.com/world/north-america/trump-gives-xi-the-vip-treatment-but-comes-up-empty-20261216-p61n0c",
-   "ts": "20261216T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Russia and Ukraine say theyve exchanged 500 prisoners from each side",
-   "url": "https://www.wclk.com/2026-12-16/russia-and-ukraine-say-theyve-exchanged-500-prisoners-from-each-side",
-   "ts": "20261216T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Leak of united kingdom ambassador note on Trump could lead to criminal sanctions – Burnham",
-   "url": "https://www.ipswichstar.co.uk/news/national/26821881.leak-uk-ambassadors-note-trump-lead-criminal-sanctions---burnham/",
-   "ts": "20261216T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Finanțele propun să mențină taxa pe bănci tot anul 2028",
-   "url": "https://financiarul.ro/economie/ministerul-finantelor-propune-sa-mentina-taxa-pe-cifra-de-afaceri-a-bancilor-pana-la-sfarsitul-lui-2028/",
-   "ts": "20261216T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Enteignung : So will die Bundesregierung die Pläne der Linken stoppen",
-   "url": "https://www.handelsblatt.com/politik/deutschland/enteignung-so-will-die-bundesregierung-die-plaene-der-linken-stoppen/100277961.html",
-   "ts": "20261216T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": " 「 南方日报 」 所谓中国  只卖不买 、 单向挤压  论大错特错",
-   "url": "https://baijiahao.baidu.com/s?id=1884711098710508364",
-   "ts": "20261216T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Chinese Ambassador to India Xu Feihong joins Asian - African Legal Consultative Organization 64th session",
-   "url": "http://www.greekherald.com/news/279506744/chinese-ambassador-to-india-xu-feihong-joins-asian-african-legal-consultative-organization-64th-session",
-   "ts": "20261216T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "共享中国机遇 实现共同繁荣",
-   "url": "https://china.qianlong.com/2026/1216/8763883.shtml",
-   "ts": "20261216T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Pentagon Boosts Preparations for Potential Military Action in Cuba , Reports Los Angeles Times",
-   "url": "https://www.cubaheadlines.com/articles/348276",
-   "ts": "20261216T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": " [ 뉴스핌 뉴스레터 Today ANDA ] 12월 16일",
-   "url": "https://www.newspim.com/news/view/20261216000965",
-   "ts": "20261216T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "인천대 · 인하대 학생 대법원장 탄핵 규탄 공동 시국선언",
-   "url": "https://www.newspim.com/news/view/20261215000576",
-   "ts": "20261216T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "TSMC to invest $22 . 6 billion in semiconductor manufacturing campus in Texas",
-   "url": "https://www.thehindubusinessline.com/info-tech/tsmc-selects-texas-for-226-billion-semiconductor-manufacturing-campus/article71820871.ece",
-   "ts": "20261216T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Curentul se scumpește de la 1 ianuarie 2027 . Noile tarife ANRE",
-   "url": "https://graiulsalajului.ro/curentul-se-scumpeste-1-ianuarie-2027-a-244511",
-   "ts": "20261216T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Russia and Ukraine say theyve exchanged 500 prisoners from each side",
-   "url": "https://www.wcsufm.org/latest-from-npr/2026-12-16/russia-and-ukraine-say-theyve-exchanged-500-prisoners-from-each-side",
-   "ts": "20261216T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Польша нашла соратника в вопросе России в администрации Трампа",
-   "url": "https://lenta.ru/news/2026/12/16/polsha-nashla-soratnika-v-voprose-rossii-v-administratsii-trampa/",
-   "ts": "20261216T073000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Russia and Ukraine say theyve exchanged 500 prisoners from each side in the first stage of a swap",
-   "url": "https://kdhnews.com/news/nation/russia-and-ukraine-say-theyve-exchanged-500-prisoners-from-each-side-in-the-first-stage/article_7012f2cc-ccc8-5d35-8439-d662f81b0595.html",
-   "ts": "20261216T073000Z"
+   "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX041TkdpSHlpdExTWVVBM3BYN3k4Qlh4SEVkTUJuLW5aLUQ0TDFmdm9WZFZsclFoaW81Q3RxbkhVQzU5dkJ6Y3IxeGxMLWI5N05fZVpMRlBrWXl3cURGS0VJWmthWUFBaUQ4cUlhN2RtUmlUYVBWd2tKemk0U2tMR0hpSHJLT29HNkhDSHJBeDJKd3NETnZYVGlSZDBEMkJKdHkwUGpISGI4UQ?oc=5",
+   "ts": "Tue, 15 Dec 2026 05:18:00 GMT"
   }
  ]
 }

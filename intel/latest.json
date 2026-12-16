@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-16T04:30:47Z",
+ "ts": "2026-12-16T04:45:42Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -389,6 +389,12 @@
   },
   {
    "src": "gnews",
+   "title": "G20 summit ends in Doral as Trump addresses Cuba, China and Ukraine - NBC 6 South Florida",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMm8waTA4SVlCNVVhd3NFNEZsNmNIN2x1NThId1dyU1ZWOFk0dVRIa1lLekl5bTNOcUppODdwbWhTLTZyNW11XzNxbGUtckxDaXN5VXNyVkI0QnRSU3ZkTnJiTVpSNGlFUzFtbTc5Z3ZkSjR3VVU5UGJLa1hlNk9nUkNIbElmckZCQnJreDMwbW9LOS1ock9wb2gtbUtYYnRpMlVidnBZMEhKdzRnMng5U9IBuAFBVV95cUxOdGI1bXJmellfa1lIQ183WVJBdkJVUUlna2Y2YVVVWkZxR0NmV1RkUTd3YjFGQUk1RGRaYnhZdG5GQVBBUVVQdGhnbHU4amxTeEdPRG9FRFYzUWtPU1NaNjhlSmJPeEdYUTlOVy1UTE12elNHRUtwX2FnNERPZmhiWDJpRGFROWFxamVGYzlQd0dNLW5SR0ZSdTFYV0tlOVhQRWU2UGhOajNNQnpSQ1pDQ2xTR2lsN093?oc=5",
+   "ts": "Wed, 16 Dec 2026 03:48:53 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump trade chief denies administration went soft on chips to maintain China truce - Politico",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMW1EU2hkQWtlNnREUndEVVhibmd0SGo1ZnpYUXNkTU5UY19RbkE3a196VTdoZXdobEpUQ1pQY01qckkxanVGX3VkV2tnZ2FZUHdLRzJlbXpxWWdldzd0a1dBUDlMamJzQWNFa2M3WTAwcWdlVHVVVk9GeVgzOThvZWFVUHZaWEFhNFFHZjlocDNNdkg5RWNYWDVnbUNjUU9LNGU4VkszVHJvUHRaSldRemd2bTBKTGtBdkFfaEdJY1BoLWNDaVNIVU5ScGhFVHgweTZn?oc=5",
    "ts": "Sun, 13 Dec 2026 17:43:00 GMT"
@@ -407,9 +413,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump touts trade deals with India, Vietnam - The Hill",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQWVseVVVajVjWHdGYzNEUkpYelNjOU9BN0lPd0tDSDlsSFpfdEhRbVFYM3laeUxld2NmbnlndjNGWjJlcDUwc2Z4VHNkZXVoczJGUUZGbzh5cDNIdFZYaHYzLXlVQXd4ckF5V05jVHhkUUtVZ2xpYU5KcGlFNEJvbGd5R0NpUUhsSDJ5VlVDYVZHUktxZ2thZGw1aUpyUWNTTFHSAacBQVVfeXFMTm5PR1prcXdHVS1tTk5mUWpMLUhaekFhTlI3MnRDSmNmZGxKdFJDMDFyYjFmUW1UR1p4NDQ3MWkxbklGUnQ4azN3VVZuOThFQzJ1cnIwVmxUTmJmWHo1WTd0RDFxY2Vpdm1wZU94T2dWX215N0pGZmFSRHNlNkJ5N0U3anZTZWJNZXp4cklmZVJCeXVtMHhUVFJWejNYOTBiV3k3ZFBadzg?oc=5",
-   "ts": "Tue, 15 Dec 2026 22:27:00 GMT"
+   "title": "Trump announces trade deal with Vietnam after Hanoi approves Trump Tower project - MS NOW",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdnRSUGIwdWVNQjRaWm05R3RpZGpqTUgzZlFhVVJlXzFvdENMYmdMaVFFZjRFWDM3aDYxeUZiNDRIZk9tQUxOWUU3S1FZVjZlbFNDTFBJSFNrUlR1SU1ncjZSMmZ5Wk5Cck9LRkVDNmRNSFN2VkxBdnA1d1U1X2t3OU9CMG1RNXBKaFVMalhsb1J2QzZoNnpKbllHRFp2V00?oc=5",
+   "ts": "Tue, 15 Dec 2026 18:24:19 GMT"
   },
   {
    "src": "gnews",
@@ -419,15 +425,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump announces trade deal with Vietnam after Hanoi approves Trump Tower project - MS NOW",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdnRSUGIwdWVNQjRaWm05R3RpZGpqTUgzZlFhVVJlXzFvdENMYmdMaVFFZjRFWDM3aDYxeUZiNDRIZk9tQUxOWUU3S1FZVjZlbFNDTFBJSFNrUlR1SU1ncjZSMmZ5Wk5Cck9LRkVDNmRNSFN2VkxBdnA1d1U1X2t3OU9CMG1RNXBKaFVMalhsb1J2QzZoNnpKbllHRFp2V00?oc=5",
-   "ts": "Tue, 15 Dec 2026 18:24:19 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "As Trump and Xi Draw Closer, the U.S. and China Are Drifting Farther Apart - WSJ",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUzdPRDBuTDFsQWtLeVp3WmZGYXNtSFhzaUdVU2VQb0JuQkoxbGFid3FJRVNfNlRrMEJKV3pDYmxJalhyWXpSR1BnVGYwZWhLZjBFUjQyZm9vWUJJRFd1c3VFM3NBczdhUUNqLVdqRFh1LTlJT1lSN3dZVV9mUmNzNWl4eVpLbWRoaTJVRWhYOGNEak5FdXQ3Y0g0Wk5YT1hkdnEtYjJQTU94cmE0cHVGbS1Icw?oc=5",
    "ts": "Wed, 16 Dec 2026 02:41:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump touts trade deals with India, Vietnam - The Hill",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQWVseVVVajVjWHdGYzNEUkpYelNjOU9BN0lPd0tDSDlsSFpfdEhRbVFYM3laeUxld2NmbnlndjNGWjJlcDUwc2Z4VHNkZXVoczJGUUZGbzh5cDNIdFZYaHYzLXlVQXd4ckF5V05jVHhkUUtVZ2xpYU5KcGlFNEJvbGd5R0NpUUhsSDJ5VlVDYVZHUktxZ2thZGw1aUpyUWNTTFHSAacBQVVfeXFMTm5PR1prcXdHVS1tTk5mUWpMLUhaekFhTlI3MnRDSmNmZGxKdFJDMDFyYjFmUW1UR1p4NDQ3MWkxbklGUnQ4azN3VVZuOThFQzJ1cnIwVmxUTmJmWHo1WTd0RDFxY2Vpdm1wZU94T2dWX215N0pGZmFSRHNlNkJ5N0U3anZTZWJNZXp4cklmZVJCeXVtMHhUVFJWejNYOTBiV3k3ZFBadzg?oc=5",
+   "ts": "Tue, 15 Dec 2026 22:27:00 GMT"
   },
   {
    "src": "gnews",
@@ -452,12 +458,6 @@
    "title": "Opinion | The West’s WTO Trade Gamble With China - WSJ",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zcE16VUlka3FKaTBSenZLRG96UDVjc0h5dmlWN0VSNEVDRUdsRGhybGZ6SEpqd1pFczZLN3pHUTVSRHVnUjlmS0licmw1Yjl5WGVPMTVncWVaN2tDTDBoVm9COGRBUHAwMm9PajU3bzlON1ZkWHlsU1djTWZ6d0E?oc=5",
    "ts": "Tue, 15 Dec 2026 18:26:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "G20 summit ends in Doral as Trump addresses Cuba, China and Ukraine - NBC 6 South Florida",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMm8waTA4SVlCNVVhd3NFNEZsNmNIN2x1NThId1dyU1ZWOFk0dVRIa1lLekl5bTNOcUppODdwbWhTLTZyNW11XzNxbGUtckxDaXN5VXNyVkI0QnRSU3ZkTnJiTVpSNGlFUzFtbTc5Z3ZkSjR3VVU5UGJLa1hlNk9nUkNIbElmckZCQnJreDMwbW9LOS1ock9wb2gtbUtYYnRpMlVidnBZMEhKdzRnMng5U9IBuAFBVV95cUxOdGI1bXJmellfa1lIQ183WVJBdkJVUUlna2Y2YVVVWkZxR0NmV1RkUTd3YjFGQUk1RGRaYnhZdG5GQVBBUVVQdGhnbHU4amxTeEdPRG9FRFYzUWtPU1NaNjhlSmJPeEdYUTlOVy1UTE12elNHRUtwX2FnNERPZmhiWDJpRGFROWFxamVGYzlQd0dNLW5SR0ZSdTFYV0tlOVhQRWU2UGhOajNNQnpSQ1pDQ2xTR2lsN093?oc=5",
-   "ts": "Wed, 16 Dec 2026 03:48:53 GMT"
   }
  ]
 }

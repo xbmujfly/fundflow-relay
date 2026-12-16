@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-16T23:00:44Z",
+ "ts": "2026-12-16T23:15:41Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -167,6 +167,12 @@
   },
   {
    "src": "ustr",
+   "title": "Fact Sheet: The United States and Colombia Reach a Framework for an Agreement on Reciprocal Trade",
+   "url": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/december/fact-sheet-united-states-and-colombia-reach-framework-agreement-reciprocal-trade",
+   "ts": "Wed, 16 Dec 2026 21:32:36 +0000"
+  },
+  {
+   "src": "ustr",
    "title": "The United States Calls for a More Member-Driven World Trade Organization to Achieve Meaningful Reform and Secure Lasting Benefits for American Workers",
    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-calls-more-member-driven-world-trade-organization-achieve-meaningful-reform-and-secure",
    "ts": "Wed, 16 Dec 2026 15:51:38 +0000"
@@ -212,12 +218,6 @@
    "title": "American Farmers, Manufacturers, and Producers Praise the Trump Administration’s Proposed Tariff Action to Chart a More Sustainable Course for the World Economy",
    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-manufacturers-and-producers-praise-trump-administrations-proposed-tariff-action",
    "ts": "Wed, 02 Dec 2026 16:41:19 +0000"
-  },
-  {
-   "src": "ustr",
-   "title": "American Farmers and Businesses Applaud President Trump’s Proposed Modifications to the Section 301 Action Regarding Brazil’s Unreasonable Acts, Polices, and Practices",
-   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-and-businesses-applaud-president-trumps-proposed-modifications-section-301-action",
-   "ts": "Wed, 02 Dec 2026 16:26:19 +0000"
   },
   {
    "src": "fed",
@@ -365,15 +365,9 @@
   },
   {
    "src": "gnews",
-   "title": "The U.S. Has the Chips but China Controls the Robots - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeEZ5ZzhMYWxPckdjSXF0dmRxYzZoUWxBZjI3LWc5NXVNT3lRZ1R2QXZ2LVN4U1U1bmh3M2ptczRmUHBOS21KbDhuQXlpcDZScHZQNV9YLTJiREVWMWJFLVJFdW4wYzRZUGxFT1JTUnpleUlPazZxVGtHZlctWmt0VHc1UWdzbUE?oc=5",
-   "ts": "Wed, 16 Dec 2026 06:52:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trade Court Judge Set to Open Door to Tariff Refunds for Thousands of Importers - Law.com",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZW54ZDdWTEVNSU5wQlYzcl96Q2NNeEhNZkc0d0lBRkNZR21QTGFsMzk5cW9DUm9rdXpmUkNnN2ZIa3FHZkRHYjlZTUh5SFdaeGZvUWU2Wk0zU1lUVFFWTHhpZE5HczJ3X3FRdUtGRThyYUttb2VnMi12ZzNVMkZ4ZmJfTzVYMVJTbl8xRkIzeWhpamZHV3FqRlduTFlybDFCVDlVUE02SENJeU4tRzlXVEl6ZE9PMlRWay1hdHVoYk44ak5ERm0wSg?oc=5",
-   "ts": "Wed, 16 Dec 2026 22:28:59 GMT"
+   "title": "Business - US-China trade tensions run high as tariff truce deadline looms - France 24",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSTB5Rk1feUJsX2pLM00xcXU4aUM4WXlTRHp2eDlzVVd0VDJ0Y2ExaEJPQWktR1E1dVFJeGxYRTUwSGNwNmtJb2JkYktMS1NSb1J5TURfbkx0NHByUEY2Wjg4R2Y3ejhtTVd1S2k1WVNzRzdKZ3VGZnRwZG9sUTVHUFVxcC1oc2NIbVEwZGdtUldvQnUtVDNrenZsODZNUTVMWmlNdUJRN3hnRG81NGNKdnEwLVdhdUp0TGc?oc=5",
+   "ts": "Wed, 16 Dec 2026 11:06:40 GMT"
   },
   {
    "src": "gnews",
@@ -395,9 +389,9 @@
   },
   {
    "src": "gnews",
-   "title": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China - PBS",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUNHTGZ0Tk9xUkRjZE5ra1lfQ2RWekRYSThiRk9vWmNYZWdVTGMwdmVMUHJoVE5fS1RTR1lYb0t0Nm5LYUhxcG9fQ0hLVkRqcEgwTXpmaDRtN2RmRzdIVS1DamlrRlA5bGxjSTAteG1NMHZHckhld2JxZ2R4SHlwRkdsakpuVWZ6OXJMaGktOFUweXFPNWd5dFNxVFJRTE1aN2RmQUtEeTk0Z3E3WHJRaTFKcFZia2pWa3NacVpzUVI?oc=5",
-   "ts": "Wed, 16 Dec 2026 15:23:42 GMT"
+   "title": "Trade Court Judge Set to Open Door to Tariff Refunds for Thousands of Importers - Law.com",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZW54ZDdWTEVNSU5wQlYzcl96Q2NNeEhNZkc0d0lBRkNZR21QTGFsMzk5cW9DUm9rdXpmUkNnN2ZIa3FHZkRHYjlZTUh5SFdaeGZvUWU2Wk0zU1lUVFFWTHhpZE5HczJ3X3FRdUtGRThyYUttb2VnMi12ZzNVMkZ4ZmJfTzVYMVJTbl8xRkIzeWhpamZHV3FqRlduTFlybDFCVDlVUE02SENJeU4tRzlXVEl6ZE9PMlRWay1hdHVoYk44ak5ERm0wSg?oc=5",
+   "ts": "Wed, 16 Dec 2026 22:28:59 GMT"
   },
   {
    "src": "gnews",
@@ -407,27 +401,33 @@
   },
   {
    "src": "gnews",
-   "title": "There’s Nothing for India in Trump’s $500B Trade Deal With Modi, Economist Says - Truthout",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2RVZG5kSnM0RHhRN2s3LXNwM1g4RlJhSFVSSnZ2SW1YT3EwU2dBLTRVTTVxX05LWHN1MnRKelp0ZjFndThYS0xrWmItcEdENUU4Q19PRG1VMFFqdnhCWDFYaTk1LVJXOGJIclFtb1VBMHVocURIaWpVNzdTZ3pFaTkxZHlaNGluNUh6Z1JwOXpxQlc3b29vZDVWdzk1d3hRdDRTZ2d3?oc=5",
-   "ts": "Wed, 16 Dec 2026 21:27:36 GMT"
+   "title": "Why Eurasia Group’s Ian Bremmer is telling CEOs: ‘You do not want to be a regular at Mar-a-Lago’ - Fortune",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaGUyZnc4NXJyalN6V2FpLXIxZnRFNFBURVNaX0ZTUkdhQ0oyWnR4QXVDOFNvRGlmajZ2Z1pTNU9VVUQ1Ul9Cd0tZMTNoZEVaWm8yQnBiWW1LR1ZZdm1JdUs3TFBVb0paeUtJSVpzaWlEM0pwWVlXUDBVeWN1WHlDSm5QV1RMckZuZWNCMXJxYw?oc=5",
+   "ts": "Wed, 16 Dec 2026 11:53:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China - PBS",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUNHTGZ0Tk9xUkRjZE5ra1lfQ2RWekRYSThiRk9vWmNYZWdVTGMwdmVMUHJoVE5fS1RTR1lYb0t0Nm5LYUhxcG9fQ0hLVkRqcEgwTXpmaDRtN2RmRzdIVS1DamlrRlA5bGxjSTAteG1NMHZHckhld2JxZ2R4SHlwRkdsakpuVWZ6OXJMaGktOFUweXFPNWd5dFNxVFJRTE1aN2RmQUtEeTk0Z3E3WHJRaTFKcFZia2pWa3NacVpzUVI?oc=5",
+   "ts": "Wed, 16 Dec 2026 15:23:42 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump Trade Route Grows as Turkey, Kazakhstan and Uzbekistan Sign On - The Well News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOUo2Y2lWMjhWaTFkMkFaOHpNQVJOZnBMT3hLRHRBajNYQkI3N0JWVVRReHVleE9nWmQyVXBabFBjb1Q0R3h2cDUwYW41aURQRU9NMkxlVzdUTk9WekZZdFV6T0dwYjdmREU0U2R3LXhuY1dQam51TXU0T3BJcmtfSVd2aE1oZVlFOFBlUjBRTDRBZ210V1FCYms4Yy15RERCSmZ5VThaa0dsQQ?oc=5",
+   "ts": "Wed, 16 Dec 2026 20:19:26 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "The U.S. Has the Chips but China Controls the Robots - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeEZ5ZzhMYWxPckdjSXF0dmRxYzZoUWxBZjI3LWc5NXVNT3lRZ1R2QXZ2LVN4U1U1bmh3M2ptczRmUHBOS21KbDhuQXlpcDZScHZQNV9YLTJiREVWMWJFLVJFdW4wYzRZUGxFT1JTUnpleUlPazZxVGtHZlctWmt0VHc1UWdzbUE?oc=5",
+   "ts": "Wed, 16 Dec 2026 06:52:00 GMT"
   },
   {
    "src": "gnews",
    "title": "Retail sales and U.S.-China trade truce in focus. - CME Group",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaF9tWUt2RXBFUXBpcFVaWlBOd2x6NVRUam9ocFZPdFY4OGhSekp2b3FTc2xLd3Z2TXdrNnY1TnFtNHF1aVZVckpfN0V4MEU0REpBY0VsOUZvcDlYMXFkazFkdWhROUVkWHVRbmU0dHBGQmRDa3ZuU203ajdnOUFjc3c1TDhjUGN1MEpSX1JOWndPeXdMczFObW8wSXVJYWc1Z2xSanljbw?oc=5",
    "ts": "Wed, 16 Dec 2026 06:08:39 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Business - US-China trade tensions run high as tariff truce deadline looms - France 24",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSTB5Rk1feUJsX2pLM00xcXU4aUM4WXlTRHp2eDlzVVd0VDJ0Y2ExaEJPQWktR1E1dVFJeGxYRTUwSGNwNmtJb2JkYktMS1NSb1J5TURfbkx0NHByUEY2Wjg4R2Y3ejhtTVd1S2k1WVNzRzdKZ3VGZnRwZG9sUTVHUFVxcC1oc2NIbVEwZGdtUldvQnUtVDNrenZsODZNUTVMWmlNdUJRN3hnRG81NGNKdnEwLVdhdUp0TGc?oc=5",
-   "ts": "Wed, 16 Dec 2026 11:06:40 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Why Eurasia Group’s Ian Bremmer is telling CEOs: ‘You do not want to be a regular at Mar-a-Lago’ - Fortune",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaGUyZnc4NXJyalN6V2FpLXIxZnRFNFBURVNaX0ZTUkdhQ0oyWnR4QXVDOFNvRGlmajZ2Z1pTNU9VVUQ1Ul9Cd0tZMTNoZEVaWm8yQnBiWW1LR1ZZdm1JdUs3TFBVb0paeUtJSVpzaWlEM0pwWVlXUDBVeWN1WHlDSm5QV1RMckZuZWNCMXJxYw?oc=5",
-   "ts": "Wed, 16 Dec 2026 11:53:00 GMT"
   },
   {
    "src": "gnews",
@@ -443,9 +443,9 @@
   },
   {
    "src": "gnews",
-   "title": "The U.S.-China Board of Trade: A Legal Explainer - Lawfare",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjE5b05IRFJqdXBzblZMSTNGYk9iV1VwbVBoWThyeGFzRUZLeU9DLUtqMjRWRWU5MHYzeXV3a1V1R0otRVB3cTV0MHZyRHJ2X0E0WFFpSmxSbE5ocldja0h1TWEtTEFCdGlibGxlLURRNHpOMWdSZ3dMRVQ4bHBkVHh0V3RDRm5yUlNGdUpn?oc=5",
-   "ts": "Mon, 14 Dec 2026 19:07:26 GMT"
+   "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+   "ts": "Wed, 16 Dec 2026 22:56:01 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "China Fends Off Another Push to Curb Its Cheap Exports - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ3VweERUV2JHM3JvU1VDU2NvaXRBVFl6YVBHSGI3UFY0T3ZQUXhEZzExMlBBUUx0UXVONWRGTk16WVI0dzI2ZWxjalQzbnBXMFM1aEdhdV9XaEtEUmo0cC1xejc2M1BmdTRleGt2ZWhCYkhLanpNMWoxbTJ3ZUlGNDFtWVFZakE?oc=5",
-   "ts": "Wed, 16 Dec 2026 14:37:20 GMT"
+   "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX041TkdpSHlpdExTWVVBM3BYN3k4Qlh4SEVkTUJuLW5aLUQ0TDFmdm9WZFZsclFoaW81Q3RxbkhVQzU5dkJ6Y3IxeGxMLWI5N05fZVpMRlBrWXl3cURGS0VJWmthWUFBaUQ4cUlhN2RtUmlUYVBWd2tKemk0U2tMR0hpSHJLT29HNkhDSHJBeDJKd3NETnZYVGlSZDBEMkJKdHkwUGpISGI4UQ?oc=5",
+   "ts": "Tue, 15 Dec 2026 05:18:00 GMT"
   }
  ]
 }

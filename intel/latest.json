@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-16T07:00:49Z",
+ "ts": "2026-12-16T07:15:47Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -400,9 +401,15 @@
   },
   {
    "src": "gnews",
-   "title": "China has been prepping for a full-blown trade war with the US, says Economist Andy Xie - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcWtPSURpZGp5Y0hOand4S1dBYVFZeVJLRWdxSVF6MjNMVUxGNHFrZWk0YWJxU2ZlMG9FQVpFRWRUYmFPVHoyTU1zSDlWQ09CY21pMnh5S0diQXNpY2xpcHpEd0l5clJ3OU4wTnU3UFBnRjhlUlBKMGFVaUtFZzdxd1ppaV8xZkcta3RSM0lQR2xGVk5LYURISW8telpKNzRSU3JhTWFCVEY3QQ?oc=5",
-   "ts": "Wed, 16 Dec 2026 03:12:22 GMT"
+   "title": "G20 summit ends in Doral as Trump addresses Cuba, China and Ukraine - NBC 6 South Florida",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMm8waTA4SVlCNVVhd3NFNEZsNmNIN2x1NThId1dyU1ZWOFk0dVRIa1lLekl5bTNOcUppODdwbWhTLTZyNW11XzNxbGUtckxDaXN5VXNyVkI0QnRSU3ZkTnJiTVpSNGlFUzFtbTc5Z3ZkSjR3VVU5UGJLa1hlNk9nUkNIbElmckZCQnJreDMwbW9LOS1ock9wb2gtbUtYYnRpMlVidnBZMEhKdzRnMng5U9IBuAFBVV95cUxOdGI1bXJmellfa1lIQ183WVJBdkJVUUlna2Y2YVVVWkZxR0NmV1RkUTd3YjFGQUk1RGRaYnhZdG5GQVBBUVVQdGhnbHU4amxTeEdPRG9FRFYzUWtPU1NaNjhlSmJPeEdYUTlOVy1UTE12elNHRUtwX2FnNERPZmhiWDJpRGFROWFxamVGYzlQd0dNLW5SR0ZSdTFYV0tlOVhQRWU2UGhOajNNQnpSQ1pDQ2xTR2lsN093?oc=5",
+   "ts": "Wed, 16 Dec 2026 03:48:53 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "As Trump and Xi Draw Closer, the U.S. and China Are Drifting Farther Apart - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUzdPRDBuTDFsQWtLeVp3WmZGYXNtSFhzaUdVU2VQb0JuQkoxbGFid3FJRVNfNlRrMEJKV3pDYmxJalhyWXpSR1BnVGYwZWhLZjBFUjQyZm9vWUJJRFd1c3VFM3NBczdhUUNqLVdqRFh1LTlJT1lSN3dZVV9mUmNzNWl4eVpLbWRoaTJVRWhYOGNEak5FdXQ3Y0g0Wk5YT1hkdnEtYjJQTU94cmE0cHVGbS1Icw?oc=5",
+   "ts": "Wed, 16 Dec 2026 06:49:00 GMT"
   },
   {
    "src": "gnews",
@@ -412,27 +419,15 @@
   },
   {
    "src": "gnews",
-   "title": "Fact Check Team: US-China trade truce, who has leverage and who's paying the price? - WBMA",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbExlQm16U1l6Y2lNNHZVbTFIVjcwSTlxNWpzVXBuVnk5akxaeFkxNTRWLVp4Qk5sbGRyM3c2dVRFYkdnVjhZOVJoRS15WkpKeEVzbGNqeFRjWVc0UjFmak9VNmhUSG5ieVIxVUhmZExiSm03OEloSWNVRTlGZnpzWGRpSk8wLV82SktNTzF5VERYc0l6VlZBWU9SSHdGdEkzZ3FWRUN5b01CTkQxUDlybXd6NzRmb3J3MTNFYVc3cmxycnFvbHkzaXpNWENzNGZrNktZYlFCTjdpLU0?oc=5",
-   "ts": "Tue, 15 Dec 2026 23:33:07 GMT"
+   "title": "China has been prepping for a full-blown trade war with the US, says Economist Andy Xie - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcWtPSURpZGp5Y0hOand4S1dBYVFZeVJLRWdxSVF6MjNMVUxGNHFrZWk0YWJxU2ZlMG9FQVpFRWRUYmFPVHoyTU1zSDlWQ09CY21pMnh5S0diQXNpY2xpcHpEd0l5clJ3OU4wTnU3UFBnRjhlUlBKMGFVaUtFZzdxd1ppaV8xZkcta3RSM0lQR2xGVk5LYURISW8telpKNzRSU3JhTWFCVEY3QQ?oc=5",
+   "ts": "Wed, 16 Dec 2026 03:12:22 GMT"
   },
   {
    "src": "gnews",
-   "title": "G20 summit ends in Doral as Trump addresses Cuba, China and Ukraine - NBC 6 South Florida",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMm8waTA4SVlCNVVhd3NFNEZsNmNIN2x1NThId1dyU1ZWOFk0dVRIa1lLekl5bTNOcUppODdwbWhTLTZyNW11XzNxbGUtckxDaXN5VXNyVkI0QnRSU3ZkTnJiTVpSNGlFUzFtbTc5Z3ZkSjR3VVU5UGJLa1hlNk9nUkNIbElmckZCQnJreDMwbW9LOS1ock9wb2gtbUtYYnRpMlVidnBZMEhKdzRnMng5U9IBuAFBVV95cUxOdGI1bXJmellfa1lIQ183WVJBdkJVUUlna2Y2YVVVWkZxR0NmV1RkUTd3YjFGQUk1RGRaYnhZdG5GQVBBUVVQdGhnbHU4amxTeEdPRG9FRFYzUWtPU1NaNjhlSmJPeEdYUTlOVy1UTE12elNHRUtwX2FnNERPZmhiWDJpRGFROWFxamVGYzlQd0dNLW5SR0ZSdTFYV0tlOVhQRWU2UGhOajNNQnpSQ1pDQ2xTR2lsN093?oc=5",
-   "ts": "Wed, 16 Dec 2026 03:48:53 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump’s Trade Truce With India Brings Relief, But New Doubts (1) - Bloomberg Law News",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQUZkRlBzcUhXaXU0XzlTSnhzOHR2c2lWTnZFQ0xtdzR0dWhBenc4WG1vanQyNlRHVTJ4TDNJS0ctb2w5TGVQZy1WYlhfdWhZY0Zna1ZFQW11TXVWaW9nNXpDeDdieDMyczVMNHNRUDdUQ1MtRk94eUJjdlV3VGwxLXQ4WGhPS3B6Vk0tS2N1R0V3eHRyZ2pGcVIta1V3R1h2bVZIdTYycUtWb3BQcTkw?oc=5",
-   "ts": "Wed, 16 Dec 2026 02:50:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Fact Check Team: US-China trade truce, who has leverage and who's paying the price? - WKEF",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcmtELUpZT3puLTMxMVlvckZYRWZQOWxsc2NWQVo5bXBibFRyQXhxZEJZd1ZxZ2FOdGhoSVdLM1hERS1PaTh1MXh2R2lrU0p1cktnUzIySDhMV3g1aHZWYkstYm91dHZhUzlHVHc3SGVLR2VtVlNxZU5PcjJISktPMG8yUEZqaUdLd0c3OUhjS0NuRjh1b1BVZjJFazI5Z0Q5cnE0UXlUR2lxOWtZLXNQdkUxYlF0bmdEdEdsYnVJVDZTM0RZVHFwV1pFaVY4SnZ6SEFLVnNQaFhiMWxFUEpLcHFB?oc=5",
-   "ts": "Tue, 15 Dec 2026 19:59:30 GMT"
+   "title": "China enters 2027 with upper hand as US trade tensions rumble on - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHdFVG9ram1mLVBaOVQ2b1RBd2g4YkRLSFR6VzhNMklHU1gzSXBneVl3Q19jWS1ISUFnSXNfTzFqWG1iME9yS0h4WDBYZUVLYVhIbHFzTmhrei0xX0VSWjdVV1M4NHNNcy1EUVM1a0FTUm8tSDBKZWExSGdmU3B4M3NUM3FsQkJjRVNQME56NzVUc0JsZUp4QlMzbGNHd1dVV3ZZYy11NXFFdw?oc=5",
+   "ts": "Wed, 16 Dec 2026 06:36:58 GMT"
   },
   {
    "src": "gnews",
@@ -442,141 +437,27 @@
   },
   {
    "src": "gnews",
-   "title": "The U.S. Has the Chips but China Controls the Robots - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeEZ5ZzhMYWxPckdjSXF0dmRxYzZoUWxBZjI3LWc5NXVNT3lRZ1R2QXZ2LVN4U1U1bmh3M2ptczRmUHBOS21KbDhuQXlpcDZScHZQNV9YLTJiREVWMWJFLVJFdW4wYzRZUGxFT1JTUnpleUlPazZxVGtHZlctWmt0VHc1UWdzbUE?oc=5",
-   "ts": "Tue, 15 Dec 2026 15:21:47 GMT"
+   "title": "Trump’s Trade Truce With India Brings Relief, But New Doubts - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0twVEk2aTdyYnI4V3lSTEpyY1VBcGtfY3dYaXJCNmJRVTQ4dE9Tdk4wOTJ0NlVvMzVDZTUzTXpyZEUtSWhrd25GR1d3eVA3MHJUSEFvME5kZnNWS181aDROYVJ0bG5XTEQ1SEhYYVRQZ0tnUVQ3ZjBRY2Q5cmQxWFlmbDJ0bnRyRFNYWVJHNFRnOGpIV0Vlc2xmbmNTM0FOQTJUVU9jQk1Sa09vVm1z?oc=5",
+   "ts": "Wed, 16 Dec 2026 02:50:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "‘Containment dressed up as deal-making’: Trump, Xi set for 4th meet of 2026 - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWi1jTHVybHVyazdPa25zYUV4TXFud1FveVlzTjM0ZFl5SVVJcUdsdUthYzBkdlJHVko2dFlHTzlCSlBpeDB3WHI5THZpMm91NGxNYlBDWXN0SmVLU0JMczV5RFVXcTNmeU1aN0RNRTlLNlFTNEZqeW5CX21Wd0xreGRjYTF3RHI2aXhzZHpteHU3M1Vka1dTeHA4UGRPVTVtNjZpYmxhdDRCaG56bU9KVU1oVdIBuAFBVV95cUxOdWpmS1UyZUwxOUxSWHhsSnlXYWJuUjRocHJZTWFKeVFWWlVXU3NfdkJ2dEVUN0N6UGxEbUg3WTBTME1JRzVHWWFRNVE3RUdOZzJYemxmb2hBdGFBRWwydEcyNWhyYWJOSGxoeTdBT3llSE5PbVhLSnBTRzRUTk5jSVZOZW9YWlhVcXd0T1hCQU1NVEhLSTBXb01Qc3BRSEM5bGZvNURKdVhqWmg3UkwxZXFNRl8tdS1B?oc=5",
-   "ts": "Tue, 15 Dec 2026 11:53:06 GMT"
+   "title": "Fact Check Team: US-China trade truce, who has leverage and who's paying the price? - WBMA",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbExlQm16U1l6Y2lNNHZVbTFIVjcwSTlxNWpzVXBuVnk5akxaeFkxNTRWLVp4Qk5sbGRyM3c2dVRFYkdnVjhZOVJoRS15WkpKeEVzbGNqeFRjWVc0UjFmak9VNmhUSG5ieVIxVUhmZExiSm03OEloSWNVRTlGZnpzWGRpSk8wLV82SktNTzF5VERYc0l6VlZBWU9SSHdGdEkzZ3FWRUN5b01CTkQxUDlybXd6NzRmb3J3MTNFYVc3cmxycnFvbHkzaXpNWENzNGZrNktZYlFCTjdpLU0?oc=5",
+   "ts": "Tue, 15 Dec 2026 23:33:07 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump’s Trade Truce With India Brings Relief, But New Doubts (1) - Bloomberg Law News",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQUZkRlBzcUhXaXU0XzlTSnhzOHR2c2lWTnZFQ0xtdzR0dWhBenc4WG1vanQyNlRHVTJ4TDNJS0ctb2w5TGVQZy1WYlhfdWhZY0Zna1ZFQW11TXVWaW9nNXpDeDdieDMyczVMNHNRUDdUQ1MtRk94eUJjdlV3VGwxLXQ4WGhPS3B6Vk0tS2N1R0V3eHRyZ2pGcVIta1V3R1h2bVZIdTYycUtWb3BQcTkw?oc=5",
+   "ts": "Wed, 16 Dec 2026 02:50:00 GMT"
   },
   {
    "src": "gnews",
    "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear - WSJ",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX041TkdpSHlpdExTWVVBM3BYN3k4Qlh4SEVkTUJuLW5aLUQ0TDFmdm9WZFZsclFoaW81Q3RxbkhVQzU5dkJ6Y3IxeGxMLWI5N05fZVpMRlBrWXl3cURGS0VJWmthWUFBaUQ4cUlhN2RtUmlUYVBWd2tKemk0U2tMR0hpSHJLT29HNkhDSHJBeDJKd3NETnZYVGlSZDBEMkJKdHkwUGpISGI4UQ?oc=5",
    "ts": "Tue, 15 Dec 2026 05:18:00 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "Трамп поблагодарил Россию и Украину за перемирие на католическое Рождество",
-   "url": "https://www.m24.ru/news/16122026/976347",
-   "ts": "20261216T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "False testimony , fabricated records : US judges call out ICE for pattern of deception – Winnipeg Free Press",
-   "url": "https://www.winnipegfreepress.com/world/2026/12/16/false-testimony-fabricated-records-us-judges-call-out-ice-for-pattern-of-deception",
-   "ts": "20261216T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "कालीगण्डकी करिडोरः महभिर र भिरकाटेमा सडक विस्तार र ढलान | Nepal first 24 - hour updated news portal",
-   "url": "https://www.ratopati.com/story/612041/kaligandaki-corridor-road-expansion-and-slope-improvement-at-mahabhir-and-bhirkate",
-   "ts": "20261216T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "习近平出席美国总统特朗普举行的晚宴",
-   "url": "https://news.sina.com.cn/c/xl/2026-12-16/doc-inkehyst9242283.shtml",
-   "ts": "20261216T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "凝聚合作共识 推动互利共赢 习近平主席重要讲话为二十国集团促进全球增长指引方向 _ 广州日报大洋网",
-   "url": "https://news.dayoo.com/china/202612/16/139997_55034323.htm",
-   "ts": "20261216T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Lawmakers & family sound alarm on kratom in first hearing on so - called  gas station drug  ",
-   "url": "https://foxreno.com/news/nation-world/lawmakers-family-sound-alarm-on-kratom-in-first-hearing-on-so-called-gas-station-drug-senate",
-   "ts": "20261216T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Zelenskiy says he would be willing to step down if Russia ends the war",
-   "url": "https://www.thehindubusinessline.com/news/world/zelenskiy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/article71820846.ece",
-   "ts": "20261216T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "జనవరిలోనే ఫెడ్ చివరి వడ్డీ రేటు పెంపు గోల్డ్‌మన్ శాక్స్ అంచనా మార్పు",
-   "url": "https://www.suryaa.com/telugu-news/business/janavarilone-phed-chivari-vaddee-retu-pempu-goldman-shaaks-amchanaa-maarpu",
-   "ts": "20261216T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Board Of Peace Says Gaza Plan Was Agreed To Under Netanyahu , As Likud Blames Eisenkot Govt | LIVE BLOG",
-   "url": "https://www.i24news.tv/en/news/international/artc-board-of-peace-says-gaza-plan-was-agreed-to-under-netanyahu-as-likud-blames-eisenkot-gov-t-live-blog",
-   "ts": "20261216T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ఎన్విడియా సీఈవో జెన్సన్ హువాంగ్‌పై కొత్త వివాదం విదేశీయులతో సంబంధాలపై అంగీకారం",
-   "url": "https://www.suryaa.com/telugu-news/business/envidiyaa-seeeevo-jensan-huvamgpai-kotta-vivaadm-videsheeyulato-smbmdhaalapai-amgeekaarm",
-   "ts": "20261216T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "G20 : Ο Τραμπ επενδύει στον διάλογο με Πούτιν και Σι",
-   "url": "https://www.cna.org.cy/international/article/11363161/g20-o-trab-ependyei-ston-dialogo-me-poytin-kai-si",
-   "ts": "20261216T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "G20 sees need for",
-   "url": "http://www.floridastatesman.com/news/279506294/g20-sees-need-for-faster-and-more-predictable-debt-treatments-condemns-terrorism-in-doral-declaration",
-   "ts": "20261216T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "习近平出席美国总统特朗普举行的晚宴",
-   "url": "http://news.cyol.com/gb/news/articles/2026-12/16/content_qbWKZAIZbg.html",
-   "ts": "20261216T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "习近平出席美国总统特朗普举行的晚宴 _ 广州日报大洋网",
-   "url": "https://news.dayoo.com/china/202612/16/139997_55034324.htm",
-   "ts": "20261216T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "习近平出席美国总统特朗普举行的晚宴",
-   "url": "https://www.163.com/news/article/LE97U9U30001899O.html",
-   "ts": "20261216T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Dwa dni na imprezie u Trumpa . Co Polska wywiozła z G20 w Miami",
-   "url": "https://wiadomosci.wp.pl/dwa-dni-na-imprezie-u-trumpa-co-polska-wywiozla-z-g20-w-miami-7362132527876128a",
-   "ts": "20261216T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "立足百年变局推进高水平对外开放",
-   "url": "https://www.qstheory.cn/20261216/9af3464b5a4f4923b034ad19f721b160/c.html",
-   "ts": "20261216T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  India cherishes longstanding friendship with Mexico : PM Modi after meeting Mexican Prez Sheinbaum",
-   "url": "http://www.mexicostar.com/news/279506603/india-cherishes-longstanding-friendship-with-mexico-pm-modi-after-meeting-mexican-prez-sheinbaum",
-   "ts": "20261216T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "AP News in Brief at 12 : 04 a . m . EST – Winnipeg Free Press",
-   "url": "https://www.winnipegfreepress.com/world/2026/12/16/ap-news-in-brief-at-1204-a-m-est-532",
-   "ts": "20261216T053000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  India cherishes longstanding friendship with Mexico : PM Modi after meeting Mexican Prez Sheinbaum",
-   "url": "http://www.floridastatesman.com/news/279506603/india-cherishes-longstanding-friendship-with-mexico-pm-modi-after-meeting-mexican-prez-sheinbaum",
-   "ts": "20261216T053000Z"
   }
  ]
 }

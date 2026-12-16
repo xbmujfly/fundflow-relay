@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-16T06:15:49Z",
+ "ts": "2026-12-16T06:30:55Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -383,12 +383,6 @@
   },
   {
    "src": "gnews",
-   "title": "Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMHp2cFExZklxc0FTSmNnOTZaRnExX0swTVJYaGpualpIUHRWNlRBbjB4RGw0TjdEMWVkSzByUl9wczJyck5HQWFGbDNrUlZqSzE1X3BodEo5d1ZOd0RMMGNCRzY5bS1jNm1xdWFJNjV0Q014VlZ2OGlxNVJqQVhHbXFzbDNhcHE1dU1PMndXcFVOTzU0?oc=5",
-   "ts": "Tue, 15 Dec 2026 08:45:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump trade chief denies administration went soft on chips to maintain China truce - Politico",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMW1EU2hkQWtlNnREUndEVVhibmd0SGo1ZnpYUXNkTU5UY19RbkE3a196VTdoZXdobEpUQ1pQY01qckkxanVGX3VkV2tnZ2FZUHdLRzJlbXpxWWdldzd0a1dBUDlMamJzQWNFa2M3WTAwcWdlVHVVVk9GeVgzOThvZWFVUHZaWEFhNFFHZjlocDNNdkg5RWNYWDVnbUNjUU9LNGU4VkszVHJvUHRaSldRemd2bTBKTGtBdkFfaEdJY1BoLWNDaVNIVU5ScGhFVHgweTZn?oc=5",
    "ts": "Sun, 13 Dec 2026 17:43:00 GMT"
@@ -407,21 +401,27 @@
   },
   {
    "src": "gnews",
-   "title": "Fact Check Team: US-China trade truce, who has leverage and who's paying the price? - WBMA",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUVU4QWZoZWNkMHhYalUzUEVCbkJvVWNDZXZxVmdodlUwejVUbl9SY2R1SHJreS1raktlbERubmVnczhyclU0WVpZbG9pd1VDWWtiVGZTbkozZHozbldzaVdrQUxiTmRKYUFITk82RWM2M1hqMmNDalFUbTRPSE9NdFcwQWVFWC10MjFJVEhtSWotMFF6ZTZXOC10UnR1dXo5TEIyaW1jS2tVQ09pTWdZZFhHRFpDNW9FNXdIWXBOaE16U0d3aDFOZksycHlVVlpkMWNJMzE1Mm5PS09xVDdsS0JXbENsRm41Q0FhWUZab2xnb1I1NkRjQQ?oc=5",
-   "ts": "Wed, 16 Dec 2026 04:03:29 GMT"
+   "title": "Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMHp2cFExZklxc0FTSmNnOTZaRnExX0swTVJYaGpualpIUHRWNlRBbjB4RGw0TjdEMWVkSzByUl9wczJyck5HQWFGbDNrUlZqSzE1X3BodEo5d1ZOd0RMMGNCRzY5bS1jNm1xdWFJNjV0Q014VlZ2OGlxNVJqQVhHbXFzbDNhcHE1dU1PMndXcFVOTzU0?oc=5",
+   "ts": "Mon, 14 Dec 2026 23:50:02 GMT"
   },
   {
    "src": "gnews",
-   "title": "G20 summit ends in Doral as Trump addresses Cuba, China and Ukraine - NBC 6 South Florida",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMm8waTA4SVlCNVVhd3NFNEZsNmNIN2x1NThId1dyU1ZWOFk0dVRIa1lLekl5bTNOcUppODdwbWhTLTZyNW11XzNxbGUtckxDaXN5VXNyVkI0QnRSU3ZkTnJiTVpSNGlFUzFtbTc5Z3ZkSjR3VVU5UGJLa1hlNk9nUkNIbElmckZCQnJreDMwbW9LOS1ock9wb2gtbUtYYnRpMlVidnBZMEhKdzRnMng5U9IBuAFBVV95cUxOdGI1bXJmellfa1lIQ183WVJBdkJVUUlna2Y2YVVVWkZxR0NmV1RkUTd3YjFGQUk1RGRaYnhZdG5GQVBBUVVQdGhnbHU4amxTeEdPRG9FRFYzUWtPU1NaNjhlSmJPeEdYUTlOVy1UTE12elNHRUtwX2FnNERPZmhiWDJpRGFROWFxamVGYzlQd0dNLW5SR0ZSdTFYV0tlOVhQRWU2UGhOajNNQnpSQ1pDQ2xTR2lsN093?oc=5",
-   "ts": "Wed, 16 Dec 2026 03:48:53 GMT"
+   "title": "Fact Check Team: US-China trade truce, who has leverage and who's paying the price? - WBMA",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbExlQm16U1l6Y2lNNHZVbTFIVjcwSTlxNWpzVXBuVnk5akxaeFkxNTRWLVp4Qk5sbGRyM3c2dVRFYkdnVjhZOVJoRS15WkpKeEVzbGNqeFRjWVc0UjFmak9VNmhUSG5ieVIxVUhmZExiSm03OEloSWNVRTlGZnpzWGRpSk8wLV82SktNTzF5VERYc0l6VlZBWU9SSHdGdEkzZ3FWRUN5b01CTkQxUDlybXd6NzRmb3J3MTNFYVc3cmxycnFvbHkzaXpNWENzNGZrNktZYlFCTjdpLU0?oc=5",
+   "ts": "Tue, 15 Dec 2026 23:33:07 GMT"
   },
   {
    "src": "gnews",
    "title": "Trump announces trade deal with Vietnam after Hanoi approves Trump Tower project - MS NOW",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdnRSUGIwdWVNQjRaWm05R3RpZGpqTUgzZlFhVVJlXzFvdENMYmdMaVFFZjRFWDM3aDYxeUZiNDRIZk9tQUxOWUU3S1FZVjZlbFNDTFBJSFNrUlR1SU1ncjZSMmZ5Wk5Cck9LRkVDNmRNSFN2VkxBdnA1d1U1X2t3OU9CMG1RNXBKaFVMalhsb1J2QzZoNnpKbllHRFp2V00?oc=5",
    "ts": "Tue, 15 Dec 2026 18:24:19 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "G20 summit ends in Doral as Trump addresses Cuba, China and Ukraine - NBC 6 South Florida",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMm8waTA4SVlCNVVhd3NFNEZsNmNIN2x1NThId1dyU1ZWOFk0dVRIa1lLekl5bTNOcUppODdwbWhTLTZyNW11XzNxbGUtckxDaXN5VXNyVkI0QnRSU3ZkTnJiTVpSNGlFUzFtbTc5Z3ZkSjR3VVU5UGJLa1hlNk9nUkNIbElmckZCQnJreDMwbW9LOS1ock9wb2gtbUtYYnRpMlVidnBZMEhKdzRnMng5U9IBuAFBVV95cUxOdGI1bXJmellfa1lIQ183WVJBdkJVUUlna2Y2YVVVWkZxR0NmV1RkUTd3YjFGQUk1RGRaYnhZdG5GQVBBUVVQdGhnbHU4amxTeEdPRG9FRFYzUWtPU1NaNjhlSmJPeEdYUTlOVy1UTE12elNHRUtwX2FnNERPZmhiWDJpRGFROWFxamVGYzlQd0dNLW5SR0ZSdTFYV0tlOVhQRWU2UGhOajNNQnpSQ1pDQ2xTR2lsN093?oc=5",
+   "ts": "Wed, 16 Dec 2026 03:48:53 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump touts trade deals with India, Vietnam - The Hill",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQWVseVVVajVjWHdGYzNEUkpYelNjOU9BN0lPd0tDSDlsSFpfdEhRbVFYM3laeUxld2NmbnlndjNGWjJlcDUwc2Z4VHNkZXVoczJGUUZGbzh5cDNIdFZYaHYzLXlVQXd4ckF5V05jVHhkUUtVZ2xpYU5KcGlFNEJvbGd5R0NpUUhsSDJ5VlVDYVZHUktxZ2thZGw1aUpyUWNTTFHSAacBQVVfeXFMTm5PR1prcXdHVS1tTk5mUWpMLUhaekFhTlI3MnRDSmNmZGxKdFJDMDFyYjFmUW1UR1p4NDQ3MWkxbklGUnQ4azN3VVZuOThFQzJ1cnIwVmxUTmJmWHo1WTd0RDFxY2Vpdm1wZU94T2dWX215N0pGZmFSRHNlNkJ5N0U3anZTZWJNZXp4cklmZVJCeXVtMHhUVFJWejNYOTBiV3k3ZFBadzg?oc=5",
-   "ts": "Tue, 15 Dec 2026 22:27:00 GMT"
+   "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX041TkdpSHlpdExTWVVBM3BYN3k4Qlh4SEVkTUJuLW5aLUQ0TDFmdm9WZFZsclFoaW81Q3RxbkhVQzU5dkJ6Y3IxeGxMLWI5N05fZVpMRlBrWXl3cURGS0VJWmthWUFBaUQ4cUlhN2RtUmlUYVBWd2tKemk0U2tMR0hpSHJLT29HNkhDSHJBeDJKd3NETnZYVGlSZDBEMkJKdHkwUGpISGI4UQ?oc=5",
+   "ts": "Tue, 15 Dec 2026 05:18:00 GMT"
   }
  ]
 }

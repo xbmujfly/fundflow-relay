@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-16T02:01:03Z",
+ "ts": "2026-12-16T02:15:56Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -382,9 +383,9 @@
   },
   {
    "src": "gnews",
-   "title": "Fact Check Team: US-China trade truce, who has leverage and who's paying the price? - WKEF",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcmtELUpZT3puLTMxMVlvckZYRWZQOWxsc2NWQVo5bXBibFRyQXhxZEJZd1ZxZ2FOdGhoSVdLM1hERS1PaTh1MXh2R2lrU0p1cktnUzIySDhMV3g1aHZWYkstYm91dHZhUzlHVHc3SGVLR2VtVlNxZU5PcjJISktPMG8yUEZqaUdLd0c3OUhjS0NuRjh1b1BVZjJFazI5Z0Q5cnE0UXlUR2lxOWtZLXNQdkUxYlF0bmdEdEdsYnVJVDZTM0RZVHFwV1pFaVY4SnZ6SEFLVnNQaFhiMWxFUEpLcHFB?oc=5",
-   "ts": "Tue, 15 Dec 2026 19:59:30 GMT"
+   "title": "US, India sign trade deal on G20 summit sidelines - AFP.com",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KTnhyaXA5NTdUanpONldaQml3R3dld0FURkdGcXYyVkFjcVVzQncxZW9UVDBCbFFWcTdSemhfSlgzbTdmZ0hxX0h3WHZPV0UxUExzUHJpOFFVQmtMNmlELXVjX3E1WC1xeVh5LUJYUVNIZXpBSTd3?oc=5",
+   "ts": "Tue, 15 Dec 2026 11:06:30 GMT"
   },
   {
    "src": "gnews",
@@ -394,15 +395,9 @@
   },
   {
    "src": "gnews",
-   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
-   "ts": "Mon, 14 Dec 2026 16:01:57 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump holds news conference at G20 Summit | LIVE - ABC7 New York",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYVh4bk9VY2NDa0dSTHhaeW9LLVdUOVdBcVVMdFVkWENVdmZYem1nVjhrUkZUYnFKeG54RW5JWWJmYUx2T0VGUXhieldWQWQzYm83anpzZzNDTmJ6dnRmTVZhNklQQm5EUFJmcFhGN1lRSVFpUFAzc1NVY3ktS3dsZG5pOXBPblNQR2lsUFZQcHlHMmZp?oc=5",
-   "ts": "Tue, 15 Dec 2026 21:58:09 GMT"
+   "title": "Fact Check Team: US-China trade truce, who has leverage and who's paying the price? - WKEF",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcmtELUpZT3puLTMxMVlvckZYRWZQOWxsc2NWQVo5bXBibFRyQXhxZEJZd1ZxZ2FOdGhoSVdLM1hERS1PaTh1MXh2R2lrU0p1cktnUzIySDhMV3g1aHZWYkstYm91dHZhUzlHVHc3SGVLR2VtVlNxZU5PcjJISktPMG8yUEZqaUdLd0c3OUhjS0NuRjh1b1BVZjJFazI5Z0Q5cnE0UXlUR2lxOWtZLXNQdkUxYlF0bmdEdEdsYnVJVDZTM0RZVHFwV1pFaVY4SnZ6SEFLVnNQaFhiMWxFUEpLcHFB?oc=5",
+   "ts": "Tue, 15 Dec 2026 19:59:30 GMT"
   },
   {
    "src": "gnews",
@@ -412,33 +407,15 @@
   },
   {
    "src": "gnews",
+   "title": "Trump holds news conference at G20 Summit | LIVE - ABC7 New York",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYVh4bk9VY2NDa0dSTHhaeW9LLVdUOVdBcVVMdFVkWENVdmZYem1nVjhrUkZUYnFKeG54RW5JWWJmYUx2T0VGUXhieldWQWQzYm83anpzZzNDTmJ6dnRmTVZhNklQQm5EUFJmcFhGN1lRSVFpUFAzc1NVY3ktS3dsZG5pOXBPblNQR2lsUFZQcHlHMmZp?oc=5",
+   "ts": "Tue, 15 Dec 2026 21:58:09 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump touts trade deals with India, Vietnam - The Hill",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQWVseVVVajVjWHdGYzNEUkpYelNjOU9BN0lPd0tDSDlsSFpfdEhRbVFYM3laeUxld2NmbnlndjNGWjJlcDUwc2Z4VHNkZXVoczJGUUZGbzh5cDNIdFZYaHYzLXlVQXd4ckF5V05jVHhkUUtVZ2xpYU5KcGlFNEJvbGd5R0NpUUhsSDJ5VlVDYVZHUktxZ2thZGw1aUpyUWNTTFHSAacBQVVfeXFMTm5PR1prcXdHVS1tTk5mUWpMLUhaekFhTlI3MnRDSmNmZGxKdFJDMDFyYjFmUW1UR1p4NDQ3MWkxbklGUnQ4azN3VVZuOThFQzJ1cnIwVmxUTmJmWHo1WTd0RDFxY2Vpdm1wZU94T2dWX215N0pGZmFSRHNlNkJ5N0U3anZTZWJNZXp4cklmZVJCeXVtMHhUVFJWejNYOTBiV3k3ZFBadzg?oc=5",
    "ts": "Tue, 15 Dec 2026 22:27:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Opinion | The West’s WTO Trade Gamble With China - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zcE16VUlka3FKaTBSenZLRG96UDVjc0h5dmlWN0VSNEVDRUdsRGhybGZ6SEpqd1pFczZLN3pHUTVSRHVnUjlmS0licmw1Yjl5WGVPMTVncWVaN2tDTDBoVm9COGRBUHAwMm9PajU3bzlON1ZkWHlsU1djTWZ6d0E?oc=5",
-   "ts": "Tue, 15 Dec 2026 18:26:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "At some point the shadow boxing on trade between Brussels and China will have to end - EUobserver",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUXg5T2QxalY3U2t2WDV5TEVuTVVXaTZWRnlXcVBvaEpVNnB5V2Uzb3YtNG9DVERxN2VGNVBKelpVU3R2U0hROExFZWsxWmdodldzb2FTUXpvTWpqYXdtMk9fbFNaN1FMXzdGa1U4YTBUT0R4U19tRmdHZVBkMjdGeXV1Z3g1Y1R0VHlmRXNGbVhJbkp0bVlBSXhtdE4yU3VRcjVr?oc=5",
-   "ts": "Tue, 15 Dec 2026 19:00:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "The U.S. Has the Chips but China Controls the Robots - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeEZ5ZzhMYWxPckdjSXF0dmRxYzZoUWxBZjI3LWc5NXVNT3lRZ1R2QXZ2LVN4U1U1bmh3M2ptczRmUHBOS21KbDhuQXlpcDZScHZQNV9YLTJiREVWMWJFLVJFdW4wYzRZUGxFT1JTUnpleUlPazZxVGtHZlctWmt0VHc1UWdzbUE?oc=5",
-   "ts": "Tue, 15 Dec 2026 23:47:53 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "India, US agree to trade deal, targeting $500 billion in trade by 2030 - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
-   "ts": "Tue, 15 Dec 2026 14:19:40 GMT"
   },
   {
    "src": "gnews",
@@ -448,135 +425,39 @@
   },
   {
    "src": "gnews",
+   "title": "Opinion | The West’s WTO Trade Gamble With China - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zcE16VUlka3FKaTBSenZLRG96UDVjc0h5dmlWN0VSNEVDRUdsRGhybGZ6SEpqd1pFczZLN3pHUTVSRHVnUjlmS0licmw1Yjl5WGVPMTVncWVaN2tDTDBoVm9COGRBUHAwMm9PajU3bzlON1ZkWHlsU1djTWZ6d0E?oc=5",
+   "ts": "Tue, 15 Dec 2026 18:26:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Watch Trump’s G20 Takeaways: China, Trade and Ukraine - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVWlUb3FQOW5tOHlobXBJVnhCUXhLV2FZSkI4bS1nZV94NUViU2tlV19xMXVOd1dFWHctX0Y0T2UtSFBrc2QzQ1pfTS0yMDZkaG9mRjZLODBGdjZISEdhMko2NkV1M2VXckNaM215dUlvN25iOGp2ZmNsaWVIXzgtXzFPVkNqRkh1OGxIVnY2aXBBQ2ZwQm1FRGp1TWU4b1Q2VlE?oc=5",
+   "ts": "Wed, 16 Dec 2026 00:08:32 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "The U.S. Has the Chips but China Controls the Robots - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeEZ5ZzhMYWxPckdjSXF0dmRxYzZoUWxBZjI3LWc5NXVNT3lRZ1R2QXZ2LVN4U1U1bmh3M2ptczRmUHBOS21KbDhuQXlpcDZScHZQNV9YLTJiREVWMWJFLVJFdW4wYzRZUGxFT1JTUnpleUlPazZxVGtHZlctWmt0VHc1UWdzbUE?oc=5",
+   "ts": "Tue, 15 Dec 2026 23:47:53 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit - Reuters",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd3RibGlMTGc1UEpsbVJobDRrcWFjRWF5ZlBZdlV0aGdLcW5qc3RQUFJSMnVlWmdEaTZKelN6YUpqbFVDWmQ1VlY0ajNGbXpnbDF1TV85M0E1OVFGODRzc1dRS2c5YzI4VHI1a1NSVTJYeTlxVnJ1X1VqNThYdldKc0lGaURlUWFCV0xBT0k0V1ZfMXdvZFpFSw?oc=5",
    "ts": "Mon, 14 Dec 2026 19:19:28 GMT"
   },
   {
    "src": "gnews",
+   "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
+   "ts": "Mon, 14 Dec 2026 16:01:57 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear - WSJ",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX041TkdpSHlpdExTWVVBM3BYN3k4Qlh4SEVkTUJuLW5aLUQ0TDFmdm9WZFZsclFoaW81Q3RxbkhVQzU5dkJ6Y3IxeGxMLWI5N05fZVpMRlBrWXl3cURGS0VJWmthWUFBaUQ4cUlhN2RtUmlUYVBWd2tKemk0U2tMR0hpSHJLT29HNkhDSHJBeDJKd3NETnZYVGlSZDBEMkJKdHkwUGpISGI4UQ?oc=5",
    "ts": "Tue, 15 Dec 2026 05:18:00 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "50 years of Rush concerts in Vancouver",
-   "url": "https://theprovince.com/arts-life/50-years-of-rush-concerts-in-vancouver/wcm/8c1d6c5a-45c4-454b-aebb-ef88af1194d2",
-   "ts": "20261215T153000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "다카이치만 배우자가 같이 안왔네 … G20 남편 부재 이유는  뇌경색  등 건강문제",
-   "url": "https://www.munhwa.com:443/article/11638899",
-   "ts": "20261215T153000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "The next Congress inherits a looming Social Security crisis . And the clock is ticking",
-   "url": "https://www.nvdaily.com/associated_press_national/the-next-congress-inherits-a-looming-social-security-crisis-and-the-clock-is-ticking/article_b80db764-67d2-57c1-ba22-878701bf2326.html",
-   "ts": "20261215T153000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "До небезпечного інциденту зі ШІ можуть залишатися лічені тижні : прем  єр Великої Британії попередив про загрозу",
-   "url": "https://glavnoe.in.ua/news/do-nebezpechnoho-inczydentu-zi-shi-mozhut-zalyshatysya-licheni-tyzhni-premyer-velykoyi-brytaniyi-poperedyv-pro-zahrozu",
-   "ts": "20261215T153000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Ερντογάν : Τα  ευχαριστώ  στον Τραμπ και η σιωπή για F - 35 και S - 400",
-   "url": "https://www.news247.gr/kosmos/erntogan-ta-efxaristo-ston-trab-kai-i-siopi-gia-f-35-kai-s-400/",
-   "ts": "20261215T153000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-   "url": "https://www.wypr.org/2026-12-15/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-   "ts": "20261215T153000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump will press G20 leaders for more energy production , make AI pitch",
-   "url": "https://www.troyrecord.com/2026/12/15/trump-g20-summit-ai/",
-   "ts": "20261215T153000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Daily Mail назвала Лаврова самым опасным дипломатом в мире",
-   "url": "https://life.ru/p/daily-mail-nazvala-lavrova-samym-opasnym-diplomatom-v-mire",
-   "ts": "20261215T153000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Forbes оценил общее состояние восьми гостей ужина Трампа в $1 , 18 трлн",
-   "url": "https://www.infox.ru/news/251/395114-forbes-ocenil-obsee-sostoanie-vosmi-gostej-uzina-trampa-v-118-trln",
-   "ts": "20261215T153000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Конгрес США може обмежити Трампа в допомозі Україні",
-   "url": "https://www.newsukraine.com.ua/konhres-ssha-mozhe-obmezhyty-trampa-v-dopomozi-ukraini/",
-   "ts": "20261215T153000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Politico : делегации стран ЕС на G20 скрывались при виде российских журналистов",
-   "url": "https://russiatoday.ru/world/news/1723655-delegacii-es-g20-smi",
-   "ts": "20261215T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Ukraine and Russia to hold largest - ever prisoner swap",
-   "url": "https://www.bendigoadvertiser.com.au/story/9410051/ukraine-and-russia-to-hold-largest-ever-prisoner-swap/",
-   "ts": "20261215T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  No commitment , it an intention : Piyush Goyal says $500 bn US purchase plan is for India own good",
-   "url": "http://www.kenyastar.com/news/279504719/no-commitment-it-an-intention-piyush-goyal-says-500-bn-us-purchase-plan-is-for-india-own-good",
-   "ts": "20261215T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "India - US trade deal may boost exports , jobs in labour - intensive sectors : Experts",
-   "url": "https://ianslive.in/india-us-trade-deal-may-boost-exports-jobs-in-labour-intensive-sectors-experts--20261215154539",
-   "ts": "20261215T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "India , US Seal Interim Trade Pact ; Modi Calls It a New Chapter in Bilateral Ties – The Indian Awaaz",
-   "url": "https://theindianawaaz.com/india-us-seal-interim-trade-pact-modi-calls-it-a-new-chapter-in-bilateral-ties/",
-   "ts": "20261215T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "With hundreds of thousands of immigrant detainees , federal officials look to private prison industry",
-   "url": "https://isp.netscape.com:443/news/story/0001/20261215/7f8f3938406304a0e7f1d54678c2d092",
-   "ts": "20261215T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Ramkrishna Forgings shares hit fresh 52 - week high ; here the key trigger",
-   "url": "https://www.moneycontrol.com/news/business/markets/ramkrishna-forgings-shares-hit-fresh-52-week-high-here-s-the-key-trigger-14104549.html",
-   "ts": "20261215T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "India - US trade deal could open Rs 39 lakh crore market for MSMEs , Rs 20 lakh crore for farmers : Vaishnaw",
-   "url": "http://www.russiaherald.com/news/279504928/india-us-trade-deal-could-open-rs-39-lakh-crore-market-for-msmes-rs-20-lakh-crore-for-farmers-vaishnaw",
-   "ts": "20261215T114500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
-   "url": "https://bakersfieldnow.com/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
-   "ts": "20261215T043000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
-   "url": "https://cbs6albany.com/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
-   "ts": "20261215T043000Z"
   }
  ]
 }

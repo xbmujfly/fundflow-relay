@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T15:30:20Z",
+ "ts": "2026-12-17T15:45:27Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -365,9 +365,21 @@
   },
   {
    "src": "gnews",
+   "title": "China signals extension of US trade war truce - Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWMzTTFjTFZqRkpUa3Zmc19wSkJqaEZYbWx2b0sxdlQzZTlZV3ExN3d2NG0wb3dlU21Zdi16bmtMRm90TFcwRERBQVNvNHNUSmt5V3YxcEZJNDlQTDdIY1cwT24xbWh6ejhZblRkUkVrU3JoTFUwdHc4UXVYWk9yb2dVaG8?oc=5",
+   "ts": "Thu, 17 Dec 2026 10:04:44 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Commission acts against imports of silico-manganese welding wire from China - policy.trade.ec.europa.eu",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSmNrektJcUFDaThuWHBVanEzU0pycWhNbW9WVUlMamN2VGR1bVY1bFVobC1JaGtZT011TG9GbDI0ZzB1ZGVBeFg5MTZqNHhQWHM1T1Z4VF8zWHRtUjREemltd25VQ3E5N3M0bU1WWjZIUWRRdFFYcjFod2ZBMl9KQ0hTdERqQ1ZlWEQ0YjZoRHd0N0g3WEtpblNxNU85S2hCSkdJMXRZZGtGV0xZUldtNjFSbnROOGs3VG5Iaw?oc=5",
    "ts": "Thu, 17 Dec 2026 11:01:05 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Europe dreams of forcing China to compromise on trade - The Economist",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQXd2NVhHS1RuU2lKM0hvX3pMZWUxQ2lWWEF2ZzhxVi1PWEIxQUJGbTBSc0NwbzFocGVJQzFBMTFzNTVGZ2V2NS1GMmptWGpVdjNSMktZbF9OSWw4UkRBcDc5b3pzV0E2M1JqT1RrSlNNbHFEbktjUEFxdDY4QzBTbW1SYklmUU8xakM3eG5ScEQ1bTM1dHNRd1pRZkNzQQ?oc=5",
+   "ts": "Thu, 17 Dec 2026 15:02:40 GMT"
   },
   {
    "src": "gnews",
@@ -389,18 +401,6 @@
   },
   {
    "src": "gnews",
-   "title": "Europe dreams of forcing China to compromise on trade - The Economist",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQXd2NVhHS1RuU2lKM0hvX3pMZWUxQ2lWWEF2ZzhxVi1PWEIxQUJGbTBSc0NwbzFocGVJQzFBMTFzNTVGZ2V2NS1GMmptWGpVdjNSMktZbF9OSWw4UkRBcDc5b3pzV0E2M1JqT1RrSlNNbHFEbktjUEFxdDY4QzBTbW1SYklmUU8xakM3eG5ScEQ1bTM1dHNRd1pRZkNzQQ?oc=5",
-   "ts": "Thu, 17 Dec 2026 15:02:40 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America - The White House (.gov)",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMHlqS1VpMFRxSmxLeWowczhhajBTXzdITzViT1UySDBkUTBmN2VQUXVxT2J2WFJ3WDVfUG5Ma1VTV2pHcXJ2R3pMN2N5OWhqNktRS2xiR1lZbWhpT05XNFpod3h2S3hJa3k4a1UxUU1TeG8wTzQwc1FDTlJ3QUw1X1ZibllRUURKZU9NN21pcFJTT2dRcDF0X2NVTi1QSnRFZlFJVklKZ1FTYWY2M3FtMVVWWER1d1U3a3BNaVlR?oc=5",
-   "ts": "Wed, 16 Dec 2026 03:20:42 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "The U.S.-China Board of Trade: A Legal Explainer - Lawfare",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjE5b05IRFJqdXBzblZMSTNGYk9iV1VwbVBoWThyeGFzRUZLeU9DLUtqMjRWRWU5MHYzeXV3a1V1R0otRVB3cTV0MHZyRHJ2X0E0WFFpSmxSbE5ocldja0h1TWEtTEFCdGlibGxlLURRNHpOMWdSZ3dMRVQ4bHBkVHh0V3RDRm5yUlNGdUpn?oc=5",
    "ts": "Mon, 14 Dec 2026 19:07:26 GMT"
@@ -413,15 +413,15 @@
   },
   {
    "src": "gnews",
-   "title": "The U.S.-China Trade Truce Is Only a Temporary Peace - RealClearWorld",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMXdEdHVyX3FzUEZ2T21oV3I4VU40ZmVpODFweFJrRkVVOWFacl8wcTRyQThobmpnTzUtY0RDQ2xCUjVMbWRZMlZIVDNXRENmQ01jcXRwWFJtQVdtVGx0Y1NpSnFhYjBHWGtHMlhST0c2TVlncXNSamp3dWhkUkliNHM2LTdLd2NTclB1X19hSkZ1N1FMdElZbnFJSmppMDVZRTRBSk8xVGpCWUdyd1ZZQklDOHE?oc=5",
-   "ts": "Thu, 17 Dec 2026 13:51:52 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China Announces Further US-China Trade Truce Extension, Terms Undisclosed: 7 outlets compared - NewsCord",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPLVIzWmxaeHFldm5WU0tuMGxnSDUxNWE3Q1B3eXBHTF9qb3c2NXMySVhUSHc4VXdSeGtXU1pqUUNaeVd2QXRoZlRoWFI1NlFERUdzbG5VeVVJTm9NNnIxZExDMzRKRmc1U1ZfVkpLVE44Q1V6czF0a1BQa3NLQjNmVlhqd0dDYlg0cGR5TWhaRHhGal9JeDJWNkhmZ3VWRHQta1pwT3NaaUc1OTFyeGFRdGE0SDZCTFQ0VG9mSzVLSXI2YmIycExzT3QzREhydU5ZeVhTTy1QaHdLUzhhT3pv?oc=5",
    "ts": "Thu, 17 Dec 2026 08:36:18 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "The U.S.-China Trade Truce Is Only a Temporary Peace - RealClearWorld",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMXdEdHVyX3FzUEZ2T21oV3I4VU40ZmVpODFweFJrRkVVOWFacl8wcTRyQThobmpnTzUtY0RDQ2xCUjVMbWRZMlZIVDNXRENmQ01jcXRwWFJtQVdtVGx0Y1NpSnFhYjBHWGtHMlhST0c2TVlncXNSamp3dWhkUkliNHM2LTdLd2NTclB1X19hSkZ1N1FMdElZbnFJSmppMDVZRTRBSk8xVGpCWUdyd1ZZQklDOHE?oc=5",
+   "ts": "Thu, 17 Dec 2026 13:51:52 GMT"
   },
   {
    "src": "gnews",

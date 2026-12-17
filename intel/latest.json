@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T03:15:21Z",
+ "ts": "2026-12-17T03:30:21Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -353,27 +353,21 @@
   },
   {
    "src": "gnews",
-   "title": "G20 leaders diverge from Trump, US and China discuss trade - Virginia Business",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeDlucExMaHpnX3RZQ29yU0hGdGZaZEtlSDNnd1Nadm44RkJ3N2xOeVZza3RfM2VqZ1VsRUQ1LWsxWi1zN3dQbFhZYjRvZWViaFRPMm9scERNTkJZaTFqcl9adFFmVThtbUsybWg5dXg2T3dqMmx6N3BiM2cyRzcxZUZvMlN3RWhCMW1VUGFtWXRaWDBPT0treUlXRFkxbEJyN3Z6VjdXQl81eXZXcGc?oc=5",
-   "ts": "Wed, 16 Dec 2026 22:00:02 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "U.S. and Vietnam Sign Trade Deal After Vietnam Approves New Trump Tower - Time Magazine",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkJfYW42d2ZjcUtWaWlvME55SHo2NllETTc2WnNxRXh0TjFEb0ctX190eWxfXzRBdmpaS3FPTll0WmVwYXBxUDc4M1ItcW14TlFaSWgtOW02a2s3VWV3dHFHeG5PQk1VUTVjM1ZyLWVWREtNX3NSMUpKYmc3LTcwcFhyNHptSGxHZUJQZ3l6ZTZUdw?oc=5",
    "ts": "Tue, 15 Dec 2026 10:30:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "Modi’s Trade Deals Won’t Save India From China Shock - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDMtdlN5WXpjVHBZRGMyOEZOcDdKbnlzcXZSaFo1MGt2bDRNVEQ3NzZSeUFQS2I1S3RtXzRCTGlrM0pBZ19XNThUbGwwQlNaY2tuaGN6N0NLNGhRd3dscnJWYVVrbXVNSDg4NjVxd0xsemNMWlpJam9Wam5yUjAwTmJ0NC03LVV5MVVKR29iUl9EYXdaQUhtMHpyMV9CUkZhWXM2bmJpUzZBZw?oc=5",
-   "ts": "Wed, 16 Dec 2026 22:00:33 GMT"
+   "title": "G20 leaders diverge from Trump, US and China discuss trade - Virginia Business",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeDlucExMaHpnX3RZQ29yU0hGdGZaZEtlSDNnd1Nadm44RkJ3N2xOeVZza3RfM2VqZ1VsRUQ1LWsxWi1zN3dQbFhZYjRvZWViaFRPMm9scERNTkJZaTFqcl9adFFmVThtbUsybWg5dXg2T3dqMmx6N3BiM2cyRzcxZUZvMlN3RWhCMW1VUGFtWXRaWDBPT0treUlXRFkxbEJyN3Z6VjdXQl81eXZXcGc?oc=5",
+   "ts": "Wed, 16 Dec 2026 22:00:02 GMT"
   },
   {
    "src": "gnews",
-   "title": "No China Truce Extension at G20 Summit. What Comes Next for Trade. - Barron's",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONDVuOTBDMGk3QWx4OTBDclhVWlFWdnY3bmlZa19EVEw5bEEtY0tGVkZaWHV3RjVnSGk1cVlIRkZCaGdYc1JMVnRhV1Z4R0ZCYWNLQXE4SFMydU1CdVh1QldTeEJUd05FX1N4Rm5BTl9xS2FmQXROcWx1WmhUb1A4cWl6ckRNb1Zk?oc=5",
-   "ts": "Wed, 16 Dec 2026 19:54:00 GMT"
+   "title": "Modi’s Trade Deals Won’t Save India From China Shock - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDMtdlN5WXpjVHBZRGMyOEZOcDdKbnlzcXZSaFo1MGt2bDRNVEQ3NzZSeUFQS2I1S3RtXzRCTGlrM0pBZ19XNThUbGwwQlNaY2tuaGN6N0NLNGhRd3dscnJWYVVrbXVNSDg4NjVxd0xsemNMWlpJam9Wam5yUjAwTmJ0NC03LVV5MVVKR29iUl9EYXdaQUhtMHpyMV9CUkZhWXM2bmJpUzZBZw?oc=5",
+   "ts": "Wed, 16 Dec 2026 22:00:33 GMT"
   },
   {
    "src": "gnews",
@@ -386,6 +380,12 @@
    "title": "Trade Court Judge Set to Open Door to Tariff Refunds for Thousands of Importers - Law.com",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZW54ZDdWTEVNSU5wQlYzcl96Q2NNeEhNZkc0d0lBRkNZR21QTGFsMzk5cW9DUm9rdXpmUkNnN2ZIa3FHZkRHYjlZTUh5SFdaeGZvUWU2Wk0zU1lUVFFWTHhpZE5HczJ3X3FRdUtGRThyYUttb2VnMi12ZzNVMkZ4ZmJfTzVYMVJTbl8xRkIzeWhpamZHV3FqRlduTFlybDFCVDlVUE02SENJeU4tRzlXVEl6ZE9PMlRWay1hdHVoYk44ak5ERm0wSg?oc=5",
    "ts": "Wed, 16 Dec 2026 22:28:59 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "No China Truce Extension at G20 Summit. What Comes Next for Trade. - Barron's",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONDVuOTBDMGk3QWx4OTBDclhVWlFWdnY3bmlZa19EVEw5bEEtY0tGVkZaWHV3RjVnSGk1cVlIRkZCaGdYc1JMVnRhV1Z4R0ZCYWNLQXE4SFMydU1CdVh1QldTeEJUd05FX1N4Rm5BTl9xS2FmQXROcWx1WmhUb1A4cWl6ckRNb1Zk?oc=5",
+   "ts": "Wed, 16 Dec 2026 19:54:00 GMT"
   },
   {
    "src": "gnews",
@@ -431,7 +431,7 @@
   },
   {
    "src": "gnews",
-   "title": "US Trade Chief Greer Says China Trade Truce Headed for Extension - Bloomberg",
+   "title": "US Trade Chief Greer Says China Trade Truce Headed for Extension - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmo1YlhQRlZYZmtSRWJYdU83VDhzWXh1ZF9kV1ZVb0hselZLZzJrT0Y2ek5GVnJDRzhkNTZwdHBCMFVGd3UySnMtamVMSnZ4VXJIOTFVY0MtR1JRYk9xZm5IR25vTDlGZGlUQUdtSXhlUVoyTTd5aDBCV2FUdlBTb3hIdkFRRFRNTmJxbU9SWE51ODYtbmNMYkU1LUlTT3RGcURMTDVTMnB2cklpbVVERi1uNFVzZw?oc=5",
    "ts": "Wed, 16 Dec 2026 02:27:00 GMT"
   },
@@ -455,9 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump Expands US-Backed Trade Corridor Across Caucasus And Central Asia - Radio Free Europe/Radio Liberty",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcXNmSVJLQkstZzZ5eG9LYnBxcm9CX3hHeXVpR0pPSnU5bkt3RHk2NWg2Nk1TOFNqZE8tdlNtZ0dqal9pS0tvZmozUnpOSGR1dTlhNXFlUDJjbzVSdkdPTXRuNXNZc0J5NXB6dkUyQzZzQ2F6Mk8tcFNPbVh3SnJTM0RjZzdNdGpyYWM2Y1h0ONIBkgFBVV95cUxNZFAtRFljeFRTMExPeG1qMkd2NGxkcDF2bGdsQm9IeV9aUGZiUEl3VXlxOUNMeHpmbnVxdVRPa2x1UjlsaU5PV1BOelA5R0ZwZEx1Z19iVmExZllIdGNGd01jUWl5ZGhwUS0xLXhjeGJnRDVBemF4T05fcTlQVXVsR0ZwTWRiR1kwenp5bFpXdmI0Zw?oc=5",
-   "ts": "Tue, 15 Dec 2026 18:32:35 GMT"
+   "title": "The U.S. Has the Chips but China Controls the Robots - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeEZ5ZzhMYWxPckdjSXF0dmRxYzZoUWxBZjI3LWc5NXVNT3lRZ1R2QXZ2LVN4U1U1bmh3M2ptczRmUHBOS21KbDhuQXlpcDZScHZQNV9YLTJiREVWMWJFLVJFdW4wYzRZUGxFT1JTUnpleUlPazZxVGtHZlctWmt0VHc1UWdzbUE?oc=5",
+   "ts": "Wed, 16 Dec 2026 06:52:00 GMT"
   }
  ]
 }

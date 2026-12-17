@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T02:30:24Z",
+ "ts": "2026-12-17T02:45:19Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -346,21 +347,9 @@
   },
   {
    "src": "gnews",
-   "title": "President Trump Delivers Lasting Wins for American Farmers, Workers, and Businesses at the G20 Leaders’ Summit - United States Trade Representative (.gov)",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQMlhRODltZXlZWmFmMFBNMkxNZDA5R0otZTZScHJrR1NreHd0SjFzMmpSd3ZYWDRoUXo3Z2ZvQUlia0NPX0l3VXdnRUtmYThWVWdJSVAyZERSVHJxN1d3NG5SV3V4R3hJTVpHdnM1WXk5RG5fbW00WXBEYVgweUxzWV9ycHd6Qk5sb0d3OUFjczJWN0VHaHpUTmpxS3dHMHdPVWg4UHA2UndKdGI4MVJmMGo4NTVQeTRvTjBXTGFiTTNNR0lZS3NrR05fZjRRcV9idjgtWU1BRFFRMDFNaUFUUDU2WXVKeFdHcDdTMWZyNzE2WDBFS0lYLTJiNHVOTEdKT3RfTU1lSQ?oc=5",
-   "ts": "Thu, 17 Dec 2026 01:01:36 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "G20 leaders diverge from Trump, US and China discuss trade - Virginia Business",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeDlucExMaHpnX3RZQ29yU0hGdGZaZEtlSDNnd1Nadm44RkJ3N2xOeVZza3RfM2VqZ1VsRUQ1LWsxWi1zN3dQbFhZYjRvZWViaFRPMm9scERNTkJZaTFqcl9adFFmVThtbUsybWg5dXg2T3dqMmx6N3BiM2cyRzcxZUZvMlN3RWhCMW1VUGFtWXRaWDBPT0treUlXRFkxbEJyN3Z6VjdXQl81eXZXcGc?oc=5",
    "ts": "Wed, 16 Dec 2026 22:00:02 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Modi’s Trade Deals Won’t Save India From China Shock - Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDMtdlN5WXpjVHBZRGMyOEZOcDdKbnlzcXZSaFo1MGt2bDRNVEQ3NzZSeUFQS2I1S3RtXzRCTGlrM0pBZ19XNThUbGwwQlNaY2tuaGN6N0NLNGhRd3dscnJWYVVrbXVNSDg4NjVxd0xsemNMWlpJam9Wam5yUjAwTmJ0NC03LVV5MVVKR29iUl9EYXdaQUhtMHpyMV9CUkZhWXM2bmJpUzZBZw?oc=5",
-   "ts": "Wed, 16 Dec 2026 22:00:33 GMT"
   },
   {
    "src": "gnews",
@@ -370,9 +359,21 @@
   },
   {
    "src": "gnews",
+   "title": "No China Truce Extension at G20 Summit. What Comes Next for Trade. - Barron's",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONDVuOTBDMGk3QWx4OTBDclhVWlFWdnY3bmlZa19EVEw5bEEtY0tGVkZaWHV3RjVnSGk1cVlIRkZCaGdYc1JMVnRhV1Z4R0ZCYWNLQXE4SFMydU1CdVh1QldTeEJUd05FX1N4Rm5BTl9xS2FmQXROcWx1WmhUb1A4cWl6ckRNb1Zk?oc=5",
+   "ts": "Wed, 16 Dec 2026 19:54:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "U.S. and Vietnam Sign Trade Deal After Vietnam Approves New Trump Tower - Time Magazine",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkJfYW42d2ZjcUtWaWlvME55SHo2NllETTc2WnNxRXh0TjFEb0ctX190eWxfXzRBdmpaS3FPTll0WmVwYXBxUDc4M1ItcW14TlFaSWgtOW02a2s3VWV3dHFHeG5PQk1VUTVjM1ZyLWVWREtNX3NSMUpKYmc3LTcwcFhyNHptSGxHZUJQZ3l6ZTZUdw?oc=5",
    "ts": "Tue, 15 Dec 2026 10:30:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Modi’s Trade Deals Won’t Save India From China Shock - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDMtdlN5WXpjVHBZRGMyOEZOcDdKbnlzcXZSaFo1MGt2bDRNVEQ3NzZSeUFQS2I1S3RtXzRCTGlrM0pBZ19XNThUbGwwQlNaY2tuaGN6N0NLNGhRd3dscnJWYVVrbXVNSDg4NjVxd0xsemNMWlpJam9Wam5yUjAwTmJ0NC03LVV5MVVKR29iUl9EYXdaQUhtMHpyMV9CUkZhWXM2bmJpUzZBZw?oc=5",
+   "ts": "Wed, 16 Dec 2026 22:00:33 GMT"
   },
   {
    "src": "gnews",
@@ -388,15 +389,9 @@
   },
   {
    "src": "gnews",
-   "title": "No China Truce Extension at G20 Summit. What Comes Next for Trade. - Barron's",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONDVuOTBDMGk3QWx4OTBDclhVWlFWdnY3bmlZa19EVEw5bEEtY0tGVkZaWHV3RjVnSGk1cVlIRkZCaGdYc1JMVnRhV1Z4R0ZCYWNLQXE4SFMydU1CdVh1QldTeEJUd05FX1N4Rm5BTl9xS2FmQXROcWx1WmhUb1A4cWl6ckRNb1Zk?oc=5",
-   "ts": "Wed, 16 Dec 2026 19:54:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China Fends Off Another Push to Curb Its Cheap Exports - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ3VweERUV2JHM3JvU1VDU2NvaXRBVFl6YVBHSGI3UFY0T3ZQUXhEZzExMlBBUUx0UXVONWRGTk16WVI0dzI2ZWxjalQzbnBXMFM1aEdhdV9XaEtEUmo0cC1xejc2M1BmdTRleGt2ZWhCYkhLanpNMWoxbTJ3ZUlGNDFtWVFZakE?oc=5",
-   "ts": "Wed, 16 Dec 2026 21:13:51 GMT"
+   "title": "Business - US-China trade tensions run high as tariff truce deadline looms - France 24",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSTB5Rk1feUJsX2pLM00xcXU4aUM4WXlTRHp2eDlzVVd0VDJ0Y2ExaEJPQWktR1E1dVFJeGxYRTUwSGNwNmtJb2JkYktMS1NSb1J5TURfbkx0NHByUEY2Wjg4R2Y3ejhtTVd1S2k1WVNzRzdKZ3VGZnRwZG9sUTVHUFVxcC1oc2NIbVEwZGdtUldvQnUtVDNrenZsODZNUTVMWmlNdUJRN3hnRG81NGNKdnEwLVdhdUp0TGc?oc=5",
+   "ts": "Wed, 16 Dec 2026 11:06:40 GMT"
   },
   {
    "src": "gnews",
@@ -406,27 +401,33 @@
   },
   {
    "src": "gnews",
-   "title": "The U.S.-China Board of Trade: A Legal Explainer - Lawfare",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjE5b05IRFJqdXBzblZMSTNGYk9iV1VwbVBoWThyeGFzRUZLeU9DLUtqMjRWRWU5MHYzeXV3a1V1R0otRVB3cTV0MHZyRHJ2X0E0WFFpSmxSbE5ocldja0h1TWEtTEFCdGlibGxlLURRNHpOMWdSZ3dMRVQ4bHBkVHh0V3RDRm5yUlNGdUpn?oc=5",
-   "ts": "Mon, 14 Dec 2026 19:07:26 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Why Eurasia Group’s Ian Bremmer is telling CEOs: ‘You do not want to be a regular at Mar-a-Lago’ - Fortune",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaGUyZnc4NXJyalN6V2FpLXIxZnRFNFBURVNaX0ZTUkdhQ0oyWnR4QXVDOFNvRGlmajZ2Z1pTNU9VVUQ1Ul9Cd0tZMTNoZEVaWm8yQnBiWW1LR1ZZdm1JdUs3TFBVb0paeUtJSVpzaWlEM0pwWVlXUDBVeWN1WHlDSm5QV1RMckZuZWNCMXJxYw?oc=5",
    "ts": "Wed, 16 Dec 2026 11:53:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "There’s Nothing for India in Trump’s $500B Trade Deal With Modi, Economist Says - Truthout",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2RVZG5kSnM0RHhRN2s3LXNwM1g4RlJhSFVSSnZ2SW1YT3EwU2dBLTRVTTVxX05LWHN1MnRKelp0ZjFndThYS0xrWmItcEdENUU4Q19PRG1VMFFqdnhCWDFYaTk1LVJXOGJIclFtb1VBMHVocURIaWpVNzdTZ3pFaTkxZHlaNGluNUh6Z1JwOXpxQlc3b29vZDVWdzk1d3hRdDRTZ2d3?oc=5",
-   "ts": "Wed, 16 Dec 2026 21:27:36 GMT"
+   "title": "China Fends Off Another Push to Curb Its Cheap Exports - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ3VweERUV2JHM3JvU1VDU2NvaXRBVFl6YVBHSGI3UFY0T3ZQUXhEZzExMlBBUUx0UXVONWRGTk16WVI0dzI2ZWxjalQzbnBXMFM1aEdhdV9XaEtEUmo0cC1xejc2M1BmdTRleGt2ZWhCYkhLanpNMWoxbTJ3ZUlGNDFtWVFZakE?oc=5",
+   "ts": "Wed, 16 Dec 2026 21:13:51 GMT"
   },
   {
    "src": "gnews",
-   "title": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China - PBS",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUNHTGZ0Tk9xUkRjZE5ra1lfQ2RWekRYSThiRk9vWmNYZWdVTGMwdmVMUHJoVE5fS1RTR1lYb0t0Nm5LYUhxcG9fQ0hLVkRqcEgwTXpmaDRtN2RmRzdIVS1DamlrRlA5bGxjSTAteG1NMHZHckhld2JxZ2R4SHlwRkdsakpuVWZ6OXJMaGktOFUweXFPNWd5dFNxVFJRTE1aN2RmQUtEeTk0Z3E3WHJRaTFKcFZia2pWa3NacVpzUVI?oc=5",
-   "ts": "Wed, 16 Dec 2026 15:23:42 GMT"
+   "title": "The U.S.-China Board of Trade: A Legal Explainer - Lawfare",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjE5b05IRFJqdXBzblZMSTNGYk9iV1VwbVBoWThyeGFzRUZLeU9DLUtqMjRWRWU5MHYzeXV3a1V1R0otRVB3cTV0MHZyRHJ2X0E0WFFpSmxSbE5ocldja0h1TWEtTEFCdGlibGxlLURRNHpOMWdSZ3dMRVQ4bHBkVHh0V3RDRm5yUlNGdUpn?oc=5",
+   "ts": "Mon, 14 Dec 2026 19:07:26 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX041TkdpSHlpdExTWVVBM3BYN3k4Qlh4SEVkTUJuLW5aLUQ0TDFmdm9WZFZsclFoaW81Q3RxbkhVQzU5dkJ6Y3IxeGxMLWI5N05fZVpMRlBrWXl3cURGS0VJWmthWUFBaUQ4cUlhN2RtUmlUYVBWd2tKemk0U2tMR0hpSHJLT29HNkhDSHJBeDJKd3NETnZYVGlSZDBEMkJKdHkwUGpISGI4UQ?oc=5",
+   "ts": "Tue, 15 Dec 2026 05:18:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "There’s Nothing for India in Trump’s $500B Trade Deal With Modi, Economist Says - Truthout",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2RVZG5kSnM0RHhRN2s3LXNwM1g4RlJhSFVSSnZ2SW1YT3EwU2dBLTRVTTVxX05LWHN1MnRKelp0ZjFndThYS0xrWmItcEdENUU4Q19PRG1VMFFqdnhCWDFYaTk1LVJXOGJIclFtb1VBMHVocURIaWpVNzdTZ3pFaTkxZHlaNGluNUh6Z1JwOXpxQlc3b29vZDVWdzk1d3hRdDRTZ2d3?oc=5",
+   "ts": "Wed, 16 Dec 2026 21:27:36 GMT"
   },
   {
    "src": "gnews",
@@ -448,135 +449,15 @@
   },
   {
    "src": "gnews",
-   "title": "Business - US-China trade tensions run high as tariff truce deadline looms - France 24",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSTB5Rk1feUJsX2pLM00xcXU4aUM4WXlTRHp2eDlzVVd0VDJ0Y2ExaEJPQWktR1E1dVFJeGxYRTUwSGNwNmtJb2JkYktMS1NSb1J5TURfbkx0NHByUEY2Wjg4R2Y3ejhtTVd1S2k1WVNzRzdKZ3VGZnRwZG9sUTVHUFVxcC1oc2NIbVEwZGdtUldvQnUtVDNrenZsODZNUTVMWmlNdUJRN3hnRG81NGNKdnEwLVdhdUp0TGc?oc=5",
-   "ts": "Wed, 16 Dec 2026 11:06:40 GMT"
+   "title": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China - PBS",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUNHTGZ0Tk9xUkRjZE5ra1lfQ2RWekRYSThiRk9vWmNYZWdVTGMwdmVMUHJoVE5fS1RTR1lYb0t0Nm5LYUhxcG9fQ0hLVkRqcEgwTXpmaDRtN2RmRzdIVS1DamlrRlA5bGxjSTAteG1NMHZHckhld2JxZ2R4SHlwRkdsakpuVWZ6OXJMaGktOFUweXFPNWd5dFNxVFJRTE1aN2RmQUtEeTk0Z3E3WHJRaTFKcFZia2pWa3NacVpzUVI?oc=5",
+   "ts": "Wed, 16 Dec 2026 15:23:42 GMT"
   },
   {
    "src": "gnews",
-   "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX041TkdpSHlpdExTWVVBM3BYN3k4Qlh4SEVkTUJuLW5aLUQ0TDFmdm9WZFZsclFoaW81Q3RxbkhVQzU5dkJ6Y3IxeGxMLWI5N05fZVpMRlBrWXl3cURGS0VJWmthWUFBaUQ4cUlhN2RtUmlUYVBWd2tKemk0U2tMR0hpSHJLT29HNkhDSHJBeDJKd3NETnZYVGlSZDBEMkJKdHkwUGpISGI4UQ?oc=5",
-   "ts": "Tue, 15 Dec 2026 05:18:00 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "House ethics panel recommends censure or $600 , 000 fine for Rep . Henry Cuellar over  impermissible gifts  ",
-   "url": "https://www.nbcnews.com/politics/congress/house-ethics-panel-recommends-censure-fine-henry-cuellar-rcna615007",
-   "ts": "20261216T211500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Pope in call with Israel president raises humanitarian crisis in Gaza",
-   "url": "https://www.sandiegouniontribune.com/2026/12/16/pope-israel-president-call/",
-   "ts": "20261216T211500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Νεκροί 4 κυανόκρανοι του ΟΗΕ στη νότια Συρία μετά από πλήγμα των IDF - Ακούσιο το χτύπημα , λέει το Ισραήλ",
-   "url": "https://www.huffingtonpost.gr/diethnes/syria-nekroi-oie/",
-   "ts": "20261216T211500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Law requiring release of Epstein files takes effect at midnight without Trump action",
-   "url": "https://wiky.com/2026/12/16/law-requiring-release-of-epstein-files-takes-effect-at-midnight-without-trump-action/",
-   "ts": "20261216T211500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Supreme Court tosses lower court ruling , permits Alabama GOP congressional map",
-   "url": "https://nebraska.tv/news/nation-world/supreme-court-tosses-lower-court-ruling-permits-alabama-gop-congressional-map-voting-rights-act-ketanji-brown-jackson-louisiana-midterm-elections-rrt",
-   "ts": "20261216T211500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Arizona congresswoman introduces AI oversight legislation",
-   "url": "https://www.hometownregister.com/news/national/arizona-congresswoman-introduces-ai-oversight-legislation/article_a3655a5f-9ee7-533c-a365-cc7534e7ad75.html",
-   "ts": "20261216T211500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US Congressional Dems Already Disappointing on Multiple Fronts",
-   "url": "https://www.nakedcapitalism.com/2026/12/us-congressional-dems-already-disappointing-on-multiple-fronts-jeffries-schatz-war.html",
-   "ts": "20261216T211500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Chuck Grassley notches 300th judicial confirmation under Donald Trump",
-   "url": "https://www.foxnews.com/opinion/mike-davis-chuck-grassley-reaches-300-judicial-confirmations-trump-senate-races-finish",
-   "ts": "20261216T211500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Senado vota nesta quarta regulamentao econômica das big techs , sem moderao",
-   "url": "https://www.meionews.com/politica/senado-vota-nesta-quarta-regulamentacao-economica-das-big-techs-sem-moderacao-584116",
-   "ts": "20261216T211500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Pirro Details Probe Into Possible Banking Bias",
-   "url": "https://kste.iheart.com/content/2026-12-16-pirro-details-probe-into-possible-banking-bias/",
-   "ts": "20261216T211500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "EU - India FTA will benefit 2 billion people , double trade in 5 years : German envoy Jasper Wieck",
-   "url": "http://www.bignewsnetwork.com/news/279508340/eu-india-fta-will-benefit-2-billion-people-double-trade-in-5-years-german-envoy-jasper-wieck",
-   "ts": "20261216T211500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  Lock In Committed Supply of a Critical Component , Says Dan Ives . Micron Just Jumped 8 % on an $8 . 5 Billion Memory Deal With Apple",
-   "url": "https://www.aol.com/articles/lock-committed-supply-critical-component-203326000.html",
-   "ts": "20261216T211500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Why utilities want to put a battery in your backyard",
-   "url": "https://www.wwno.org/npr-news/2026-12-16/why-utilities-want-to-put-a-battery-in-your-backyard",
-   "ts": "20261216T211500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Norway parliament formally ousts head of Nobel Peace Prize body",
-   "url": "https://www.thestar.com.my/news/world/2026/12/17/norway039s-parliament-formally-ousts-head-of-nobel-peace-prize-body",
-   "ts": "20261216T211500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump administration is ending temporary deportation protections for Sudanese nationals",
-   "url": "https://www.khqa.com/news/nation-world/trump-administration-is-ending-temporary-deportation-protections-for-sudanese-nationals/article_73a85da4-8c64-5e66-b175-20978b97d38b.html",
-   "ts": "20261216T211500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Ramírez de la O pide a México adaptarse para salvar el T - MEC – Metro World News",
-   "url": "https://www.metroworldnews.com/noticias/2026/12/16/ramirez-de-la-o-pide-a-mexico-adaptarse-a-las-nuevas-exigencias-de-trump-para-salvar-el-t-mec/",
-   "ts": "20261216T211500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Sebastian Stan to star in Volodymyr Zelenskyy biopic",
-   "url": "https://www.theguardian.com/film/2026/dec/16/sebastian-stan-volodymyr-zelenskyy-biopic",
-   "ts": "20261216T211500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "India - EU FTA to boost technology partnerships , skilled workforce mobility and AI collaboration : Nasscom",
-   "url": "https://news.webindia123.com/news/Articles/Business/20261217/4533819.html",
-   "ts": "20261216T211500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Έρευνα για drone στον εναέριο χώρο του θερέτρου του Τραμπ",
-   "url": "https://www.tanea.gr/2026/12/16/world/synagermos-sti-florinta-ereyna-gia-paranomi-eisodo-drone-ston-enaerio-xoro-tou-touristikou-theretrou-ntoral-tou-ntonalnt-tramp/",
-   "ts": "20261216T211500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Зеленський сумнівається в психічному здоров  ї Путіна",
-   "url": "https://www.unian.ua/politics/zelenskiy-sumnivayetsya-v-psihichnomu-zdorov-ji-putina-13593789.html",
-   "ts": "20261216T211500Z"
+   "title": "Trump Trade Route Grows as Turkey, Kazakhstan and Uzbekistan Sign On - The Well News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOUo2Y2lWMjhWaTFkMkFaOHpNQVJOZnBMT3hLRHRBajNYQkI3N0JWVVRReHVleE9nWmQyVXBabFBjb1Q0R3h2cDUwYW41aURQRU9NMkxlVzdUTk9WekZZdFV6T0dwYjdmREU0U2R3LXhuY1dQam51TXU0T3BJcmtfSVd2aE1oZVlFOFBlUjBRTDRBZ210V1FCYms4Yy15RERCSmZ5VThaa0dsQQ?oc=5",
+   "ts": "Wed, 16 Dec 2026 20:19:26 GMT"
   }
  ]
 }

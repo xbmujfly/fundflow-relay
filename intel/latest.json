@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T00:45:43Z",
+ "ts": "2026-12-17T01:00:46Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -167,6 +167,12 @@
   },
   {
    "src": "ustr",
+   "title": "President Trump Delivers Lasting Wins for American Farmers, Workers, and Businesses at the G20 Leaders’ Summit",
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/president-trump-delivers-lasting-wins-american-farmers-workers-and-businesses-g20-leaders-summit",
+   "ts": "Thu, 17 Dec 2026 00:11:44 +0000"
+  },
+  {
+   "src": "ustr",
    "title": "Ambassador Greer Issues a Statement on Framework for Agreement on Reciprocal Trade with Colombia",
    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-framework-agreement-reciprocal-trade-colombia",
    "ts": "Wed, 16 Dec 2026 22:02:05 +0000"
@@ -212,12 +218,6 @@
    "title": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Hansuh Automotive México",
    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-hansuh-automotive-mexico",
    "ts": "Thu, 10 Dec 2026 21:32:18 +0000"
-  },
-  {
-   "src": "ustr",
-   "title": "On the Road in Massachusetts: Ambassador Greer Tours Robotic Innovation and Manufacturing Hubs and Speaks with Students and Faculty in Cambridge",
-   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/road-massachusetts-ambassador-greer-tours-robotic-innovation-and-manufacturing-hubs-and-speaks",
-   "ts": "Mon, 07 Dec 2026 15:30:20 +0000"
   },
   {
    "src": "fed",
@@ -359,15 +359,15 @@
   },
   {
    "src": "gnews",
-   "title": "US Trade Chief Greer Says China Trade Truce Headed for Extension - Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmo1YlhQRlZYZmtSRWJYdU83VDhzWXh1ZF9kV1ZVb0hselZLZzJrT0Y2ek5GVnJDRzhkNTZwdHBCMFVGd3UySnMtamVMSnZ4VXJIOTFVY0MtR1JRYk9xZm5IR25vTDlGZGlUQUdtSXhlUVoyTTd5aDBCV2FUdlBTb3hIdkFRRFRNTmJxbU9SWE51ODYtbmNMYkU1LUlTT3RGcURMTDVTMnB2cklpbVVERi1uNFVzZw?oc=5",
-   "ts": "Wed, 16 Dec 2026 02:27:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "G20 leaders diverge from Trump, US and China discuss trade - Virginia Business",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeDlucExMaHpnX3RZQ29yU0hGdGZaZEtlSDNnd1Nadm44RkJ3N2xOeVZza3RfM2VqZ1VsRUQ1LWsxWi1zN3dQbFhZYjRvZWViaFRPMm9scERNTkJZaTFqcl9adFFmVThtbUsybWg5dXg2T3dqMmx6N3BiM2cyRzcxZUZvMlN3RWhCMW1VUGFtWXRaWDBPT0treUlXRFkxbEJyN3Z6VjdXQl81eXZXcGc?oc=5",
    "ts": "Wed, 16 Dec 2026 22:00:02 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US Trade Chief Greer Says China Trade Truce Headed for Extension - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmo1YlhQRlZYZmtSRWJYdU83VDhzWXh1ZF9kV1ZVb0hselZLZzJrT0Y2ek5GVnJDRzhkNTZwdHBCMFVGd3UySnMtamVMSnZ4VXJIOTFVY0MtR1JRYk9xZm5IR25vTDlGZGlUQUdtSXhlUVoyTTd5aDBCV2FUdlBTb3hIdkFRRFRNTmJxbU9SWE51ODYtbmNMYkU1LUlTT3RGcURMTDVTMnB2cklpbVVERi1uNFVzZw?oc=5",
+   "ts": "Wed, 16 Dec 2026 02:27:00 GMT"
   },
   {
    "src": "gnews",
@@ -377,15 +377,21 @@
   },
   {
    "src": "gnews",
+   "title": "U.S. and Vietnam Sign Trade Deal After Vietnam Approves New Trump Tower - Time Magazine",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkJfYW42d2ZjcUtWaWlvME55SHo2NllETTc2WnNxRXh0TjFEb0ctX190eWxfXzRBdmpaS3FPTll0WmVwYXBxUDc4M1ItcW14TlFaSWgtOW02a2s3VWV3dHFHeG5PQk1VUTVjM1ZyLWVWREtNX3NSMUpKYmc3LTcwcFhyNHptSGxHZUJQZ3l6ZTZUdw?oc=5",
+   "ts": "Tue, 15 Dec 2026 10:30:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "U.S. Agriculture Struggles to Gain Ground in China Trade Talks - RFD-TV",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVmk2WXFZdEt1Wk9xNmptbVFYa0VIMndKa1p5WWVkTXMyUkhLSFhseEdMUExyazhaTHpEZWlUbk05YmdSY1VramNsNENILWlHa0tDTGlUWEUxM0ZwNmpfMUllbm1tWXNBc1hhMnVGLUZPSk82a3lfUFc3Wjh5dUoyVGFPYWttcTFRaUcw?oc=5",
    "ts": "Wed, 16 Dec 2026 18:06:53 GMT"
   },
   {
    "src": "gnews",
-   "title": "U.S. and Vietnam Sign Trade Deal After Vietnam Approves New Trump Tower - Time Magazine",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkJfYW42d2ZjcUtWaWlvME55SHo2NllETTc2WnNxRXh0TjFEb0ctX190eWxfXzRBdmpaS3FPTll0WmVwYXBxUDc4M1ItcW14TlFaSWgtOW02a2s3VWV3dHFHeG5PQk1VUTVjM1ZyLWVWREtNX3NSMUpKYmc3LTcwcFhyNHptSGxHZUJQZ3l6ZTZUdw?oc=5",
-   "ts": "Tue, 15 Dec 2026 10:30:00 GMT"
+   "title": "Trade Court Judge Set to Open Door to Tariff Refunds for Thousands of Importers - Law.com",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZW54ZDdWTEVNSU5wQlYzcl96Q2NNeEhNZkc0d0lBRkNZR21QTGFsMzk5cW9DUm9rdXpmUkNnN2ZIa3FHZkRHYjlZTUh5SFdaeGZvUWU2Wk0zU1lUVFFWTHhpZE5HczJ3X3FRdUtGRThyYUttb2VnMi12ZzNVMkZ4ZmJfTzVYMVJTbl8xRkIzeWhpamZHV3FqRlduTFlybDFCVDlVUE02SENJeU4tRzlXVEl6ZE9PMlRWay1hdHVoYk44ak5ERm0wSg?oc=5",
+   "ts": "Wed, 16 Dec 2026 22:28:59 GMT"
   },
   {
    "src": "gnews",
@@ -401,27 +407,21 @@
   },
   {
    "src": "gnews",
-   "title": "Trade Court Judge Set to Open Door to Tariff Refunds for Thousands of Importers - Law.com",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZW54ZDdWTEVNSU5wQlYzcl96Q2NNeEhNZkc0d0lBRkNZR21QTGFsMzk5cW9DUm9rdXpmUkNnN2ZIa3FHZkRHYjlZTUh5SFdaeGZvUWU2Wk0zU1lUVFFWTHhpZE5HczJ3X3FRdUtGRThyYUttb2VnMi12ZzNVMkZ4ZmJfTzVYMVJTbl8xRkIzeWhpamZHV3FqRlduTFlybDFCVDlVUE02SENJeU4tRzlXVEl6ZE9PMlRWay1hdHVoYk44ak5ERm0wSg?oc=5",
-   "ts": "Wed, 16 Dec 2026 22:28:59 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Why Eurasia Group’s Ian Bremmer is telling CEOs: ‘You do not want to be a regular at Mar-a-Lago’ - Fortune",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaGUyZnc4NXJyalN6V2FpLXIxZnRFNFBURVNaX0ZTUkdhQ0oyWnR4QXVDOFNvRGlmajZ2Z1pTNU9VVUQ1Ul9Cd0tZMTNoZEVaWm8yQnBiWW1LR1ZZdm1JdUs3TFBVb0paeUtJSVpzaWlEM0pwWVlXUDBVeWN1WHlDSm5QV1RMckZuZWNCMXJxYw?oc=5",
    "ts": "Wed, 16 Dec 2026 11:53:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump Trade Route Grows as Turkey, Kazakhstan and Uzbekistan Sign On - The Well News",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOUo2Y2lWMjhWaTFkMkFaOHpNQVJOZnBMT3hLRHRBajNYQkI3N0JWVVRReHVleE9nWmQyVXBabFBjb1Q0R3h2cDUwYW41aURQRU9NMkxlVzdUTk9WekZZdFV6T0dwYjdmREU0U2R3LXhuY1dQam51TXU0T3BJcmtfSVd2aE1oZVlFOFBlUjBRTDRBZ210V1FCYms4Yy15RERCSmZ5VThaa0dsQQ?oc=5",
-   "ts": "Wed, 16 Dec 2026 20:19:26 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear - WSJ",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX041TkdpSHlpdExTWVVBM3BYN3k4Qlh4SEVkTUJuLW5aLUQ0TDFmdm9WZFZsclFoaW81Q3RxbkhVQzU5dkJ6Y3IxeGxMLWI5N05fZVpMRlBrWXl3cURGS0VJWmthWUFBaUQ4cUlhN2RtUmlUYVBWd2tKemk0U2tMR0hpSHJLT29HNkhDSHJBeDJKd3NETnZYVGlSZDBEMkJKdHkwUGpISGI4UQ?oc=5",
    "ts": "Tue, 15 Dec 2026 05:18:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "The U.S.-China Board of Trade: A Legal Explainer - Lawfare",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjE5b05IRFJqdXBzblZMSTNGYk9iV1VwbVBoWThyeGFzRUZLeU9DLUtqMjRWRWU5MHYzeXV3a1V1R0otRVB3cTV0MHZyRHJ2X0E0WFFpSmxSbE5ocldja0h1TWEtTEFCdGlibGxlLURRNHpOMWdSZ3dMRVQ4bHBkVHh0V3RDRm5yUlNGdUpn?oc=5",
+   "ts": "Mon, 14 Dec 2026 19:07:26 GMT"
   },
   {
    "src": "gnews",
@@ -437,27 +437,27 @@
   },
   {
    "src": "gnews",
-   "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
-   "ts": "Thu, 17 Dec 2026 00:15:25 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner - Reuters",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hHRDVDamxwdDRRWDNhME5lSmtiN1A0Q0lfeTNXOE10bF80V09kWTJBWjdxNzNmVXktNU9NWkczUTJsc1M0a2lzSjV1QUZ0dkt2dWY5RE81UDNzNzVHZVdpQ2M4bFBlU3RBVXRxY2w0UEhycU01S1I4N1lScjRrUHRsOUFFYWRub2pMR0twRmhtRVoxOHJKQmxkMldzRjBoRFd2aWlXNWlVTlo1Mjk3NDZJZFpKM2JXbFNKZnZZRQ?oc=5",
    "ts": "Tue, 15 Dec 2026 21:27:53 GMT"
   },
   {
    "src": "gnews",
-   "title": "‘No One Can Tell Us What to Do,’ Carney Signals to the World - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQajEzY1hNbzh1TGI5cF9ZdWZOM0hHbEV2bm4yYmdSYmFQVTRzYzd2dDBfYlM5MEpXSU1uN3JHdWtPVnltSS1HQlpQMFlKZ0pyWWdwX19saUlKYkVnNl9PRkg0SGttTm0zVUtlZF9jVDhTSWFlcWtac2E5VnItRzU3MkNvbw?oc=5",
-   "ts": "Wed, 16 Dec 2026 23:44:38 GMT"
+   "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+   "ts": "Thu, 17 Dec 2026 00:15:25 GMT"
   },
   {
    "src": "gnews",
-   "title": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China - PBS",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUNHTGZ0Tk9xUkRjZE5ra1lfQ2RWekRYSThiRk9vWmNYZWdVTGMwdmVMUHJoVE5fS1RTR1lYb0t0Nm5LYUhxcG9fQ0hLVkRqcEgwTXpmaDRtN2RmRzdIVS1DamlrRlA5bGxjSTAteG1NMHZHckhld2JxZ2R4SHlwRkdsakpuVWZ6OXJMaGktOFUweXFPNWd5dFNxVFJRTE1aN2RmQUtEeTk0Z3E3WHJRaTFKcFZia2pWa3NacVpzUVI?oc=5",
-   "ts": "Wed, 16 Dec 2026 15:23:42 GMT"
+   "title": "There’s Nothing for India in Trump’s $500B Trade Deal With Modi, Economist Says - Truthout",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2RVZG5kSnM0RHhRN2s3LXNwM1g4RlJhSFVSSnZ2SW1YT3EwU2dBLTRVTTVxX05LWHN1MnRKelp0ZjFndThYS0xrWmItcEdENUU4Q19PRG1VMFFqdnhCWDFYaTk1LVJXOGJIclFtb1VBMHVocURIaWpVNzdTZ3pFaTkxZHlaNGluNUh6Z1JwOXpxQlc3b29vZDVWdzk1d3hRdDRTZ2d3?oc=5",
+   "ts": "Wed, 16 Dec 2026 21:27:36 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "‘No One Can Tell Us What to Do,’ Carney Signals to the World - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQajEzY1hNbzh1TGI5cF9ZdWZOM0hHbEV2bm4yYmdSYmFQVTRzYzd2dDBfYlM5MEpXSU1uN3JHdWtPVnltSS1HQlpQMFlKZ0pyWWdwX19saUlKYkVnNl9PRkg0SGttTm0zVUtlZF9jVDhTSWFlcWtac2E5VnItRzU3MkNvbw?oc=5",
+   "ts": "Wed, 16 Dec 2026 23:44:38 GMT"
   }
  ]
 }

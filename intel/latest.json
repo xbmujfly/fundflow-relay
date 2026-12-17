@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T04:30:19Z",
+ "ts": "2026-12-17T04:45:20Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -353,21 +353,9 @@
   },
   {
    "src": "gnews",
-   "title": "G20 leaders diverge from Trump, US and China discuss trade - Virginia Business",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeDlucExMaHpnX3RZQ29yU0hGdGZaZEtlSDNnd1Nadm44RkJ3N2xOeVZza3RfM2VqZ1VsRUQ1LWsxWi1zN3dQbFhZYjRvZWViaFRPMm9scERNTkJZaTFqcl9adFFmVThtbUsybWg5dXg2T3dqMmx6N3BiM2cyRzcxZUZvMlN3RWhCMW1VUGFtWXRaWDBPT0treUlXRFkxbEJyN3Z6VjdXQl81eXZXcGc?oc=5",
-   "ts": "Wed, 16 Dec 2026 22:00:20 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "U.S. and Vietnam Sign Trade Deal After Vietnam Approves New Trump Tower - Time Magazine",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkJfYW42d2ZjcUtWaWlvME55SHo2NllETTc2WnNxRXh0TjFEb0ctX190eWxfXzRBdmpaS3FPTll0WmVwYXBxUDc4M1ItcW14TlFaSWgtOW02a2s3VWV3dHFHeG5PQk1VUTVjM1ZyLWVWREtNX3NSMUpKYmc3LTcwcFhyNHptSGxHZUJQZ3l6ZTZUdw?oc=5",
    "ts": "Tue, 15 Dec 2026 10:30:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "No China Truce Extension at G20 Summit. What Comes Next for Trade. - Barron's",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONDVuOTBDMGk3QWx4OTBDclhVWlFWdnY3bmlZa19EVEw5bEEtY0tGVkZaWHV3RjVnSGk1cVlIRkZCaGdYc1JMVnRhV1Z4R0ZCYWNLQXE4SFMydU1CdVh1QldTeEJUd05FX1N4Rm5BTl9xS2FmQXROcWx1WmhUb1A4cWl6ckRNb1Zk?oc=5",
-   "ts": "Wed, 16 Dec 2026 19:54:00 GMT"
   },
   {
    "src": "gnews",
@@ -377,9 +365,21 @@
   },
   {
    "src": "gnews",
+   "title": "G20 leaders diverge from Trump, US and China discuss trade - Virginia Business",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeDlucExMaHpnX3RZQ29yU0hGdGZaZEtlSDNnd1Nadm44RkJ3N2xOeVZza3RfM2VqZ1VsRUQ1LWsxWi1zN3dQbFhZYjRvZWViaFRPMm9scERNTkJZaTFqcl9adFFmVThtbUsybWg5dXg2T3dqMmx6N3BiM2cyRzcxZUZvMlN3RWhCMW1VUGFtWXRaWDBPT0treUlXRFkxbEJyN3Z6VjdXQl81eXZXcGc?oc=5",
+   "ts": "Wed, 16 Dec 2026 22:00:20 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump and Xi dine tonight. Trade truce, rare earth exports, and chip regulations may not be on the menu. - Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPLUdMTVdQM3J5LVFMZnF0TXVvNUF1U3B1Njc4VWdaeEZoc3pOVWdSak8zZDBKcHpyQjJOZmdoR212a3BwcldWb1lOeFBlNmxmVy1WdER2aXN3aVBMY3p4V2xESEppelQyLTdETFNjd0pBMXBkQWNDcjdzTkNaaWI1dGJqcW1ya1BjOWpjVzdUYUxra3NLSTdFc21XWG5nWXlhSHdGQmg2Vko5aTVvTDZyM3A4OGRYQU51RWJELWZGVnFBTWgyelhNalNGR0VHUHowbnJraWhXejNkTnJsRWh0ejRMcHZNcndyZnJXY3FB?oc=5",
    "ts": "Tue, 15 Dec 2026 22:21:11 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "No China Truce Extension at G20 Summit. What Comes Next for Trade. - Barron's",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONDVuOTBDMGk3QWx4OTBDclhVWlFWdnY3bmlZa19EVEw5bEEtY0tGVkZaWHV3RjVnSGk1cVlIRkZCaGdYc1JMVnRhV1Z4R0ZCYWNLQXE4SFMydU1CdVh1QldTeEJUd05FX1N4Rm5BTl9xS2FmQXROcWx1WmhUb1A4cWl6ckRNb1Zk?oc=5",
+   "ts": "Wed, 16 Dec 2026 19:54:00 GMT"
   },
   {
    "src": "gnews",
@@ -389,15 +389,9 @@
   },
   {
    "src": "gnews",
-   "title": "U.S. Agriculture Struggles to Gain Ground in China Trade Talks - RFD-TV",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVmk2WXFZdEt1Wk9xNmptbVFYa0VIMndKa1p5WWVkTXMyUkhLSFhseEdMUExyazhaTHpEZWlUbk05YmdSY1VramNsNENILWlHa0tDTGlUWEUxM0ZwNmpfMUllbm1tWXNBc1hhMnVGLUZPSk82a3lfUFc3Wjh5dUoyVGFPYWttcTFRaUcw?oc=5",
-   "ts": "Wed, 16 Dec 2026 18:06:53 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Business - US-China trade tensions run high as tariff truce deadline looms - France 24",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSTB5Rk1feUJsX2pLM00xcXU4aUM4WXlTRHp2eDlzVVd0VDJ0Y2ExaEJPQWktR1E1dVFJeGxYRTUwSGNwNmtJb2JkYktMS1NSb1J5TURfbkx0NHByUEY2Wjg4R2Y3ejhtTVd1S2k1WVNzRzdKZ3VGZnRwZG9sUTVHUFVxcC1oc2NIbVEwZGdtUldvQnUtVDNrenZsODZNUTVMWmlNdUJRN3hnRG81NGNKdnEwLVdhdUp0TGc?oc=5",
-   "ts": "Wed, 16 Dec 2026 11:06:40 GMT"
+   "title": "The U.S.-China Board of Trade: A Legal Explainer - Lawfare",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjE5b05IRFJqdXBzblZMSTNGYk9iV1VwbVBoWThyeGFzRUZLeU9DLUtqMjRWRWU5MHYzeXV3a1V1R0otRVB3cTV0MHZyRHJ2X0E0WFFpSmxSbE5ocldja0h1TWEtTEFCdGlibGxlLURRNHpOMWdSZ3dMRVQ4bHBkVHh0V3RDRm5yUlNGdUpn?oc=5",
+   "ts": "Mon, 14 Dec 2026 19:07:26 GMT"
   },
   {
    "src": "gnews",
@@ -407,21 +401,21 @@
   },
   {
    "src": "gnews",
-   "title": "Why Eurasia Group’s Ian Bremmer is telling CEOs: ‘You do not want to be a regular at Mar-a-Lago’ - Fortune",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaGUyZnc4NXJyalN6V2FpLXIxZnRFNFBURVNaX0ZTUkdhQ0oyWnR4QXVDOFNvRGlmajZ2Z1pTNU9VVUQ1Ul9Cd0tZMTNoZEVaWm8yQnBiWW1LR1ZZdm1JdUs3TFBVb0paeUtJSVpzaWlEM0pwWVlXUDBVeWN1WHlDSm5QV1RMckZuZWNCMXJxYw?oc=5",
-   "ts": "Wed, 16 Dec 2026 11:53:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "The U.S.-China Board of Trade: A Legal Explainer - Lawfare",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjE5b05IRFJqdXBzblZMSTNGYk9iV1VwbVBoWThyeGFzRUZLeU9DLUtqMjRWRWU5MHYzeXV3a1V1R0otRVB3cTV0MHZyRHJ2X0E0WFFpSmxSbE5ocldja0h1TWEtTEFCdGlibGxlLURRNHpOMWdSZ3dMRVQ4bHBkVHh0V3RDRm5yUlNGdUpn?oc=5",
-   "ts": "Mon, 14 Dec 2026 19:07:26 GMT"
+   "title": "U.S. Agriculture Struggles to Gain Ground in China Trade Talks - RFD-TV",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVmk2WXFZdEt1Wk9xNmptbVFYa0VIMndKa1p5WWVkTXMyUkhLSFhseEdMUExyazhaTHpEZWlUbk05YmdSY1VramNsNENILWlHa0tDTGlUWEUxM0ZwNmpfMUllbm1tWXNBc1hhMnVGLUZPSk82a3lfUFc3Wjh5dUoyVGFPYWttcTFRaUcw?oc=5",
+   "ts": "Wed, 16 Dec 2026 18:06:53 GMT"
   },
   {
    "src": "gnews",
    "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear - WSJ",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX041TkdpSHlpdExTWVVBM3BYN3k4Qlh4SEVkTUJuLW5aLUQ0TDFmdm9WZFZsclFoaW81Q3RxbkhVQzU5dkJ6Y3IxeGxMLWI5N05fZVpMRlBrWXl3cURGS0VJWmthWUFBaUQ4cUlhN2RtUmlUYVBWd2tKemk0U2tMR0hpSHJLT29HNkhDSHJBeDJKd3NETnZYVGlSZDBEMkJKdHkwUGpISGI4UQ?oc=5",
    "ts": "Tue, 15 Dec 2026 05:18:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Why Eurasia Group’s Ian Bremmer is telling CEOs: ‘You do not want to be a regular at Mar-a-Lago’ - Fortune",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaGUyZnc4NXJyalN6V2FpLXIxZnRFNFBURVNaX0ZTUkdhQ0oyWnR4QXVDOFNvRGlmajZ2Z1pTNU9VVUQ1Ul9Cd0tZMTNoZEVaWm8yQnBiWW1LR1ZZdm1JdUs3TFBVb0paeUtJSVpzaWlEM0pwWVlXUDBVeWN1WHlDSm5QV1RMckZuZWNCMXJxYw?oc=5",
+   "ts": "Wed, 16 Dec 2026 11:53:00 GMT"
   },
   {
    "src": "gnews",
@@ -458,6 +452,12 @@
    "title": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China - PBS",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUNHTGZ0Tk9xUkRjZE5ra1lfQ2RWekRYSThiRk9vWmNYZWdVTGMwdmVMUHJoVE5fS1RTR1lYb0t0Nm5LYUhxcG9fQ0hLVkRqcEgwTXpmaDRtN2RmRzdIVS1DamlrRlA5bGxjSTAteG1NMHZHckhld2JxZ2R4SHlwRkdsakpuVWZ6OXJMaGktOFUweXFPNWd5dFNxVFJRTE1aN2RmQUtEeTk0Z3E3WHJRaTFKcFZia2pWa3NacVpzUVI?oc=5",
    "ts": "Wed, 16 Dec 2026 15:23:42 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Business - US-China trade tensions run high as tariff truce deadline looms - France 24",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSTB5Rk1feUJsX2pLM00xcXU4aUM4WXlTRHp2eDlzVVd0VDJ0Y2ExaEJPQWktR1E1dVFJeGxYRTUwSGNwNmtJb2JkYktMS1NSb1J5TURfbkx0NHByUEY2Wjg4R2Y3ejhtTVd1S2k1WVNzRzdKZ3VGZnRwZG9sUTVHUFVxcC1oc2NIbVEwZGdtUldvQnUtVDNrenZsODZNUTVMWmlNdUJRN3hnRG81NGNKdnEwLVdhdUp0TGc?oc=5",
+   "ts": "Wed, 16 Dec 2026 11:06:40 GMT"
   }
  ]
 }

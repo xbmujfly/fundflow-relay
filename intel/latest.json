@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T09:15:26Z",
+ "ts": "2026-12-17T09:30:22Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -358,6 +358,12 @@
   },
   {
    "src": "gnews",
+   "title": "U.S. and Vietnam Sign Trade Deal After Vietnam Approves New Trump Tower - Time Magazine",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkJfYW42d2ZjcUtWaWlvME55SHo2NllETTc2WnNxRXh0TjFEb0ctX190eWxfXzRBdmpaS3FPTll0WmVwYXBxUDc4M1ItcW14TlFaSWgtOW02a2s3VWV3dHFHeG5PQk1VUTVjM1ZyLWVWREtNX3NSMUpKYmc3LTcwcFhyNHptSGxHZUJQZ3l6ZTZUdw?oc=5",
+   "ts": "Tue, 15 Dec 2026 10:30:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "US Trade Chief Greer Says China Trade Truce Headed for Extension - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmo1YlhQRlZYZmtSRWJYdU83VDhzWXh1ZF9kV1ZVb0hselZLZzJrT0Y2ek5GVnJDRzhkNTZwdHBCMFVGd3UySnMtamVMSnZ4VXJIOTFVY0MtR1JRYk9xZm5IR25vTDlGZGlUQUdtSXhlUVoyTTd5aDBCV2FUdlBTb3hIdkFRRFRNTmJxbU9SWE51ODYtbmNMYkU1LUlTT3RGcURMTDVTMnB2cklpbVVERi1uNFVzZw?oc=5",
    "ts": "Wed, 16 Dec 2026 02:27:00 GMT"
@@ -400,12 +406,6 @@
   },
   {
    "src": "gnews",
-   "title": "There’s Nothing for India in Trump’s $500B Trade Deal With Modi, Economist Says - Truthout",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2RVZG5kSnM0RHhRN2s3LXNwM1g4RlJhSFVSSnZ2SW1YT3EwU2dBLTRVTTVxX05LWHN1MnRKelp0ZjFndThYS0xrWmItcEdENUU4Q19PRG1VMFFqdnhCWDFYaTk1LVJXOGJIclFtb1VBMHVocURIaWpVNzdTZ3pFaTkxZHlaNGluNUh6Z1JwOXpxQlc3b29vZDVWdzk1d3hRdDRTZ2d3?oc=5",
-   "ts": "Wed, 16 Dec 2026 21:36:36 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - CNBC",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1odGFxLUkxbWxLR0V2cjRnN2NpTG1JajNqM3E4S2ZQNVNPcXhyOU9wdzVIV3MtMzNCQnZRN0RQQnVUeHhLZGtCRVdlTmVfSmFwZDBjd3pkMWFNeEQ3aW04UDVUb1Q1OEtYd25SbE9nc0dlLWhvdVIxOVlyUjVWZ9IBgwFBVV95cUxPNnI4b2I2SWpBQUJLRVg0RnRsR2M4MWl3RWdja1Z3TEtNQkVTcVlwdzducXZMRDFZakl2MVJnalNfZ2tmUlp6QmxkMEJxMDhDYWpkWVlMeFA1VUprV1Q1dDZYV1FRQThxSkhnb25wblhuUnpqREw4cjRNNzBadDM4RU1idw?oc=5",
    "ts": "Mon, 14 Dec 2026 06:27:40 GMT"
@@ -424,19 +424,13 @@
   },
   {
    "src": "gnews",
-   "title": "Why Eurasia Group’s Ian Bremmer is telling CEOs: ‘You do not want to be a regular at Mar-a-Lago’ - Fortune",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaGUyZnc4NXJyalN6V2FpLXIxZnRFNFBURVNaX0ZTUkdhQ0oyWnR4QXVDOFNvRGlmajZ2Z1pTNU9VVUQ1Ul9Cd0tZMTNoZEVaWm8yQnBiWW1LR1ZZdm1JdUs3TFBVb0paeUtJSVpzaWlEM0pwWVlXUDBVeWN1WHlDSm5QV1RMckZuZWNCMXJxYw?oc=5",
-   "ts": "Wed, 16 Dec 2026 11:53:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
    "ts": "Thu, 17 Dec 2026 07:23:06 GMT"
   },
   {
    "src": "gnews",
-   "title": "Modi’s Trade Deals Won’t Save India From China Shock - Bloomberg",
+   "title": "Modi’s Trade Deals Won’t Save India From China Shock - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDMtdlN5WXpjVHBZRGMyOEZOcDdKbnlzcXZSaFo1MGt2bDRNVEQ3NzZSeUFQS2I1S3RtXzRCTGlrM0pBZ19XNThUbGwwQlNaY2tuaGN6N0NLNGhRd3dscnJWYVVrbXVNSDg4NjVxd0xsemNMWlpJam9Wam5yUjAwTmJ0NC03LVV5MVVKR29iUl9EYXdaQUhtMHpyMV9CUkZhWXM2bmJpUzZBZw?oc=5",
    "ts": "Wed, 16 Dec 2026 22:00:33 GMT"
   },
@@ -448,15 +442,21 @@
   },
   {
    "src": "gnews",
-   "title": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China - PBS",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUNHTGZ0Tk9xUkRjZE5ra1lfQ2RWekRYSThiRk9vWmNYZWdVTGMwdmVMUHJoVE5fS1RTR1lYb0t0Nm5LYUhxcG9fQ0hLVkRqcEgwTXpmaDRtN2RmRzdIVS1DamlrRlA5bGxjSTAteG1NMHZHckhld2JxZ2R4SHlwRkdsakpuVWZ6OXJMaGktOFUweXFPNWd5dFNxVFJRTE1aN2RmQUtEeTk0Z3E3WHJRaTFKcFZia2pWa3NacVpzUVI?oc=5",
-   "ts": "Wed, 16 Dec 2026 15:23:42 GMT"
+   "title": "Retail sales and U.S.-China trade truce in focus. - CME Group",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaFRUcDZ0MnRzdlYtLUFiSTdxNjZqVFozbmdUVVpRREtzRTNxVjYtU1ZDN2pGcnNLRmFpRk02MV83a1ZaQTNqd2tHNXJDR0JoNnZDcFFISU5GR1pfc2dqWTBHV0xSRkZqMEFMS3B4ZHNOZE1fMVl5UEtFWDVna2ZGbjh4R3dwbnJ6V19NWkFlemwyYUZ6MmdZakhQOFdmMkRULWpxdjltb0NpeXoxVWhoa25UcDE3Z0VmVm0tOWh4X01RVUl3UE9sMFcyMjY1WGdXYnJqb0xMMWR1bGh4RUFlYTBJVktCQnZGT3hyRGl3OWQ3SHVfOGNIQg?oc=5",
+   "ts": "Tue, 15 Dec 2026 23:43:42 GMT"
   },
   {
    "src": "gnews",
-   "title": "China Extends U.S.-China Trade Truce Without Disclosing Terms - 조선일보",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbGQtZFlLRnNSRXRmUFR2RG0yOElFVHUxRXl2Y0Fremp3STQ3R0hFcWhrZGo5djJINzQ3dHVsZFhiQjVoQUtTS1FJd0g0TGhsdHA2enJ3V0RwVlhOakw4bm9sTkRMYnpBWXRBQjdIMlpaWnNkSGtBU2NncXVWemFvd29mQWI?oc=5",
-   "ts": "Thu, 17 Dec 2026 08:03:23 GMT"
+   "title": "Why Eurasia Group’s Ian Bremmer is telling CEOs: ‘You do not want to be a regular at Mar-a-Lago’ - Fortune",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaGUyZnc4NXJyalN6V2FpLXIxZnRFNFBURVNaX0ZTUkdhQ0oyWnR4QXVDOFNvRGlmajZ2Z1pTNU9VVUQ1Ul9Cd0tZMTNoZEVaWm8yQnBiWW1LR1ZZdm1JdUs3TFBVb0paeUtJSVpzaWlEM0pwWVlXUDBVeWN1WHlDSm5QV1RMckZuZWNCMXJxYw?oc=5",
+   "ts": "Wed, 16 Dec 2026 11:53:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China - PBS",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUNHTGZ0Tk9xUkRjZE5ra1lfQ2RWekRYSThiRk9vWmNYZWdVTGMwdmVMUHJoVE5fS1RTR1lYb0t0Nm5LYUhxcG9fQ0hLVkRqcEgwTXpmaDRtN2RmRzdIVS1DamlrRlA5bGxjSTAteG1NMHZHckhld2JxZ2R4SHlwRkdsakpuVWZ6OXJMaGktOFUweXFPNWd5dFNxVFJRTE1aN2RmQUtEeTk0Z3E3WHJRaTFKcFZia2pWa3NacVpzUVI?oc=5",
+   "ts": "Wed, 16 Dec 2026 15:23:42 GMT"
   },
   {
    "src": "gdelt",

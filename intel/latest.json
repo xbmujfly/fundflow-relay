@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T12:15:19Z",
+ "ts": "2026-12-17T12:30:31Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -389,6 +389,12 @@
   },
   {
    "src": "gnews",
+   "title": "China Fends Off Another Push to Curb Its Cheap Exports - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ3VweERUV2JHM3JvU1VDU2NvaXRBVFl6YVBHSGI3UFY0T3ZQUXhEZzExMlBBUUx0UXVONWRGTk16WVI0dzI2ZWxjalQzbnBXMFM1aEdhdV9XaEtEUmo0cC1xejc2M1BmdTRleGt2ZWhCYkhLanpNMWoxbTJ3ZUlGNDFtWVFZakE?oc=5",
+   "ts": "Wed, 16 Dec 2026 21:13:52 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China Announces Further US-China Trade Truce Extension, Terms Undisclosed: 7 outlets compared - NewsCord",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPLVIzWmxaeHFldm5WU0tuMGxnSDUxNWE3Q1B3eXBHTF9qb3c2NXMySVhUSHc4VXdSeGtXU1pqUUNaeVd2QXRoZlRoWFI1NlFERUdzbG5VeVVJTm9NNnIxZExDMzRKRmc1U1ZfVkpLVE44Q1V6czF0a1BQa3NLQjNmVlhqd0dDYlg0cGR5TWhaRHhGal9JeDJWNkhmZ3VWRHQta1pwT3NaaUc1OTFyeGFRdGE0SDZCTFQ0VG9mSzVLSXI2YmIycExzT3QzREhydU5ZeVhTTy1QaHdLUzhhT3pv?oc=5",
    "ts": "Thu, 17 Dec 2026 08:36:18 GMT"
@@ -416,12 +422,6 @@
    "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - CNBC",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1odGFxLUkxbWxLR0V2cjRnN2NpTG1JajNqM3E4S2ZQNVNPcXhyOU9wdzVIV3MtMzNCQnZRN0RQQnVUeHhLZGtCRVdlTmVfSmFwZDBjd3pkMWFNeEQ3aW04UDVUb1Q1OEtYd25SbE9nc0dlLWhvdVIxOVlyUjVWZ9IBgwFBVV95cUxPNnI4b2I2SWpBQUJLRVg0RnRsR2M4MWl3RWdja1Z3TEtNQkVTcVlwdzducXZMRDFZakl2MVJnalNfZ2tmUlp6QmxkMEJxMDhDYWpkWVlMeFA1VUprV1Q1dDZYV1FRQThxSkhnb25wblhuUnpqREw4cjRNNzBadDM4RU1idw?oc=5",
    "ts": "Mon, 14 Dec 2026 06:27:40 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "U.S. Agriculture Struggles to Gain Ground in China Trade Talks - RFD-TV",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVmk2WXFZdEt1Wk9xNmptbVFYa0VIMndKa1p5WWVkTXMyUkhLSFhseEdMUExyazhaTHpEZWlUbk05YmdSY1VramNsNENILWlHa0tDTGlUWEUxM0ZwNmpfMUllbm1tWXNBc1hhMnVGLUZPSk82a3lfUFc3Wjh5dUoyVGFPYWttcTFRaUcw?oc=5",
-   "ts": "Wed, 16 Dec 2026 18:06:53 GMT"
   },
   {
    "src": "gnews",

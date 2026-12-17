@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T01:00:46Z",
+ "ts": "2026-12-17T01:15:23Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -347,15 +347,9 @@
   },
   {
    "src": "gnews",
-   "title": "China Fends Off Another Push to Curb Its Cheap Exports - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ3VweERUV2JHM3JvU1VDU2NvaXRBVFl6YVBHSGI3UFY0T3ZQUXhEZzExMlBBUUx0UXVONWRGTk16WVI0dzI2ZWxjalQzbnBXMFM1aEdhdV9XaEtEUmo0cC1xejc2M1BmdTRleGt2ZWhCYkhLanpNMWoxbTJ3ZUlGNDFtWVFZakE?oc=5",
-   "ts": "Wed, 16 Dec 2026 21:13:51 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "No China Truce Extension at G20 Summit. What Comes Next for Trade. - Barron's",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONDVuOTBDMGk3QWx4OTBDclhVWlFWdnY3bmlZa19EVEw5bEEtY0tGVkZaWHV3RjVnSGk1cVlIRkZCaGdYc1JMVnRhV1Z4R0ZCYWNLQXE4SFMydU1CdVh1QldTeEJUd05FX1N4Rm5BTl9xS2FmQXROcWx1WmhUb1A4cWl6ckRNb1Zk?oc=5",
-   "ts": "Wed, 16 Dec 2026 19:54:00 GMT"
+   "title": "President Trump Delivers Lasting Wins for American Farmers, Workers, and Businesses at the G20 Leaders’ Summit - United States Trade Representative (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQMlhRODltZXlZWmFmMFBNMkxNZDA5R0otZTZScHJrR1NreHd0SjFzMmpSd3ZYWDRoUXo3Z2ZvQUlia0NPX0l3VXdnRUtmYThWVWdJSVAyZERSVHJxN1d3NG5SV3V4R3hJTVpHdnM1WXk5RG5fbW00WXBEYVgweUxzWV9ycHd6Qk5sb0d3OUFjczJWN0VHaHpUTmpxS3dHMHdPVWg4UHA2UndKdGI4MVJmMGo4NTVQeTRvTjBXTGFiTTNNR0lZS3NrR05fZjRRcV9idjgtWU1BRFFRMDFNaUFUUDU2WXVKeFdHcDdTMWZyNzE2WDBFS0lYLTJiNHVOTEdKT3RfTU1lSQ?oc=5",
+   "ts": "Thu, 17 Dec 2026 01:01:36 GMT"
   },
   {
    "src": "gnews",
@@ -368,6 +362,12 @@
    "title": "US Trade Chief Greer Says China Trade Truce Headed for Extension - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmo1YlhQRlZYZmtSRWJYdU83VDhzWXh1ZF9kV1ZVb0hselZLZzJrT0Y2ek5GVnJDRzhkNTZwdHBCMFVGd3UySnMtamVMSnZ4VXJIOTFVY0MtR1JRYk9xZm5IR25vTDlGZGlUQUdtSXhlUVoyTTd5aDBCV2FUdlBTb3hIdkFRRFRNTmJxbU9SWE51ODYtbmNMYkU1LUlTT3RGcURMTDVTMnB2cklpbVVERi1uNFVzZw?oc=5",
    "ts": "Wed, 16 Dec 2026 02:27:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "No China Truce Extension at G20 Summit. What Comes Next for Trade. - Barron's",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONDVuOTBDMGk3QWx4OTBDclhVWlFWdnY3bmlZa19EVEw5bEEtY0tGVkZaWHV3RjVnSGk1cVlIRkZCaGdYc1JMVnRhV1Z4R0ZCYWNLQXE4SFMydU1CdVh1QldTeEJUd05FX1N4Rm5BTl9xS2FmQXROcWx1WmhUb1A4cWl6ckRNb1Zk?oc=5",
+   "ts": "Wed, 16 Dec 2026 19:54:00 GMT"
   },
   {
    "src": "gnews",
@@ -401,6 +401,12 @@
   },
   {
    "src": "gnews",
+   "title": "China Fends Off Another Push to Curb Its Cheap Exports - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ3VweERUV2JHM3JvU1VDU2NvaXRBVFl6YVBHSGI3UFY0T3ZQUXhEZzExMlBBUUx0UXVONWRGTk16WVI0dzI2ZWxjalQzbnBXMFM1aEdhdV9XaEtEUmo0cC1xejc2M1BmdTRleGt2ZWhCYkhLanpNMWoxbTJ3ZUlGNDFtWVFZakE?oc=5",
+   "ts": "Wed, 16 Dec 2026 21:13:51 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump and Xi dine tonight. Trade truce, rare earth exports, and chip regulations may not be on the menu. - Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPLUdMTVdQM3J5LVFMZnF0TXVvNUF1U3B1Njc4VWdaeEZoc3pOVWdSak8zZDBKcHpyQjJOZmdoR212a3BwcldWb1lOeFBlNmxmVy1WdER2aXN3aVBMY3p4V2xESEppelQyLTdETFNjd0pBMXBkQWNDcjdzTkNaaWI1dGJqcW1ya1BjOWpjVzdUYUxra3NLSTdFc21XWG5nWXlhSHdGQmg2Vko5aTVvTDZyM3A4OGRYQU51RWJELWZGVnFBTWgyelhNalNGR0VHUHowbnJraWhXejNkTnJsRWh0ejRMcHZNcndyZnJXY3FB?oc=5",
    "ts": "Tue, 15 Dec 2026 22:21:11 GMT"
@@ -419,21 +425,15 @@
   },
   {
    "src": "gnews",
-   "title": "The U.S.-China Board of Trade: A Legal Explainer - Lawfare",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjE5b05IRFJqdXBzblZMSTNGYk9iV1VwbVBoWThyeGFzRUZLeU9DLUtqMjRWRWU5MHYzeXV3a1V1R0otRVB3cTV0MHZyRHJ2X0E0WFFpSmxSbE5ocldja0h1TWEtTEFCdGlibGxlLURRNHpOMWdSZ3dMRVQ4bHBkVHh0V3RDRm5yUlNGdUpn?oc=5",
-   "ts": "Mon, 14 Dec 2026 19:07:26 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Modi’s Trade Deals Won’t Save India From China Shock - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDMtdlN5WXpjVHBZRGMyOEZOcDdKbnlzcXZSaFo1MGt2bDRNVEQ3NzZSeUFQS2I1S3RtXzRCTGlrM0pBZ19XNThUbGwwQlNaY2tuaGN6N0NLNGhRd3dscnJWYVVrbXVNSDg4NjVxd0xsemNMWlpJam9Wam5yUjAwTmJ0NC03LVV5MVVKR29iUl9EYXdaQUhtMHpyMV9CUkZhWXM2bmJpUzZBZw?oc=5",
    "ts": "Wed, 16 Dec 2026 22:00:33 GMT"
   },
   {
    "src": "gnews",
-   "title": "The U.S. Has the Chips but China Controls the Robots - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeEZ5ZzhMYWxPckdjSXF0dmRxYzZoUWxBZjI3LWc5NXVNT3lRZ1R2QXZ2LVN4U1U1bmh3M2ptczRmUHBOS21KbDhuQXlpcDZScHZQNV9YLTJiREVWMWJFLVJFdW4wYzRZUGxFT1JTUnpleUlPazZxVGtHZlctWmt0VHc1UWdzbUE?oc=5",
-   "ts": "Wed, 16 Dec 2026 06:52:00 GMT"
+   "title": "‘No One Can Tell Us What to Do,’ Carney Signals to the World - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQajEzY1hNbzh1TGI5cF9ZdWZOM0hHbEV2bm4yYmdSYmFQVTRzYzd2dDBfYlM5MEpXSU1uN3JHdWtPVnltSS1HQlpQMFlKZ0pyWWdwX19saUlKYkVnNl9PRkg0SGttTm0zVUtlZF9jVDhTSWFlcWtac2E5VnItRzU3MkNvbw?oc=5",
+   "ts": "Wed, 16 Dec 2026 23:44:38 GMT"
   },
   {
    "src": "gnews",
@@ -449,15 +449,15 @@
   },
   {
    "src": "gnews",
-   "title": "There’s Nothing for India in Trump’s $500B Trade Deal With Modi, Economist Says - Truthout",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2RVZG5kSnM0RHhRN2s3LXNwM1g4RlJhSFVSSnZ2SW1YT3EwU2dBLTRVTTVxX05LWHN1MnRKelp0ZjFndThYS0xrWmItcEdENUU4Q19PRG1VMFFqdnhCWDFYaTk1LVJXOGJIclFtb1VBMHVocURIaWpVNzdTZ3pFaTkxZHlaNGluNUh6Z1JwOXpxQlc3b29vZDVWdzk1d3hRdDRTZ2d3?oc=5",
-   "ts": "Wed, 16 Dec 2026 21:27:36 GMT"
+   "title": "The U.S.-China Board of Trade: A Legal Explainer - Lawfare",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjE5b05IRFJqdXBzblZMSTNGYk9iV1VwbVBoWThyeGFzRUZLeU9DLUtqMjRWRWU5MHYzeXV3a1V1R0otRVB3cTV0MHZyRHJ2X0E0WFFpSmxSbE5ocldja0h1TWEtTEFCdGlibGxlLURRNHpOMWdSZ3dMRVQ4bHBkVHh0V3RDRm5yUlNGdUpn?oc=5",
+   "ts": "Mon, 14 Dec 2026 19:07:26 GMT"
   },
   {
    "src": "gnews",
-   "title": "‘No One Can Tell Us What to Do,’ Carney Signals to the World - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQajEzY1hNbzh1TGI5cF9ZdWZOM0hHbEV2bm4yYmdSYmFQVTRzYzd2dDBfYlM5MEpXSU1uN3JHdWtPVnltSS1HQlpQMFlKZ0pyWWdwX19saUlKYkVnNl9PRkg0SGttTm0zVUtlZF9jVDhTSWFlcWtac2E5VnItRzU3MkNvbw?oc=5",
-   "ts": "Wed, 16 Dec 2026 23:44:38 GMT"
+   "title": "There’s Nothing for India in Trump’s $500B Trade Deal With Modi, Economist Says - Truthout",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2RVZG5kSnM0RHhRN2s3LXNwM1g4RlJhSFVSSnZ2SW1YT3EwU2dBLTRVTTVxX05LWHN1MnRKelp0ZjFndThYS0xrWmItcEdENUU4Q19PRG1VMFFqdnhCWDFYaTk1LVJXOGJIclFtb1VBMHVocURIaWpVNzdTZ3pFaTkxZHlaNGluNUh6Z1JwOXpxQlc3b29vZDVWdzk1d3hRdDRTZ2d3?oc=5",
+   "ts": "Wed, 16 Dec 2026 21:27:36 GMT"
   }
  ]
 }

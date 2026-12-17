@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T11:00:24Z",
+ "ts": "2026-12-17T11:15:26Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -359,6 +359,12 @@
   },
   {
    "src": "gnews",
+   "title": "U.S. and China working to extend trade truce, Beijing says - NBC News",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMTUxcWlHQ0NaR09IQXo2RGRXc3lQbVJQM0lwVE13c1JIdXROZ2QtTC1qS182cGtnTEZHSjIyQzVGb3hqUGlWRG5YR2x6ZXhfRmdfVjdVd3lVemREajloclB6eTdVNGdJZzJKWUpvWkJnalVjZU1pUkYzNVdobmhFMmQ0YmdfbWN3c1MtTXozTC1SQWFUazlRb2s3bw?oc=5",
+   "ts": "Thu, 17 Dec 2026 10:21:32 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump trade chief denies administration went soft on chips to maintain China truce - Politico",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMW1EU2hkQWtlNnREUndEVVhibmd0SGo1ZnpYUXNkTU5UY19RbkE3a196VTdoZXdobEpUQ1pQY01qckkxanVGX3VkV2tnZ2FZUHdLRzJlbXpxWWdldzd0a1dBUDlMamJzQWNFa2M3WTAwcWdlVHVVVk9GeVgzOThvZWFVUHZaWEFhNFFHZjlocDNNdkg5RWNYWDVnbUNjUU9LNGU4VkszVHJvUHRaSldRemd2bTBKTGtBdkFfaEdJY1BoLWNDaVNIVU5ScGhFVHgweTZn?oc=5",
    "ts": "Sun, 13 Dec 2026 17:43:00 GMT"
@@ -371,7 +377,7 @@
   },
   {
    "src": "gnews",
-   "title": "US Trade Chief Greer Says China Trade Truce Headed for Extension - Bloomberg",
+   "title": "US Trade Chief Greer Says China Trade Truce Headed for Extension - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmo1YlhQRlZYZmtSRWJYdU83VDhzWXh1ZF9kV1ZVb0hselZLZzJrT0Y2ek5GVnJDRzhkNTZwdHBCMFVGd3UySnMtamVMSnZ4VXJIOTFVY0MtR1JRYk9xZm5IR25vTDlGZGlUQUdtSXhlUVoyTTd5aDBCV2FUdlBTb3hIdkFRRFRNTmJxbU9SWE51ODYtbmNMYkU1LUlTT3RGcURMTDVTMnB2cklpbVVERi1uNFVzZw?oc=5",
    "ts": "Wed, 16 Dec 2026 02:27:00 GMT"
   },
@@ -401,21 +407,15 @@
   },
   {
    "src": "gnews",
-   "title": "The U.S.-China Board of Trade: A Legal Explainer - Lawfare",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjE5b05IRFJqdXBzblZMSTNGYk9iV1VwbVBoWThyeGFzRUZLeU9DLUtqMjRWRWU5MHYzeXV3a1V1R0otRVB3cTV0MHZyRHJ2X0E0WFFpSmxSbE5ocldja0h1TWEtTEFCdGlibGxlLURRNHpOMWdSZ3dMRVQ4bHBkVHh0V3RDRm5yUlNGdUpn?oc=5",
-   "ts": "Mon, 14 Dec 2026 19:07:26 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "No China Truce Extension at G20 Summit. What Comes Next for Trade. - Barron's",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONDVuOTBDMGk3QWx4OTBDclhVWlFWdnY3bmlZa19EVEw5bEEtY0tGVkZaWHV3RjVnSGk1cVlIRkZCaGdYc1JMVnRhV1Z4R0ZCYWNLQXE4SFMydU1CdVh1QldTeEJUd05FX1N4Rm5BTl9xS2FmQXROcWx1WmhUb1A4cWl6ckRNb1Zk?oc=5",
    "ts": "Wed, 16 Dec 2026 19:54:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "G20 leaders diverge from Trump, US and China discuss trade - Virginia Business",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeDlucExMaHpnX3RZQ29yU0hGdGZaZEtlSDNnd1Nadm44RkJ3N2xOeVZza3RfM2VqZ1VsRUQ1LWsxWi1zN3dQbFhZYjRvZWViaFRPMm9scERNTkJZaTFqcl9adFFmVThtbUsybWg5dXg2T3dqMmx6N3BiM2cyRzcxZUZvMlN3RWhCMW1VUGFtWXRaWDBPT0treUlXRFkxbEJyN3Z6VjdXQl81eXZXcGc?oc=5",
-   "ts": "Wed, 16 Dec 2026 22:00:20 GMT"
+   "title": "The U.S.-China Board of Trade: A Legal Explainer - Lawfare",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjE5b05IRFJqdXBzblZMSTNGYk9iV1VwbVBoWThyeGFzRUZLeU9DLUtqMjRWRWU5MHYzeXV3a1V1R0otRVB3cTV0MHZyRHJ2X0E0WFFpSmxSbE5ocldja0h1TWEtTEFCdGlibGxlLURRNHpOMWdSZ3dMRVQ4bHBkVHh0V3RDRm5yUlNGdUpn?oc=5",
+   "ts": "Mon, 14 Dec 2026 19:07:26 GMT"
   },
   {
    "src": "gnews",
@@ -425,9 +425,9 @@
   },
   {
    "src": "gnews",
-   "title": "US-China Trade, Chip Controls, and Cross-Strait Security - Hudson Institute",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2pLVjJ6TFhId2hKQmlvUjBleGlqZGVqbjkydzlrSWZyV25ZUHRwVVBRd3ZIdXdGajhCMVBHbmgxc0c1bHk0R3YzajkteGlnQ3FBNWFlT01TV3dySU1NX3Z6UC1mM19Vc0hWVlRycy1mcXVZNUZSZ1BVRFpXbDdGajA1YUVyb1FrV3ZwTC0xN0QzbDREQXA2b3RHU3hzQQ?oc=5",
-   "ts": "Tue, 15 Dec 2026 05:00:00 GMT"
+   "title": "G20 leaders diverge from Trump, US and China discuss trade - Virginia Business",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeDlucExMaHpnX3RZQ29yU0hGdGZaZEtlSDNnd1Nadm44RkJ3N2xOeVZza3RfM2VqZ1VsRUQ1LWsxWi1zN3dQbFhZYjRvZWViaFRPMm9scERNTkJZaTFqcl9adFFmVThtbUsybWg5dXg2T3dqMmx6N3BiM2cyRzcxZUZvMlN3RWhCMW1VUGFtWXRaWDBPT0treUlXRFkxbEJyN3Z6VjdXQl81eXZXcGc?oc=5",
+   "ts": "Wed, 16 Dec 2026 22:00:20 GMT"
   },
   {
    "src": "gnews",
@@ -449,15 +449,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1odGFxLUkxbWxLR0V2cjRnN2NpTG1JajNqM3E4S2ZQNVNPcXhyOU9wdzVIV3MtMzNCQnZRN0RQQnVUeHhLZGtCRVdlTmVfSmFwZDBjd3pkMWFNeEQ3aW04UDVUb1Q1OEtYd25SbE9nc0dlLWhvdVIxOVlyUjVWZ9IBgwFBVV95cUxPNnI4b2I2SWpBQUJLRVg0RnRsR2M4MWl3RWdja1Z3TEtNQkVTcVlwdzducXZMRDFZakl2MVJnalNfZ2tmUlp6QmxkMEJxMDhDYWpkWVlMeFA1VUprV1Q1dDZYV1FRQThxSkhnb25wblhuUnpqREw4cjRNNzBadDM4RU1idw?oc=5",
-   "ts": "Mon, 14 Dec 2026 06:27:40 GMT"
+   "title": "U.S. Agriculture Struggles to Gain Ground in China Trade Talks - RFD-TV",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVmk2WXFZdEt1Wk9xNmptbVFYa0VIMndKa1p5WWVkTXMyUkhLSFhseEdMUExyazhaTHpEZWlUbk05YmdSY1VramNsNENILWlHa0tDTGlUWEUxM0ZwNmpfMUllbm1tWXNBc1hhMnVGLUZPSk82a3lfUFc3Wjh5dUoyVGFPYWttcTFRaUcw?oc=5",
+   "ts": "Wed, 16 Dec 2026 18:06:53 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump touts trade route bearing his name - CNN",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSUlCY1ZEck9YZjF3ZWxIeF9za09qZXRNcDlpTkRfYVRnTmM4MVRJcE1kajBOMGF1enp0UDRNeGFzSjRsTlVxV0hsZGhqaE1Db2JCcXgzSjc1UkVZX0d2RWtKOGh1WGxSeE95NzlsOXBqUEUzWWtOMW1kdEFrR3drOWZ5TzdCZXdfalhrZDNJeWI?oc=5",
-   "ts": "Tue, 15 Dec 2026 17:00:00 GMT"
+   "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1odGFxLUkxbWxLR0V2cjRnN2NpTG1JajNqM3E4S2ZQNVNPcXhyOU9wdzVIV3MtMzNCQnZRN0RQQnVUeHhLZGtCRVdlTmVfSmFwZDBjd3pkMWFNeEQ3aW04UDVUb1Q1OEtYd25SbE9nc0dlLWhvdVIxOVlyUjVWZ9IBgwFBVV95cUxPNnI4b2I2SWpBQUJLRVg0RnRsR2M4MWl3RWdja1Z3TEtNQkVTcVlwdzducXZMRDFZakl2MVJnalNfZ2tmUlp6QmxkMEJxMDhDYWpkWVlMeFA1VUprV1Q1dDZYV1FRQThxSkhnb25wblhuUnpqREw4cjRNNzBadDM4RU1idw?oc=5",
+   "ts": "Mon, 14 Dec 2026 06:27:40 GMT"
   }
  ]
 }

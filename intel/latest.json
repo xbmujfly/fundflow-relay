@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T09:46:16Z",
+ "ts": "2026-12-18T10:01:12Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -29,8 +29,9 @@
    "err": "HTTPError: HTTP Error 403: Forbidden"
   },
   "gnews": {
-   "ok": true,
-   "n": 25
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "gdelt": {
    "ok": false,
@@ -338,126 +339,6 @@
    "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
    "ts": "Thu, 12 Nov 2026 16:00:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Lutnick blames Trump's trade team for shelving blacklisting of Chinese firms - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHZvdzd5TWNhQUlZa1BvcXlWdklqdWFhYzBrd2VRbUxzLWFaQU1rT3pVc1gzY1VXUGMxeFRCdnpSekVhOW8wNDJiNXhGVDFQdVE2Vlh4d2R2Q3IxT3N4ck1sUS00TVE4dGtQSVV4YTdQNXE3V1JXLWI0WFdxUDJ5M21fZlMweDVUa0hwWjE4RnpNa2NyNWZvTFB0VUxvNVhRUGdSek5mVVNMa1NDU1ZXclJydkxXVUE?oc=5",
-   "ts": "Thu, 17 Dec 2026 17:51:46 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Lutnick’s Testimony Highlights How Nvidia Scandal Could Spark U.S.-China Trade War - Barron's",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTERHdlBJeXhDNUV0cVdvajA5MnlwaWFTYTZxY3pmazVPTUctWE9qQUJEZ2lVMlpkeE84MXFUdF8tRnQweEQ5SW5RUVdaWm84NTFiSGQ1a0phZUZ1NDA0b0ZKN1V5OGRDOTQ4ZHpOalhhS05Rd2F4MTBvdkRzLU9Wd3Z4S2FYUHRicW1MR1FoYnRUSzlF?oc=5",
-   "ts": "Thu, 17 Dec 2026 22:07:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump trade chief denies administration went soft on chips to maintain China truce - Politico",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMW1EU2hkQWtlNnREUndEVVhibmd0SGo1ZnpYUXNkTU5UY19RbkE3a196VTdoZXdobEpUQ1pQY01qckkxanVGX3VkV2tnZ2FZUHdLRzJlbXpxWWdldzd0a1dBUDlMamJzQWNFa2M3WTAwcWdlVHVVVk9GeVgzOThvZWFVUHZaWEFhNFFHZjlocDNNdkg5RWNYWDVnbUNjUU9LNGU4VkszVHJvUHRaSldRemd2bTBKTGtBdkFfaEdJY1BoLWNDaVNIVU5ScGhFVHgweTZn?oc=5",
-   "ts": "Sun, 13 Dec 2026 17:43:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "U.S. and Vietnam Sign Trade Deal After Vietnam Approves New Trump Tower - Time Magazine",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkJfYW42d2ZjcUtWaWlvME55SHo2NllETTc2WnNxRXh0TjFEb0ctX190eWxfXzRBdmpaS3FPTll0WmVwYXBxUDc4M1ItcW14TlFaSWgtOW02a2s3VWV3dHFHeG5PQk1VUTVjM1ZyLWVWREtNX3NSMUpKYmc3LTcwcFhyNHptSGxHZUJQZ3l6ZTZUdw?oc=5",
-   "ts": "Tue, 15 Dec 2026 10:30:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US Trade Chief Greer Says China Trade Truce Headed for Extension - Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmo1YlhQRlZYZmtSRWJYdU83VDhzWXh1ZF9kV1ZVb0hselZLZzJrT0Y2ek5GVnJDRzhkNTZwdHBCMFVGd3UySnMtamVMSnZ4VXJIOTFVY0MtR1JRYk9xZm5IR25vTDlGZGlUQUdtSXhlUVoyTTd5aDBCV2FUdlBTb3hIdkFRRFRNTmJxbU9SWE51ODYtbmNMYkU1LUlTT3RGcURMTDVTMnB2cklpbVVERi1uNFVzZw?oc=5",
-   "ts": "Wed, 16 Dec 2026 02:27:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China signals extension of US trade war truce - Financial Times",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWMzTTFjTFZqRkpUa3Zmc19wSkJqaEZYbWx2b0sxdlQzZTlZV3ExN3d2NG0wb3dlU21Zdi16bmtMRm90TFcwRERBQVNvNHNUSmt5V3YxcEZJNDlQTDdIY1cwT24xbWh6ejhZblRkUkVrU3JoTFUwdHc4UXVYWk9yb2dVaG8?oc=5",
-   "ts": "Thu, 17 Dec 2026 10:04:44 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "North Korea-China trade ticks up in November after opening of new border bridge - NK News",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONjFzdjAzSmJnRFlKSDlrbEJYSHIxN21MVnAtQWxvX0pBel9hRFdGZjJKRjdoNmI0R3dUNE9jUTdNaXZvUm5xeUU3NTFfcmtHM0ZDa0o3THNJMXFEUEpMVThBV1JCRks3aTM3STNkdmtJUE5Ga1RyWTJ4QWFyUWJyWm9ZbmVOSmpsNzdJRU9ObjVWTXk0dlpFaXRsWFRYQko5a18ydHFrUTl3NmprTnVGQQ?oc=5",
-   "ts": "Fri, 18 Dec 2026 07:35:47 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump and Xi dine tonight. Trade truce, rare earth exports, and chip regulations may not be on the menu. - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPLUdMTVdQM3J5LVFMZnF0TXVvNUF1U3B1Njc4VWdaeEZoc3pOVWdSak8zZDBKcHpyQjJOZmdoR212a3BwcldWb1lOeFBlNmxmVy1WdER2aXN3aVBMY3p4V2xESEppelQyLTdETFNjd0pBMXBkQWNDcjdzTkNaaWI1dGJqcW1ya1BjOWpjVzdUYUxra3NLSTdFc21XWG5nWXlhSHdGQmg2Vko5aTVvTDZyM3A4OGRYQU51RWJELWZGVnFBTWgyelhNalNGR0VHUHowbnJraWhXejNkTnJsRWh0ejRMcHZNcndyZnJXY3FB?oc=5",
-   "ts": "Tue, 15 Dec 2026 22:21:11 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "OUTLOOK '27: INSIGHT: US tariff policy, trade deals to take shape - ICIS",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbjh4eG5sWnVsSlFMNy1DbDJ6eXBXdlhNSGE0MjBjS1FEZTByaU5EbUxJMEpoWmdkYlo2UXJId3V2UWtTUEhOR2E5amVHWG9fcVN4Q1JDUndQODNLT3dkelE1Yl9xSktzRkMtZFBpLXIxY2hRMWYyTFNKLVJoWGN2RTVGX1d6dmxRMGFHTlhjRkxGaThGTGJMSzFIYlpGY3drUlVrMWNsNUd6UDNsSHdaUE5VMUV5anpwY184dFdqc2NzWVU?oc=5",
-   "ts": "Thu, 17 Dec 2026 15:03:20 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US-China Trade, Chip Controls, and Cross-Strait Security - Hudson Institute",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2pLVjJ6TFhId2hKQmlvUjBleGlqZGVqbjkydzlrSWZyV25ZUHRwVVBRd3ZIdXdGajhCMVBHbmgxc0c1bHk0R3YzajkteGlnQ3FBNWFlT01TV3dySU1NX3Z6UC1mM19Vc0hWVlRycy1mcXVZNUZSZ1BVRFpXbDdGajA1YUVyb1FrV3ZwTC0xN0QzbDREQXA2b3RHU3hzQQ?oc=5",
-   "ts": "Tue, 15 Dec 2026 05:00:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Beijing says US, China to extend trade truce as chip, rare earth disputes linger - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZGV1RG1WS3EzalZZMVZtTHFvaVZucXZ1eHNkdUZVUjJvb3pxUE84V1J1V1FuYTZXcDJMLUdlSW95LWpBRlhmZXBoSzFpaUtLV0dYN3dkQWxHTnhtUnF6ZnZzQUZvRTZTdGtjRzJ5UTYzWXNVRllMY3lNN3FScm5xam1iZDRTaDhXSmdHR3gxNUFFMFJIMnZDNE1RMjN0aUZHOWI5WG82MXdUNzZHLUZHQlVPcldqZ9IBtgFBVV95cUxPd0xkZVBNTS1MbkdCXzhfbVRTdmZVSW90VFBLejV5bHlWbk1oaGZiWmFNRTFNdmdNeVVQdEF4c3VpaHVfbTVFR2w2SzZKNVRDcklldFp1alI3TDNUQkxzSDZvN3hGbUJEa0JUNE4tcnpmNDlLUjRiNUVsWVViMzEyUnA1QkVpbTc0czlpa0gzeS0td0t1eFAyWjZCY1lQRGV3QlRpY2x6T3RCNkdDOVBlS216R2oxUQ?oc=5",
-   "ts": "Thu, 17 Dec 2026 07:28:44 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Little Trade Progress at G20, Stalled NDAA Leaves China Bills Uncertain - The US-China Business Council",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRmt6WjhfOTJnQnVWOVg0UEctODZjZGJhZWlaM0t0UVlTWmcweno3VXkwQ3QxVGlqdXJzZk5JT214UXFqN0pJU0N4MGxkaHhnaXRXbWxMUU9GUzRzeHdGVERKajBZS1NYRUpmVTVCMXNNbk1xQ2JkY3ByRUNFQW0zYU9fMDBFa2Q0TnJmQXp2aDlEY3NjR2ZRZUtUa1oxRXZ4SnNaMTlTNA?oc=5",
-   "ts": "Thu, 17 Dec 2026 22:44:09 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWDhkalFHcnBqUmpHR3ZRSjRkRlc1ai1NWE5wQ2g5WmpWcWxvLWZtdmJQRXNzbmlxRkxBb2ZhcDJuTlo0anJSYk1sVkIzTTlZRUREWktSUnhqUWpGYXBnbzN0clBEV3hDeVNYSV96WW5QZHFab0lZNDRzNnluMGdjenViUUVpV2c1c2VIUTBfQzRWd1ZjVHE2bEVCajY3d9IBowFBVV95cUxQeVRqVDcxZHhRQWJfMHhPR2hOd1J6VG5UdUhzdXVPUGREaFhxUmVuZy1YVGlUQzRUZTNuY1Rrbm9DZjVPZy1GRlRLSjJIbGJiaHVnRmlkRlBpUkR3U1R2cG94ZkxWZF9UNWE1NHpzMFdrN19Cc01DS3FxLXRXdmdKOFo1bC12RFptNEV2a3lleC1yYXRtU0tlRGtLNG1XdDBRZVhJ?oc=5",
-   "ts": "Fri, 18 Dec 2026 07:31:30 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Cramer Presses Commerce Secretary Lutnick on China Chip Diversion, Export Control Enforcement and Accountability - Senator Kevin Cramer of North Dakota (.gov)",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbEJOeGRRcGFDWG1ROTRvT1N5NVhDRHFPV2UwVW9jN01zQTNxVFVmTmV0WmZ5dURuVFpCaHQ3cE5xWFBFQkQ3MksxUE9RTjJfQXlOMEhCU2YtOWRzVmx3eTBRMmQtUm9tZWlKcXVfX3JMM21SR0pXbXBTU0lYYXBjRFFZSFI5VlcxbjNvekZVVy1VczFhR2pJcVNQMnJLallWdXAzekVGb1pmd1U0eTZzRnRSRFd0LTEtb3BXQzV6ZHdGM0lSZlc4elQ0UlIwemZiLTVsaTBDNXZqNDN1SEFKSEVBa1NTLUhsX2lzbm1waUx5ZTA?oc=5",
-   "ts": "Thu, 17 Dec 2026 22:24:45 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWF9pV3VJZTBvVDZmUDFxMkVraFRSdG4wWkFEdTAzXzRYTmFqMzBmOHhMZmZ1ODJjLVNsZ18xZFlsX0Ruakp2RWRIYlFqamdlSnNxS1FYQlU3UGp0d2xVUWU3WDV5NlRxM3FvclBoYkx5Ym85dmxpQ1R2bFFKams0cldzU3ZVTnEtN25ZQ1Zn?oc=5",
-   "ts": "Thu, 17 Dec 2026 19:22:20 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China enters 2027 with upper hand as US trade tensions rumble on - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHdFVG9ram1mLVBaOVQ2b1RBd2g4YkRLSFR6VzhNMklHU1gzSXBneVl3Q19jWS1ISUFnSXNfTzFqWG1iME9yS0h4WDBYZUVLYVhIbHFzTmhrei0xX0VSWjdVV1M4NHNNcy1EUVM1a0FTUm8tSDBKZWExSGdmU3B4M3NUM3FsQkJjRVNQME56NzVUc0JsZUp4QlMzbGNHd1dVV3ZZYy11NXFFdw?oc=5",
-   "ts": "Wed, 16 Dec 2026 06:30:17 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China and US will work to extend trade truce, Chinese ministry says - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEI3bVVXVWJnNWEyTUZNRDVUWWhMWXUxMnA4TEhCT3dEMGZSbU5HZmJWZmdWcVJhOEM5emp0d1E1eHJFeUQyTWUtS2lRSzhqbzZUMGExckNJUXB5RFUxWlFOdVRqQTVJSzJUOTlnSnd3VXRob05xWUgyS0NWbEs2NTVWZ0IyUWJWWEZKUWFMOVd4NC03WnhweXlfVUZnaDQ3ZGg5bnBObUpkRjA?oc=5",
-   "ts": "Thu, 17 Dec 2026 09:43:45 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hHRDVDamxwdDRRWDNhME5lSmtiN1A0Q0lfeTNXOE10bF80V09kWTJBWjdxNzNmVXktNU9NWkczUTJsc1M0a2lzSjV1QUZ0dkt2dWY5RE81UDNzNzVHZVdpQ2M4bFBlU3RBVXRxY2w0UEhycU01S1I4N1lScjRrUHRsOUFFYWRub2pMR0twRmhtRVoxOHJKQmxkMldzRjBoRFd2aWlXNWlVTlo1Mjk3NDZJZFpKM2JXbFNKZnZZRQ?oc=5",
-   "ts": "Tue, 15 Dec 2026 21:27:53 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "G20 leaders diverge from Trump, US and China discuss trade - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
-   "ts": "Wed, 16 Dec 2026 02:31:36 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5",
-   "ts": "Fri, 18 Dec 2026 06:37:54 GMT"
   }
  ]
 }

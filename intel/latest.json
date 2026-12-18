@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T05:46:05Z",
+ "ts": "2026-12-18T06:00:55Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
   }
  },
  "items": [
@@ -425,15 +425,15 @@
   },
   {
    "src": "gnews",
-   "title": "Wright claims US in talks to send crude oil to China for refining - The Hill",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa21uWFVlVnJ1eUZoUkVkZG5rZ2ZNSzBFRDNXbkRJRG9MU3FScWNLbmZfdUdGc1R3UGxFRkxJR2R1X3ZBUkZXV2V1ODFLcTBPUjZSX0czM0ZfZWQxZDk2Rl9ZdXNzN3JocjFPLUZNQjBNWDNBbkhWb0lvMEVieEpNcHBoMkZhYlByUWI4NFZ1Qnd6UnhRRnpxT9IBngFBVV95cUxPbXc2NkNxX2FzYXFJMDdhVkRPTWwzeTYxb3dNS28xNzZyaTQybnV4UlBlNVlLSVhwaGY2aGxVSzdjYjZTM3hTQ2ZXeldZTWtaNWJ2Wm5XZzg2S1VKUmwyaVluSlpPWkczZ1RzVjVCNmFENlFoUWM1aTB4Y1RCSlNxQnJHZWNoQ1RncVN6c2Jtdk02WDBZQTdfT1ZFSTQwUQ?oc=5",
-   "ts": "Thu, 17 Dec 2026 21:16:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "In a sense, Secy. Lutnick was blaming Trump's trade policy, says Piper Sandler's Andy Laperriere - CNBC",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYmNXOTc4bTFNU0F4YWNiLXpvSFlMeVpXNmRfNjVqbUswV0VuaFZqVjFLcUlzLS1kTnZzcVJhUHlleXFoU3RvU0RBdXlaa2k1bk5MVFJTd04xZHY3QjBNWWJOUzljSWZqNzRZQ1BBRjV5S3h4eWl6a1dzYmpyU0lqVUdOTHVSSUNDR19JNW1hRHBIOGVxQ2M2VUxvYThhU0IyeW0wVGdxY0phVTVvc2pNYjV3VGFFYUJBRDYwUnRZVjhRZFVBaVhzRGVzNTFkc0U?oc=5",
    "ts": "Thu, 17 Dec 2026 18:17:26 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Wright claims US in talks to send crude oil to China for refining - The Hill",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa21uWFVlVnJ1eUZoUkVkZG5rZ2ZNSzBFRDNXbkRJRG9MU3FScWNLbmZfdUdGc1R3UGxFRkxJR2R1X3ZBUkZXV2V1ODFLcTBPUjZSX0czM0ZfZWQxZDk2Rl9ZdXNzN3JocjFPLUZNQjBNWDNBbkhWb0lvMEVieEpNcHBoMkZhYlByUWI4NFZ1Qnd6UnhRRnpxT9IBngFBVV95cUxPbXc2NkNxX2FzYXFJMDdhVkRPTWwzeTYxb3dNS28xNzZyaTQybnV4UlBlNVlLSVhwaGY2aGxVSzdjYjZTM3hTQ2ZXeldZTWtaNWJ2Wm5XZzg2S1VKUmwyaVluSlpPWkczZ1RzVjVCNmFENlFoUWM1aTB4Y1RCSlNxQnJHZWNoQ1RncVN6c2Jtdk02WDBZQTdfT1ZFSTQwUQ?oc=5",
+   "ts": "Thu, 17 Dec 2026 21:16:00 GMT"
   },
   {
    "src": "gnews",

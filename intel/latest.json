@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T09:15:48Z",
+ "ts": "2026-12-18T09:30:57Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -353,15 +353,15 @@
   },
   {
    "src": "gnews",
-   "title": "China signals extension of US trade war truce - Financial Times",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWMzTTFjTFZqRkpUa3Zmc19wSkJqaEZYbWx2b0sxdlQzZTlZV3ExN3d2NG0wb3dlU21Zdi16bmtMRm90TFcwRERBQVNvNHNUSmt5V3YxcEZJNDlQTDdIY1cwT24xbWh6ejhZblRkUkVrU3JoTFUwdHc4UXVYWk9yb2dVaG8?oc=5",
-   "ts": "Thu, 17 Dec 2026 10:04:44 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump trade chief denies administration went soft on chips to maintain China truce - Politico",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMW1EU2hkQWtlNnREUndEVVhibmd0SGo1ZnpYUXNkTU5UY19RbkE3a196VTdoZXdobEpUQ1pQY01qckkxanVGX3VkV2tnZ2FZUHdLRzJlbXpxWWdldzd0a1dBUDlMamJzQWNFa2M3WTAwcWdlVHVVVk9GeVgzOThvZWFVUHZaWEFhNFFHZjlocDNNdkg5RWNYWDVnbUNjUU9LNGU4VkszVHJvUHRaSldRemd2bTBKTGtBdkFfaEdJY1BoLWNDaVNIVU5ScGhFVHgweTZn?oc=5",
    "ts": "Sun, 13 Dec 2026 17:43:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China signals extension of US trade war truce - Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWMzTTFjTFZqRkpUa3Zmc19wSkJqaEZYbWx2b0sxdlQzZTlZV3ExN3d2NG0wb3dlU21Zdi16bmtMRm90TFcwRERBQVNvNHNUSmt5V3YxcEZJNDlQTDdIY1cwT24xbWh6ejhZblRkUkVrU3JoTFUwdHc4UXVYWk9yb2dVaG8?oc=5",
+   "ts": "Thu, 17 Dec 2026 10:04:44 GMT"
   },
   {
    "src": "gnews",

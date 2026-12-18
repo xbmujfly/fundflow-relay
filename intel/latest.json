@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T23:00:51Z",
+ "ts": "2026-12-18T23:15:52Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -412,12 +413,6 @@
   },
   {
    "src": "gnews",
-   "title": "North Korea-China trade ticks up in November after opening of new border bridge - NK News",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONjFzdjAzSmJnRFlKSDlrbEJYSHIxN21MVnAtQWxvX0pBel9hRFdGZjJKRjdoNmI0R3dUNE9jUTdNaXZvUm5xeUU3NTFfcmtHM0ZDa0o3THNJMXFEUEpMVThBV1JCRks3aTM3STNkdmtJUE5Ga1RyWTJ4QWFyUWJyWm9ZbmVOSmpsNzdJRU9ObjVWTXk0dlpFaXRsWFRYQko5a18ydHFrUTl3NmprTnVGQQ?oc=5",
-   "ts": "Fri, 18 Dec 2026 07:35:47 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Beijing says US, China to extend trade truce as chip, rare earth disputes linger - South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZGV1RG1WS3EzalZZMVZtTHFvaVZucXZ1eHNkdUZVUjJvb3pxUE84V1J1V1FuYTZXcDJMLUdlSW95LWpBRlhmZXBoSzFpaUtLV0dYN3dkQWxHTnhtUnF6ZnZzQUZvRTZTdGtjRzJ5UTYzWXNVRllMY3lNN3FScm5xam1iZDRTaDhXSmdHR3gxNUFFMFJIMnZDNE1RMjN0aUZHOWI5WG82MXdUNzZHLUZHQlVPcldqZ9IBtgFBVV95cUxPd0xkZVBNTS1MbkdCXzhfbVRTdmZVSW90VFBLejV5bHlWbk1oaGZiWmFNRTFNdmdNeVVQdEF4c3VpaHVfbTVFR2w2SzZKNVRDcklldFp1alI3TDNUQkxzSDZvN3hGbUJEa0JUNE4tcnpmNDlLUjRiNUVsWVViMzEyUnA1QkVpbTc0czlpa0gzeS0td0t1eFAyWjZCY1lQRGV3QlRpY2x6T3RCNkdDOVBlS216R2oxUQ?oc=5",
    "ts": "Thu, 17 Dec 2026 07:28:44 GMT"
@@ -459,124 +454,10 @@
    "ts": "Fri, 18 Dec 2026 11:22:50 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "Is a Recession Coming in 2027 ? 3 Recession - Resistant Consumer Stocks to Own Either Way . ",
-   "url": "https://www.fool.com/investing/2026/12/17/is-a-recession-coming-in-2027-3-recession-resistant-consumer-stocks-to-own-either-way/",
-   "ts": "20261217T100000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Televizyonu olmayandan bile para alacaklar : İngilterede zorunlu BBC ücreti ortalığı karıştırdı ! ",
-   "url": "https://www.milliyet.com.tr/dunya/televizyonu-olmayandan-bile-para-alacaklar-ingilterede-zorunlu-bbc-ucreti-ortaligi-karistirdi-7723529",
-   "ts": "20261217T100000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Stunned CNN Star Sounds Off on Trump Epic G20 Fail",
-   "url": "https://www.thedailybeast.com/stunned-cnn-star-sounds-off-on-trumps-epic-g20-fail",
-   "ts": "20261217T100000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "נקבע מועד : זה היום בו איזנקוט וטראמפ יפגשו לראשונה",
-   "url": "https://www.srugim.co.il/101019164-%D7%A0%D7%A7%D7%91%D7%A2-%D7%9E%D7%95%D7%A2%D7%93-%D7%96%D7%94-%D7%94%D7%99%D7%95%D7%9D-%D7%91%D7%95-%D7%90%D7%99%D7%96%D7%A0%D7%A7%D7%95%D7%98-%D7%95%D7%98%D7%A8%D7%90%D7%9E%D7%A4",
-   "ts": "20261217T100000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Japan new $50 Billion long range missile deal puts North Korea , China , and Russia on high alert – NaturalNews . com",
-   "url": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
-   "ts": "20261217T100000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Cutting power to data centers may be needed to prevent summer rolling outages , grid operator says",
-   "url": "https://www.wvtm13.com/article/mid-atlantic-grid-data-center-demand-outages/74725862",
-   "ts": "20261217T100000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Η αστυνομία του Λονδίνου θα σκανάρει πρόσωπα σε πολυσύχναστα τουριστικά σημεία για τον εντοπισμό καταζητούμενων",
-   "url": "https://www.protothema.gr/world/article/1928654/i-astunomia-tou-londinou-tha-skanarei-prosopa-se-polusuhnasta-touristika-simeia-gia-ton-edopismo-katazitoumenon/",
-   "ts": "20261217T100000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Gold Silver Price : MCX पर 2 हफ्ते के निचले स्तर से सोने - चांदी में उछाल , क्या आगे भी बनी रहेगी तेजी",
-   "url": "https://hindi.moneycontrol.com/news/your-money/gold-and-silver-prices-gold-and-silver-rebound-from-2-week-lows-on-mcx-will-the-upward-trend-continu-2488646.html",
-   "ts": "20261217T100000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Donald Trump Humiliated After Made - Up FIFA Peace Prize Gets Big Upheaval",
-   "url": "https://www.thedailybeast.com/donald-trump-humiliated-after-made-up-fifa-peace-prize-gets-big-upheaval",
-   "ts": "20261217T100000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Οι Αμερικανοί βουλευτές συνεδριάζουν σήμερα για να παρακάμψουν το βέτο του Τραμπ στην υπόθεση Έπστιν",
-   "url": "https://www.inewsgr.com/97/oi-amerikanoi-vouleftes-synedriazoun-simera-gia-na-parakampsoun-to-veto-tou-trab-stin-ypothesi-epstin.htm",
-   "ts": "20261217T100000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump has lengthy holiday in Florida . White House says it no vacation – NBC Bay Area",
-   "url": "https://www.nbcbayarea.com/news/national-international/trump-lengthy-holiday-stay-florida-white-house-says-no-vacation/4192407/",
-   "ts": "20261217T100000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Từ kỳ tích 10 tỷ USD đến mục tiêu 12 tỷ USD năm 2027 của rau quả Việt",
-   "url": "https://thanhtra.com.vn/tieu-dung-AA9F50895/tu-ky-tich-10-ty-usd-den-muc-tieu-12-ty-usd-nam-2027-cua-rau-qua-viet-91328d967.html",
-   "ts": "20261217T100000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Israel new government reverses some Netanyahu policies – NBC Bay Area",
-   "url": "https://www.nbcbayarea.com/news/national-international/israels-new-government-reverses-some-netanyahu-policies/4192410/",
-   "ts": "20261217T100000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Турция продолжила переговоры с США об отмене санкций и поставках F - 35 и F - 16 :: Новости дня / ВЗГЛЯД",
-   "url": "https://vz.ru/news/2026/12/17/1490256.html",
-   "ts": "20261217T100000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump vetoes Epstein transparency bill , as lawmakers look to override",
-   "url": "https://www.kpcw.org/npr-news/2026-12-16/trump-vetoes-epstein-transparency-bill-as-lawmakers-look-to-override",
-   "ts": "20261217T100000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US , united kingdom discuss narrower G20 finance agenda",
-   "url": "http://www.londonmercury.com/news/279508932/us-uk-discuss-narrower-g20-finance-agenda",
-   "ts": "20261217T100000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Kaitlan Collins Roasts Trump Goon With Showdown Prediction",
-   "url": "https://www.thedailybeast.com/kaitlan-collins-roasts-top-goon-with-prediction-on-showdown",
-   "ts": "20261217T100000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump vetoes Jeffrey Epstein files bill – NBC Bay Area",
-   "url": "https://www.nbcbayarea.com/news/national-international/trump-veto-jeffrey-epstein-files-bill/4192337/",
-   "ts": "20261217T100000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Here What Went Down During Trump and Xi Meeting in Florida",
-   "url": "https://townhall.com/news/cameron-arcand/2026/12/16/heres-what-went-down-during-trump-and-xis-meeting-in-florida-n2688222",
-   "ts": "20261217T100000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Ректор МГИМО : Неприглашение генсека ООН на G20 указало на роль ИИ :: Новости дня / ВЗГЛЯД",
-   "url": "https://vz.ru/news/2026/12/17/1490257.html",
-   "ts": "20261217T100000Z"
+   "src": "gnews",
+   "title": "Trump administration blacklists Megaspeed unit - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNnhrMDg0TjVlaGVDYWVmSk9qZExOamlaZGxwcHlDbFpCYlZqcEZXSFdRY1AtMy1LR2JOdUpHX0VDY3lBX1ZJdWdNa0JTUk9wN3o5NUdheFk4Z1E5MS1HTGVFaHlDT3dCV1hDWVdPQVA0OERIWEtuZUdnUDdVTU5QS1RDOVNoZXVmQjVLN1FNR3ZKYnFLWm1BdlUwUTdOc09IZlpGa2lfZUJ4SXM?oc=5",
+   "ts": "Fri, 18 Dec 2026 18:31:14 GMT"
   }
  ]
 }

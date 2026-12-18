@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T15:45:54Z",
+ "ts": "2026-12-18T23:00:51Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -341,9 +340,33 @@
   },
   {
    "src": "gnews",
+   "title": "Eight Charts Showing How Trump’s Trade Breakup Will Outlast Him - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcGxlNzAyTnYyZlJsQTZhTmZnR1hpdWNRMEIwSnZxTFRWdUdMZ1NTZkJvbDF1a2Q1ekVXMzZ6WWRQQUpLRFNVNTdLLWFGUzJldFNRM0Ytd2g0RThCZXJaLUFMSkJUZm93Wlc3YXg0Q3lsNk5IUHI2ckxhZkRWdXo3ZjlWRVhlTThsd25XYmFVWWtlQUthbHpxOEpkNXFPendCRFdsM21xZzI?oc=5",
+   "ts": "Fri, 18 Dec 2026 19:02:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "New Developments in Tariff Litigation - Sandler, Travis & Rosenberg, P.A.",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT3JWUEFMV0Q1Q09VOWJDUldzX0twa0FkVk9KVVlibjQtRHhyWHhYQlliTjBvUXBxUDByS3pwRW9MQno3QkVEWDNjLTRjZW5wTFVUNDk0T2JGSHMxdndWRmQzQVg5OVFNV19BNkZuWTYzVVpEaTduTXJzYVRRSUY2ZUs0RUUxNTNKZjA4bllKUGdvY215dGRzRFE2MFNTVUQ0M1RNSXNFcVdNb0lhSUE?oc=5",
+   "ts": "Fri, 18 Dec 2026 19:56:48 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "[Webinar] The 2027 U.S.-China Trade Compliance Outlook: Regulatory Developments, Conflicting Legal Obligations, and Emerging Business Risks - January 12th, 1:00 pm - 2:00 pm EST - JD Supra",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMHpZUnFacGttZ1ZCRFQ4M1VsRG9zMXhzWnJkSXZTcTdYanQxbmEtWDdmMnkxaVc3VXFnbUJyRURWTXdRa0dCa2wtV2RPd2tERC1EcnNOV3pZVmhiQmNUYUVQNnFyN2h1WjE0aUdfZlUxRWEzY05VcUhMejd5TjZJNQ?oc=5",
+   "ts": "Fri, 18 Dec 2026 16:23:18 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "The US mid-term election and Trump's \"excess capacity\" tariff scam - Peterson Institute for International Economics",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0ZCdkJVNnc2SXY4Vm51bVNOYUs3dXVCV2c0Q3dOYmF6ZVExdFhtTDFNYk1XM0xvRklVUl90UlBwRmsxVEdMTFdUbjdpQTRpbFdQVHBHOVhSYWx6ay1LYmtCa2FVNXVkYl9fMUZJdGFsaEdTWE9QNHBaZ2JkVjdqdk0yek1EeWtYNlVvcm5FdFRzNFRBNXBWcUx0RWRnRFhuenJPVUhhYzlTSnNNcU1J?oc=5",
-   "ts": "Fri, 18 Dec 2026 13:36:42 GMT"
+   "ts": "Fri, 18 Dec 2026 14:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US government to extend Trump tariff refunds to small importers - Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd05LX3dRV0l1dEZ3RWZQRHpIZDI2UXRQbnNZbGFpNXo4TW1BT1JKaG9OMENuQkluVW5KZ3NxLTNBMS1KcmgtUms2Q0puczVPVnF1cW5aYW9mTXB4NUdQQnhVNVc4RFVLUW1DUEU1bjR6d0tDV0oyZlpkT2tOamJaTVZIVWVXMndxbkRwYk5EVVd4LUpsQVk4Qnc4T3RvaU8tTkxEVDlWaFJBYjB00gGyAUFVX3lxTE9ib1g1VDlvTjJDcDA3RG5IR3htOWxHdUdyR0xybmdPRnI4OHc5eXJMOWVabVdmVk81VUNUWjB1QV9SS21oY2g4Ri0ySlF2aEVQMmxLUUNJc1lOQVRCNXZORjkyZ05wVVVZWFZoTFV5ZHIyWFQwbTMyX0tDeGtVZjB3YVlXMjM4empDbHNlSW5obHpTMEpkV2lfbEJEVjlBYXJTeERLZjJ2UDdLY3FIenJVblE?oc=5",
+   "ts": "Fri, 18 Dec 2026 22:19:38 GMT"
   },
   {
    "src": "gnews",
@@ -359,15 +382,21 @@
   },
   {
    "src": "gnews",
-   "title": "North Korea-China trade ticks up in November after opening of new border bridge - NK News",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONjFzdjAzSmJnRFlKSDlrbEJYSHIxN21MVnAtQWxvX0pBel9hRFdGZjJKRjdoNmI0R3dUNE9jUTdNaXZvUm5xeUU3NTFfcmtHM0ZDa0o3THNJMXFEUEpMVThBV1JCRks3aTM3STNkdmtJUE5Ga1RyWTJ4QWFyUWJyWm9ZbmVOSmpsNzdJRU9ObjVWTXk0dlpFaXRsWFRYQko5a18ydHFrUTl3NmprTnVGQQ?oc=5",
-   "ts": "Fri, 18 Dec 2026 07:35:47 GMT"
+   "title": "Canadian Town Reverses American Flag Ban Amid Trump Trade War - Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTFGVk1ncldsQy1WYXdhMXBpRkpaNHJrcHBteGdKZ3MxTlhWMmFMenhnOGdNWjdRcGlRUDRmVURDZXFnRDhuQkNqQ205MHRUbktlYXpIRlRwR09hSm1CcDdaZGRCaXlXWDlmNkJOQ2Y4alF3X1ZUa0x5ajFhQVI4ckNrM2Nfd2R2YVZTV2czVUtMdw?oc=5",
+   "ts": "Fri, 18 Dec 2026 16:08:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "US Trade Chief Greer Says China Trade Truce Headed for Extension - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmo1YlhQRlZYZmtSRWJYdU83VDhzWXh1ZF9kV1ZVb0hselZLZzJrT0Y2ek5GVnJDRzhkNTZwdHBCMFVGd3UySnMtamVMSnZ4VXJIOTFVY0MtR1JRYk9xZm5IR25vTDlGZGlUQUdtSXhlUVoyTTd5aDBCV2FUdlBTb3hIdkFRRFRNTmJxbU9SWE51ODYtbmNMYkU1LUlTT3RGcURMTDVTMnB2cklpbVVERi1uNFVzZw?oc=5",
-   "ts": "Wed, 16 Dec 2026 02:27:00 GMT"
+   "title": "Tariffs high on the priority list for Congressional Democrats in January - Marketplace.org",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0k3OWlHYzVGOThQdmJBbDluRzNNMFJRX2ZSOG1tZ0M0MTBsVmJIVHBkT1hsQ0IwZ2FjQzAxNFQtQmlmMS1aQmZKaUlVdVFjYWRFbWZESGRBUlBpMzFYbTlVcy1EdE9rRE1XYVJaT21kZUJRWlljbmFTWm5qM0VBSGRSRHNudlpjLVNzc2k4ZWxrODA2LXY5VWs4NA?oc=5",
+   "ts": "Fri, 18 Dec 2026 15:07:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China signals extension of US trade war truce - Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWMzTTFjTFZqRkpUa3Zmc19wSkJqaEZYbWx2b0sxdlQzZTlZV3ExN3d2NG0wb3dlU21Zdi16bmtMRm90TFcwRERBQVNvNHNUSmt5V3YxcEZJNDlQTDdIY1cwT24xbWh6ejhZblRkUkVrU3JoTFUwdHc4UXVYWk9yb2dVaG8?oc=5",
+   "ts": "Thu, 17 Dec 2026 10:04:44 GMT"
   },
   {
    "src": "gnews",
@@ -383,33 +412,15 @@
   },
   {
    "src": "gnews",
+   "title": "North Korea-China trade ticks up in November after opening of new border bridge - NK News",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONjFzdjAzSmJnRFlKSDlrbEJYSHIxN21MVnAtQWxvX0pBel9hRFdGZjJKRjdoNmI0R3dUNE9jUTdNaXZvUm5xeUU3NTFfcmtHM0ZDa0o3THNJMXFEUEpMVThBV1JCRks3aTM3STNkdmtJUE5Ga1RyWTJ4QWFyUWJyWm9ZbmVOSmpsNzdJRU9ObjVWTXk0dlpFaXRsWFRYQko5a18ydHFrUTl3NmprTnVGQQ?oc=5",
+   "ts": "Fri, 18 Dec 2026 07:35:47 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Beijing says US, China to extend trade truce as chip, rare earth disputes linger - South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZGV1RG1WS3EzalZZMVZtTHFvaVZucXZ1eHNkdUZVUjJvb3pxUE84V1J1V1FuYTZXcDJMLUdlSW95LWpBRlhmZXBoSzFpaUtLV0dYN3dkQWxHTnhtUnF6ZnZzQUZvRTZTdGtjRzJ5UTYzWXNVRllMY3lNN3FScm5xam1iZDRTaDhXSmdHR3gxNUFFMFJIMnZDNE1RMjN0aUZHOWI5WG82MXdUNzZHLUZHQlVPcldqZ9IBtgFBVV95cUxPd0xkZVBNTS1MbkdCXzhfbVRTdmZVSW90VFBLejV5bHlWbk1oaGZiWmFNRTFNdmdNeVVQdEF4c3VpaHVfbTVFR2w2SzZKNVRDcklldFp1alI3TDNUQkxzSDZvN3hGbUJEa0JUNE4tcnpmNDlLUjRiNUVsWVViMzEyUnA1QkVpbTc0czlpa0gzeS0td0t1eFAyWjZCY1lQRGV3QlRpY2x6T3RCNkdDOVBlS216R2oxUQ?oc=5",
    "ts": "Thu, 17 Dec 2026 07:28:44 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Lutnick’s blame game threatens to engulf Trump administration - The Hill",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONzIxWlYyLW0zNFJWRlJubDItSzFQUi10THpiLWh1N2M1a053aVkxZ04tbnRxZkVScUlMUTByVEgzRE9XOFBkOTJFeHBzNmRnNmltNkc5V25RWGw0aVl0RTZpaVp0eEloN0dxcVk3N2RUN1dhTmV6d0h0dGY5SlJENDhJLWNyVG4zUGg2OWRYU2U?oc=5",
-   "ts": "Fri, 18 Dec 2026 14:01:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Lutnick’s Testimony Highlights How Nvidia Scandal Could Spark U.S.-China Trade War - Barron's",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTERHdlBJeXhDNUV0cVdvajA5MnlwaWFTYTZxY3pmazVPTUctWE9qQUJEZ2lVMlpkeE84MXFUdF8tRnQweEQ5SW5RUVdaWm84NTFiSGQ1a0phZUZ1NDA0b0ZKN1V5OGRDOTQ4ZHpOalhhS05Rd2F4MTBvdkRzLU9Wd3Z4S2FYUHRicW1MR1FoYnRUSzlF?oc=5",
-   "ts": "Thu, 17 Dec 2026 21:29:38 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China-Japan diplomatic row set to escalate over Tokyo-Taipei trade deal - DW.com",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeVRQS25WMVN6RWFKY0xvZXVLRXk0S0VFaURTV1hiU0VGSFJwVkExckVxc2JMRmUtT3FKVmttY1dBLTBGbEFvOGduQW1NLVVuTkE2WFNib09yaE9yYnBjdGxyazR0dkhTeEEzZWFaWGJHakw4WTJLUkVCLUxKempScXpYNTdiNjU2akRvR3EydjAxd9IBkgFBVV95cUxNdnhJYXJ5MXMyOEpFOU9BYlJDaUdpdnZFOXJ5UUlRR2M2V2ZJU0JKcWZVODZBQUlzNi14Q0RMWUFBb1ZTZnR3RFZUd3AzMzZHc2R2LWFyNlpHcWh5UWEyODNST0g2VV9wcFdvVnJVVmNuTzlMV1htMTgwM1NIWEcwNDZndktOT1ZEc3RuZk1VdUdaZw?oc=5",
-   "ts": "Fri, 18 Dec 2026 15:04:21 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Little Trade Progress at G20, Stalled NDAA Leaves China Bills Uncertain - The US-China Business Council",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRmt6WjhfOTJnQnVWOVg0UEctODZjZGJhZWlaM0t0UVlTWmcweno3VXkwQ3QxVGlqdXJzZk5JT214UXFqN0pJU0N4MGxkaHhnaXRXbWxMUU9GUzRzeHdGVERKajBZS1NYRUpmVTVCMXNNbk1xQ2JkY3ByRUNFQW0zYU9fMDBFa2Q0TnJmQXp2aDlEY3NjR2ZRZUtUa1oxRXZ4SnNaMTlTNA?oc=5",
-   "ts": "Thu, 17 Dec 2026 22:44:09 GMT"
   },
   {
    "src": "gnews",
@@ -419,15 +430,15 @@
   },
   {
    "src": "gnews",
-   "title": "Globalization is thriving, but China’s manufacturing dominance is a concern - The Hill",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVWtvcUhWRmZGdzYtLVJYcHlJWWhZT2U2N002TE03VW1VaExhc3lHVWN4QVlGVUdfQk1vUnFJVHgzLTcybjUwT3A3X0hQTHVBSE1kMU9Gc3ZIaGpSM25IUFRpdm05eTdYQnFZQklqd1JwdFEwOHBEWHVUaWkxNlZuMkNPOGRrUWs0MldLQ2Nn0gGTAUFVX3lxTE5mZDNxS2I5cllHbUlCdkhqZ2h4NE9BRUhLSFYzM0JPZlA2Y1NkTTdDQkVDU1c2aVRIRE1yOXk4eEMyalNjUGQ5RjdPT2dGMnJ5SkZ1NkhLaDFzbm5SOFZYS3BCOUxXNzFuZ0pRSUh2bGJBc19xLXExRTdjOVBId2dlbkZhbHUxN05aRDhaSEVGYzNiOA?oc=5",
-   "ts": "Fri, 18 Dec 2026 15:00:00 GMT"
+   "title": "Eight Charts Showing How Trump’s Trade Breakup Will Outlast Him - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZFAzalhINVJmNXlwNXVDcm1aUmhzNHJvY28yT2hfZDd3d2w5R3FlWmlackVXcEdHemtqdHNadHVzNzVPc0lBUF9CdXVWNmVWZVRicHhmbkExeEdnc1YyTElOeXRaNTFhSUQ3cmFhWjVSOUJVT0NmeXlwZWozWHUydDNWVEtxcEhwcEcxVzd3azJUSmR5RGhjOFpZVlpPb29kQTF6alROdmJRVzRWMDhWWkk5YVd3Qmk0NTdKUmhtT09BWlE?oc=5",
+   "ts": "Fri, 18 Dec 2026 19:03:18 GMT"
   },
   {
    "src": "gnews",
-   "title": "Modi’s Trade Deals Won’t Save India From China Shock - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDMtdlN5WXpjVHBZRGMyOEZOcDdKbnlzcXZSaFo1MGt2bDRNVEQ3NzZSeUFQS2I1S3RtXzRCTGlrM0pBZ19XNThUbGwwQlNaY2tuaGN6N0NLNGhRd3dscnJWYVVrbXVNSDg4NjVxd0xsemNMWlpJam9Wam5yUjAwTmJ0NC03LVV5MVVKR29iUl9EYXdaQUhtMHpyMV9CUkZhWXM2bmJpUzZBZw?oc=5",
-   "ts": "Wed, 16 Dec 2026 22:00:33 GMT"
+   "title": "Los Angeles container port set to break volume record after US-China trade truce - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZDhDNXN0bThNd0huYURmRXZJNS1BeXIxMUxoZHR5cFZuMWFLWjdkZlJYTFRPM2tNbWotcDRnbjBFVTJacGJhSy1XTklVYlR5ajdpVUg1eXZFYnlCSFVxNzVPQ1lUTnhlMTJ6VjlPSEpWQ1VzYk1QRnhnbDJoZ3ZxNURXSm1WaTNWRVhHRVVjWkpXdDdwMUdpVS1MQlZZdkRSSlNsV2VGNThrRmVSR1ZlOElsOTFLZlZjZ1dzVjI5d1RxX2IwaUZzeUN2Z1VYWk40eng1NQ?oc=5",
+   "ts": "Fri, 18 Dec 2026 19:11:30 GMT"
   },
   {
    "src": "gnews",
@@ -443,21 +454,129 @@
   },
   {
    "src": "gnews",
-   "title": "Lutnick blames Trump's trade team for shelving blacklisting of Chinese firms - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHZvdzd5TWNhQUlZa1BvcXlWdklqdWFhYzBrd2VRbUxzLWFaQU1rT3pVc1gzY1VXUGMxeFRCdnpSekVhOW8wNDJiNXhGVDFQdVE2Vlh4d2R2Q3IxT3N4ck1sUS00TVE4dGtQSVV4YTdQNXE3V1JXLWI0WFdxUDJ5M21fZlMweDVUa0hwWjE4RnpNa2NyNWZvTFB0VUxvNVhRUGdSek5mVVNMa1NDU1ZXclJydkxXVUE?oc=5",
-   "ts": "Thu, 17 Dec 2026 17:51:46 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5",
    "ts": "Fri, 18 Dec 2026 11:22:50 GMT"
   },
   {
-   "src": "gnews",
-   "title": "Trump touts trade route bearing his name - CNN",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSUlCY1ZEck9YZjF3ZWxIeF9za09qZXRNcDlpTkRfYVRnTmM4MVRJcE1kajBOMGF1enp0UDRNeGFzSjRsTlVxV0hsZGhqaE1Db2JCcXgzSjc1UkVZX0d2RWtKOGh1WGxSeE95NzlsOXBqUEUzWWtOMW1kdEFrR3drOWZ5TzdCZXdfalhrZDNJeWI?oc=5",
-   "ts": "Tue, 15 Dec 2026 17:00:00 GMT"
+   "src": "gdelt",
+   "title": "Is a Recession Coming in 2027 ? 3 Recession - Resistant Consumer Stocks to Own Either Way . ",
+   "url": "https://www.fool.com/investing/2026/12/17/is-a-recession-coming-in-2027-3-recession-resistant-consumer-stocks-to-own-either-way/",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Televizyonu olmayandan bile para alacaklar : İngilterede zorunlu BBC ücreti ortalığı karıştırdı ! ",
+   "url": "https://www.milliyet.com.tr/dunya/televizyonu-olmayandan-bile-para-alacaklar-ingilterede-zorunlu-bbc-ucreti-ortaligi-karistirdi-7723529",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Stunned CNN Star Sounds Off on Trump Epic G20 Fail",
+   "url": "https://www.thedailybeast.com/stunned-cnn-star-sounds-off-on-trumps-epic-g20-fail",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "נקבע מועד : זה היום בו איזנקוט וטראמפ יפגשו לראשונה",
+   "url": "https://www.srugim.co.il/101019164-%D7%A0%D7%A7%D7%91%D7%A2-%D7%9E%D7%95%D7%A2%D7%93-%D7%96%D7%94-%D7%94%D7%99%D7%95%D7%9D-%D7%91%D7%95-%D7%90%D7%99%D7%96%D7%A0%D7%A7%D7%95%D7%98-%D7%95%D7%98%D7%A8%D7%90%D7%9E%D7%A4",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Japan new $50 Billion long range missile deal puts North Korea , China , and Russia on high alert – NaturalNews . com",
+   "url": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Cutting power to data centers may be needed to prevent summer rolling outages , grid operator says",
+   "url": "https://www.wvtm13.com/article/mid-atlantic-grid-data-center-demand-outages/74725862",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Η αστυνομία του Λονδίνου θα σκανάρει πρόσωπα σε πολυσύχναστα τουριστικά σημεία για τον εντοπισμό καταζητούμενων",
+   "url": "https://www.protothema.gr/world/article/1928654/i-astunomia-tou-londinou-tha-skanarei-prosopa-se-polusuhnasta-touristika-simeia-gia-ton-edopismo-katazitoumenon/",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Gold Silver Price : MCX पर 2 हफ्ते के निचले स्तर से सोने - चांदी में उछाल , क्या आगे भी बनी रहेगी तेजी",
+   "url": "https://hindi.moneycontrol.com/news/your-money/gold-and-silver-prices-gold-and-silver-rebound-from-2-week-lows-on-mcx-will-the-upward-trend-continu-2488646.html",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Donald Trump Humiliated After Made - Up FIFA Peace Prize Gets Big Upheaval",
+   "url": "https://www.thedailybeast.com/donald-trump-humiliated-after-made-up-fifa-peace-prize-gets-big-upheaval",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Οι Αμερικανοί βουλευτές συνεδριάζουν σήμερα για να παρακάμψουν το βέτο του Τραμπ στην υπόθεση Έπστιν",
+   "url": "https://www.inewsgr.com/97/oi-amerikanoi-vouleftes-synedriazoun-simera-gia-na-parakampsoun-to-veto-tou-trab-stin-ypothesi-epstin.htm",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump has lengthy holiday in Florida . White House says it no vacation – NBC Bay Area",
+   "url": "https://www.nbcbayarea.com/news/national-international/trump-lengthy-holiday-stay-florida-white-house-says-no-vacation/4192407/",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Từ kỳ tích 10 tỷ USD đến mục tiêu 12 tỷ USD năm 2027 của rau quả Việt",
+   "url": "https://thanhtra.com.vn/tieu-dung-AA9F50895/tu-ky-tich-10-ty-usd-den-muc-tieu-12-ty-usd-nam-2027-cua-rau-qua-viet-91328d967.html",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Israel new government reverses some Netanyahu policies – NBC Bay Area",
+   "url": "https://www.nbcbayarea.com/news/national-international/israels-new-government-reverses-some-netanyahu-policies/4192410/",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Турция продолжила переговоры с США об отмене санкций и поставках F - 35 и F - 16 :: Новости дня / ВЗГЛЯД",
+   "url": "https://vz.ru/news/2026/12/17/1490256.html",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump vetoes Epstein transparency bill , as lawmakers look to override",
+   "url": "https://www.kpcw.org/npr-news/2026-12-16/trump-vetoes-epstein-transparency-bill-as-lawmakers-look-to-override",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US , united kingdom discuss narrower G20 finance agenda",
+   "url": "http://www.londonmercury.com/news/279508932/us-uk-discuss-narrower-g20-finance-agenda",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Kaitlan Collins Roasts Trump Goon With Showdown Prediction",
+   "url": "https://www.thedailybeast.com/kaitlan-collins-roasts-top-goon-with-prediction-on-showdown",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump vetoes Jeffrey Epstein files bill – NBC Bay Area",
+   "url": "https://www.nbcbayarea.com/news/national-international/trump-veto-jeffrey-epstein-files-bill/4192337/",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Here What Went Down During Trump and Xi Meeting in Florida",
+   "url": "https://townhall.com/news/cameron-arcand/2026/12/16/heres-what-went-down-during-trump-and-xis-meeting-in-florida-n2688222",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Ректор МГИМО : Неприглашение генсека ООН на G20 указало на роль ИИ :: Новости дня / ВЗГЛЯД",
+   "url": "https://vz.ru/news/2026/12/17/1490257.html",
+   "ts": "20261217T100000Z"
   }
  ]
 }

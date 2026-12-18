@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T12:00:55Z",
+ "ts": "2026-12-18T12:15:55Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -395,15 +395,15 @@
   },
   {
    "src": "gnews",
-   "title": "OUTLOOK '27: INSIGHT: US tariff policy, trade deals to take shape - ICIS",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbjh4eG5sWnVsSlFMNy1DbDJ6eXBXdlhNSGE0MjBjS1FEZTByaU5EbUxJMEpoWmdkYlo2UXJId3V2UWtTUEhOR2E5amVHWG9fcVN4Q1JDUndQODNLT3dkelE1Yl9xSktzRkMtZFBpLXIxY2hRMWYyTFNKLVJoWGN2RTVGX1d6dmxRMGFHTlhjRkxGaThGTGJMSzFIYlpGY3drUlVrMWNsNUd6UDNsSHdaUE5VMUV5anpwY184dFdqc2NzWVU?oc=5",
-   "ts": "Thu, 17 Dec 2026 15:03:20 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Little Trade Progress at G20, Stalled NDAA Leaves China Bills Uncertain - The US-China Business Council",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRmt6WjhfOTJnQnVWOVg0UEctODZjZGJhZWlaM0t0UVlTWmcweno3VXkwQ3QxVGlqdXJzZk5JT214UXFqN0pJU0N4MGxkaHhnaXRXbWxMUU9GUzRzeHdGVERKajBZS1NYRUpmVTVCMXNNbk1xQ2JkY3ByRUNFQW0zYU9fMDBFa2Q0TnJmQXp2aDlEY3NjR2ZRZUtUa1oxRXZ4SnNaMTlTNA?oc=5",
    "ts": "Thu, 17 Dec 2026 22:44:09 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "OUTLOOK '27: INSIGHT: US tariff policy, trade deals to take shape - ICIS",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbjh4eG5sWnVsSlFMNy1DbDJ6eXBXdlhNSGE0MjBjS1FEZTByaU5EbUxJMEpoWmdkYlo2UXJId3V2UWtTUEhOR2E5amVHWG9fcVN4Q1JDUndQODNLT3dkelE1Yl9xSktzRkMtZFBpLXIxY2hRMWYyTFNKLVJoWGN2RTVGX1d6dmxRMGFHTlhjRkxGaThGTGJMSzFIYlpGY3drUlVrMWNsNUd6UDNsSHdaUE5VMUV5anpwY184dFdqc2NzWVU?oc=5",
+   "ts": "Thu, 17 Dec 2026 15:03:20 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "Europe dreams of forcing China to compromise on trade - The Economist",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQXd2NVhHS1RuU2lKM0hvX3pMZWUxQ2lWWEF2ZzhxVi1PWEIxQUJGbTBSc0NwbzFocGVJQzFBMTFzNTVGZ2V2NS1GMmptWGpVdjNSMktZbF9OSWw4UkRBcDc5b3pzV0E2M1JqT1RrSlNNbHFEbktjUEFxdDY4QzBTbW1SYklmUU8xakM3eG5ScEQ1bTM1dHNRd1pRZkNzQQ?oc=5",
-   "ts": "Thu, 17 Dec 2026 15:02:40 GMT"
+   "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWF9pV3VJZTBvVDZmUDFxMkVraFRSdG4wWkFEdTAzXzRYTmFqMzBmOHhMZmZ1ODJjLVNsZ18xZFlsX0Ruakp2RWRIYlFqamdlSnNxS1FYQlU3UGp0d2xVUWU3WDV5NlRxM3FvclBoYkx5Ym85dmxpQ1R2bFFKams0cldzU3ZVTnEtN25ZQ1Zn?oc=5",
+   "ts": "Thu, 17 Dec 2026 19:22:20 GMT"
   }
  ]
 }

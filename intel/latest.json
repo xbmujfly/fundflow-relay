@@ -1,10 +1,9 @@
 {
- "ts": "2026-12-18T03:01:01Z",
+ "ts": "2026-12-18T03:15:55Z",
  "sources": {
   "whitehouse": {
-   "ok": false,
-   "n": 0,
-   "err": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "n": 30
   },
   "ustr": {
    "ok": true,
@@ -35,12 +34,131 @@
    "err": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
+  {
+   "src": "whitehouse",
+   "title": "Doral Declaration",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+   "ts": "Tue, 15 Dec 2026 19:34:10 +0000"
+  },
+  {
+   "src": "whitehouse",
+   "title": "The Trump Route for International Peace and Prosperity Accords Declaration",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/",
+   "ts": "Tue, 15 Dec 2026 16:07:33 +0000"
+  },
+  {
+   "src": "whitehouse",
+   "title": "Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/",
+   "ts": "Fri, 11 Dec 2026 21:37:30 +0000"
+  },
+  {
+   "src": "whitehouse",
+   "title": "National Security Presidential Memorandum/NSPM-19",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+   "ts": "Fri, 11 Dec 2026 21:36:10 +0000"
+  },
+  {
+   "src": "whitehouse",
+   "title": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/",
+   "ts": "Fri, 11 Dec 2026 21:27:29 +0000"
+  },
+  {
+   "src": "whitehouse",
+   "title": "Protecting Americans from Foreign Extremism",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/",
+   "ts": "Thu, 10 Dec 2026 21:28:29 +0000"
+  },
+  {
+   "src": "whitehouse",
+   "title": "Establishing the National Compact to Defeat Violent Crime",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/",
+   "ts": "Thu, 10 Dec 2026 16:14:28 +0000"
+  },
+  {
+   "src": "whitehouse",
+   "title": "Providing An Order Of Succession Within The Department of Justice",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/",
+   "ts": "Wed, 09 Dec 2026 21:07:53 +0000"
+  },
+  {
+   "src": "whitehouse",
+   "title": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/",
+   "ts": "Sat, 05 Dec 2026 02:12:58 +0000"
+  },
+  {
+   "src": "whitehouse",
+   "title": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/",
+   "ts": "Sat, 05 Dec 2026 01:40:31 +0000"
+  },
+  {
+   "src": "whitehouse",
+   "title": "Nominations Sent to the Senate",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/",
+   "ts": "Thu, 03 Dec 2026 20:24:00 +0000"
+  },
+  {
+   "src": "whitehouse",
+   "title": "Nominations Sent to the Senate",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999/",
+   "ts": "Tue, 01 Dec 2026 01:53:28 +0000"
+  },
+  {
+   "src": "whitehouse",
+   "title": "Nominations Sent to the Senate",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/",
+   "ts": "Mon, 30 Nov 2026 20:27:43 +0000"
+  },
+  {
+   "src": "whitehouse",
+   "title": "Thanksgiving Day, 2026",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/11/thanksgiving-day-2026/",
+   "ts": "Wed, 25 Nov 2026 14:30:00 +0000"
+  },
+  {
+   "src": "whitehouse",
+   "title": "Expeditious Enforcement of Capital Sentences and the Pursuit of Justice for Victims of Heinous Crimes",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/11/expeditious-enforcement-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous-crimes/",
+   "ts": "Mon, 23 Nov 2026 23:36:12 +0000"
+  },
+  {
+   "src": "whitehouse",
+   "title": "NATIONAL ADOPTION MONTH, 2026",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/11/national-adoption-month-2026/",
+   "ts": "Sat, 21 Nov 2026 02:31:38 +0000"
+  },
+  {
+   "src": "whitehouse",
+   "title": "PROTECTING THE EXECUTIVE’S PRIVILEGES AND ENHANCING EFFICIENCIES IN FEDERAL CONTRACTING",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/11/protecting-the-executives-privileges-and-enhancing-efficiencies-in-federal-contracting/",
+   "ts": "Sat, 21 Nov 2026 02:31:05 +0000"
+  },
+  {
+   "src": "whitehouse",
+   "title": "Nominations Sent to the Senate",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-a864/",
+   "ts": "Mon, 16 Nov 2026 20:50:09 +0000"
+  },
+  {
+   "src": "whitehouse",
+   "title": "Nominations Sent to the Senate",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-16a6/",
+   "ts": "Thu, 12 Nov 2026 22:04:41 +0000"
+  },
+  {
+   "src": "whitehouse",
+   "title": "Nominations and Withdrawals Sent to the Senate",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-and-withdrawals-sent-to-the-senate-b6a4/",
+   "ts": "Tue, 10 Nov 2026 21:56:49 +0000"
+  },
   {
    "src": "ustr",
    "title": "Weekly Trade Focus: APEC",
@@ -220,6 +338,126 @@
    "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
    "ts": "Thu, 12 Nov 2026 16:00:00 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Is a Recession Coming in 2027 ? 3 Recession - Resistant Consumer Stocks to Own Either Way . ",
+   "url": "https://www.fool.com/investing/2026/12/17/is-a-recession-coming-in-2027-3-recession-resistant-consumer-stocks-to-own-either-way/",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Televizyonu olmayandan bile para alacaklar : İngilterede zorunlu BBC ücreti ortalığı karıştırdı ! ",
+   "url": "https://www.milliyet.com.tr/dunya/televizyonu-olmayandan-bile-para-alacaklar-ingilterede-zorunlu-bbc-ucreti-ortaligi-karistirdi-7723529",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Stunned CNN Star Sounds Off on Trump Epic G20 Fail",
+   "url": "https://www.thedailybeast.com/stunned-cnn-star-sounds-off-on-trumps-epic-g20-fail",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "נקבע מועד : זה היום בו איזנקוט וטראמפ יפגשו לראשונה",
+   "url": "https://www.srugim.co.il/101019164-%D7%A0%D7%A7%D7%91%D7%A2-%D7%9E%D7%95%D7%A2%D7%93-%D7%96%D7%94-%D7%94%D7%99%D7%95%D7%9D-%D7%91%D7%95-%D7%90%D7%99%D7%96%D7%A0%D7%A7%D7%95%D7%98-%D7%95%D7%98%D7%A8%D7%90%D7%9E%D7%A4",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Japan new $50 Billion long range missile deal puts North Korea , China , and Russia on high alert – NaturalNews . com",
+   "url": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Cutting power to data centers may be needed to prevent summer rolling outages , grid operator says",
+   "url": "https://www.wvtm13.com/article/mid-atlantic-grid-data-center-demand-outages/74725862",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Η αστυνομία του Λονδίνου θα σκανάρει πρόσωπα σε πολυσύχναστα τουριστικά σημεία για τον εντοπισμό καταζητούμενων",
+   "url": "https://www.protothema.gr/world/article/1928654/i-astunomia-tou-londinou-tha-skanarei-prosopa-se-polusuhnasta-touristika-simeia-gia-ton-edopismo-katazitoumenon/",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Gold Silver Price : MCX पर 2 हफ्ते के निचले स्तर से सोने - चांदी में उछाल , क्या आगे भी बनी रहेगी तेजी",
+   "url": "https://hindi.moneycontrol.com/news/your-money/gold-and-silver-prices-gold-and-silver-rebound-from-2-week-lows-on-mcx-will-the-upward-trend-continu-2488646.html",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Donald Trump Humiliated After Made - Up FIFA Peace Prize Gets Big Upheaval",
+   "url": "https://www.thedailybeast.com/donald-trump-humiliated-after-made-up-fifa-peace-prize-gets-big-upheaval",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Οι Αμερικανοί βουλευτές συνεδριάζουν σήμερα για να παρακάμψουν το βέτο του Τραμπ στην υπόθεση Έπστιν",
+   "url": "https://www.inewsgr.com/97/oi-amerikanoi-vouleftes-synedriazoun-simera-gia-na-parakampsoun-to-veto-tou-trab-stin-ypothesi-epstin.htm",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump has lengthy holiday in Florida . White House says it no vacation – NBC Bay Area",
+   "url": "https://www.nbcbayarea.com/news/national-international/trump-lengthy-holiday-stay-florida-white-house-says-no-vacation/4192407/",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Từ kỳ tích 10 tỷ USD đến mục tiêu 12 tỷ USD năm 2027 của rau quả Việt",
+   "url": "https://thanhtra.com.vn/tieu-dung-AA9F50895/tu-ky-tich-10-ty-usd-den-muc-tieu-12-ty-usd-nam-2027-cua-rau-qua-viet-91328d967.html",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Israel new government reverses some Netanyahu policies – NBC Bay Area",
+   "url": "https://www.nbcbayarea.com/news/national-international/israels-new-government-reverses-some-netanyahu-policies/4192410/",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Турция продолжила переговоры с США об отмене санкций и поставках F - 35 и F - 16 :: Новости дня / ВЗГЛЯД",
+   "url": "https://vz.ru/news/2026/12/17/1490256.html",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump vetoes Epstein transparency bill , as lawmakers look to override",
+   "url": "https://www.kpcw.org/npr-news/2026-12-16/trump-vetoes-epstein-transparency-bill-as-lawmakers-look-to-override",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US , united kingdom discuss narrower G20 finance agenda",
+   "url": "http://www.londonmercury.com/news/279508932/us-uk-discuss-narrower-g20-finance-agenda",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Kaitlan Collins Roasts Trump Goon With Showdown Prediction",
+   "url": "https://www.thedailybeast.com/kaitlan-collins-roasts-top-goon-with-prediction-on-showdown",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump vetoes Jeffrey Epstein files bill – NBC Bay Area",
+   "url": "https://www.nbcbayarea.com/news/national-international/trump-veto-jeffrey-epstein-files-bill/4192337/",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Here What Went Down During Trump and Xi Meeting in Florida",
+   "url": "https://townhall.com/news/cameron-arcand/2026/12/16/heres-what-went-down-during-trump-and-xis-meeting-in-florida-n2688222",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Ректор МГИМО : Неприглашение генсека ООН на G20 указало на роль ИИ :: Новости дня / ВЗГЛЯД",
+   "url": "https://vz.ru/news/2026/12/17/1490257.html",
+   "ts": "20261217T100000Z"
   }
  ]
 }

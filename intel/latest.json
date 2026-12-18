@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T13:15:53Z",
+ "ts": "2026-12-18T13:31:01Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -371,12 +371,6 @@
   },
   {
    "src": "gnews",
-   "title": "Trump and Xi dine tonight. Trade truce, rare earth exports, and chip regulations may not be on the menu. - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPLUdMTVdQM3J5LVFMZnF0TXVvNUF1U3B1Njc4VWdaeEZoc3pOVWdSak8zZDBKcHpyQjJOZmdoR212a3BwcldWb1lOeFBlNmxmVy1WdER2aXN3aVBMY3p4V2xESEppelQyLTdETFNjd0pBMXBkQWNDcjdzTkNaaWI1dGJqcW1ya1BjOWpjVzdUYUxra3NLSTdFc21XWG5nWXlhSHdGQmg2Vko5aTVvTDZyM3A4OGRYQU51RWJELWZGVnFBTWgyelhNalNGR0VHUHowbnJraWhXejNkTnJsRWh0ejRMcHZNcndyZnJXY3FB?oc=5",
-   "ts": "Tue, 15 Dec 2026 22:21:11 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China signals extension of US trade war truce - Financial Times",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWMzTTFjTFZqRkpUa3Zmc19wSkJqaEZYbWx2b0sxdlQzZTlZV3ExN3d2NG0wb3dlU21Zdi16bmtMRm90TFcwRERBQVNvNHNUSmt5V3YxcEZJNDlQTDdIY1cwT24xbWh6ejhZblRkUkVrU3JoTFUwdHc4UXVYWk9yb2dVaG8?oc=5",
    "ts": "Thu, 17 Dec 2026 10:04:44 GMT"
@@ -425,15 +419,21 @@
   },
   {
    "src": "gnews",
-   "title": "Lutnick blames Trump's trade team for shelving blacklisting of Chinese firms - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHZvdzd5TWNhQUlZa1BvcXlWdklqdWFhYzBrd2VRbUxzLWFaQU1rT3pVc1gzY1VXUGMxeFRCdnpSekVhOW8wNDJiNXhGVDFQdVE2Vlh4d2R2Q3IxT3N4ck1sUS00TVE4dGtQSVV4YTdQNXE3V1JXLWI0WFdxUDJ5M21fZlMweDVUa0hwWjE4RnpNa2NyNWZvTFB0VUxvNVhRUGdSek5mVVNMa1NDU1ZXclJydkxXVUE?oc=5",
-   "ts": "Thu, 17 Dec 2026 17:51:46 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China enters 2027 with upper hand as US trade tensions rumble on - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHdFVG9ram1mLVBaOVQ2b1RBd2g4YkRLSFR6VzhNMklHU1gzSXBneVl3Q19jWS1ISUFnSXNfTzFqWG1iME9yS0h4WDBYZUVLYVhIbHFzTmhrei0xX0VSWjdVV1M4NHNNcy1EUVM1a0FTUm8tSDBKZWExSGdmU3B4M3NUM3FsQkJjRVNQME56NzVUc0JsZUp4QlMzbGNHd1dVV3ZZYy11NXFFdw?oc=5",
    "ts": "Wed, 16 Dec 2026 06:30:17 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Modi’s Trade Deals Won’t Save India From China Shock - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDMtdlN5WXpjVHBZRGMyOEZOcDdKbnlzcXZSaFo1MGt2bDRNVEQ3NzZSeUFQS2I1S3RtXzRCTGlrM0pBZ19XNThUbGwwQlNaY2tuaGN6N0NLNGhRd3dscnJWYVVrbXVNSDg4NjVxd0xsemNMWlpJam9Wam5yUjAwTmJ0NC03LVV5MVVKR29iUl9EYXdaQUhtMHpyMV9CUkZhWXM2bmJpUzZBZw?oc=5",
+   "ts": "Wed, 16 Dec 2026 22:00:33 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Lutnick blames Trump's trade team for shelving blacklisting of Chinese firms - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHZvdzd5TWNhQUlZa1BvcXlWdklqdWFhYzBrd2VRbUxzLWFaQU1rT3pVc1gzY1VXUGMxeFRCdnpSekVhOW8wNDJiNXhGVDFQdVE2Vlh4d2R2Q3IxT3N4ck1sUS00TVE4dGtQSVV4YTdQNXE3V1JXLWI0WFdxUDJ5M21fZlMweDVUa0hwWjE4RnpNa2NyNWZvTFB0VUxvNVhRUGdSek5mVVNMa1NDU1ZXclJydkxXVUE?oc=5",
+   "ts": "Thu, 17 Dec 2026 17:51:46 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "Modi’s Trade Deals Won’t Save India From China Shock - Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDMtdlN5WXpjVHBZRGMyOEZOcDdKbnlzcXZSaFo1MGt2bDRNVEQ3NzZSeUFQS2I1S3RtXzRCTGlrM0pBZ19XNThUbGwwQlNaY2tuaGN6N0NLNGhRd3dscnJWYVVrbXVNSDg4NjVxd0xsemNMWlpJam9Wam5yUjAwTmJ0NC03LVV5MVVKR29iUl9EYXdaQUhtMHpyMV9CUkZhWXM2bmJpUzZBZw?oc=5",
-   "ts": "Wed, 16 Dec 2026 22:00:33 GMT"
+   "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWF9pV3VJZTBvVDZmUDFxMkVraFRSdG4wWkFEdTAzXzRYTmFqMzBmOHhMZmZ1ODJjLVNsZ18xZFlsX0Ruakp2RWRIYlFqamdlSnNxS1FYQlU3UGp0d2xVUWU3WDV5NlRxM3FvclBoYkx5Ym85dmxpQ1R2bFFKams0cldzU3ZVTnEtN25ZQ1Zn?oc=5",
+   "ts": "Thu, 17 Dec 2026 15:51:10 GMT"
   }
  ]
 }

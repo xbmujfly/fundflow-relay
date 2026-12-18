@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T11:00:58Z",
+ "ts": "2026-12-18T11:15:54Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -359,15 +359,15 @@
   },
   {
    "src": "gnews",
-   "title": "U.S. and Vietnam Sign Trade Deal After Vietnam Approves New Trump Tower - Time Magazine",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkJfYW42d2ZjcUtWaWlvME55SHo2NllETTc2WnNxRXh0TjFEb0ctX190eWxfXzRBdmpaS3FPTll0WmVwYXBxUDc4M1ItcW14TlFaSWgtOW02a2s3VWV3dHFHeG5PQk1VUTVjM1ZyLWVWREtNX3NSMUpKYmc3LTcwcFhyNHptSGxHZUJQZ3l6ZTZUdw?oc=5",
-   "ts": "Tue, 15 Dec 2026 10:30:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US Trade Chief Greer Says China Trade Truce Headed for Extension - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmo1YlhQRlZYZmtSRWJYdU83VDhzWXh1ZF9kV1ZVb0hselZLZzJrT0Y2ek5GVnJDRzhkNTZwdHBCMFVGd3UySnMtamVMSnZ4VXJIOTFVY0MtR1JRYk9xZm5IR25vTDlGZGlUQUdtSXhlUVoyTTd5aDBCV2FUdlBTb3hIdkFRRFRNTmJxbU9SWE51ODYtbmNMYkU1LUlTT3RGcURMTDVTMnB2cklpbVVERi1uNFVzZw?oc=5",
    "ts": "Wed, 16 Dec 2026 02:27:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "U.S. and Vietnam Sign Trade Deal After Vietnam Approves New Trump Tower - Time Magazine",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkJfYW42d2ZjcUtWaWlvME55SHo2NllETTc2WnNxRXh0TjFEb0ctX190eWxfXzRBdmpaS3FPTll0WmVwYXBxUDc4M1ItcW14TlFaSWgtOW02a2s3VWV3dHFHeG5PQk1VUTVjM1ZyLWVWREtNX3NSMUpKYmc3LTcwcFhyNHptSGxHZUJQZ3l6ZTZUdw?oc=5",
+   "ts": "Tue, 15 Dec 2026 10:30:00 GMT"
   },
   {
    "src": "gnews",
@@ -425,12 +425,6 @@
   },
   {
    "src": "gnews",
-   "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWDhkalFHcnBqUmpHR3ZRSjRkRlc1ai1NWE5wQ2g5WmpWcWxvLWZtdmJQRXNzbmlxRkxBb2ZhcDJuTlo0anJSYk1sVkIzTTlZRUREWktSUnhqUWpGYXBnbzN0clBEV3hDeVNYSV96WW5QZHFab0lZNDRzNnluMGdjenViUUVpV2c1c2VIUTBfQzRWd1ZjVHE2bEVCajY3d9IBowFBVV95cUxQeVRqVDcxZHhRQWJfMHhPR2hOd1J6VG5UdUhzdXVPUGREaFhxUmVuZy1YVGlUQzRUZTNuY1Rrbm9DZjVPZy1GRlRLSjJIbGJiaHVnRmlkRlBpUkR3U1R2cG94ZkxWZF9UNWE1NHpzMFdrN19Cc01DS3FxLXRXdmdKOFo1bC12RFptNEV2a3lleC1yYXRtU0tlRGtLNG1XdDBRZVhJ?oc=5",
-   "ts": "Fri, 18 Dec 2026 07:31:30 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China and US will work to extend trade truce, Chinese ministry says - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEI3bVVXVWJnNWEyTUZNRDVUWWhMWXUxMnA4TEhCT3dEMGZSbU5HZmJWZmdWcVJhOEM5emp0d1E1eHJFeUQyTWUtS2lRSzhqbzZUMGExckNJUXB5RFUxWlFOdVRqQTVJSzJUOTlnSnd3VXRob05xWUgyS0NWbEs2NTVWZ0IyUWJWWEZKUWFMOVd4NC03WnhweXlfVUZnaDQ3ZGg5bnBObUpkRjA?oc=5",
    "ts": "Thu, 17 Dec 2026 09:43:45 GMT"
@@ -455,9 +449,15 @@
   },
   {
    "src": "gnews",
-   "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWF9pV3VJZTBvVDZmUDFxMkVraFRSdG4wWkFEdTAzXzRYTmFqMzBmOHhMZmZ1ODJjLVNsZ18xZFlsX0Ruakp2RWRIYlFqamdlSnNxS1FYQlU3UGp0d2xVUWU3WDV5NlRxM3FvclBoYkx5Ym85dmxpQ1R2bFFKams0cldzU3ZVTnEtN25ZQ1Zn?oc=5",
-   "ts": "Thu, 17 Dec 2026 19:22:20 GMT"
+   "title": "Insight: Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5",
+   "ts": "Fri, 18 Dec 2026 11:05:48 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWDhkalFHcnBqUmpHR3ZRSjRkRlc1ai1NWE5wQ2g5WmpWcWxvLWZtdmJQRXNzbmlxRkxBb2ZhcDJuTlo0anJSYk1sVkIzTTlZRUREWktSUnhqUWpGYXBnbzN0clBEV3hDeVNYSV96WW5QZHFab0lZNDRzNnluMGdjenViUUVpV2c1c2VIUTBfQzRWd1ZjVHE2bEVCajY3d9IBowFBVV95cUxQeVRqVDcxZHhRQWJfMHhPR2hOd1J6VG5UdUhzdXVPUGREaFhxUmVuZy1YVGlUQzRUZTNuY1Rrbm9DZjVPZy1GRlRLSjJIbGJiaHVnRmlkRlBpUkR3U1R2cG94ZkxWZF9UNWE1NHpzMFdrN19Cc01DS3FxLXRXdmdKOFo1bC12RFptNEV2a3lleC1yYXRtU0tlRGtLNG1XdDBRZVhJ?oc=5",
+   "ts": "Fri, 18 Dec 2026 07:31:30 GMT"
   }
  ]
 }

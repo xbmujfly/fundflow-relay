@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T01:00:59Z",
+ "ts": "2026-12-18T01:15:54Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -353,27 +352,27 @@
   },
   {
    "src": "gnews",
-   "title": "Beijing says US, China to extend trade truce as chip, rare earth disputes linger - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZGV1RG1WS3EzalZZMVZtTHFvaVZucXZ1eHNkdUZVUjJvb3pxUE84V1J1V1FuYTZXcDJMLUdlSW95LWpBRlhmZXBoSzFpaUtLV0dYN3dkQWxHTnhtUnF6ZnZzQUZvRTZTdGtjRzJ5UTYzWXNVRllMY3lNN3FScm5xam1iZDRTaDhXSmdHR3gxNUFFMFJIMnZDNE1RMjN0aUZHOWI5WG82MXdUNzZHLUZHQlVPcldqZ9IBtgFBVV95cUxPd0xkZVBNTS1MbkdCXzhfbVRTdmZVSW90VFBLejV5bHlWbk1oaGZiWmFNRTFNdmdNeVVQdEF4c3VpaHVfbTVFR2w2SzZKNVRDcklldFp1alI3TDNUQkxzSDZvN3hGbUJEa0JUNE4tcnpmNDlLUjRiNUVsWVViMzEyUnA1QkVpbTc0czlpa0gzeS0td0t1eFAyWjZCY1lQRGV3QlRpY2x6T3RCNkdDOVBlS216R2oxUQ?oc=5",
-   "ts": "Thu, 17 Dec 2026 07:28:44 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Lutnick’s Testimony Highlights How Nvidia Scandal Could Spark U.S.-China Trade War - Barron's",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTERHdlBJeXhDNUV0cVdvajA5MnlwaWFTYTZxY3pmazVPTUctWE9qQUJEZ2lVMlpkeE84MXFUdF8tRnQweEQ5SW5RUVdaWm84NTFiSGQ1a0phZUZ1NDA0b0ZKN1V5OGRDOTQ4ZHpOalhhS05Rd2F4MTBvdkRzLU9Wd3Z4S2FYUHRicW1MR1FoYnRUSzlF?oc=5",
    "ts": "Thu, 17 Dec 2026 22:07:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "OUTLOOK '27: INSIGHT: US tariff policy, trade deals to take shape - ICIS",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbjh4eG5sWnVsSlFMNy1DbDJ6eXBXdlhNSGE0MjBjS1FEZTByaU5EbUxJMEpoWmdkYlo2UXJId3V2UWtTUEhOR2E5amVHWG9fcVN4Q1JDUndQODNLT3dkelE1Yl9xSktzRkMtZFBpLXIxY2hRMWYyTFNKLVJoWGN2RTVGX1d6dmxRMGFHTlhjRkxGaThGTGJMSzFIYlpGY3drUlVrMWNsNUd6UDNsSHdaUE5VMUV5anpwY184dFdqc2NzWVU?oc=5",
-   "ts": "Thu, 17 Dec 2026 15:03:20 GMT"
+   "title": "Beijing says US, China to extend trade truce as chip, rare earth disputes linger - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZGV1RG1WS3EzalZZMVZtTHFvaVZucXZ1eHNkdUZVUjJvb3pxUE84V1J1V1FuYTZXcDJMLUdlSW95LWpBRlhmZXBoSzFpaUtLV0dYN3dkQWxHTnhtUnF6ZnZzQUZvRTZTdGtjRzJ5UTYzWXNVRllMY3lNN3FScm5xam1iZDRTaDhXSmdHR3gxNUFFMFJIMnZDNE1RMjN0aUZHOWI5WG82MXdUNzZHLUZHQlVPcldqZ9IBtgFBVV95cUxPd0xkZVBNTS1MbkdCXzhfbVRTdmZVSW90VFBLejV5bHlWbk1oaGZiWmFNRTFNdmdNeVVQdEF4c3VpaHVfbTVFR2w2SzZKNVRDcklldFp1alI3TDNUQkxzSDZvN3hGbUJEa0JUNE4tcnpmNDlLUjRiNUVsWVViMzEyUnA1QkVpbTc0czlpa0gzeS0td0t1eFAyWjZCY1lQRGV3QlRpY2x6T3RCNkdDOVBlS216R2oxUQ?oc=5",
+   "ts": "Thu, 17 Dec 2026 07:28:44 GMT"
   },
   {
    "src": "gnews",
    "title": "Wright claims US in talks to send crude oil to China for refining - The Hill",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa21uWFVlVnJ1eUZoUkVkZG5rZ2ZNSzBFRDNXbkRJRG9MU3FScWNLbmZfdUdGc1R3UGxFRkxJR2R1X3ZBUkZXV2V1ODFLcTBPUjZSX0czM0ZfZWQxZDk2Rl9ZdXNzN3JocjFPLUZNQjBNWDNBbkhWb0lvMEVieEpNcHBoMkZhYlByUWI4NFZ1Qnd6UnhRRnpxT9IBngFBVV95cUxPbXc2NkNxX2FzYXFJMDdhVkRPTWwzeTYxb3dNS28xNzZyaTQybnV4UlBlNVlLSVhwaGY2aGxVSzdjYjZTM3hTQ2ZXeldZTWtaNWJ2Wm5XZzg2S1VKUmwyaVluSlpPWkczZ1RzVjVCNmFENlFoUWM1aTB4Y1RCSlNxQnJHZWNoQ1RncVN6c2Jtdk02WDBZQTdfT1ZFSTQwUQ?oc=5",
    "ts": "Thu, 17 Dec 2026 21:16:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "OUTLOOK '27: INSIGHT: US tariff policy, trade deals to take shape - ICIS",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbjh4eG5sWnVsSlFMNy1DbDJ6eXBXdlhNSGE0MjBjS1FEZTByaU5EbUxJMEpoWmdkYlo2UXJId3V2UWtTUEhOR2E5amVHWG9fcVN4Q1JDUndQODNLT3dkelE1Yl9xSktzRkMtZFBpLXIxY2hRMWYyTFNKLVJoWGN2RTVGX1d6dmxRMGFHTlhjRkxGaThGTGJMSzFIYlpGY3drUlVrMWNsNUd6UDNsSHdaUE5VMUV5anpwY184dFdqc2NzWVU?oc=5",
+   "ts": "Thu, 17 Dec 2026 15:03:20 GMT"
   },
   {
    "src": "gnews",
@@ -419,15 +418,15 @@
   },
   {
    "src": "gnews",
-   "title": "US-China Trade, Chip Controls, and Cross-Strait Security - Hudson Institute",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2pLVjJ6TFhId2hKQmlvUjBleGlqZGVqbjkydzlrSWZyV25ZUHRwVVBRd3ZIdXdGajhCMVBHbmgxc0c1bHk0R3YzajkteGlnQ3FBNWFlT01TV3dySU1NX3Z6UC1mM19Vc0hWVlRycy1mcXVZNUZSZ1BVRFpXbDdGajA1YUVyb1FrV3ZwTC0xN0QzbDREQXA2b3RHU3hzQQ?oc=5",
-   "ts": "Tue, 15 Dec 2026 05:00:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump and Xi dine tonight. Trade truce, rare earth exports, and chip regulations may not be on the menu. - Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPLUdMTVdQM3J5LVFMZnF0TXVvNUF1U3B1Njc4VWdaeEZoc3pOVWdSak8zZDBKcHpyQjJOZmdoR212a3BwcldWb1lOeFBlNmxmVy1WdER2aXN3aVBMY3p4V2xESEppelQyLTdETFNjd0pBMXBkQWNDcjdzTkNaaWI1dGJqcW1ya1BjOWpjVzdUYUxra3NLSTdFc21XWG5nWXlhSHdGQmg2Vko5aTVvTDZyM3A4OGRYQU51RWJELWZGVnFBTWgyelhNalNGR0VHUHowbnJraWhXejNkTnJsRWh0ejRMcHZNcndyZnJXY3FB?oc=5",
    "ts": "Tue, 15 Dec 2026 22:21:11 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US-China Trade, Chip Controls, and Cross-Strait Security - Hudson Institute",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2pLVjJ6TFhId2hKQmlvUjBleGlqZGVqbjkydzlrSWZyV25ZUHRwVVBRd3ZIdXdGajhCMVBHbmgxc0c1bHk0R3YzajkteGlnQ3FBNWFlT01TV3dySU1NX3Z6UC1mM19Vc0hWVlRycy1mcXVZNUZSZ1BVRFpXbDdGajA1YUVyb1FrV3ZwTC0xN0QzbDREQXA2b3RHU3hzQQ?oc=5",
+   "ts": "Tue, 15 Dec 2026 05:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -445,7 +444,7 @@
    "src": "gnews",
    "title": "China enters 2027 with upper hand as US trade tensions rumble on - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHdFVG9ram1mLVBaOVQ2b1RBd2g4YkRLSFR6VzhNMklHU1gzSXBneVl3Q19jWS1ISUFnSXNfTzFqWG1iME9yS0h4WDBYZUVLYVhIbHFzTmhrei0xX0VSWjdVV1M4NHNNcy1EUVM1a0FTUm8tSDBKZWExSGdmU3B4M3NUM3FsQkJjRVNQME56NzVUc0JsZUp4QlMzbGNHd1dVV3ZZYy11NXFFdw?oc=5",
-   "ts": "Wed, 16 Dec 2026 13:28:25 GMT"
+   "ts": "Wed, 16 Dec 2026 06:30:17 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +454,129 @@
   },
   {
    "src": "gnews",
-   "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
-   "ts": "Thu, 17 Dec 2026 07:23:06 GMT"
+   "title": "G20 leaders diverge from Trump, US and China discuss trade - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+   "ts": "Tue, 15 Dec 2026 07:03:00 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Is a Recession Coming in 2027 ? 3 Recession - Resistant Consumer Stocks to Own Either Way . ",
+   "url": "https://www.fool.com/investing/2026/12/17/is-a-recession-coming-in-2027-3-recession-resistant-consumer-stocks-to-own-either-way/",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Televizyonu olmayandan bile para alacaklar : İngilterede zorunlu BBC ücreti ortalığı karıştırdı ! ",
+   "url": "https://www.milliyet.com.tr/dunya/televizyonu-olmayandan-bile-para-alacaklar-ingilterede-zorunlu-bbc-ucreti-ortaligi-karistirdi-7723529",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Stunned CNN Star Sounds Off on Trump Epic G20 Fail",
+   "url": "https://www.thedailybeast.com/stunned-cnn-star-sounds-off-on-trumps-epic-g20-fail",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "נקבע מועד : זה היום בו איזנקוט וטראמפ יפגשו לראשונה",
+   "url": "https://www.srugim.co.il/101019164-%D7%A0%D7%A7%D7%91%D7%A2-%D7%9E%D7%95%D7%A2%D7%93-%D7%96%D7%94-%D7%94%D7%99%D7%95%D7%9D-%D7%91%D7%95-%D7%90%D7%99%D7%96%D7%A0%D7%A7%D7%95%D7%98-%D7%95%D7%98%D7%A8%D7%90%D7%9E%D7%A4",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Japan new $50 Billion long range missile deal puts North Korea , China , and Russia on high alert – NaturalNews . com",
+   "url": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Cutting power to data centers may be needed to prevent summer rolling outages , grid operator says",
+   "url": "https://www.wvtm13.com/article/mid-atlantic-grid-data-center-demand-outages/74725862",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Η αστυνομία του Λονδίνου θα σκανάρει πρόσωπα σε πολυσύχναστα τουριστικά σημεία για τον εντοπισμό καταζητούμενων",
+   "url": "https://www.protothema.gr/world/article/1928654/i-astunomia-tou-londinou-tha-skanarei-prosopa-se-polusuhnasta-touristika-simeia-gia-ton-edopismo-katazitoumenon/",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Gold Silver Price : MCX पर 2 हफ्ते के निचले स्तर से सोने - चांदी में उछाल , क्या आगे भी बनी रहेगी तेजी",
+   "url": "https://hindi.moneycontrol.com/news/your-money/gold-and-silver-prices-gold-and-silver-rebound-from-2-week-lows-on-mcx-will-the-upward-trend-continu-2488646.html",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Donald Trump Humiliated After Made - Up FIFA Peace Prize Gets Big Upheaval",
+   "url": "https://www.thedailybeast.com/donald-trump-humiliated-after-made-up-fifa-peace-prize-gets-big-upheaval",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Οι Αμερικανοί βουλευτές συνεδριάζουν σήμερα για να παρακάμψουν το βέτο του Τραμπ στην υπόθεση Έπστιν",
+   "url": "https://www.inewsgr.com/97/oi-amerikanoi-vouleftes-synedriazoun-simera-gia-na-parakampsoun-to-veto-tou-trab-stin-ypothesi-epstin.htm",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump has lengthy holiday in Florida . White House says it no vacation – NBC Bay Area",
+   "url": "https://www.nbcbayarea.com/news/national-international/trump-lengthy-holiday-stay-florida-white-house-says-no-vacation/4192407/",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Từ kỳ tích 10 tỷ USD đến mục tiêu 12 tỷ USD năm 2027 của rau quả Việt",
+   "url": "https://thanhtra.com.vn/tieu-dung-AA9F50895/tu-ky-tich-10-ty-usd-den-muc-tieu-12-ty-usd-nam-2027-cua-rau-qua-viet-91328d967.html",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Israel new government reverses some Netanyahu policies – NBC Bay Area",
+   "url": "https://www.nbcbayarea.com/news/national-international/israels-new-government-reverses-some-netanyahu-policies/4192410/",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Турция продолжила переговоры с США об отмене санкций и поставках F - 35 и F - 16 :: Новости дня / ВЗГЛЯД",
+   "url": "https://vz.ru/news/2026/12/17/1490256.html",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump vetoes Epstein transparency bill , as lawmakers look to override",
+   "url": "https://www.kpcw.org/npr-news/2026-12-16/trump-vetoes-epstein-transparency-bill-as-lawmakers-look-to-override",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US , united kingdom discuss narrower G20 finance agenda",
+   "url": "http://www.londonmercury.com/news/279508932/us-uk-discuss-narrower-g20-finance-agenda",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Kaitlan Collins Roasts Trump Goon With Showdown Prediction",
+   "url": "https://www.thedailybeast.com/kaitlan-collins-roasts-top-goon-with-prediction-on-showdown",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump vetoes Jeffrey Epstein files bill – NBC Bay Area",
+   "url": "https://www.nbcbayarea.com/news/national-international/trump-veto-jeffrey-epstein-files-bill/4192337/",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Here What Went Down During Trump and Xi Meeting in Florida",
+   "url": "https://townhall.com/news/cameron-arcand/2026/12/16/heres-what-went-down-during-trump-and-xis-meeting-in-florida-n2688222",
+   "ts": "20261217T100000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Ректор МГИМО : Неприглашение генсека ООН на G20 указало на роль ИИ :: Новости дня / ВЗГЛЯД",
+   "url": "https://vz.ru/news/2026/12/17/1490257.html",
+   "ts": "20261217T100000Z"
   }
  ]
 }

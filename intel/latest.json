@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T14:15:20Z",
+ "ts": "2026-12-19T14:30:18Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -407,9 +407,9 @@
   },
   {
    "src": "gnews",
-   "title": "Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObXJTM21VVXEtMFdSdTNSS1BqcWxGamdiUzNEWXlQc3hmb0xFVWdBTjdJeU9udDJCQU4yd2w3MDRyN1VQZlFwZkxNeE10MXhIdmx3X0loQk40bld6d2E0a2FjWHNxZ2JDMUxfOXQwSnVFNWU1NlR4NjYtQnJTYngzbmM5U1FQeWp2UnY4SGJB?oc=5",
-   "ts": "Sat, 19 Dec 2026 02:20:02 GMT"
+   "title": "China and U.S. Continue Talks on Extending Trade Truce - Global Trade Magazine",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWUZGVFp2WVJ6Z0Z5dWdDaC1NWkVBZlpvVlpXcUtKRS1SV3BUbkdtcWFPTWc4ODdkVGlsS2RrekFWUWZOVG9OZHJ4MENOZG9OOS1UTW1kQ3gyb0xrVmhhV1E5Z0NUWE9Ta2RIZlpFR2hRbXZrcmR0RXVZZ0NtZDktS09KWFVmWlNQWFJHMF9R?oc=5",
+   "ts": "Sat, 19 Dec 2026 09:01:22 GMT"
   },
   {
    "src": "gnews",
@@ -431,6 +431,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump-Xi Bromance Is Masking Risks for Southeast Asia - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbTNkUE83cmotTlphQUxPZkhodmZoekVZTFVmQUxNSGhIaTYxQXh2MTB5cWRKd296c1hVbWo4blR5dWtnUmdvV05rRDZJR1RvZ3FMY1NVUTg5T3A4ZkRGQ2tkMW8zbEJCZWNwa3ZsRk8xd0xfU09fWGE4Qk84Y3VSeEJzbHlOekx5cnZWeEFvQVVTNGRhRzAzSEJ1T0dSTGRuRVp2NktIMlRjNTNCVGpUWnBkaw?oc=5",
+   "ts": "Sat, 19 Dec 2026 01:01:22 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner - Reuters",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hHRDVDamxwdDRRWDNhME5lSmtiN1A0Q0lfeTNXOE10bF80V09kWTJBWjdxNzNmVXktNU9NWkczUTJsc1M0a2lzSjV1QUZ0dkt2dWY5RE81UDNzNzVHZVdpQ2M4bFBlU3RBVXRxY2w0UEhycU01S1I4N1lScjRrUHRsOUFFYWRub2pMR0twRmhtRVoxOHJKQmxkMldzRjBoRFd2aWlXNWlVTlo1Mjk3NDZJZFpKM2JXbFNKZnZZRQ?oc=5",
    "ts": "Tue, 15 Dec 2026 21:27:53 GMT"
@@ -449,15 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "Los Angeles container port set to break volume record after US-China trade truce - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZDhDNXN0bThNd0huYURmRXZJNS1BeXIxMUxoZHR5cFZuMWFLWjdkZlJYTFRPM2tNbWotcDRnbjBFVTJacGJhSy1XTklVYlR5ajdpVUg1eXZFYnlCSFVxNzVPQ1lUTnhlMTJ6VjlPSEpWQ1VzYk1QRnhnbDJoZ3ZxNURXSm1WaTNWRVhHRVVjWkpXdDdwMUdpVS1MQlZZdkRSSlNsV2VGNThrRmVSR1ZlOElsOTFLZlZjZ1dzVjI5d1RxX2IwaUZzeUN2Z1VYWk40eng1NQ?oc=5",
-   "ts": "Fri, 18 Dec 2026 19:11:30 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China and U.S. Continue Talks on Extending Trade Truce - Global Trade Magazine",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWUZGVFp2WVJ6Z0Z5dWdDaC1NWkVBZlpvVlpXcUtKRS1SV3BUbkdtcWFPTWc4ODdkVGlsS2RrekFWUWZOVG9OZHJ4MENOZG9OOS1UTW1kQ3gyb0xrVmhhV1E5Z0NUWE9Ta2RIZlpFR2hRbXZrcmR0RXVZZ0NtZDktS09KWFVmWlNQWFJHMF9R?oc=5",
-   "ts": "Sat, 19 Dec 2026 09:01:22 GMT"
+   "title": "The US mid-term election and Trump's \"excess capacity\" tariff scam - Peterson Institute for International Economics",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0ZCdkJVNnc2SXY4Vm51bVNOYUs3dXVCV2c0Q3dOYmF6ZVExdFhtTDFNYk1XM0xvRklVUl90UlBwRmsxVEdMTFdUbjdpQTRpbFdQVHBHOVhSYWx6ay1LYmtCa2FVNXVkYl9fMUZJdGFsaEdTWE9QNHBaZ2JkVjdqdk0yek1EeWtYNlVvcm5FdFRzNFRBNXBWcUx0RWRnRFhuenJPVUhhYzlTSnNNcU1J?oc=5",
+   "ts": "Fri, 18 Dec 2026 14:00:00 GMT"
   }
  ]
 }

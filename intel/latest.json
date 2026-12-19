@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T02:46:09Z",
+ "ts": "2026-12-19T03:00:51Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -348,7 +349,7 @@
    "src": "gnews",
    "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced - The Guardian",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU2xUVEd3TTV6S1J6TGhyTE43UE1fNDI0cFZYNUJ6VGF5dzMwLW9JX2Z5UHRRU2pXaHpta1dpUlQ5eHdHNTJHeFNOekt4NzhVLV9oRHprcFlnVHZLcmltWVI5aEtQNXIwVDhmUVpzNFNaQXNMVkZjYTNXQUtiSUNIbTVOT0tYd255N1NWejJ2UHM2cTZQV013aHRmdmxQaEVaRGlQYVRtS0RIUXZJa3JwalN6cG0xWld2QnFyT0J5YXhDdk1RSzdESmpVeTVKRkU?oc=5",
-   "ts": "Sat, 19 Dec 2026 01:17:00 GMT"
+   "ts": "Sat, 19 Dec 2026 01:38:00 GMT"
   },
   {
    "src": "gnews",
@@ -388,12 +389,6 @@
   },
   {
    "src": "gnews",
-   "title": "Tariffs high on the priority list for Congressional Democrats in January - Marketplace.org",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0k3OWlHYzVGOThQdmJBbDluRzNNMFJRX2ZSOG1tZ0M0MTBsVmJIVHBkT1hsQ0IwZ2FjQzAxNFQtQmlmMS1aQmZKaUlVdVFjYWRFbWZESGRBUlBpMzFYbTlVcy1EdE9rRE1XYVJaT21kZUJRWlljbmFTWm5qM0VBSGRSRHNudlpjLVNzc2k4ZWxrODA2LXY5VWs4NA?oc=5",
-   "ts": "Fri, 18 Dec 2026 15:07:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Canadian Town Reverses American Flag Ban Amid Trump Trade War - Newsweek",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTFGVk1ncldsQy1WYXdhMXBpRkpaNHJrcHBteGdKZ3MxTlhWMmFMenhnOGdNWjdRcGlRUDRmVURDZXFnRDhuQkNqQ205MHRUbktlYXpIRlRwR09hSm1CcDdaZGRCaXlXWDlmNkJOQ2Y4alF3X1ZUa0x5ajFhQVI4ckNrM2Nfd2R2YVZTV2czVUtMdw?oc=5",
    "ts": "Fri, 18 Dec 2026 16:08:00 GMT"
@@ -421,6 +416,12 @@
    "title": "Beijing says US, China to extend trade truce as chip, rare earth disputes linger - South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZGV1RG1WS3EzalZZMVZtTHFvaVZucXZ1eHNkdUZVUjJvb3pxUE84V1J1V1FuYTZXcDJMLUdlSW95LWpBRlhmZXBoSzFpaUtLV0dYN3dkQWxHTnhtUnF6ZnZzQUZvRTZTdGtjRzJ5UTYzWXNVRllMY3lNN3FScm5xam1iZDRTaDhXSmdHR3gxNUFFMFJIMnZDNE1RMjN0aUZHOWI5WG82MXdUNzZHLUZHQlVPcldqZ9IBtgFBVV95cUxPd0xkZVBNTS1MbkdCXzhfbVRTdmZVSW90VFBLejV5bHlWbk1oaGZiWmFNRTFNdmdNeVVQdEF4c3VpaHVfbTVFR2w2SzZKNVRDcklldFp1alI3TDNUQkxzSDZvN3hGbUJEa0JUNE4tcnpmNDlLUjRiNUVsWVViMzEyUnA1QkVpbTc0czlpa0gzeS0td0t1eFAyWjZCY1lQRGV3QlRpY2x6T3RCNkdDOVBlS216R2oxUQ?oc=5",
    "ts": "Thu, 17 Dec 2026 07:28:44 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US-China Trade, Chip Controls, and Cross-Strait Security - Hudson Institute",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2pLVjJ6TFhId2hKQmlvUjBleGlqZGVqbjkydzlrSWZyV25ZUHRwVVBRd3ZIdXdGajhCMVBHbmgxc0c1bHk0R3YzajkteGlnQ3FBNWFlT01TV3dySU1NX3Z6UC1mM19Vc0hWVlRycy1mcXVZNUZSZ1BVRFpXbDdGajA1YUVyb1FrV3ZwTC0xN0QzbDREQXA2b3RHU3hzQQ?oc=5",
+   "ts": "Tue, 15 Dec 2026 05:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -454,129 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5",
-   "ts": "Fri, 18 Dec 2026 11:22:50 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro ouster | 100 . 7 MIX - FM | Today Hit Music",
-   "url": "https://mymixfm.com/2026/12/18/us-soldier-convicted-at-trial-over-polymarket-bets-on-maduros-ouster/",
-   "ts": "20261219T010000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "凌晨 ， 科技股全线大涨 ！ 万亿AI巨头 ， 连续飙升 _ 东方财富网",
-   "url": "https://finance.eastmoney.com/a/202612193959693662.html",
-   "ts": "20261219T010000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Soldier Convicted Of Wire Fraud Over Polymarket Maduro Bets",
-   "url": "https://talkradio1080.iheart.com/content/2026-12-18-soldier-convicted-of-wire-fraud-over-polymarket-maduro-bets/",
-   "ts": "20261219T010000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Soldier Convicted Of Wire Fraud Over Polymarket Maduro Bets",
-   "url": "https://koacolorado.iheart.com/content/2026-12-18-soldier-convicted-of-wire-fraud-over-polymarket-maduro-bets/",
-   "ts": "20261219T010000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Fishermen say sharks are stealing their catch . Is killing sharks the answer ? - WSVN 7News | Miami News , Weather , Sports",
-   "url": "https://wsvn.com/news/local/florida/noaa-proposes-higher-shark-limits/",
-   "ts": "20261219T010000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Soldier convicted of fraud over bets on Maduro ouster | Honolulu Star - Advertiser",
-   "url": "https://www.staradvertiser.com/2026/12/18/breaking-news/soldier-convicted-of-fraud-over-bets-on-maduros-ouster/",
-   "ts": "20261219T010000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "주한미군 숫자 또 부풀린 트럼프 … 2만8500명인데  4만5000명  ｜동아일보",
-   "url": "https://www.donga.com/news/Inter/article/all/20261219/135229764/1",
-   "ts": "20261219T010000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Ukraine Hits Crimean Bridge Rail Line Days Before Holiday Truce",
-   "url": "https://www.hngn.com/articles/274169/20261218/ukraine-hits-crimean-bridge-rail-line-days-before-holiday-truce.htm",
-   "ts": "20261219T010000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Những nụ cười tại Miami : Nhưng thỏa thuận thuế quan của Việt Nam đâu rồi ? ",
-   "url": "https://viettan.org/nhung-nu-cuoi-tai-miami-nhung-thoa-thuan-thue-quan-cua-viet-nam-dau-roi/",
-   "ts": "20261219T010000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump threatens to pull troops from South Korea unless trade deal agreed",
-   "url": "https://www.theargus.co.uk/news/national/26831907.trump-threatens-pull-troops-south-korea-unless-trade-deal-agreed/",
-   "ts": "20261219T010000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Cheers and Jeers : Chestnuts Roasting FRIDAY ! ",
-   "url": "https://www.dailykos.com/stories/2026/12/18/800143265/community/cheers-and-jeers-chestnuts-roasting-friday/",
-   "ts": "20261219T010000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Regulation Tightened and Gun Deaths Fell . Now Rules Are Looser . Will the Toll Grow Again ? ",
-   "url": "https://www.rand.org/pubs/commentary/2026/12/regulation-tightened-and-gun-deaths-fell-now-rules.html",
-   "ts": "20261219T010000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "New lawsuit seeks footage of Ilhan Omar home search as court records reveal special search",
-   "url": "https://newschannel9.com/news/nation-world/new-lawsuit-seeks-footage-of-ilhan-omar-home-search-as-court-records-reveal-special-search-judical-watch",
-   "ts": "20261219T010000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Argentina advances sovereignty bill over disputed islands , but critics warn of political crackdown",
-   "url": "http://www.theuknews.com/news/279512037/argentina-advances-sovereignty-bill-over-disputed-islands-but-critics-warn-of-political-crackdown",
-   "ts": "20261219T010000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Court deals Trump setback in effort to ban foreign students at Harvard",
-   "url": "https://www.taylorvilledailynews.com/court-deals-trump-setback-in-effort-to-ban-foreign-students-at-harvard/",
-   "ts": "20261219T010000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Cuban in Miami Makes Surprising Promise if Trump Liberates Cuba",
-   "url": "https://www.cubaheadlines.com/articles/348549",
-   "ts": "20261219T010000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Gold Carried Ghana Through the Oil Shock . The Harder Test Starts Now – Ghanamma . com",
-   "url": "https://www.ghanamma.com/2026/12/19/gold-carried-ghana-through-the-oil-shock-the-harder-test-starts-now-2/",
-   "ts": "20261219T010000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Hours after veto override , first Epstein lawsuits accuse DOJ of exposing survivors",
-   "url": "https://wpde.com/news/nation-world/hours-after-veto-override-first-epstein-lawsuits-accuse-doj-of-exposing-survivors",
-   "ts": "20261219T010000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ABDde kk ithalatçılara gümrük vergisi iadesi yolu açıldı",
-   "url": "https://www.sozcu.com.tr/abdde-kucuk-ithalatcilara-gumruk-vergisi-iadesi-yolu-acildi-p390886",
-   "ts": "20261219T010000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump se chce v příštím roce setkat Kim Čong - unem , kritizoval Jižní Koreu",
-   "url": "https://www.ceskenoviny.cz/zpravy/trump-se-chce-v-pristim-roce-setkat-kim-cong-unem-kritizoval-jizni-koreu/2917745",
-   "ts": "20261219T010000Z"
+   "title": "Lutnick blames Trump's trade team for shelving blacklisting of Chinese firms - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHZvdzd5TWNhQUlZa1BvcXlWdklqdWFhYzBrd2VRbUxzLWFaQU1rT3pVc1gzY1VXUGMxeFRCdnpSekVhOW8wNDJiNXhGVDFQdVE2Vlh4d2R2Q3IxT3N4ck1sUS00TVE4dGtQSVV4YTdQNXE3V1JXLWI0WFdxUDJ5M21fZlMweDVUa0hwWjE4RnpNa2NyNWZvTFB0VUxvNVhRUGdSek5mVVNMa1NDU1ZXclJydkxXVUE?oc=5",
+   "ts": "Thu, 17 Dec 2026 17:51:46 GMT"
   }
  ]
 }

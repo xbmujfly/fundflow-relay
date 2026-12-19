@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T01:15:53Z",
+ "ts": "2026-12-19T01:30:57Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -341,12 +341,6 @@
   },
   {
    "src": "gnews",
-   "title": "Eight Charts Showing How Trump’s Trade Breakup Will Outlast Him - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcGxlNzAyTnYyZlJsQTZhTmZnR1hpdWNRMEIwSnZxTFRWdUdMZ1NTZkJvbDF1a2Q1ekVXMzZ6WWRQQUpLRFNVNTdLLWFGUzJldFNRM0Ytd2g0RThCZXJaLUFMSkJUZm93Wlc3YXg0Q3lsNk5IUHI2ckxhZkRWdXo3ZjlWRVhlTThsd25XYmFVWWtlQUthbHpxOEpkNXFPendCRFdsM21xZzI?oc=5",
-   "ts": "Fri, 18 Dec 2026 19:02:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached - PBS",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaHRsMUR1SWlTMi0wWEZBZlJmX2Z4bF9KSndoSDVjYktPemJGQnJXZUdLV1I4SnJHSlp0a1g0T2RzakxzZzVuU0dpWG53V2ozOFA4bEVSLXUwOC1xdHhlbHVBbUUwd3ZRT0JqbTZyaEhWaDF0eTJlX2c4cnRnSGg5YV9teW93MWZkUlZUYWhmYTJlbzVYMFlMSHFhTFBXTlhXa08zbHE5dEVuelEwSm1jOGN0aVgzQnM3NjBZVEZn?oc=5",
    "ts": "Fri, 18 Dec 2026 22:33:47 GMT"
@@ -395,6 +389,12 @@
   },
   {
    "src": "gnews",
+   "title": "Eight Charts Showing How Trump’s Trade Breakup Will Outlast Him - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZFAzalhINVJmNXlwNXVDcm1aUmhzNHJvY28yT2hfZDd3d2w5R3FlWmlackVXcEdHemtqdHNadHVzNzVPc0lBUF9CdXVWNmVWZVRicHhmbkExeEdnc1YyTElOeXRaNTFhSUQ3cmFhWjVSOUJVT0NmeXlwZWozWHUydDNWVEtxcEhwcEcxVzd3azJUSmR5RGhjOFpZVlpPb29kQTF6alROdmJRVzRWMDhWWkk5YVd3Qmk0NTdKUmhtT09BWlE?oc=5",
+   "ts": "Fri, 18 Dec 2026 20:03:18 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Tariffs high on the priority list for Congressional Democrats in January - Marketplace.org",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0k3OWlHYzVGOThQdmJBbDluRzNNMFJRX2ZSOG1tZ0M0MTBsVmJIVHBkT1hsQ0IwZ2FjQzAxNFQtQmlmMS1aQmZKaUlVdVFjYWRFbWZESGRBUlBpMzFYbTlVcy1EdE9rRE1XYVJaT21kZUJRWlljbmFTWm5qM0VBSGRSRHNudlpjLVNzc2k4ZWxrODA2LXY5VWs4NA?oc=5",
    "ts": "Fri, 18 Dec 2026 15:07:00 GMT"
@@ -407,15 +407,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump optimistic he’ll get trade deals with Canada and China before January deadlines - Washington Examiner",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUHMyMGdqaGdhNm5aMEJGMHJTc2RHT2tRY3FEUzRibDNPMFJESVE5YUNYSVVaSGpGT3hYYWdrUThjdXhKUHFzSWRVWnVvWGhlcW44eGt6eldJVzBsWjlFQ3MyWkdoNzRJb0RQNTktckJGNEtFY015Z1VMRVU1dWtFNWtfSmRsNUoyWGQ0R1BMSzdYbEpDN0xIS2dpMUVmWVVab2Z1dzdRSHdKSTYxdEpqaGpkaVpqajJJdTE1Yw?oc=5",
-   "ts": "Fri, 18 Dec 2026 23:22:10 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China signals extension of US trade war truce - Financial Times",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWMzTTFjTFZqRkpUa3Zmc19wSkJqaEZYbWx2b0sxdlQzZTlZV3ExN3d2NG0wb3dlU21Zdi16bmtMRm90TFcwRERBQVNvNHNUSmt5V3YxcEZJNDlQTDdIY1cwT24xbWh6ejhZblRkUkVrU3JoTFUwdHc4UXVYWk9yb2dVaG8?oc=5",
    "ts": "Thu, 17 Dec 2026 10:04:44 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump optimistic he’ll get trade deals with Canada and China before January deadlines - Washington Examiner",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUHMyMGdqaGdhNm5aMEJGMHJTc2RHT2tRY3FEUzRibDNPMFJESVE5YUNYSVVaSGpGT3hYYWdrUThjdXhKUHFzSWRVWnVvWGhlcW44eGt6eldJVzBsWjlFQ3MyWkdoNzRJb0RQNTktckJGNEtFY015Z1VMRVU1dWtFNWtfSmRsNUoyWGQ0R1BMSzdYbEpDN0xIS2dpMUVmWVVab2Z1dzdRSHdKSTYxdEpqaGpkaVpqajJJdTE1Yw?oc=5",
+   "ts": "Fri, 18 Dec 2026 23:22:10 GMT"
   },
   {
    "src": "gnews",
@@ -437,9 +437,9 @@
   },
   {
    "src": "gnews",
-   "title": "Eight Charts Showing How Trump’s Trade Breakup Will Outlast Him - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZFAzalhINVJmNXlwNXVDcm1aUmhzNHJvY28yT2hfZDd3d2w5R3FlWmlackVXcEdHemtqdHNadHVzNzVPc0lBUF9CdXVWNmVWZVRicHhmbkExeEdnc1YyTElOeXRaNTFhSUQ3cmFhWjVSOUJVT0NmeXlwZWozWHUydDNWVEtxcEhwcEcxVzd3azJUSmR5RGhjOFpZVlpPb29kQTF6alROdmJRVzRWMDhWWkk5YVd3Qmk0NTdKUmhtT09BWlE?oc=5",
-   "ts": "Fri, 18 Dec 2026 19:03:18 GMT"
+   "title": "Trump-Xi Bromance Is Masking Risks for Southeast Asia - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbTNkUE83cmotTlphQUxPZkhodmZoekVZTFVmQUxNSGhIaTYxQXh2MTB5cWRKd296c1hVbWo4blR5dWtnUmdvV05rRDZJR1RvZ3FMY1NVUTg5T3A4ZkRGQ2tkMW8zbEJCZWNwa3ZsRk8xd0xfU09fWGE4Qk84Y3VSeEJzbHlOekx5cnZWeEFvQVVTNGRhRzAzSEJ1T0dSTGRuRVp2NktIMlRjNTNCVGpUWnBkaw?oc=5",
+   "ts": "Sat, 19 Dec 2026 01:01:22 GMT"
   },
   {
    "src": "gnews",

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T02:00:52Z",
+ "ts": "2026-12-19T02:15:50Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -347,12 +347,6 @@
   },
   {
    "src": "gnews",
-   "title": "Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached - PBS",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaHRsMUR1SWlTMi0wWEZBZlJmX2Z4bF9KSndoSDVjYktPemJGQnJXZUdLV1I4SnJHSlp0a1g0T2RzakxzZzVuU0dpWG53V2ozOFA4bEVSLXUwOC1xdHhlbHVBbUUwd3ZRT0JqbTZyaEhWaDF0eTJlX2c4cnRnSGg5YV9teW93MWZkUlZUYWhmYTJlbzVYMFlMSHFhTFBXTlhXa08zbHE5dEVuelEwSm1jOGN0aVgzQnM3NjBZVEZn?oc=5",
-   "ts": "Fri, 18 Dec 2026 22:33:47 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced - The Guardian",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU2xUVEd3TTV6S1J6TGhyTE43UE1fNDI0cFZYNUJ6VGF5dzMwLW9JX2Z5UHRRU2pXaHpta1dpUlQ5eHdHNTJHeFNOekt4NzhVLV9oRHprcFlnVHZLcmltWVI5aEtQNXIwVDhmUVpzNFNaQXNMVkZjYTNXQUtiSUNIbTVOT0tYd255N1NWejJ2UHM2cTZQV013aHRmdmxQaEVaRGlQYVRtS0RIUXZJa3JwalN6cG0xWld2QnFyT0J5YXhDdk1RSzdESmpVeTVKRkU?oc=5",
    "ts": "Sat, 19 Dec 2026 01:17:00 GMT"
@@ -413,15 +407,21 @@
   },
   {
    "src": "gnews",
+   "title": "Trump trade chief denies administration went soft on chips to maintain China truce - Politico",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMW1EU2hkQWtlNnREUndEVVhibmd0SGo1ZnpYUXNkTU5UY19RbkE3a196VTdoZXdobEpUQ1pQY01qckkxanVGX3VkV2tnZ2FZUHdLRzJlbXpxWWdldzd0a1dBUDlMamJzQWNFa2M3WTAwcWdlVHVVVk9GeVgzOThvZWFVUHZaWEFhNFFHZjlocDNNdkg5RWNYWDVnbUNjUU9LNGU4VkszVHJvUHRaSldRemd2bTBKTGtBdkFfaEdJY1BoLWNDaVNIVU5ScGhFVHgweTZn?oc=5",
+   "ts": "Sun, 13 Dec 2026 17:43:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump optimistic he’ll get trade deals with Canada and China before January deadlines - Washington Examiner",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUHMyMGdqaGdhNm5aMEJGMHJTc2RHT2tRY3FEUzRibDNPMFJESVE5YUNYSVVaSGpGT3hYYWdrUThjdXhKUHFzSWRVWnVvWGhlcW44eGt6eldJVzBsWjlFQ3MyWkdoNzRJb0RQNTktckJGNEtFY015Z1VMRVU1dWtFNWtfSmRsNUoyWGQ0R1BMSzdYbEpDN0xIS2dpMUVmWVVab2Z1dzdRSHdKSTYxdEpqaGpkaVpqajJJdTE1Yw?oc=5",
    "ts": "Fri, 18 Dec 2026 23:22:10 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump trade chief denies administration went soft on chips to maintain China truce - Politico",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMW1EU2hkQWtlNnREUndEVVhibmd0SGo1ZnpYUXNkTU5UY19RbkE3a196VTdoZXdobEpUQ1pQY01qckkxanVGX3VkV2tnZ2FZUHdLRzJlbXpxWWdldzd0a1dBUDlMamJzQWNFa2M3WTAwcWdlVHVVVk9GeVgzOThvZWFVUHZaWEFhNFFHZjlocDNNdkg5RWNYWDVnbUNjUU9LNGU4VkszVHJvUHRaSldRemd2bTBKTGtBdkFfaEdJY1BoLWNDaVNIVU5ScGhFVHgweTZn?oc=5",
-   "ts": "Sun, 13 Dec 2026 17:43:00 GMT"
+   "title": "Beijing says US, China to extend trade truce as chip, rare earth disputes linger - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZGV1RG1WS3EzalZZMVZtTHFvaVZucXZ1eHNkdUZVUjJvb3pxUE84V1J1V1FuYTZXcDJMLUdlSW95LWpBRlhmZXBoSzFpaUtLV0dYN3dkQWxHTnhtUnF6ZnZzQUZvRTZTdGtjRzJ5UTYzWXNVRllMY3lNN3FScm5xam1iZDRTaDhXSmdHR3gxNUFFMFJIMnZDNE1RMjN0aUZHOWI5WG82MXdUNzZHLUZHQlVPcldqZ9IBtgFBVV95cUxPd0xkZVBNTS1MbkdCXzhfbVRTdmZVSW90VFBLejV5bHlWbk1oaGZiWmFNRTFNdmdNeVVQdEF4c3VpaHVfbTVFR2w2SzZKNVRDcklldFp1alI3TDNUQkxzSDZvN3hGbUJEa0JUNE4tcnpmNDlLUjRiNUVsWVViMzEyUnA1QkVpbTc0czlpa0gzeS0td0t1eFAyWjZCY1lQRGV3QlRpY2x6T3RCNkdDOVBlS216R2oxUQ?oc=5",
+   "ts": "Thu, 17 Dec 2026 07:28:44 GMT"
   },
   {
    "src": "gnews",
@@ -443,15 +443,15 @@
   },
   {
    "src": "gnews",
-   "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hHRDVDamxwdDRRWDNhME5lSmtiN1A0Q0lfeTNXOE10bF80V09kWTJBWjdxNzNmVXktNU9NWkczUTJsc1M0a2lzSjV1QUZ0dkt2dWY5RE81UDNzNzVHZVdpQ2M4bFBlU3RBVXRxY2w0UEhycU01S1I4N1lScjRrUHRsOUFFYWRub2pMR0twRmhtRVoxOHJKQmxkMldzRjBoRFd2aWlXNWlVTlo1Mjk3NDZJZFpKM2JXbFNKZnZZRQ?oc=5",
-   "ts": "Tue, 15 Dec 2026 21:27:53 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Los Angeles container port set to break volume record after US-China trade truce - Reuters",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZDhDNXN0bThNd0huYURmRXZJNS1BeXIxMUxoZHR5cFZuMWFLWjdkZlJYTFRPM2tNbWotcDRnbjBFVTJacGJhSy1XTklVYlR5ajdpVUg1eXZFYnlCSFVxNzVPQ1lUTnhlMTJ6VjlPSEpWQ1VzYk1QRnhnbDJoZ3ZxNURXSm1WaTNWRVhHRVVjWkpXdDdwMUdpVS1MQlZZdkRSSlNsV2VGNThrRmVSR1ZlOElsOTFLZlZjZ1dzVjI5d1RxX2IwaUZzeUN2Z1VYWk40eng1NQ?oc=5",
    "ts": "Fri, 18 Dec 2026 19:11:30 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hHRDVDamxwdDRRWDNhME5lSmtiN1A0Q0lfeTNXOE10bF80V09kWTJBWjdxNzNmVXktNU9NWkczUTJsc1M0a2lzSjV1QUZ0dkt2dWY5RE81UDNzNzVHZVdpQ2M4bFBlU3RBVXRxY2w0UEhycU01S1I4N1lScjRrUHRsOUFFYWRub2pMR0twRmhtRVoxOHJKQmxkMldzRjBoRFd2aWlXNWlVTlo1Mjk3NDZJZFpKM2JXbFNKZnZZRQ?oc=5",
+   "ts": "Tue, 15 Dec 2026 21:27:53 GMT"
   },
   {
    "src": "gnews",

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T03:15:52Z",
+ "ts": "2026-12-19T03:30:53Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -389,15 +389,15 @@
   },
   {
    "src": "gnews",
-   "title": "Canadian Town Reverses American Flag Ban Amid Trump Trade War - Newsweek",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTFGVk1ncldsQy1WYXdhMXBpRkpaNHJrcHBteGdKZ3MxTlhWMmFMenhnOGdNWjdRcGlRUDRmVURDZXFnRDhuQkNqQ205MHRUbktlYXpIRlRwR09hSm1CcDdaZGRCaXlXWDlmNkJOQ2Y4alF3X1ZUa0x5ajFhQVI4ckNrM2Nfd2R2YVZTV2czVUtMdw?oc=5",
-   "ts": "Fri, 18 Dec 2026 16:08:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China signals extension of US trade war truce - Financial Times",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWMzTTFjTFZqRkpUa3Zmc19wSkJqaEZYbWx2b0sxdlQzZTlZV3ExN3d2NG0wb3dlU21Zdi16bmtMRm90TFcwRERBQVNvNHNUSmt5V3YxcEZJNDlQTDdIY1cwT24xbWh6ejhZblRkUkVrU3JoTFUwdHc4UXVYWk9yb2dVaG8?oc=5",
    "ts": "Thu, 17 Dec 2026 10:04:44 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Canadian Town Reverses American Flag Ban Amid Trump Trade War - Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTFGVk1ncldsQy1WYXdhMXBpRkpaNHJrcHBteGdKZ3MxTlhWMmFMenhnOGdNWjdRcGlRUDRmVURDZXFnRDhuQkNqQ205MHRUbktlYXpIRlRwR09hSm1CcDdaZGRCaXlXWDlmNkJOQ2Y4alF3X1ZUa0x5ajFhQVI4ckNrM2Nfd2R2YVZTV2czVUtMdw?oc=5",
+   "ts": "Fri, 18 Dec 2026 16:08:00 GMT"
   },
   {
    "src": "gnews",

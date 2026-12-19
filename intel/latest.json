@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T11:45:20Z",
+ "ts": "2026-12-19T12:00:20Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -388,27 +388,15 @@
   },
   {
    "src": "gnews",
-   "title": "The US mid-term election and Trump's \"excess capacity\" tariff scam - Peterson Institute for International Economics",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0ZCdkJVNnc2SXY4Vm51bVNOYUs3dXVCV2c0Q3dOYmF6ZVExdFhtTDFNYk1XM0xvRklVUl90UlBwRmsxVEdMTFdUbjdpQTRpbFdQVHBHOVhSYWx6ay1LYmtCa2FVNXVkYl9fMUZJdGFsaEdTWE9QNHBaZ2JkVjdqdk0yek1EeWtYNlVvcm5FdFRzNFRBNXBWcUx0RWRnRFhuenJPVUhhYzlTSnNNcU1J?oc=5",
-   "ts": "Fri, 18 Dec 2026 14:00:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US-China Trade, Chip Controls, and Cross-Strait Security - Hudson Institute",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2pLVjJ6TFhId2hKQmlvUjBleGlqZGVqbjkydzlrSWZyV25ZUHRwVVBRd3ZIdXdGajhCMVBHbmgxc0c1bHk0R3YzajkteGlnQ3FBNWFlT01TV3dySU1NX3Z6UC1mM19Vc0hWVlRycy1mcXVZNUZSZ1BVRFpXbDdGajA1YUVyb1FrV3ZwTC0xN0QzbDREQXA2b3RHU3hzQQ?oc=5",
    "ts": "Tue, 15 Dec 2026 05:00:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "China Fends Off Another Push to Curb Its Cheap Exports - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ3VweERUV2JHM3JvU1VDU2NvaXRBVFl6YVBHSGI3UFY0T3ZQUXhEZzExMlBBUUx0UXVONWRGTk16WVI0dzI2ZWxjalQzbnBXMFM1aEdhdV9XaEtEUmo0cC1xejc2M1BmdTRleGt2ZWhCYkhLanpNMWoxbTJ3ZUlGNDFtWVFZakE?oc=5",
-   "ts": "Wed, 16 Dec 2026 14:37:20 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China and U.S. Continue Talks on Extending Trade Truce - Global Trade Magazine",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWUZGVFp2WVJ6Z0Z5dWdDaC1NWkVBZlpvVlpXcUtKRS1SV3BUbkdtcWFPTWc4ODdkVGlsS2RrekFWUWZOVG9OZHJ4MENOZG9OOS1UTW1kQ3gyb0xrVmhhV1E5Z0NUWE9Ta2RIZlpFR2hRbXZrcmR0RXVZZ0NtZDktS09KWFVmWlNQWFJHMF9R?oc=5",
-   "ts": "Sat, 19 Dec 2026 09:01:22 GMT"
+   "title": "The US mid-term election and Trump's \"excess capacity\" tariff scam - Peterson Institute for International Economics",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0ZCdkJVNnc2SXY4Vm51bVNOYUs3dXVCV2c0Q3dOYmF6ZVExdFhtTDFNYk1XM0xvRklVUl90UlBwRmsxVEdMTFdUbjdpQTRpbFdQVHBHOVhSYWx6ay1LYmtCa2FVNXVkYl9fMUZJdGFsaEdTWE9QNHBaZ2JkVjdqdk0yek1EeWtYNlVvcm5FdFRzNFRBNXBWcUx0RWRnRFhuenJPVUhhYzlTSnNNcU1J?oc=5",
+   "ts": "Fri, 18 Dec 2026 14:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -418,9 +406,21 @@
   },
   {
    "src": "gnews",
+   "title": "China and U.S. Continue Talks on Extending Trade Truce - Global Trade Magazine",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWUZGVFp2WVJ6Z0Z5dWdDaC1NWkVBZlpvVlpXcUtKRS1SV3BUbkdtcWFPTWc4ODdkVGlsS2RrekFWUWZOVG9OZHJ4MENOZG9OOS1UTW1kQ3gyb0xrVmhhV1E5Z0NUWE9Ta2RIZlpFR2hRbXZrcmR0RXVZZ0NtZDktS09KWFVmWlNQWFJHMF9R?oc=5",
+   "ts": "Sat, 19 Dec 2026 09:01:22 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China enters 2027 with upper hand as US trade tensions rumble on - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHdFVG9ram1mLVBaOVQ2b1RBd2g4YkRLSFR6VzhNMklHU1gzSXBneVl3Q19jWS1ISUFnSXNfTzFqWG1iME9yS0h4WDBYZUVLYVhIbHFzTmhrei0xX0VSWjdVV1M4NHNNcy1EUVM1a0FTUm8tSDBKZWExSGdmU3B4M3NUM3FsQkJjRVNQME56NzVUc0JsZUp4QlMzbGNHd1dVV3ZZYy11NXFFdw?oc=5",
    "ts": "Wed, 16 Dec 2026 06:30:17 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Why Trump’s Trade Shocks Will Ripple Long After He Leaves Office - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMXZwaXJjVG5aMXdvanFIRU1faXAxNWNpb2o3T3JBc3hLUEdka0NzcE9DRUg4WmxjNW5od3NNR21veUtnV1pPeWlmOUJtY2NIWFRHQ1ZVTEtSaExTWTZIT3NYMW9rdDBGaWx6alAzVVVuOElTWHhMRE1rRURwNlo4TnROVHllMnc4UmlDdUlfaXlpbnIyN1dZQUZfU2VuZ3ZVbzdLNlBLRDNUYzN6Z3VxbHBSM2RWaVBEdmR4bFNjY0hYU2l3?oc=5",
+   "ts": "Sat, 19 Dec 2026 06:25:50 GMT"
   },
   {
    "src": "gnews",

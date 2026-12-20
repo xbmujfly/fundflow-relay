@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-20T13:15:19Z",
+ "ts": "2026-12-20T13:30:20Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -395,15 +395,15 @@
   },
   {
    "src": "gnews",
-   "title": "[Webinar] The 2027 U.S.-China Trade Compliance Outlook: Regulatory Developments, Conflicting Legal Obligations, and Emerging Business Risks - January 12th, 1:00 pm - 2:00 pm EST - JD Supra",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMHpZUnFacGttZ1ZCRFQ4M1VsRG9zMXhzWnJkSXZTcTdYanQxbmEtWDdmMnkxaVc3VXFnbUJyRURWTXdRa0dCa2wtV2RPd2tERC1EcnNOV3pZVmhiQmNUYUVQNnFyN2h1WjE0aUdfZlUxRWEzY05VcUhMejd5TjZJNQ?oc=5",
-   "ts": "Fri, 18 Dec 2026 16:23:18 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Modi’s Trade Deals Won’t Save India From China Shock - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDMtdlN5WXpjVHBZRGMyOEZOcDdKbnlzcXZSaFo1MGt2bDRNVEQ3NzZSeUFQS2I1S3RtXzRCTGlrM0pBZ19XNThUbGwwQlNaY2tuaGN6N0NLNGhRd3dscnJWYVVrbXVNSDg4NjVxd0xsemNMWlpJam9Wam5yUjAwTmJ0NC03LVV5MVVKR29iUl9EYXdaQUhtMHpyMV9CUkZhWXM2bmJpUzZBZw?oc=5",
    "ts": "Wed, 16 Dec 2026 22:00:33 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "[Webinar] The 2027 U.S.-China Trade Compliance Outlook: Regulatory Developments, Conflicting Legal Obligations, and Emerging Business Risks - January 12th, 1:00 pm - 2:00 pm EST - JD Supra",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMHpZUnFacGttZ1ZCRFQ4M1VsRG9zMXhzWnJkSXZTcTdYanQxbmEtWDdmMnkxaVc3VXFnbUJyRURWTXdRa0dCa2wtV2RPd2tERC1EcnNOV3pZVmhiQmNUYUVQNnFyN2h1WjE0aUdfZlUxRWEzY05VcUhMejd5TjZJNQ?oc=5",
+   "ts": "Fri, 18 Dec 2026 16:23:18 GMT"
   },
   {
    "src": "gnews",

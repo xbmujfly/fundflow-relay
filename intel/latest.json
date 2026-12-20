@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-20T14:00:20Z",
+ "ts": "2026-12-20T14:15:22Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -419,6 +418,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced - The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU2xUVEd3TTV6S1J6TGhyTE43UE1fNDI0cFZYNUJ6VGF5dzMwLW9JX2Z5UHRRU2pXaHpta1dpUlQ5eHdHNTJHeFNOekt4NzhVLV9oRHprcFlnVHZLcmltWVI5aEtQNXIwVDhmUVpzNFNaQXNMVkZjYTNXQUtiSUNIbTVOT0tYd255N1NWejJ2UHM2cTZQV013aHRmdmxQaEVaRGlQYVRtS0RIUXZJa3JwalN6cG0xWld2QnFyT0J5YXhDdk1RSzdESmpVeTVKRkU?oc=5",
+   "ts": "Sat, 19 Dec 2026 01:38:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China confirms it’s working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline - Fortune",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLWc2aXJZQXJuc3lQa1RiRE1mSHFmeUpyWWsyY0N2QTJjMnh5WlJtbWNtSVk2MjAwaGFkQnBUZzNiaG51RVVsSG1YaUw3NEhJVENLYm9ET0U0N1NiODlRM2VZRVhaaVRpaHNaa3Y3MWZkYmZJQzVXT29KWV9GSWIyNUlIVURxdHlNLWx6Tm4taEk3UmthcE1raW9ISnFxU1h3dV9nbUVGWUZuU2FSbmZ4QlBwNXNfMjhiVHhUSm1mR0tFSmEx?oc=5",
    "ts": "Fri, 18 Dec 2026 12:43:00 GMT"
@@ -443,21 +448,135 @@
   },
   {
    "src": "gnews",
-   "title": "Retail sales and U.S.-China trade truce in focus. - CME Group",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaF9tWUt2RXBFUXBpcFVaWlBOd2x6NVRUam9ocFZPdFY4OGhSekp2b3FTc2xLd3Z2TXdrNnY1TnFtNHF1aVZVckpfN0V4MEU0REpBY0VsOUZvcDlYMXFkazFkdWhROUVkWHVRbmU0dHBGQmRDa3ZuU203ajdnOUFjc3c1TDhjUGN1MEpSX1JOWndPeXdMczFObW8wSXVJYWc1Z2xSanljbw?oc=5",
-   "ts": "Wed, 16 Dec 2026 06:08:39 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "G20 leaders diverge from Trump, US and China discuss trade - Reuters",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
    "ts": "Wed, 16 Dec 2026 02:31:36 GMT"
   },
   {
    "src": "gnews",
-   "title": "Business - US-China trade tensions run high as tariff truce deadline looms - France 24",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSTB5Rk1feUJsX2pLM00xcXU4aUM4WXlTRHp2eDlzVVd0VDJ0Y2ExaEJPQWktR1E1dVFJeGxYRTUwSGNwNmtJb2JkYktMS1NSb1J5TURfbkx0NHByUEY2Wjg4R2Y3ejhtTVd1S2k1WVNzRzdKZ3VGZnRwZG9sUTVHUFVxcC1oc2NIbVEwZGdtUldvQnUtVDNrenZsODZNUTVMWmlNdUJRN3hnRG81NGNKdnEwLVdhdUp0TGc?oc=5",
-   "ts": "Wed, 16 Dec 2026 11:06:40 GMT"
+   "title": "Retail sales and U.S.-China trade truce in focus. - CME Group",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaF9tWUt2RXBFUXBpcFVaWlBOd2x6NVRUam9ocFZPdFY4OGhSekp2b3FTc2xLd3Z2TXdrNnY1TnFtNHF1aVZVckpfN0V4MEU0REpBY0VsOUZvcDlYMXFkazFkdWhROUVkWHVRbmU0dHBGQmRDa3ZuU203ajdnOUFjc3c1TDhjUGN1MEpSX1JOWndPeXdMczFObW8wSXVJYWc1Z2xSanljbw?oc=5",
+   "ts": "Wed, 16 Dec 2026 06:08:39 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Vance fights through jeers to give populist speech at Turning Point convention",
+   "url": "https://www.irishtimes.com/world/us/2026/12/20/vance-fights-through-jeers-to-give-populist-speech-at-turning-point-convention/",
+   "ts": "20261220T121500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "إعلام إيراني : انفجار سيارتين في العاصمة طهران وسط أنباء عن سقوط قتلى ومصابين",
+   "url": "https://www.vetogate.com/5795238",
+   "ts": "20261220T121500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "What to know about Trump Accounts and its $1 , 000 gift",
+   "url": "https://www.wvasfm.org/business/2026-12-20/what-to-know-about-trump-accounts-and-its-1-000-gift",
+   "ts": "20261220T121500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Жесткая риторика Зеленского в отношении Трампа – экономист объяснил позицию Зеленского",
+   "url": "https://24tv.ua/ru/zhestkaja-ritorika-zelenskogo-v-otnoshenii-trampa-jekonomist-objasnil-poziciju-zelenskogo_n3229664",
+   "ts": "20261220T121500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Cuban Leader Vows Defense Against Potential U . S . Attack",
+   "url": "https://newsradio540.iheart.com/content/2026-12-20-cuban-leader-vows-defense-against-potential-us-attack/",
+   "ts": "20261220T121500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Cuban Leader Vows Defense Against Potential U . S . Attack",
+   "url": "https://wmrn.iheart.com/content/2026-12-20-cuban-leader-vows-defense-against-potential-us-attack/",
+   "ts": "20261220T121500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Vance fights through jeers to give populist speech at Turning Point convention",
+   "url": "https://www.breakingnews.ie/world/vance-fights-through-jeers-to-give-populist-speech-at-turning-point-convention-1038646972.html",
+   "ts": "20261220T121500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Cuba leader vows  hell on Earth  if attacked",
+   "url": "https://www.hurriyetdailynews.com/cuba-leader-vows-hell-on-earth-if-attacked-230799",
+   "ts": "20261220T121500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Epstein - papereista taisteleva Trump alkaa olla väistyvä tähti , sanoo tutkija",
+   "url": "https://www.aamuposti.fi/uutissuomalainen/10059180",
+   "ts": "20261220T121500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Unusual aircraft have visited Stansted Airport for years | Clacton and Frinton Gazette",
+   "url": "https://www.clactonandfrintongazette.co.uk/news/26833176.unusual-aircraft-visited-stansted-airport-years/",
+   "ts": "20261220T121500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Defense bill fails to advance despite a six - decade streak of passage in Congress",
+   "url": "https://www.clickondetroit.com/news/politics/2026/12/20/defense-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress/",
+   "ts": "20261220T121500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Vance booed as he bids to rally support after midterm losses",
+   "url": "https://www.clactonandfrintongazette.co.uk/news/national/26832948.vance-booed-bids-rally-support-midterm-losses/",
+   "ts": "20261220T121500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "USA . Wiceprezydent J . D . Vance wygwizdany na zjeździe konserwatystów w Phoenix",
+   "url": "https://wiadomosci.gazeta.pl/polityka/7,198013,33188382,j-d-vance-wygwizdany-na-wiecu-konserwatystow-slysze-kilku.html",
+   "ts": "20261220T121500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "What to know about Trump Accounts and its $1 , 000 gift",
+   "url": "https://www.krwg.org/national-news/2026-12-20/what-to-know-about-trump-accounts-and-its-1-000-gift",
+   "ts": "20261220T121500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Five ways Mark Carney made his mark in 2026",
+   "url": "https://www.niagarafallsreview.ca/politics/political-opinion/five-ways-mark-carney-made-his-mark-during-a-year-that-made-marks-on-him/article_9502eeb0-10cb-50dc-88ff-f60bf8603510.html",
+   "ts": "20261220T121500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Vance booed as he bids to rally support after midterm losses",
+   "url": "https://www.chelmsfordcitynews.co.uk/news/national/26832948.vance-booed-bids-rally-support-midterm-losses/",
+   "ts": "20261220T121500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Iranin sota , kiistely Grönlannista ja tekoäly – vuonna 2026 ei kärsitty uutispulasta",
+   "url": "https://www.aamuposti.fi/uutissuomalainen/10059036",
+   "ts": "20261220T121500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Путин заранее предупреждал Трампа о возможной реакции на свое выступление на G20",
+   "url": "https://rg.ru/2026/12/20/putin-zaranee-preduprezhdal-trampa-o-vozmozhnoj-reakcii-na-svoe-vystuplenie-na-g20.html",
+   "ts": "20261220T121500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Vance booed as he bids to rally support after midterm losses",
+   "url": "https://www.guardian-series.co.uk/news/national/26832948.vance-booed-bids-rally-support-midterm-losses/",
+   "ts": "20261220T121500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "MKP condemns NERSA 2027 / 28 electricity tariff hikes",
+   "url": "https://www.politicsweb.co.za/news/mkp-condemns-nersas-2027-28-electricity-tariff-hikes",
+   "ts": "20261220T121500Z"
   }
  ]
 }

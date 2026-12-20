@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-20T02:00:28Z",
+ "ts": "2026-12-20T02:15:20Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -400,15 +401,15 @@
   },
   {
    "src": "gnews",
-   "title": "[Webinar] The 2027 U.S.-China Trade Compliance Outlook: Regulatory Developments, Conflicting Legal Obligations, and Emerging Business Risks - January 12th, 1:00 pm - 2:00 pm EST - JD Supra",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMHpZUnFacGttZ1ZCRFQ4M1VsRG9zMXhzWnJkSXZTcTdYanQxbmEtWDdmMnkxaVc3VXFnbUJyRURWTXdRa0dCa2wtV2RPd2tERC1EcnNOV3pZVmhiQmNUYUVQNnFyN2h1WjE0aUdfZlUxRWEzY05VcUhMejd5TjZJNQ?oc=5",
-   "ts": "Fri, 18 Dec 2026 16:23:18 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Modi’s Trade Deals Won’t Save India From China Shock - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDMtdlN5WXpjVHBZRGMyOEZOcDdKbnlzcXZSaFo1MGt2bDRNVEQ3NzZSeUFQS2I1S3RtXzRCTGlrM0pBZ19XNThUbGwwQlNaY2tuaGN6N0NLNGhRd3dscnJWYVVrbXVNSDg4NjVxd0xsemNMWlpJam9Wam5yUjAwTmJ0NC03LVV5MVVKR29iUl9EYXdaQUhtMHpyMV9CUkZhWXM2bmJpUzZBZw?oc=5",
    "ts": "Wed, 16 Dec 2026 22:00:33 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "[Webinar] The 2027 U.S.-China Trade Compliance Outlook: Regulatory Developments, Conflicting Legal Obligations, and Emerging Business Risks - January 12th, 1:00 pm - 2:00 pm EST - JD Supra",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMHpZUnFacGttZ1ZCRFQ4M1VsRG9zMXhzWnJkSXZTcTdYanQxbmEtWDdmMnkxaVc3VXFnbUJyRURWTXdRa0dCa2wtV2RPd2tERC1EcnNOV3pZVmhiQmNUYUVQNnFyN2h1WjE0aUdfZlUxRWEzY05VcUhMejd5TjZJNQ?oc=5",
+   "ts": "Fri, 18 Dec 2026 16:23:18 GMT"
   },
   {
    "src": "gnews",
@@ -418,15 +419,15 @@
   },
   {
    "src": "gnews",
-   "title": "China confirms it’s working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline - Fortune",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLWc2aXJZQXJuc3lQa1RiRE1mSHFmeUpyWWsyY0N2QTJjMnh5WlJtbWNtSVk2MjAwaGFkQnBUZzNiaG51RVVsSG1YaUw3NEhJVENLYm9ET0U0N1NiODlRM2VZRVhaaVRpaHNaa3Y3MWZkYmZJQzVXT29KWV9GSWIyNUlIVURxdHlNLWx6Tm4taEk3UmthcE1raW9ISnFxU1h3dV9nbUVGWUZuU2FSbmZ4QlBwNXNfMjhiVHhUSm1mR0tFSmEx?oc=5",
-   "ts": "Fri, 18 Dec 2026 12:43:00 GMT"
+   "title": "China Fends Off Another Push to Curb Its Cheap Exports - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ3VweERUV2JHM3JvU1VDU2NvaXRBVFl6YVBHSGI3UFY0T3ZQUXhEZzExMlBBUUx0UXVONWRGTk16WVI0dzI2ZWxjalQzbnBXMFM1aEdhdV9XaEtEUmo0cC1xejc2M1BmdTRleGt2ZWhCYkhLanpNMWoxbTJ3ZUlGNDFtWVFZakE?oc=5",
+   "ts": "Wed, 16 Dec 2026 14:37:20 GMT"
   },
   {
    "src": "gnews",
-   "title": "Retail sales and U.S.-China trade truce in focus. - CME Group",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaF9tWUt2RXBFUXBpcFVaWlBOd2x6NVRUam9ocFZPdFY4OGhSekp2b3FTc2xLd3Z2TXdrNnY1TnFtNHF1aVZVckpfN0V4MEU0REpBY0VsOUZvcDlYMXFkazFkdWhROUVkWHVRbmU0dHBGQmRDa3ZuU203ajdnOUFjc3c1TDhjUGN1MEpSX1JOWndPeXdMczFObW8wSXVJYWc1Z2xSanljbw?oc=5",
-   "ts": "Wed, 16 Dec 2026 06:08:39 GMT"
+   "title": "China and U.S. Continue Talks on Extending Trade Truce - Global Trade Magazine",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWUZGVFp2WVJ6Z0Z5dWdDaC1NWkVBZlpvVlpXcUtKRS1SV3BUbkdtcWFPTWc4ODdkVGlsS2RrekFWUWZOVG9OZHJ4MENOZG9OOS1UTW1kQ3gyb0xrVmhhV1E5Z0NUWE9Ta2RIZlpFR2hRbXZrcmR0RXVZZ0NtZDktS09KWFVmWlNQWFJHMF9R?oc=5",
+   "ts": "Sat, 19 Dec 2026 09:04:57 GMT"
   },
   {
    "src": "gnews",
@@ -454,129 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "China Fends Off Another Push to Curb Its Cheap Exports - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ3VweERUV2JHM3JvU1VDU2NvaXRBVFl6YVBHSGI3UFY0T3ZQUXhEZzExMlBBUUx0UXVONWRGTk16WVI0dzI2ZWxjalQzbnBXMFM1aEdhdV9XaEtEUmo0cC1xejc2M1BmdTRleGt2ZWhCYkhLanpNMWoxbTJ3ZUlGNDFtWVFZakE?oc=5",
-   "ts": "Wed, 16 Dec 2026 14:37:20 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "全球洞察 | 瑞典学者 ： 中国践行大国担当 推动与各国互利共赢",
-   "url": "https://www.163.com/news/article/LEH88DML000189FH.html",
-   "ts": "20261219T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "India trade diversification strategy protects sensitive sectors in deal with US : Report",
-   "url": "https://www.prokerala.com/news/articles/a1850958.html",
-   "ts": "20261219T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Yhdysvallat ptti , että vailla pysyv oleskelulupaa maassa olevat somalialaispakolaiset voidaan karkottaa",
-   "url": "https://www.lansi-savo.fi/uutissuomalainen/10057992",
-   "ts": "20261219T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Pardubické novinky - Domácí - Umělá inteligence slibuje produktivitu . Kde jsou výsledky ? ",
-   "url": "https://www.pardubickenovinky.cz/zpravy/byznys/umela-inteligence-slibuje-produktivitu-kde-jsou-vysledky/",
-   "ts": "20261219T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US military strike on a boat in the Caribbean kills 3 people",
-   "url": "https://www.mynbc5.com/article/us-military-strike-on-a-boat-accused-of-smuggling-drugs-in-the-caribbean-kills-3-people/74748420",
-   "ts": "20261219T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Xinhua Commentary : In walling off competition , Washington walls off its own manufacturing future",
-   "url": "http://www.jamaicantimes.com/news/279512897/xinhua-commentary-in-walling-off-competition-washington-walls-off-its-own-manufacturing-future",
-   "ts": "20261219T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Cuba , en la mira de Trump : máxima presión , negociaciones cruzadas y la amenaza de una intervención militar",
-   "url": "https://www.infobae.com/def/2026/12/19/cuba-en-la-mira-de-trump-maxima-presion-negociaciones-cruzadas-y-la-amenaza-de-una-intervencion-militar/",
-   "ts": "20261219T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Саміт G20 , загравання команди Трампа до Путіна - інтерв  ю із Катериною Лісовою",
-   "url": "https://24tv.ua/samit-g20-zagravannya-komandi-trampa-do-putina-intervyu-iz-katerinoyu_n3228564",
-   "ts": "20261219T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Pardubické novinky - Domácí - Proč Zalužnyj rezignoval a jaké má plány",
-   "url": "https://www.pardubickenovinky.cz/zpravy/zpravy/proc-zaluznyj-rezignoval-a-jake-ma-plany/",
-   "ts": "20261219T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "کاخ سفید فروش « شش میلیارد دلار » تسلیحات به اسرائیل را تأیید کرده است",
-   "url": "https://www.radiofarda.com/a/33923959.html",
-   "ts": "20261219T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Rubio lays groundwork to deport Somali refugees from US",
-   "url": "https://www.businessday.co.za/world/americas/2026-12-19-rubio-lays-groundwork-to-deport-somali-refugees-from-us/",
-   "ts": "20261219T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "为促进共同发展聚合力 为完善全球治理谋动力 国际社会高度评价习近平主席出席二十国集团领导人第二十一次峰会 - 泉州网",
-   "url": "https://www.qzwb.com/gb/content/2026-12/19/content_9267980.htm",
-   "ts": "20261219T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump Welcomes South Korean President To Mar - a - Lago",
-   "url": "https://wccfradio.iheart.com/content/2026-12-19-trump-welcomes-south-korean-president-to-mar-a-lago/",
-   "ts": "20261219T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "2026 Year in Review : 10 Major US Visa and Immigration Changes Impacting Indians",
-   "url": "https://www.siliconindia.com/article/2026-year-in-review-10-major-us-visa-and-immigration-changes-impacting-indians-nid-243529-cid-106.html",
-   "ts": "20261219T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Belgian FA Considers Legal Action Against FIFA Over Balogun – Ghanamma . com",
-   "url": "https://www.ghanamma.com/2026/12/19/belgian-fa-considers-legal-action-against-fifa-over-balogun-79/",
-   "ts": "20261219T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "7m households must  act now  for new £100 energy payment -  it not always automatic  ",
-   "url": "https://www.mirror.co.uk/money/7m-households-must-act-now-37985123",
-   "ts": "20261219T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Mangione sentenced to 35 years over US health exec killing - Americas",
-   "url": "http://www.thejakartapost.com/world/2026/12/19/mangione-sentenced-to-35-years-over-us-health-exec-killing",
-   "ts": "20261219T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Gaza : le gaz de cuisson reste hors de portée",
-   "url": "https://libnanews.com/gaza-le-gaz-de-cuisson-reste-hors-de-portee/",
-   "ts": "20261219T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Новий Митний кодекс : наближення до Європи ? Finance . ua",
-   "url": "https://news.finance.ua/ua/novyy-mytnyy-kodeks-nablyzhennya-do-yevropy",
-   "ts": "20261219T083000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "The clock is ticking - Tribune Chronicle",
-   "url": "https://www.tribtoday.com/news/business/2026/12/the-clock-is-ticking/",
-   "ts": "20261219T083000Z"
+   "title": "Los Angeles Container Port Set to Break Volume Record After US-China Trade Truce - GV Wire",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUEJVdDVDN0hWLVFsMGdoMGlfTDZCNlFETUJ0WGJFQ1pjX3JkaUVHRDBFOG5IQzFaaGZCU1V4VlQwRl95TU1kbXItbXc3eXpRb0d1OE00djVCMVYxN3pkd29IdlJlNW02ZzY1aXBGV0VCRnVDczdPRXNrbEJWempFeldpdzlBMWZubmhVbS1McGZBSkotM01LQTJFV2NYZXpYWlJJNF9Oa0xiSGU5dG1NZFdhOA?oc=5",
+   "ts": "Sat, 19 Dec 2026 17:06:10 GMT"
   }
  ]
 }

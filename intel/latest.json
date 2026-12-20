@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-20T08:30:21Z",
+ "ts": "2026-12-20T08:45:21Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -413,6 +413,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump presses trade, defense demands at summit talks with Lee - Korea JoongAng Daily",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdXRYZU9KTGFWMjd2bTB4UmduLXdlUlY0Wm5fTzk4eEZNbXFpZkJCUWp0WW00N2RvX2RxTFYtdVB0VXYxVEc3WjFuRDYyeVZpQWE2eU5zM3dkak1kSDBzOXhKWlF6VzNKMWtmNnBJU0k5V1lZdWQ1dG9iMFRFeE04ekx6bjl1YlJaS1RkQ3VtZ1V6RmVKcDQybHBjSnlSZWtEXzBETWZJX3ppT1FFbjJJ?oc=5",
+   "ts": "Sun, 20 Dec 2026 08:27:49 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Retail sales and U.S.-China trade truce in focus. - CME Group",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaF9tWUt2RXBFUXBpcFVaWlBOd2x6NVRUam9ocFZPdFY4OGhSekp2b3FTc2xLd3Z2TXdrNnY1TnFtNHF1aVZVckpfN0V4MEU0REpBY0VsOUZvcDlYMXFkazFkdWhROUVkWHVRbmU0dHBGQmRDa3ZuU203ajdnOUFjc3c1TDhjUGN1MEpSX1JOWndPeXdMczFObW8wSXVJYWc1Z2xSanljbw?oc=5",
    "ts": "Wed, 16 Dec 2026 06:08:39 GMT"
@@ -422,12 +428,6 @@
    "title": "China Fends Off Another Push to Curb Its Cheap Exports - The New York Times",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ3VweERUV2JHM3JvU1VDU2NvaXRBVFl6YVBHSGI3UFY0T3ZQUXhEZzExMlBBUUx0UXVONWRGTk16WVI0dzI2ZWxjalQzbnBXMFM1aEdhdV9XaEtEUmo0cC1xejc2M1BmdTRleGt2ZWhCYkhLanpNMWoxbTJ3ZUlGNDFtWVFZakE?oc=5",
    "ts": "Wed, 16 Dec 2026 14:37:20 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US-China Auto Trade War: How Washington's Chinese Car Ban Could Reshape Global Markets - Modern Diplomacy",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTVcyMTMyQUpBYWlOVm9TNmFHQTlTUUMxQ3d5cFBsN1JXLUR2NFdjTWdqendoUFBjSERlRVJGWG1xSjRKVHFpZE5DVkFvRnBmYjNwcE1Na1NrSG5ZQUdyd29oZDVLWFc4X2FOU2pLdTJVTGgzNzJmOHdzUkY0LXFSOWNQRHNCZURzR2pxN0I1a3JKSzM2OVAwMXhlTWcya2R5ME1JQVg0UldCU0xnOEpGN3JwdUNMTS1OVWs3Z2xwZmU?oc=5",
-   "ts": "Sat, 19 Dec 2026 23:00:39 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "China confirms it’s working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline - Fortune",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLWc2aXJZQXJuc3lQa1RiRE1mSHFmeUpyWWsyY0N2QTJjMnh5WlJtbWNtSVk2MjAwaGFkQnBUZzNiaG51RVVsSG1YaUw3NEhJVENLYm9ET0U0N1NiODlRM2VZRVhaaVRpaHNaa3Y3MWZkYmZJQzVXT29KWV9GSWIyNUlIVURxdHlNLWx6Tm4taEk3UmthcE1raW9ISnFxU1h3dV9nbUVGWUZuU2FSbmZ4QlBwNXNfMjhiVHhUSm1mR0tFSmEx?oc=5",
-   "ts": "Fri, 18 Dec 2026 12:43:00 GMT"
+   "title": "US-China Auto Trade War: How Washington's Chinese Car Ban Could Reshape Global Markets - Modern Diplomacy",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTVcyMTMyQUpBYWlOVm9TNmFHQTlTUUMxQ3d5cFBsN1JXLUR2NFdjTWdqendoUFBjSERlRVJGWG1xSjRKVHFpZE5DVkFvRnBmYjNwcE1Na1NrSG5ZQUdyd29oZDVLWFc4X2FOU2pLdTJVTGgzNzJmOHdzUkY0LXFSOWNQRHNCZURzR2pxN0I1a3JKSzM2OVAwMXhlTWcya2R5ME1JQVg0UldCU0xnOEpGN3JwdUNMTS1OVWs3Z2xwZmU?oc=5",
+   "ts": "Sat, 19 Dec 2026 23:00:39 GMT"
   }
  ]
 }

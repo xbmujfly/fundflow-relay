@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-20T11:00:20Z",
+ "ts": "2026-12-20T11:15:20Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -413,18 +413,6 @@
   },
   {
    "src": "gnews",
-   "title": "Retail sales and U.S.-China trade truce in focus. - CME Group",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaF9tWUt2RXBFUXBpcFVaWlBOd2x6NVRUam9ocFZPdFY4OGhSekp2b3FTc2xLd3Z2TXdrNnY1TnFtNHF1aVZVckpfN0V4MEU0REpBY0VsOUZvcDlYMXFkazFkdWhROUVkWHVRbmU0dHBGQmRDa3ZuU203ajdnOUFjc3c1TDhjUGN1MEpSX1JOWndPeXdMczFObW8wSXVJYWc1Z2xSanljbw?oc=5",
-   "ts": "Wed, 16 Dec 2026 06:08:39 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump Threatens to Pull U.S. Troops From South Korea Over Trade Deficit, Citing Inflated Troop Count - Latin Times",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNm1OS2xtWV95V20ySlM1Y2Q0Xzloc0NrbDFyWXNtTkUzWkJES09OXzlxdFdGaTV3U2JoXzd2SzhIR250NjBvQS02UnNxUmdjaEZtLWNSVlQtSk42TGhTWTRhN3ExU01ZaU1ycGZFWVNJMUZIbjlxQmhNekV2S2V3OVhRQUpvdmxB?oc=5",
-   "ts": "Sun, 20 Dec 2026 02:14:59 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China Fends Off Another Push to Curb Its Cheap Exports - The New York Times",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ3VweERUV2JHM3JvU1VDU2NvaXRBVFl6YVBHSGI3UFY0T3ZQUXhEZzExMlBBUUx0UXVONWRGTk16WVI0dzI2ZWxjalQzbnBXMFM1aEdhdV9XaEtEUmo0cC1xejc2M1BmdTRleGt2ZWhCYkhLanpNMWoxbTJ3ZUlGNDFtWVFZakE?oc=5",
    "ts": "Wed, 16 Dec 2026 14:37:20 GMT"
@@ -437,15 +425,21 @@
   },
   {
    "src": "gnews",
-   "title": "China and US will work to extend trade truce, Chinese ministry says - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEI3bVVXVWJnNWEyTUZNRDVUWWhMWXUxMnA4TEhCT3dEMGZSbU5HZmJWZmdWcVJhOEM5emp0d1E1eHJFeUQyTWUtS2lRSzhqbzZUMGExckNJUXB5RFUxWlFOdVRqQTVJSzJUOTlnSnd3VXRob05xWUgyS0NWbEs2NTVWZ0IyUWJWWEZKUWFMOVd4NC03WnhweXlfVUZnaDQ3ZGg5bnBObUpkRjA?oc=5",
-   "ts": "Thu, 17 Dec 2026 09:43:45 GMT"
+   "title": "Trump Threatens to Pull U.S. Troops From South Korea Over Trade Deficit, Citing Inflated Troop Count - Latin Times",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNm1OS2xtWV95V20ySlM1Y2Q0Xzloc0NrbDFyWXNtTkUzWkJES09OXzlxdFdGaTV3U2JoXzd2SzhIR250NjBvQS02UnNxUmdjaEZtLWNSVlQtSk42TGhTWTRhN3ExU01ZaU1ycGZFWVNJMUZIbjlxQmhNekV2S2V3OVhRQUpvdmxB?oc=5",
+   "ts": "Sun, 20 Dec 2026 02:14:59 GMT"
   },
   {
    "src": "gnews",
-   "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hHRDVDamxwdDRRWDNhME5lSmtiN1A0Q0lfeTNXOE10bF80V09kWTJBWjdxNzNmVXktNU9NWkczUTJsc1M0a2lzSjV1QUZ0dkt2dWY5RE81UDNzNzVHZVdpQ2M4bFBlU3RBVXRxY2w0UEhycU01S1I4N1lScjRrUHRsOUFFYWRub2pMR0twRmhtRVoxOHJKQmxkMldzRjBoRFd2aWlXNWlVTlo1Mjk3NDZJZFpKM2JXbFNKZnZZRQ?oc=5",
-   "ts": "Tue, 15 Dec 2026 21:27:53 GMT"
+   "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced - The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU2xUVEd3TTV6S1J6TGhyTE43UE1fNDI0cFZYNUJ6VGF5dzMwLW9JX2Z5UHRRU2pXaHpta1dpUlQ5eHdHNTJHeFNOekt4NzhVLV9oRHprcFlnVHZLcmltWVI5aEtQNXIwVDhmUVpzNFNaQXNMVkZjYTNXQUtiSUNIbTVOT0tYd255N1NWejJ2UHM2cTZQV013aHRmdmxQaEVaRGlQYVRtS0RIUXZJa3JwalN6cG0xWld2QnFyT0J5YXhDdk1RSzdESmpVeTVKRkU?oc=5",
+   "ts": "Sat, 19 Dec 2026 01:38:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China and US will work to extend trade truce, Chinese ministry says - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEI3bVVXVWJnNWEyTUZNRDVUWWhMWXUxMnA4TEhCT3dEMGZSbU5HZmJWZmdWcVJhOEM5emp0d1E1eHJFeUQyTWUtS2lRSzhqbzZUMGExckNJUXB5RFUxWlFOdVRqQTVJSzJUOTlnSnd3VXRob05xWUgyS0NWbEs2NTVWZ0IyUWJWWEZKUWFMOVd4NC03WnhweXlfVUZnaDQ3ZGg5bnBObUpkRjA?oc=5",
+   "ts": "Thu, 17 Dec 2026 09:43:45 GMT"
   },
   {
    "src": "gnews",
@@ -458,6 +452,12 @@
    "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
    "ts": "Wed, 16 Dec 2026 21:20:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US-China Auto Trade War: How Washington's Chinese Car Ban Could Reshape Global Markets - Modern Diplomacy",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTVcyMTMyQUpBYWlOVm9TNmFHQTlTUUMxQ3d5cFBsN1JXLUR2NFdjTWdqendoUFBjSERlRVJGWG1xSjRKVHFpZE5DVkFvRnBmYjNwcE1Na1NrSG5ZQUdyd29oZDVLWFc4X2FOU2pLdTJVTGgzNzJmOHdzUkY0LXFSOWNQRHNCZURzR2pxN0I1a3JKSzM2OVAwMXhlTWcya2R5ME1JQVg0UldCU0xnOEpGN3JwdUNMTS1OVWs3Z2xwZmU?oc=5",
+   "ts": "Sat, 19 Dec 2026 23:00:39 GMT"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-21T05:15:35Z",
+ "ts": "2026-12-21T05:30:30Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -389,15 +388,15 @@
   },
   {
    "src": "gnews",
-   "title": "China's Winning From a Green Trade Boom That Trump Rejected - Yahoo! Finance Canada",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNC1MZHptMGFBQmFmSlNCNnp3WElXdDlFOFFjQ0ZJREVCVllYeFEzbHdORVMzQTg2cEk3MmtlTWlyOFhOWTJXSGlyeVpFYmJkOW1jTXJiSlRhVkZmbzhwbGpCeXBOaGZ6eVZranJpeHktc1BZeHJRc3pEZnQxWkdHSlpmcTl2aE0?oc=5",
-   "ts": "Sun, 20 Dec 2026 23:00:13 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "The US mid-term election and Trump's \"excess capacity\" tariff scam - Peterson Institute for International Economics",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0ZCdkJVNnc2SXY4Vm51bVNOYUs3dXVCV2c0Q3dOYmF6ZVExdFhtTDFNYk1XM0xvRklVUl90UlBwRmsxVEdMTFdUbjdpQTRpbFdQVHBHOVhSYWx6ay1LYmtCa2FVNXVkYl9fMUZJdGFsaEdTWE9QNHBaZ2JkVjdqdk0yek1EeWtYNlVvcm5FdFRzNFRBNXBWcUx0RWRnRFhuenJPVUhhYzlTSnNNcU1J?oc=5",
    "ts": "Fri, 18 Dec 2026 14:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China's Winning From a Green Trade Boom That Trump Rejected - Yahoo! Finance Canada",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNC1MZHptMGFBQmFmSlNCNnp3WElXdDlFOFFjQ0ZJREVCVllYeFEzbHdORVMzQTg2cEk3MmtlTWlyOFhOWTJXSGlyeVpFYmJkOW1jTXJiSlRhVkZmbzhwbGpCeXBOaGZ6eVZranJpeHktc1BZeHJRc3pEZnQxWkdHSlpmcTl2aE0?oc=5",
+   "ts": "Sun, 20 Dec 2026 23:00:13 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +454,129 @@
   },
   {
    "src": "gnews",
-   "title": "Korea makes strategic miscalculation over Lee-Trump summit - Korea JoongAng Daily",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVFhsOWNtemFOZnJ3R1dEM0EzSV90WW9Ob0JYZ25wMDk1YjFSRjNTMktybmVfZ2FWOEFXZWZKX2dRVERWTmVIeW1hZUNhNmNCXy1RNUxHME1FZW82N1lnY0ZjNWpyNnZtYTRnaUxhRy13alVYOG1nWXZkQlhpTHpocTFxSFMtWmZRVWR2VHRMLUpYdE1vMUN1VzZqSlNfQk1PVFltT0pTUTlTZWZzRnc?oc=5",
-   "ts": "Sun, 20 Dec 2026 15:03:27 GMT"
+   "title": "Canadian Town Reverses American Flag Ban Amid Trump Trade War - Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTFGVk1ncldsQy1WYXdhMXBpRkpaNHJrcHBteGdKZ3MxTlhWMmFMenhnOGdNWjdRcGlRUDRmVURDZXFnRDhuQkNqQ205MHRUbktlYXpIRlRwR09hSm1CcDdaZGRCaXlXWDlmNkJOQ2Y4alF3X1ZUa0x5ajFhQVI4ckNrM2Nfd2R2YVZTV2czVUtMdw?oc=5",
+   "ts": "Fri, 18 Dec 2026 16:08:00 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "US welcomes Japan revised defense strategy",
+   "url": "https://sana.sy/en/international/2369992/",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Nelly Blasts AllHipHop Over Byron Donalds Performance",
+   "url": "https://allhiphop.com/news/nelly-allhiphop-byron-donalds-performance/",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Fewer offers , lower pay , longer bonds : Tech campus hiring falls up to 50 % at Indian colleges amid AI shift",
+   "url": "https://www.livemint.com/education/fewer-offers-lower-pay-longer-bonds-tech-campus-hiring-falls-up-to-50-at-indian-colleges-amid-ai-shift-11797780590371.html",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump : Election fraud and foreign interference report submitted , to be  declassified at the appropriate time  ",
+   "url": "https://www.oann.com/newsroom/trump-election-fraud-and-foreign-interference-report-submitted-to-be-declassified-at-the-appropriate-time/",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Andrew DeMillo : Arkansas has two very different paths to the 2028 White House race",
+   "url": "https://www.magnoliareporter.com/news_and_business/opinion/article_bd8dcd6b-27e3-45e1-ae6a-30125eec3b9a.html",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  No country has succeeded without good export : Montek Singh Ahluwalia welcomes India trade deals",
+   "url": "https://www.businesstoday.in/latest/economy/story/no-country-has-succeeded-without-good-exports-montek-singh-ahluwalia-welcomes-indias-trade-deals-574586-2026-12-20",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  Bibles , babies , borders and bullet : Hegseth describes his worldview at TPUSA event",
+   "url": "https://wgxa.tv/news/nation-world/bibles-babies-borders-and-bullets-hegseth-describes-his-worldview-at-tpusa-event-charlie-kirk-donald-trump-erika-kirk-make-america-great-again-secretary-of-war",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Israeli PM condemns violence at mass protest against his government",
+   "url": "https://www.ludlowadvertiser.co.uk/news/national/26833434.israeli-pm-condemns-violence-mass-protest-government/",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Sunday Sports Headlines and Scores presented by Barton Community College",
+   "url": "https://greatbendpost.com/posts/336266e1-d1f1-4141-b3c1-532075238cdf",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Belgian FA Considers Legal Action Against FIFA Over Balogun – Ghanamma . com",
+   "url": "https://www.ghanamma.com/2026/12/20/belgian-fa-considers-legal-action-against-fifa-over-balogun-210/",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "США уничтожили не менее 86 судов в рамках кампании против наркотрафика",
+   "url": "https://1news.az/news/20261220174513324-SSHA-unichtozhili-ne-menee-86-sudov-v-ramkakh-kampanii-protiv-narkotrafika",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  Bibles , babies , borders and bullet : Hegseth describes his worldview at TPUSA event",
+   "url": "https://komonews.com/news/nation-world/bibles-babies-borders-and-bullets-hegseth-describes-his-worldview-at-tpusa-event-charlie-kirk-donald-trump-erika-kirk-make-america-great-again-secretary-of-war",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  Bibles , babies , borders and bullet : Hegseth describes his worldview at TPUSA event",
+   "url": "https://cbs12.com/news/nation-world/bibles-babies-borders-and-bullets-hegseth-describes-his-worldview-at-tpusa-event-charlie-kirk-donald-trump-erika-kirk-make-america-great-again-secretary-of-war",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "WSJ : спецслужбы Европы стали скрывать от США планы Украины бить вглубь России",
+   "url": "https://news.mail.ru/politics/73548397/",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Семь из десяти американцев опасаются , что ИИ может спровоцировать серьезный кризис в США в 2027 году The Washington Post РБК",
+   "url": "https://www.rbc.ru/technology_and_media/20/12/2026/6b27f626f4862faa7f9a9be6",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+   "url": "https://www.bangordailynews.com/2026/12/20/nation/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Ohio Supreme Court upholds ban on gender - affirming care for minors",
+   "url": "https://www.fox7austin.com/news/ohio-supreme-court-gender-affirming-care-minors",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Senate Extends FISA Powers Until June 2027 | NewsRadio 1450 / 1370 WKIP",
+   "url": "https://1450wkip.iheart.com/content/2026-12-20-senate-extends-fisa-powers-until-june-2027/",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "VANCE HECKLED : Security Escorts Protesters Out After They Interrupt His AmericaFest Speech Over Cost Of Living And War With Iran",
+   "url": "https://www.theyeshivaworld.com/news/israel-news/2639172/vance-heckled-security-escorts-protesters-out-after-they-interrupt-his-americafest-speech-over-cost-of-living-and-war-with-iran.html",
+   "ts": "20261220T174500Z"
   }
  ]
 }

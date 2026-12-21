@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-21T10:15:21Z",
+ "ts": "2026-12-21T10:30:37Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -365,15 +365,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump Tower In Hà Nội, A Trade Deal In Miami, And The Corruption Question In Washington - The Vietnamese Magazine",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDc3Z3poa2pIVE9sclQ4dlItR00wVnJBbWpBRzhtbDZpa0RzVFdsZGx4dUFzZ0gtVk55WWtvdWF1dHMxUmxqek8wbEV3a2picHM0clFCWE5LN2dnazU3WkpXNE5WRUlaYzhrOHBsTG1rMEZvS0JzeFZhdzdhYUtSQUpHSldwZFlsdHJLUDIzRXBwd2JpRWxvWF9MQWdndVBNWXA2cGpLSUVVUWtiMHoxaUlsRERTbGhtRVNYYQ?oc=5",
-   "ts": "Mon, 21 Dec 2026 01:52:02 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Why Trump’s Trade Shocks Will Ripple Long After He Leaves Office - WSJ",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcGxlNzAyTnYyZlJsQTZhTmZnR1hpdWNRMEIwSnZxTFRWdUdMZ1NTZkJvbDF1a2Q1ekVXMzZ6WWRQQUpLRFNVNTdLLWFGUzJldFNRM0Ytd2g0RThCZXJaLUFMSkJUZm93Wlc3YXg0Q3lsNk5IUHI2ckxhZkRWdXo3ZjlWRVhlTThsd25XYmFVWWtlQUthbHpxOEpkNXFPendCRFdsM21xZzI?oc=5",
    "ts": "Fri, 18 Dec 2026 19:02:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump Tower In Hà Nội, A Trade Deal In Miami, And The Corruption Question In Washington - The Vietnamese Magazine",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDc3Z3poa2pIVE9sclQ4dlItR00wVnJBbWpBRzhtbDZpa0RzVFdsZGx4dUFzZ0gtVk55WWtvdWF1dHMxUmxqek8wbEV3a2picHM0clFCWE5LN2dnazU3WkpXNE5WRUlaYzhrOHBsTG1rMEZvS0JzeFZhdzdhYUtSQUpHSldwZFlsdHJLUDIzRXBwd2JpRWxvWF9MQWdndVBNWXA2cGpLSUVVUWtiMHoxaUlsRERTbGhtRVNYYQ?oc=5",
+   "ts": "Mon, 21 Dec 2026 01:52:02 GMT"
   },
   {
    "src": "gnews",
@@ -383,15 +383,15 @@
   },
   {
    "src": "gnews",
-   "title": "China signals extension of US trade war truce - Financial Times",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWMzTTFjTFZqRkpUa3Zmc19wSkJqaEZYbWx2b0sxdlQzZTlZV3ExN3d2NG0wb3dlU21Zdi16bmtMRm90TFcwRERBQVNvNHNUSmt5V3YxcEZJNDlQTDdIY1cwT24xbWh6ejhZblRkUkVrU3JoTFUwdHc4UXVYWk9yb2dVaG8?oc=5",
-   "ts": "Thu, 17 Dec 2026 10:04:44 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China urges US to stop weaponizing trade issues after Senate okays chip export curbs - chinadailyhk",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9keW5UUm94aWFubFdzRkZOTGpMbC0tNjZaR21pdTFWSlIxcnVQeUJyaFlNc1NyWGkyX1dPVVFZZlVOMG54aktqRHF2blFPMG9FZUlMNENJRXQ?oc=5",
    "ts": "Mon, 21 Dec 2026 09:49:32 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China signals extension of US trade war truce - Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWMzTTFjTFZqRkpUa3Zmc19wSkJqaEZYbWx2b0sxdlQzZTlZV3ExN3d2NG0wb3dlU21Zdi16bmtMRm90TFcwRERBQVNvNHNUSmt5V3YxcEZJNDlQTDdIY1cwT24xbWh6ejhZblRkUkVrU3JoTFUwdHc4UXVYWk9yb2dVaG8?oc=5",
+   "ts": "Thu, 17 Dec 2026 10:04:44 GMT"
   },
   {
    "src": "gnews",
@@ -443,21 +443,21 @@
   },
   {
    "src": "gnews",
-   "title": "Trump threatens U.S. troop withdrawal from South Korea - upi",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaEFGRTdRRFRzaVMwZkMyRjEwNHlkMkd0TGx1d3hlUl9oeWxFeXFjZmlhSnpDeEI3Tjh6bFhjeVpqQ2dpSjFsZzR2dUkwT3ZLZ1pPMUM1Yk9PR0ZJdUdzYUtqMEFEaWpmaGIxbFBFM2FvWHNxNlZUZFdkYi0zOUh6V0F1bEtDWXRGWkJ6dEJYMGM5dzlRVlpz0gGcAUFVX3lxTFBKSzVoc29oQ2RCeEk0dFM5Y3pQa2Z3ODUwWlZ4dFZoTVczcFBpN1JWbnl6SW5zNVNBLW5LX3p2eE1EaC1uUGV1b1dlYm9FVm9Fd3Bod3BsN3BBbnU4endiQklKUTZ2ZEdlVWNPUjlYbElzeVlWVUdNX1lLMkZwdVVYYjEtWHdoV0RwWE1aVzZKMEFXcEdtV29qdWtsSw?oc=5",
-   "ts": "Mon, 21 Dec 2026 00:50:55 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump trade chief denies administration went soft on chips to maintain China truce - Politico",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMW1EU2hkQWtlNnREUndEVVhibmd0SGo1ZnpYUXNkTU5UY19RbkE3a196VTdoZXdobEpUQ1pQY01qckkxanVGX3VkV2tnZ2FZUHdLRzJlbXpxWWdldzd0a1dBUDlMamJzQWNFa2M3WTAwcWdlVHVVVk9GeVgzOThvZWFVUHZaWEFhNFFHZjlocDNNdkg5RWNYWDVnbUNjUU9LNGU4VkszVHJvUHRaSldRemd2bTBKTGtBdkFfaEdJY1BoLWNDaVNIVU5ScGhFVHgweTZn?oc=5",
    "ts": "Sun, 13 Dec 2026 17:43:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "China urges US to stop politicizing economic and trade issues after Senate passes chip export-control legislation - Global Times",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QSm94Y0ZGVFJwSi1xZGwxTFhGNTdPWVVxZ3VNeTFHRzJIblZ2bmc3OWRaa19neHQxRXUwOWhGSzNLbFlXcGtiSWExN21nNzhYTUUzLUFkcDA5T2ZQZEVmMG93?oc=5",
-   "ts": "Mon, 21 Dec 2026 08:00:00 GMT"
+   "title": "US government to extend Trump tariff refunds to small importers - Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd05LX3dRV0l1dEZ3RWZQRHpIZDI2UXRQbnNZbGFpNXo4TW1BT1JKaG9OMENuQkluVW5KZ3NxLTNBMS1KcmgtUms2Q0puczVPVnF1cW5aYW9mTXB4NUdQQnhVNVc4RFVLUW1DUEU1bjR6d0tDV0oyZlpkT2tOamJaTVZIVWVXMndxbkRwYk5EVVd4LUpsQVk4Qnc4T3RvaU8tTkxEVDlWaFJBYjB00gGyAUFVX3lxTE9ib1g1VDlvTjJDcDA3RG5IR3htOWxHdUdyR0xybmdPRnI4OHc5eXJMOWVabVdmVk81VUNUWjB1QV9SS21oY2g4Ri0ySlF2aEVQMmxLUUNJc1lOQVRCNXZORjkyZ05wVVVZWFZoTFV5ZHIyWFQwbTMyX0tDeGtVZjB3YVlXMjM4empDbHNlSW5obHpTMEpkV2lfbEJEVjlBYXJTeERLZjJ2UDdLY3FIenJVblE?oc=5",
+   "ts": "Fri, 18 Dec 2026 22:31:09 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump threatens U.S. troop withdrawal from South Korea - upi",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaEFGRTdRRFRzaVMwZkMyRjEwNHlkMkd0TGx1d3hlUl9oeWxFeXFjZmlhSnpDeEI3Tjh6bFhjeVpqQ2dpSjFsZzR2dUkwT3ZLZ1pPMUM1Yk9PR0ZJdUdzYUtqMEFEaWpmaGIxbFBFM2FvWHNxNlZUZFdkYi0zOUh6V0F1bEtDWXRGWkJ6dEJYMGM5dzlRVlpz0gGcAUFVX3lxTFBKSzVoc29oQ2RCeEk0dFM5Y3pQa2Z3ODUwWlZ4dFZoTVczcFBpN1JWbnl6SW5zNVNBLW5LX3p2eE1EaC1uUGV1b1dlYm9FVm9Fd3Bod3BsN3BBbnU4endiQklKUTZ2ZEdlVWNPUjlYbElzeVlWVUdNX1lLMkZwdVVYYjEtWHdoV0RwWE1aVzZKMEFXcEdtV29qdWtsSw?oc=5",
+   "ts": "Mon, 21 Dec 2026 00:50:55 GMT"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-21T12:15:17Z",
+ "ts": "2026-12-21T12:30:38Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -401,12 +401,6 @@
   },
   {
    "src": "gnews",
-   "title": "China signals extension of US trade war truce - Financial Times",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWMzTTFjTFZqRkpUa3Zmc19wSkJqaEZYbWx2b0sxdlQzZTlZV3ExN3d2NG0wb3dlU21Zdi16bmtMRm90TFcwRERBQVNvNHNUSmt5V3YxcEZJNDlQTDdIY1cwT24xbWh6ejhZblRkUkVrU3JoTFUwdHc4UXVYWk9yb2dVaG8?oc=5",
-   "ts": "Thu, 17 Dec 2026 10:04:44 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump administration hit with lawsuit over renaming Lake Ontario. Here’s what we know - CNN",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90VkdDMEJWclp2d0lGd2I4VFpRVDNSem9kRWVOZTc0TkNqVDFhc2lJaXkxRE9BLUFtd3VOS2xmNktYTjk0TXhQSV9SRG96Z2hCYkJoMlBqSzlxNDNHaWkwN3BUTzlRWUUxVWFyRXRMaTNfZFNTbng4?oc=5",
    "ts": "Mon, 21 Dec 2026 08:00:20 GMT"
@@ -416,12 +410,6 @@
    "title": "China urges US to stop weaponizing trade issues after Senate okays chip export curbs - chinadailyhk",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9keW5UUm94aWFubFdzRkZOTGpMbC0tNjZaR21pdTFWSlIxcnVQeUJyaFlNc1NyWGkyX1dPVVFZZlVOMG54aktqRHF2blFPMG9FZUlMNENJRXQ?oc=5",
    "ts": "Mon, 21 Dec 2026 09:49:32 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Beijing says US, China to extend trade truce as chip, rare earth disputes linger - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZGV1RG1WS3EzalZZMVZtTHFvaVZucXZ1eHNkdUZVUjJvb3pxUE84V1J1V1FuYTZXcDJMLUdlSW95LWpBRlhmZXBoSzFpaUtLV0dYN3dkQWxHTnhtUnF6ZnZzQUZvRTZTdGtjRzJ5UTYzWXNVRllMY3lNN3FScm5xam1iZDRTaDhXSmdHR3gxNUFFMFJIMnZDNE1RMjN0aUZHOWI5WG82MXdUNzZHLUZHQlVPcldqZ9IBtgFBVV95cUxPd0xkZVBNTS1MbkdCXzhfbVRTdmZVSW90VFBLejV5bHlWbk1oaGZiWmFNRTFNdmdNeVVQdEF4c3VpaHVfbTVFR2w2SzZKNVRDcklldFp1alI3TDNUQkxzSDZvN3hGbUJEa0JUNE4tcnpmNDlLUjRiNUVsWVViMzEyUnA1QkVpbTc0czlpa0gzeS0td0t1eFAyWjZCY1lQRGV3QlRpY2x6T3RCNkdDOVBlS216R2oxUQ?oc=5",
-   "ts": "Thu, 17 Dec 2026 07:28:44 GMT"
   },
   {
    "src": "gnews",
@@ -443,6 +431,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump Puts U.S. Troops in South Korea on the Trade Bargaining Table - Ag Bull Trading",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVE5LQmhBVVlaRVlKMnJuOS1YS2t2UVYtY19hMUpiYnROb05RZ3doU1pFSUROeXR3UjJncVd4bmlxNEJtdlhuV1lwVGRhd0lDOV9yRkNlNkZHY29Oc18tUWViQ0YtRTFPN0tiR0pOV3R5aEpZWmxWSFFjTjl6MVdMaVBlWmRsajFFbUJCRmZ3d1UxaVZI?oc=5",
+   "ts": "Mon, 21 Dec 2026 12:21:01 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Tariffs could increase vehicle prices in 2027 as automakers’ absorption strategies wear thin - Automotive News",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlX3RodDNkamV0dThmdUhqWUw2c3FwZE1TQmJfTGFsejhiRjFUbWt5SVFVU2J4R1c4N1A1bWpvRkFmZ3NHOFUwa0d1aDdvQmliLWczZkxvdjRlazc0QlgxWkdIMDVsdGYxd2lWQ0I0T3cwQ1p3VDFCS1A0TWpGZw?oc=5",
    "ts": "Mon, 21 Dec 2026 11:00:00 GMT"
@@ -458,6 +452,12 @@
    "title": "US-China Trade, Chip Controls, and Cross-Strait Security - Hudson Institute",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2pLVjJ6TFhId2hKQmlvUjBleGlqZGVqbjkydzlrSWZyV25ZUHRwVVBRd3ZIdXdGajhCMVBHbmgxc0c1bHk0R3YzajkteGlnQ3FBNWFlT01TV3dySU1NX3Z6UC1mM19Vc0hWVlRycy1mcXVZNUZSZ1BVRFpXbDdGajA1YUVyb1FrV3ZwTC0xN0QzbDREQXA2b3RHU3hzQQ?oc=5",
    "ts": "Tue, 15 Dec 2026 05:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Los Angeles container port set to break volume record after US-China trade truce - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZDhDNXN0bThNd0huYURmRXZJNS1BeXIxMUxoZHR5cFZuMWFLWjdkZlJYTFRPM2tNbWotcDRnbjBFVTJacGJhSy1XTklVYlR5ajdpVUg1eXZFYnlCSFVxNzVPQ1lUTnhlMTJ6VjlPSEpWQ1VzYk1QRnhnbDJoZ3ZxNURXSm1WaTNWRVhHRVVjWkpXdDdwMUdpVS1MQlZZdkRSSlNsV2VGNThrRmVSR1ZlOElsOTFLZlZjZ1dzVjI5d1RxX2IwaUZzeUN2Z1VYWk40eng1NQ?oc=5",
+   "ts": "Fri, 18 Dec 2026 19:11:30 GMT"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-21T23:15:28Z",
+ "ts": "2026-12-21T23:30:21Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -371,6 +371,12 @@
   },
   {
    "src": "gnews",
+   "title": "Why Trump’s Trade Shocks Will Ripple Long After He Leaves Office - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcGxlNzAyTnYyZlJsQTZhTmZnR1hpdWNRMEIwSnZxTFRWdUdMZ1NTZkJvbDF1a2Q1ekVXMzZ6WWRQQUpLRFNVNTdLLWFGUzJldFNRM0Ytd2g0RThCZXJaLUFMSkJUZm93Wlc3YXg0Q3lsNk5IUHI2ckxhZkRWdXo3ZjlWRVhlTThsd25XYmFVWWtlQUthbHpxOEpkNXFPendCRFdsM21xZzI?oc=5",
+   "ts": "Fri, 18 Dec 2026 19:02:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump presses South Korea on trade gap, troop costs at summit - CNBC",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNlRHSUVDaEpXWngwMDNjM2V6VFZLYWxySUpvXzFoMC1IZFBvWk00am1sQW1ZV08yMTZYV0t5OEJvSDZkR2Fna3A0WWdoMG5KdHk1VmVXcWl5cUNQbm5vQWpHWVgwclU5bDZKWmtKX1Q3ZnA5NC1tYUp4MHQzTlNTeHZvS2toRUtDNWt6Nkh1ZVhIbWxsd3VhYnZKTHJhQdIBowFBVV95cUxNZlZOV3lia2lKS2tDWmIxVWFITGduNlItWVNwQXY3S1ZURWFGcWU4ZU8wS1RQLTdhRDI5UXM1ZnlTRi1CUUowdklaZ1NoVWNxYlFuYUhqSGlEWTFNQ2tOa1FmNFBwenoxa0JlcXFxZUZ3M0cyS0lGaTRzODBUVms2cUlEWjRSYTU4R0JMdnJrX05qbVBmN1VJb0pyMnVJdW1JSHYw?oc=5",
    "ts": "Sat, 19 Dec 2026 10:50:35 GMT"
@@ -389,12 +395,6 @@
   },
   {
    "src": "gnews",
-   "title": "Why Trump’s Trade Shocks Will Ripple Long After He Leaves Office - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcGxlNzAyTnYyZlJsQTZhTmZnR1hpdWNRMEIwSnZxTFRWdUdMZ1NTZkJvbDF1a2Q1ekVXMzZ6WWRQQUpLRFNVNTdLLWFGUzJldFNRM0Ytd2g0RThCZXJaLUFMSkJUZm93Wlc3YXg0Q3lsNk5IUHI2ckxhZkRWdXo3ZjlWRVhlTThsd25XYmFVWWtlQUthbHpxOEpkNXFPendCRFdsM21xZzI?oc=5",
-   "ts": "Fri, 18 Dec 2026 19:02:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Labor outsourcing schemes again drive North Korea-China trade in November - NK News",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcWpMbWlBS0gzRmM4N3V5MDlrNC0xcHNSU2R4X3Vxd2hvYjh6ZXpHaXhwOF9SQkZzME9NNWhWemVvZFI4SnhLcmlDOTI2ZWF1ZENQVnlHWThtdHFYd2JudDJLRXVtUVRYaGp4Y2xROUx5QlJXTjQzeTBlb1ZKR29adWJFQ0cwTWRRdGp4aUd4VjV2V0I0NnllbnVwMW03cVJ5Mms0?oc=5",
    "ts": "Mon, 21 Dec 2026 04:10:24 GMT"
@@ -407,9 +407,9 @@
   },
   {
    "src": "gnews",
-   "title": "China vows measures against US laws to restrict AI chip exports - BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Bel9pQm1wcDE5UzVkbTNOdjd3RlM3aENfc29HY0F6WWJEcDFVTUtlOFJiWWJNQWpXZjZXR0Y4WTFIX0ttcEFHbXowX0V1TGlPVllGTTNlbFdNcnc?oc=5",
-   "ts": "Mon, 21 Dec 2026 15:54:41 GMT"
+   "title": "The US mid-term election and Trump's \"excess capacity\" tariff scam - Peterson Institute for International Economics",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0ZCdkJVNnc2SXY4Vm51bVNOYUs3dXVCV2c0Q3dOYmF6ZVExdFhtTDFNYk1XM0xvRklVUl90UlBwRmsxVEdMTFdUbjdpQTRpbFdQVHBHOVhSYWx6ay1LYmtCa2FVNXVkYl9fMUZJdGFsaEdTWE9QNHBaZ2JkVjdqdk0yek1EeWtYNlVvcm5FdFRzNFRBNXBWcUx0RWRnRFhuenJPVUhhYzlTSnNNcU1J?oc=5",
+   "ts": "Fri, 18 Dec 2026 14:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -419,21 +419,15 @@
   },
   {
    "src": "gnews",
-   "title": "The US mid-term election and Trump's \"excess capacity\" tariff scam - Peterson Institute for International Economics",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0ZCdkJVNnc2SXY4Vm51bVNOYUs3dXVCV2c0Q3dOYmF6ZVExdFhtTDFNYk1XM0xvRklVUl90UlBwRmsxVEdMTFdUbjdpQTRpbFdQVHBHOVhSYWx6ay1LYmtCa2FVNXVkYl9fMUZJdGFsaEdTWE9QNHBaZ2JkVjdqdk0yek1EeWtYNlVvcm5FdFRzNFRBNXBWcUx0RWRnRFhuenJPVUhhYzlTSnNNcU1J?oc=5",
-   "ts": "Fri, 18 Dec 2026 14:00:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump threatens to pull US troops from South Korea over trade deficit - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN2FnU2JNTEZGSFJWM2NTSGoxUlRsSHpMUGxsa2dPdFdwdENTV2VqZjNGclNHalFSWG44M3BnY05tRzJKMW1CU2ZkeElNLUlGTzYyQ0dZeUtJTHlKUFROa1Rzb09aYmF5ZUVsU3FwYlFRTFpqVl84LTh3QXJ6TFZ3aWthNkd6TXN2Q1BKYmdJdTY2ODlIdy14SERiQk9XeUIzNy10N1A2LUtsYk9YWFZNdtIBtgFBVV95cUxPM0RwOWxxTkVjYkJuTnYwYzZSQm9XU0JPakJjWGVRSEttUm1rQVVXQjlZaGZOTjl4T0tqSjBFNTJzQV9POUQwYm5TOXRzQ2gwZGFYa2oxVWJKUHhvQ3VhUWhpVFBaYjRNY2NZUXlXcV9WQklUZzdaLWlULTRtMFVZMmxtTWRPQXBwX3M0Smp4NS0yTlBkQ1gwMUJ6T0I0U2VCWUtRanJHR1JFcjBxS0ZVZEp0Qm9uQQ?oc=5",
-   "ts": "Sat, 19 Dec 2026 09:00:25 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Europe got tough on China in 2026. But is it ready to pay the price? - Euronews.com",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUUxIZXhaWFFVaDdBUnVEQ2EtMllNWWx4UnRLLXlYZnpHT3d6STJKVTRDbjBWa2M4Yk9pZ0dHS3JpUUsxYVJCc0hmQWViYUFZN2RoNTdUaFlxTjloUXRPeU1fR3Nxd0dZcmxFOUM3dmlMNWpDQWlRNy1UV09VeTN4enV1V1ZjbEpuUUVMVGYwVFZBQ2JvbWp1dkhMaVpCcExsVExkXw?oc=5",
    "ts": "Mon, 21 Dec 2026 06:06:47 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China vows measures against US laws to restrict AI chip exports - BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Bel9pQm1wcDE5UzVkbTNOdjd3RlM3aENfc29HY0F6WWJEcDFVTUtlOFJiWWJNQWpXZjZXR0Y4WTFIX0ttcEFHbXowX0V1TGlPVllGTTNlbFdNcnc?oc=5",
+   "ts": "Mon, 21 Dec 2026 15:54:41 GMT"
   },
   {
    "src": "gnews",
@@ -446,6 +440,12 @@
    "title": "The First Big Polymarket Insider Trading Trial of the Trump Era Ended With an Unexpected Twist - Slate",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcVZhRm10YzFMYkJZdWllS2lEZVhZVkN0aU55dFJ1MXBsdHVUS0x3ZTNfSW96QUZ4cFhMVlljb2hudFZVWEREejYwWUdXb2Q4NUFSa0N3QmJ0SkxHTmxRcUJlbV9qM1ltN1N0dmFvZ1NXWUlrUnBQM19hMmxmUVR0bk96RGlWbVdoRE5TV1ZfSEdTbVlJdC1MS2hhYVRuVE5KM2FkTw?oc=5",
    "ts": "Mon, 21 Dec 2026 18:45:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump threatens to pull US troops from South Korea over trade deficit - Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN2FnU2JNTEZGSFJWM2NTSGoxUlRsSHpMUGxsa2dPdFdwdENTV2VqZjNGclNHalFSWG44M3BnY05tRzJKMW1CU2ZkeElNLUlGTzYyQ0dZeUtJTHlKUFROa1Rzb09aYmF5ZUVsU3FwYlFRTFpqVl84LTh3QXJ6TFZ3aWthNkd6TXN2Q1BKYmdJdTY2ODlIdy14SERiQk9XeUIzNy10N1A2LUtsYk9YWFZNdtIBtgFBVV95cUxPM0RwOWxxTkVjYkJuTnYwYzZSQm9XU0JPakJjWGVRSEttUm1rQVVXQjlZaGZOTjl4T0tqSjBFNTJzQV9POUQwYm5TOXRzQ2gwZGFYa2oxVWJKUHhvQ3VhUWhpVFBaYjRNY2NZUXlXcV9WQklUZzdaLWlULTRtMFVZMmxtTWRPQXBwX3M0Smp4NS0yTlBkQ1gwMUJ6T0I0U2VCWUtRanJHR1JFcjBxS0ZVZEp0Qm9uQQ?oc=5",
+   "ts": "Sat, 19 Dec 2026 09:00:25 GMT"
   },
   {
    "src": "gnews",

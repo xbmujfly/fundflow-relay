@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-21T07:00:22Z",
+ "ts": "2026-12-21T07:15:20Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -457,126 +458,6 @@
    "title": "Slump in China Tech Triggers Record Options Trading in Hong Kong - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONmp5bjdpUks2ZkJDaG9Cd1VjeGNwejFXZ2hKcUxSakNLc2tJaGp1bWs1enlVOGFoLTNPdW95RmRhREsxVVFKdHplUjJzS3B0WGFJbnNMTWxkMFhaVE0wNXp1MVRIM2RuNmxneHRtRnBIX0E0RTV6YnRGVW1ZVGViWV90RkVOb1dYZEJ5Y0IwY2gtVW9zZDVvUXd1RFhJR3BTYzN1cTVRLWwtZHRmYldVN1BYbkd4dw?oc=5",
    "ts": "Mon, 21 Dec 2026 00:00:00 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "Τουρκικά F - 35 : Το plan B της Αθήνας αν προχωρήσει η πώληση - Τι αναμένει από το Κογκρέσο",
-   "url": "https://www.inewsgr.com/184/tourkika-F-35-to-plan-B-tis-athinas-an-prochorisei-i-polisi--ti-anamenei-apo-to-kogkreso.htm",
-   "ts": "20261221T061500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Axios : Ο Άιζενκοτ επιδιώκει επανεκκίνηση των αμερικανικο - ισραηλινών σχέσεων μετά την « παράλυση των διαύλων επικοινωνίας » υπό διακυβέρνησης Νετανιάχου",
-   "url": "https://www.inewsgr.com/500/Axios-o-aizenkot-epidiokei-epanekkinisi-ton-amerikaniko-israilinon-scheseon-meta-tin-paralysi-ton-diavlon-epikoinonias-ypo-diakyvernisis-netaniachou.htm",
-   "ts": "20261221T061500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Axios : Τι θα πει ο Άιζενκοτ στον Τραμπ στην πρώτη τους συνάντηση – « Δεν θα δώσω υποσχέσεις που δεν μπορώ να τηρήσω » ",
-   "url": "https://achaianews.gr/index.php/%CF%8C%CE%BB%CE%B1-%CF%84%CE%B1-%CE%BD%CE%AD%CE%B1-h/%CE%BA%CF%8C%CF%83%CE%BC%CE%BF%CF%82/238149-axios-249ba0e4",
-   "ts": "20261221T061500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Sahte site tuzağına düşmeyin",
-   "url": "https://bigpara.hurriyet.com.tr/haberler/ekonomi-haberleri/sahte-site-tuzagina-dusmeyin_ID102308987/",
-   "ts": "20261221T061500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "美媒 ： 共和党期盼  鲁比奥奇迹 ， 美驻华大使或接任国务卿 共和党内殷切期盼 _ 军事频道 _ 中华网",
-   "url": "https://military.china.com/news/13004177/20261221/50068087.html",
-   "ts": "20261221T061500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "一位值得赞美的女总统克劳迪娅 · 辛鲍姆 - 博客",
-   "url": "https://blog.wenxuecity.com/myblog/76445/202612/14472.html",
-   "ts": "20261221T061500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump sued over Lake Ontario renaming in challenge to presidential power",
-   "url": "https://myfox28columbus.com/news/nation-world/trump-sued-over-lake-ontario-renaming-challenge-to-presidential-power",
-   "ts": "20261221T061500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  Гробището на Тръмп : Ето кой влиза там ( СНИМКА ) ",
-   "url": "https://www.actualno.com/america/grobishteto-na-trymp-eto-koj-vliza-tam-snimka-news_2678406.html",
-   "ts": "20261221T061500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "मालदीव ने चागोस द्वीप पर ठोका दावा , 400 साल पुरानी चिट्टी को बनाया आधार ; मॉरीशश ने बताया बेबुनियाद",
-   "url": "https://navabharat.com/?p=655075",
-   "ts": "20261221T061500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Gold rises on softer greenback ahead of key US inflation data",
-   "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-rises-softer-greenback-ahead-key-us-inflation-data",
-   "ts": "20261221T061500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "特朗普否决被国会推翻 ， 张振熙 ： 总统让所有共和党议员支持法案 ， 他否决是为保护受害者隐私 ！ 梅拉尼娅否认  爱泼斯坦档案有令她尴尬内容  ",
-   "url": "https://www.nbd.com.cn/articles/2026-12-21/4683195.html",
-   "ts": "20261221T061500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Defense bill fails in Senate for first time in 65 years",
-   "url": "https://fox17.com/news/nation-world/defense-bill-fails-in-senate-for-first-time-in-65-years",
-   "ts": "20261221T061500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Impasse no TSE pode levar decisão sobre Dallagnol para depois da posse no Senado",
-   "url": "https://noticias.r7.com/brasilia/impasse-no-tse-pode-levar-decisao-sobre-dallagnol-para-depois-da-posse-no-senado-21122026/",
-   "ts": "20261221T061500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "比原訂早3個月 ！ 日本主權AI 「 Noetra 」 雙模型亮相 ， 評測超車阿里Qwen3 、 攻製造業機器人",
-   "url": "https://www.bnext.com.tw/article/93589/japan-noetra-sovereign-physical-ai-models-softbank-sony",
-   "ts": "20261221T061500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Democrats plan major changes for Congress when they take power",
-   "url": "https://www.kitv.com/news/politics/democrats-plan-major-changes-for-congress-when-they-take-power/article_874fe4c6-e6aa-5568-8acd-66b60bd88322.html",
-   "ts": "20261221T061500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "The Week the World Asked Its Rulers One Question : Who Is Allowed to Say No ? – Ghanamma . com",
-   "url": "https://www.ghanamma.com/2026/12/21/the-week-the-world-asked-its-rulers-one-question-who-is-allowed-to-say-no-26/",
-   "ts": "20261221T061500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Belgian FA Considers Legal Action Against FIFA Over Balogun – Ghanamma . com",
-   "url": "https://www.ghanamma.com/2026/12/21/belgian-fa-considers-legal-action-against-fifa-over-balogun-259/",
-   "ts": "20261221T061500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Теневая глава . Стала известна самая влиятельная женщина в окружении Трампа",
-   "url": "https://aif.ru/politics/world/tenevaya-glava-stala-izvestna-samaya-vliyatelnaya-zhenshchina-v-okruzhenii-trampa",
-   "ts": "20261221T061500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Logan Saldate arrest , inside scoop on Protect College Sports Act",
-   "url": "https://www.abc57.com/news/oKlzMgVXVLDgkGX1",
-   "ts": "20261221T061500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Jaipur centuries - old jewellery legacy shines globally as hopes of US tariff relief lift India gemstone export sector",
-   "url": "https://www.livemint.com/industry/manufacturing/jaipurs-centuries-old-jewellery-legacy-shines-globally-as-hopes-of-us-tariff-relief-lift-india-s-gemstone-export-sector-11797825440777.html",
-   "ts": "20261221T061500Z"
   }
  ]
 }

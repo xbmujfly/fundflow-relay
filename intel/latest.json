@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-21T15:45:18Z",
+ "ts": "2026-12-21T23:00:22Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -10,9 +10,8 @@
    "n": 10
   },
   "fed": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 404: Not Found"
+   "ok": true,
+   "n": 20
   },
   "reuters": {
    "ok": false,
@@ -34,12 +33,17 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
+  {
+   "src": "whitehouse",
+   "title": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+   "ts": "Mon, 21 Dec 2026 21:29:20 +0000"
+  },
   {
    "src": "whitehouse",
    "title": "Doral Declaration",
@@ -155,16 +159,16 @@
    "ts": "Thu, 12 Nov 2026 22:04:41 +0000"
   },
   {
-   "src": "whitehouse",
-   "title": "Nominations and Withdrawals Sent to the Senate",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-and-withdrawals-sent-to-the-senate-b6a4/",
-   "ts": "Tue, 10 Nov 2026 21:56:49 +0000"
-  },
-  {
    "src": "ustr",
    "title": "Weekly Trade Focus: APEC",
    "url": "https://ustr.gov/about-us/policy-offices/press-office/blog/weekly-trade-focus-apec",
    "ts": "Mon, 20 Jul 2009 18:28:39 +0000"
+  },
+  {
+   "src": "ustr",
+   "title": "U.S.-Colombia Trade Deal Draws Praise from American Farmers, Producers, and Manufacturers",
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/us-colombia-trade-deal-draws-praise-american-farmers-producers-and-manufacturers",
+   "ts": "Mon, 21 Dec 2026 20:26:30 +0000"
   },
   {
    "src": "ustr",
@@ -215,10 +219,124 @@
    "ts": "Fri, 11 Dec 2026 13:41:02 +0000"
   },
   {
-   "src": "ustr",
-   "title": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Hansuh Automotive México",
-   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-hansuh-automotive-mexico",
-   "ts": "Thu, 10 Dec 2026 21:32:18 +0000"
+   "src": "fed",
+   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revisin",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+   "ts": "Mon, 21 Dec 2026 21:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "ts": "Thu, 17 Dec 2026 20:30:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+   "ts": "Thu, 17 Dec 2026 16:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+   "ts": "Thu, 17 Dec 2026 16:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+   "ts": "Fri, 11 Dec 2026 16:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+   "ts": "Thu, 10 Dec 2026 16:45:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve issues FOMC statement",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "ts": "Wed, 9 Dec 2026 19:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "ts": "Wed, 9 Dec 2026 19:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board announces approval of application by First Bancorp",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+   "ts": "Fri, 4 Dec 2026 21:30:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastruc",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "ts": "Tue, 1 Dec 2026 21:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+   "ts": "Wed, 25 Nov 2026 20:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+   "ts": "Wed, 25 Nov 2026 20:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+   "ts": "Tue, 24 Nov 2026 19:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve announces College Fed Challenge winners",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+   "ts": "Fri, 20 Nov 2026 21:15:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+   "ts": "Fri, 20 Nov 2026 15:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+   "ts": "Thu, 19 Nov 2026 16:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+   "ts": "Wed, 18 Nov 2026 19:00:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Agencies extend comment period for proposed third-party risk management guidance",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
+   "ts": "Fri, 13 Nov 2026 21:15:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check ",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+   "ts": "Thu, 12 Nov 2026 18:30:00 GMT"
+  },
+  {
+   "src": "fed",
+   "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+   "ts": "Thu, 12 Nov 2026 17:45:00 GMT"
   },
   {
    "src": "gnews",
@@ -234,33 +352,27 @@
   },
   {
    "src": "gnews",
-   "title": "Trump Tariffs Now Rest on Four Trade Laws After Court Ruling - Legis1",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80NU5RcVJVNFF4Sk4ybFI1R21uTnJERTNFeXdPM05GMnpOdF9lS2lYZTZoQl9lQjNZTXgtMXZjOGR4SzVzWDlMc3BZSXZVck9ZdnpiVVZQOVYwOFN2S0c3aXJqYV9pNjV1NjVGZzkySDlNaXZiTUdZNDR4OA?oc=5",
-   "ts": "Mon, 21 Dec 2026 15:11:05 GMT"
+   "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce. - MarketWatch",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMzdBbWV2MV9xV1pyeEFDRmlPV1pVRG5LWW1yWHU3VnVKZWdiNDdzMmR6Znp4VElHMUxLRnJYSUpNLTJxVm9nQTB6WDVrRjZTeDZWcm1sbXZJRG5VZzZzcmVCMmlhZ01NM0lvU25rR1BEa3dtdTY0dEQzRFduaWNfMnJqUllud19IYmlLQlRFZW1PMGlBdERwUUc4VGMyZGpwTUJEQTZNVC1DT2FoQW5YZEdVM1o1eVE0RlRibXpXMmJMYkJ3cVlyTzNUUGtIUGlyNjRXREktcndlNHdxeGUxYTBwZVF2Tk5k?oc=5",
+   "ts": "Mon, 21 Dec 2026 22:07:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "Lutnick blames Trump's trade team for shelving blacklisting of Chinese firms - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHZvdzd5TWNhQUlZa1BvcXlWdklqdWFhYzBrd2VRbUxzLWFaQU1rT3pVc1gzY1VXUGMxeFRCdnpSekVhOW8wNDJiNXhGVDFQdVE2Vlh4d2R2Q3IxT3N4ck1sUS00TVE4dGtQSVV4YTdQNXE3V1JXLWI0WFdxUDJ5M21fZlMweDVUa0hwWjE4RnpNa2NyNWZvTFB0VUxvNVhRUGdSek5mVVNMa1NDU1ZXclJydkxXVUE?oc=5",
-   "ts": "Thu, 17 Dec 2026 17:51:46 GMT"
+   "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill - NPR",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmJ4VzZpZTlQM1ItN0RjTWZaSW9BMDFVQWlrNVJiRVpVZTg2cVBiTUV1T0RpWWYzN2piLWdncEoxVVVuQ0dsTE5wLXg2TktWZmVZQmhfX0dpVGxwZ1F0WWRIVTVoYVdfcVgwMzUwN3NISXlNSEsxOFotUGxLX24yMU0tQi1LeVpBZmE4UGRaaw?oc=5",
+   "ts": "Mon, 21 Dec 2026 22:29:58 GMT"
   },
   {
    "src": "gnews",
-   "title": "Labor outsourcing schemes again drive North Korea-China trade in November - NK News",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcWpMbWlBS0gzRmM4N3V5MDlrNC0xcHNSU2R4X3Vxd2hvYjh6ZXpHaXhwOF9SQkZzME9NNWhWemVvZFI4SnhLcmlDOTI2ZWF1ZENQVnlHWThtdHFYd2JudDJLRXVtUVRYaGp4Y2xROUx5QlJXTjQzeTBlb1ZKR29adWJFQ0cwTWRRdGp4aUd4VjV2V0I0NnllbnVwMW03cVJ5Mms0?oc=5",
-   "ts": "Mon, 21 Dec 2026 04:10:24 GMT"
+   "title": "What job losses from free trade with China can teach us about preparing for AI - WBUR",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0RGpaWUphdlRBR2tSTWg2NWV6ZjJ4RjZuT21VbTNRSXRCS0xFTlBkdFFXQVhPWHFCVUt3M3ExazJPNjZsWjFOR2Z6VUJYTFFDYXoxQmprR0FTRDJUZTZOc2RkNmpvdnQ2SFlDdA?oc=5",
+   "ts": "Mon, 21 Dec 2026 17:01:19 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump presses South Korea on trade gap, troop costs at summit - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNlRHSUVDaEpXWngwMDNjM2V6VFZLYWxySUpvXzFoMC1IZFBvWk00am1sQW1ZV08yMTZYV0t5OEJvSDZkR2Fna3A0WWdoMG5KdHk1VmVXcWl5cUNQbm5vQWpHWVgwclU5bDZKWmtKX1Q3ZnA5NC1tYUp4MHQzTlNTeHZvS2toRUtDNWt6Nkh1ZVhIbWxsd3VhYnZKTHJhQdIBowFBVV95cUxNZlZOV3lia2lKS2tDWmIxVWFITGduNlItWVNwQXY3S1ZURWFGcWU4ZU8wS1RQLTdhRDI5UXM1ZnlTRi1CUUowdklaZ1NoVWNxYlFuYUhqSGlEWTFNQ2tOa1FmNFBwenoxa0JlcXFxZUZ3M0cyS0lGaTRzODBUVms2cUlEWjRSYTU4R0JMdnJrX05qbVBmN1VJb0pyMnVJdW1JSHYw?oc=5",
-   "ts": "Sat, 19 Dec 2026 10:50:35 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "How Could DiversifyEU Affect China-EU Trade and Investment in 2027? - China Briefing",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45TzZfblB6ejlmcWl0VGJMT3lzUUtLU3NqRXpBSGYxU0NoblVxWHVObWxGWk1oV084VVhpcWlaTklTMURiOWRybGFERUE1S3lmaUhLc3VFZlpWZ2dYUFhfUmM0S0RkcjB5UmptYVRmVTdqT05JYVRoQnNENDlJQW8?oc=5",
-   "ts": "Mon, 21 Dec 2026 12:08:05 GMT"
+   "title": "Trade court extends IEEPA tariff refunds to importers who never sued, opening door to $30 billion - FreightWaves",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRk1uRkYtYmctaTRpbUczOEdDWUhNUG43QmFpWElvX0V4V2hxMGFGZW1Kci1KaHM1aTkzbWhfSEh6TDlMeDBrTGYzMjVWWGdlckNKcHNoU0NWZ1R5T2VvWHp5QkswM1JWVjVGNnFzS1BpanZsa052emxPcWFGakE1VTlLVE8tTXh1bWh1cnZRZThGYXRacjNCNUJZMmc5T1FCRkNaenY1dmJmOENWTE11SDBqbE5QdmVtdW56NnJCM0RhVTNHcTA5ZQ?oc=5",
+   "ts": "Mon, 21 Dec 2026 16:16:05 GMT"
   },
   {
    "src": "gnews",
@@ -270,33 +382,27 @@
   },
   {
    "src": "gnews",
-   "title": "Trump’s Cabinet digests Lutnick’s finger-pointing - Semafor",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbmgyRVZrTWtCUDltYnhaQlhXRFJuOUg3Ymo0YzF6Qm9kZ1pyRFRrM3QxMnc4ZGdxcHhKN01MbFZWN2FWUTd5YTljbzVUR3JiU3dwaXlxemtaNGFjeGNRRDZ5UjY2UkVDVXVVVWNFcWNTaVFBOUNlQXFDOW9fOXRIMWphczMyV2FIYXluTE40Q1BreVRv?oc=5",
-   "ts": "Mon, 21 Dec 2026 10:11:00 GMT"
+   "title": "Trump presses South Korea on trade gap, troop costs at summit - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNlRHSUVDaEpXWngwMDNjM2V6VFZLYWxySUpvXzFoMC1IZFBvWk00am1sQW1ZV08yMTZYV0t5OEJvSDZkR2Fna3A0WWdoMG5KdHk1VmVXcWl5cUNQbm5vQWpHWVgwclU5bDZKWmtKX1Q3ZnA5NC1tYUp4MHQzTlNTeHZvS2toRUtDNWt6Nkh1ZVhIbWxsd3VhYnZKTHJhQdIBowFBVV95cUxNZlZOV3lia2lKS2tDWmIxVWFITGduNlItWVNwQXY3S1ZURWFGcWU4ZU8wS1RQLTdhRDI5UXM1ZnlTRi1CUUowdklaZ1NoVWNxYlFuYUhqSGlEWTFNQ2tOa1FmNFBwenoxa0JlcXFxZUZ3M0cyS0lGaTRzODBUVms2cUlEWjRSYTU4R0JMdnJrX05qbVBmN1VJb0pyMnVJdW1JSHYw?oc=5",
+   "ts": "Sat, 19 Dec 2026 10:50:35 GMT"
   },
   {
    "src": "gnews",
-   "title": "China's Vice Premier Says Business Ties With Japan Need 'Sound Political Foundation' - U.S. News & World Report",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbnpIcDZMR0lpNm53ZGlybHAxV0UxdkNpU1JaM0ttUFpoOUtEa2VKSHd0ZE0wckhJU1VCRVc1UFF1dGxHNlo5WG53cURUQlBOMTNhTXYxZmtjdjNFaThZNUJFVGZBTmFIYkR2SnFFdExhXzczakdGcG9MTGNQd3dHam1OeW9VYXlwTm5fakRSdEJqb2NNY0QxNzJRQjYwTDVoVWdZaEswdVNXWllHY3lpVEVRcXhSdy1saHVGQVB5SmZqR082dFEzMDhrOGpScWRa?oc=5",
-   "ts": "Mon, 21 Dec 2026 12:52:00 GMT"
+   "title": "China's vice premier says business ties with Japan need 'sound political foundation' - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZEZtS1lrTGpORHlQdlN5Z052b1BIang1Tm4zOUY5Z2RzSkxUZXo4eHg4aUY3bk43SW5temJwVVp2R1hlVTVLWnE2REU1ODRkQWVFZUMweUJqWjF4MWV3VXp2VXZKQW5vWDhHNXVKc3J2M2FjZ2VYZk91c29XR3plaFhqXzY0d2FHMUNDSDBkcDBVdS1WQmhSbHQwV1VpVEpGQTNSZlFJSmlDdXRhY1ZTZEhna0VwUGtORWc?oc=5",
+   "ts": "Mon, 21 Dec 2026 12:52:52 GMT"
   },
   {
    "src": "gnews",
-   "title": "China is winning from a green trade boom that Trump rejected - The Japan Times",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd3J6aGpWQ0cwTFlXaWpoTUFYcXd2ZzZBRmRHaWZmLXVnajBDaGRuNS1xaVFjc251QVU1WEhPVllVNG9Ib3o0aWZEX1g5R1BrOUp5cGpoQUhDb2sxazlvV3pIcVJiY1B0bkF5TzFWMEw4bFIwckxNQ3lnalExS2tRblQ4c2NoQ01qdHhabldqTQ?oc=5",
-   "ts": "Mon, 21 Dec 2026 00:50:00 GMT"
+   "title": "Labor outsourcing schemes again drive North Korea-China trade in November - NK News",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcWpMbWlBS0gzRmM4N3V5MDlrNC0xcHNSU2R4X3Vxd2hvYjh6ZXpHaXhwOF9SQkZzME9NNWhWemVvZFI4SnhLcmlDOTI2ZWF1ZENQVnlHWThtdHFYd2JudDJLRXVtUVRYaGp4Y2xROUx5QlJXTjQzeTBlb1ZKR29adWJFQ0cwTWRRdGp4aUd4VjV2V0I0NnllbnVwMW03cVJ5Mms0?oc=5",
+   "ts": "Mon, 21 Dec 2026 04:10:24 GMT"
   },
   {
    "src": "gnews",
-   "title": "When a tariff is not a tariff: How refund expectations muted the 2025 US tariff shock - CEPR",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUW1JdWcyNkVidHFrUy1NQjdQazd5dlpmUUJEazJVaWhzcUdhSzhNd25Na1EzZU4wVkxOdkhRODd5WW0wNERHbi1icE9OdkJ0d3l5WTluOEpHUV9iLWh4MWdEVTBDaHR2dWlORHVJMzJUdkhxd2puTU9iSVBXdGJreEV4R2pxVjVIY29Xc2dnXzVuTWxjMVZIT0pHcVhFMl93bHdzSGF1MA?oc=5",
-   "ts": "Mon, 21 Dec 2026 00:33:18 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump administration hit with lawsuit over renaming Lake Ontario | Here’s what we know - ABC7 New York",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMU5HeFU3QXpJSFlhbkFsdzJIZ0c1alJjUEViZkdRX2NPWUMxN0NDYXp4Q1JiQ2h1SjRpTm9xWm9iV2kzNS04WFdpcS01ZmdqN1BVMjJ3UjhpaUdtU0UtVDQ5WGRlZHdrMUp4eHpxRFRla2s3X1Zhemo5am1FaXg2ZTVNN2psVlVyUnNjamY1TmZST2ZXSVpyUGVkRDl0UTZHelMtQ2xSdFc?oc=5",
-   "ts": "Mon, 21 Dec 2026 11:03:09 GMT"
+   "title": "How Could DiversifyEU Affect China-EU Trade and Investment in 2027? - China Briefing",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45TzZfblB6ejlmcWl0VGJMT3lzUUtLU3NqRXpBSGYxU0NoblVxWHVObWxGWk1oV084VVhpcWlaTklTMURiOWRybGFERUE1S3lmaUhLc3VFZlpWZ2dYUFhfUmM0S0RkcjB5UmptYVRmVTdqT05JYVRoQnNENDlJQW8?oc=5",
+   "ts": "Mon, 21 Dec 2026 12:08:05 GMT"
   },
   {
    "src": "gnews",
@@ -306,21 +412,39 @@
   },
   {
    "src": "gnews",
-   "title": "Trump Puts U.S. Troops in South Korea on the Trade Bargaining Table - Ag Bull Trading",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVE5LQmhBVVlaRVlKMnJuOS1YS2t2UVYtY19hMUpiYnROb05RZ3doU1pFSUROeXR3UjJncVd4bmlxNEJtdlhuV1lwVGRhd0lDOV9yRkNlNkZHY29Oc18tUWViQ0YtRTFPN0tiR0pOV3R5aEpZWmxWSFFjTjl6MVdMaVBlWmRsajFFbUJCRmZ3d1UxaVZI?oc=5",
-   "ts": "Mon, 21 Dec 2026 12:21:01 GMT"
+   "title": "Indonesia Can Remain Competitive Under 18% US Tariff: Trade Minister - Jakarta Globe",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOC12UUlHUWV5S1I5d1NSWVY2RE5SU2x5Mmd0czl2RjZxdmNjV1hGUmtTcDBnSWZnanhTYXNEeWJOQThjcC1YVlh5N0pnTFRPdzlOUWZqSmZYNGpVLUVKM2JqQlFyVTFIV3hVVHl1YnZkRnEtX3lYSDVkMnFwekRBQTg2eEgxUDJMVS11NC12WW8ySnZ6aHR0bm9iS1I4SG02?oc=5",
+   "ts": "Mon, 21 Dec 2026 15:55:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump threatens to pull US troops from South Korea over trade deficit - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN2FnU2JNTEZGSFJWM2NTSGoxUlRsSHpMUGxsa2dPdFdwdENTV2VqZjNGclNHalFSWG44M3BnY05tRzJKMW1CU2ZkeElNLUlGTzYyQ0dZeUtJTHlKUFROa1Rzb09aYmF5ZUVsU3FwYlFRTFpqVl84LTh3QXJ6TFZ3aWthNkd6TXN2Q1BKYmdJdTY2ODlIdy14SERiQk9XeUIzNy10N1A2LUtsYk9YWFZNdtIBtgFBVV95cUxPM0RwOWxxTkVjYkJuTnYwYzZSQm9XU0JPakJjWGVRSEttUm1rQVVXQjlZaGZOTjl4T0tqSjBFNTJzQV9POUQwYm5TOXRzQ2gwZGFYa2oxVWJKUHhvQ3VhUWhpVFBaYjRNY2NZUXlXcV9WQklUZzdaLWlULTRtMFVZMmxtTWRPQXBwX3M0Smp4NS0yTlBkQ1gwMUJ6T0I0U2VCWUtRanJHR1JFcjBxS0ZVZEp0Qm9uQQ?oc=5",
-   "ts": "Sat, 19 Dec 2026 09:00:25 GMT"
+   "title": "China vows measures against US laws to restrict AI chip exports - BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Bel9pQm1wcDE5UzVkbTNOdjd3RlM3aENfc29HY0F6WWJEcDFVTUtlOFJiWWJNQWpXZjZXR0Y4WTFIX0ttcEFHbXowX0V1TGlPVllGTTNlbFdNcnc?oc=5",
+   "ts": "Mon, 21 Dec 2026 15:54:41 GMT"
   },
   {
    "src": "gnews",
-   "title": "New foreign minister says Trump trade gripes won't derail security deal - Korea JoongAng Daily",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaWZ6ZUF0NGNGUVRqcGotVnY2N2xZYXB4ZWdyT3FkZ1luTTJjQkpERVg1Skd5RThhbmVvVXFZS2JTQldFN2xKUktYa2ZkdW1VbmhWRDkzbkNaYWI3QnpZZFkxNHJWT0p2SnJYS1IxY0RKSzJhMEp3WTFwOU1wQkc2QnJ1Z0dHc1phSWVkWW9VR3dCVU5Zd2RJMDZuYmJKWmIxRXdhLW1CRW1HSVdtc0p2X1phRjRaMlB2alZCcg?oc=5",
-   "ts": "Mon, 21 Dec 2026 08:47:05 GMT"
+   "title": "Europe got tough on China in 2026. But is it ready to pay the price? - Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUUxIZXhaWFFVaDdBUnVEQ2EtMllNWWx4UnRLLXlYZnpHT3d6STJKVTRDbjBWa2M4Yk9pZ0dHS3JpUUsxYVJCc0hmQWViYUFZN2RoNTdUaFlxTjloUXRPeU1fR3Nxd0dZcmxFOUM3dmlMNWpDQWlRNy1UV09VeTN4enV1V1ZjbEpuUUVMVGYwVFZBQ2JvbWp1dkhMaVpCcExsVExkXw?oc=5",
+   "ts": "Mon, 21 Dec 2026 06:06:47 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump’s Cabinet digests Lutnick’s finger-pointing - Semafor",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbmgyRVZrTWtCUDltYnhaQlhXRFJuOUg3Ymo0YzF6Qm9kZ1pyRFRrM3QxMnc4ZGdxcHhKN01MbFZWN2FWUTd5YTljbzVUR3JiU3dwaXlxemtaNGFjeGNRRDZ5UjY2UkVDVXVVVWNFcWNTaVFBOUNlQXFDOW9fOXRIMWphczMyV2FIYXluTE40Q1BreVRv?oc=5",
+   "ts": "Mon, 21 Dec 2026 10:11:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "The First Big Polymarket Insider Trading Trial of the Trump Era Ended With an Unexpected Twist - Slate",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcVZhRm10YzFMYkJZdWllS2lEZVhZVkN0aU55dFJ1MXBsdHVUS0x3ZTNfSW96QUZ4cFhMVlljb2hudFZVWEREejYwWUdXb2Q4NUFSa0N3QmJ0SkxHTmxRcUJlbV9qM1ltN1N0dmFvZ1NXWUlrUnBQM19hMmxmUVR0bk96RGlWbVdoRE5TV1ZfSEdTbVlJdC1MS2hhYVRuVE5KM2FkTw?oc=5",
+   "ts": "Mon, 21 Dec 2026 18:45:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump administration hit with lawsuit over renaming Lake Ontario | Here's what we know - ABC7 New York",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMU5HeFU3QXpJSFlhbkFsdzJIZ0c1alJjUEViZkdRX2NPWUMxN0NDYXp4Q1JiQ2h1SjRpTm9xWm9iV2kzNS04WFdpcS01ZmdqN1BVMjJ3UjhpaUdtU0UtVDQ5WGRlZHdrMUp4eHpxRFRla2s3X1Zhemo5am1FaXg2ZTVNN2psVlVyUnNjamY1TmZST2ZXSVpyUGVkRDl0UTZHelMtQ2xSdFc?oc=5",
+   "ts": "Mon, 21 Dec 2026 11:03:09 GMT"
   },
   {
    "src": "gnews",
@@ -335,10 +459,124 @@
    "ts": "Mon, 21 Dec 2026 13:30:13 GMT"
   },
   {
-   "src": "gnews",
-   "title": "World's largest economy faces greater challenge as China posts a $1.16 trillion trade surplus, gets a World Bank growth upgrade and African nations race towards $1 trillion economies - Business Inside",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTm5KSHRDY3NOQloxME9OUkIxYUI1c2s0UUdhNUtydTFKUXdpTWlic3pZc3lYbWVjTGRIaF9GOS1yc1ZtOFBBaGZRaHFLaW1NNHo5YWNjRnVqRVQ1WmJ0d0x0RGtBZ2I4Tlh2WTFrbmt4RnItUG50VnJhMkJHeFBxZXZaVk8yZ2t4b0tSUjV2Rmd2dGxNaEpxSXBBUHJsTmtBanlxQmM5Y0VxQ0hyTElQLUw2SkM5QzlLdURQM0p0VEdkTEI2MHp0allRbkpSbjFIRUdKekJKOWc?oc=5",
-   "ts": "Mon, 21 Dec 2026 13:12:23 GMT"
+   "src": "gdelt",
+   "title": "Allianz , Munich Re oder Hannover Rück : Welche Versicherer - Aktie lohnt sich für Dividendenjäger am meisten ? ",
+   "url": "https://www.finanzen.net/plus/aktien-unternehmen/dividende-im-dreikampf-allianz-munich-re-oder-hannover-rueck-welche-versicherer-aktie-lohnt-sich-fuer-dividendenjaeger-am-meisten-00-16127162/",
+   "ts": "20261221T131500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "2026 : Η χρονιά που άλλαξε την Ευρώπη",
+   "url": "https://www.skaikritis.gr/2026-i-chronia-pou-allaxe-tin-evropi/",
+   "ts": "20261221T131500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  Israel Is a Terrorist State . Hope You Have a Great Day ! Deleted Posts Reveal How New York Magazine Top Staff Are Consumed By Hatred of Israel , Capitalism , and the NYPD",
+   "url": "https://freebeacon.com/media/israel-is-a-terrorist-state-hope-you-have-a-great-day-deleted-posts-reveal-how-new-york-magazines-top-staff-are-consumed-by-hatred-of-israel-capitalism-and-the-nypd/",
+   "ts": "20261221T131500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Democrats blast Trump for bypassing Congress on $7B Israel arms sale",
+   "url": "https://aa.com.tr/en/americas/democrats-blast-trump-for-bypassing-congress-on-7b-israel-arms-sale/4165777",
+   "ts": "20261221T131500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": " 【 独自 】 米軍駐留費の負担１兆円台後半 ２７年度から５年間 、 過去最大に｜全国のニュース｜Web東奥",
+   "url": "https://www.toonippo.co.jp/articles/-/2429342",
+   "ts": "20261221T131500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "El tranvía de Jaén se inaugurará el 23 de diciembre tras más de 15 años de espera",
+   "url": "https://www.larazon.es/andalucia/jaen/tranvia-jaen-inaugurara-23-diciembre-mas-15-anos-espera_202612216b29202d187d0d4959bca6c3.html",
+   "ts": "20261221T131500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "В России высказались о снятии санкций США до соглашения по Украине",
+   "url": "https://lenta.ru/news/2026/12/21/v-rossii-vyskazalis-o-snyatii-sanktsiy-ssha-do-soglasheniya-po-ukraine/",
+   "ts": "20261221T131500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "How Trump administration visa policy has led to a new wave of family separations",
+   "url": "https://www.whro.org/2026-12-21/how-trump-administration-visa-policy-has-led-to-a-new-wave-of-family-separations",
+   "ts": "20261221T131500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "象印 、 営業利益予想を66億円から78億円に上方修正 関税還付の一時益を含み一転増益 、 純利益は前期割れ",
+   "url": "https://www.j-cast.com/news/provider/biznews365/dfed8d6587801ffec369736b45d5259f",
+   "ts": "20261221T131500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Protests Rock Israel as Eisenkot Leaves for Washington ; Assassination in Iran",
+   "url": "https://cbn.com/news/israel/protests-rock-israel-eisenkot-leaves-washington-assassination-iran",
+   "ts": "20261221T131500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Martin Lewis method to beat 1990  rule and save money on water bills",
+   "url": "https://www.mirror.co.uk/money/household-bills/martin-lewis-method-beat-1990-37999164",
+   "ts": "20261221T131500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "GOP - led Congress tackles its last priorities . And , Israel protests turn violent",
+   "url": "https://www.wglt.org/2026-12-21/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
+   "ts": "20261221T131500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Bitcoin Slips Below $46K After $902M in Weekly ETF Outflows",
+   "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows",
+   "ts": "20261221T131500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Outgoing Comms Chief Steven Cheung Defends Trump Epstein Veto as a  Very Brave Thing  After Override",
+   "url": "https://www.ibtimes.co.uk/outgoing-comms-chief-steven-cheung-defends-trumps-epstein-veto-very-brave-thing-after-override-1840050",
+   "ts": "20261221T131500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Cancer research has been disrupted under Trump | Hawaii Tribune - Herald",
+   "url": "https://www.hawaiitribune-herald.com/2026/12/21/nation-world-news/cancer-research-has-been-disrupted-under-trump/",
+   "ts": "20261221T131500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Morning news brief",
+   "url": "https://www.ypradio.org/2026-12-21/morning-news-brief",
+   "ts": "20261221T131500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "WSJ : Кушнер предложил вернуть поставки российского газа в ЕС через Украину",
+   "url": "https://www.bfm.ru/news/627568",
+   "ts": "20261221T131500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US futures climb following last week blistering pace",
+   "url": "https://www.2news.com/news/national/us-futures-climb-following-last-weeks-blistering-pace/article_21b12ce6-ed68-5378-b53b-6b530e558e21.html",
+   "ts": "20261221T131500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Struggling Americans turn to  buy now , pay later  loans for groceries",
+   "url": "https://www.ksmu.org/2026-12-21/struggling-americans-turn-to-buy-now-pay-later-loans-for-groceries",
+   "ts": "20261221T131500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  Theyre Not Struggling : Logan Paul Shut Down Christian Guest Over  Nut Language on Homosexuality",
+   "url": "https://www.ibtimes.co.uk/logan-paul-challenges-gay-struggling-claim-1839917",
+   "ts": "20261221T131500Z"
   }
  ]
 }

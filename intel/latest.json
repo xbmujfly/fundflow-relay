@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-21T13:00:27Z",
+ "ts": "2026-12-21T13:15:18Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -407,6 +407,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump administration hit with lawsuit over renaming Lake Ontario. Here’s what we know - CNN",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90VkdDMEJWclp2d0lGd2I4VFpRVDNSem9kRWVOZTc0TkNqVDFhc2lJaXkxRE9BLUFtd3VOS2xmNktYTjk0TXhQSV9SRG96Z2hCYkJoMlBqSzlxNDNHaWkwN3BUTzlRWUUxVWFyRXRMaTNfZFNTbng4?oc=5",
+   "ts": "Mon, 21 Dec 2026 08:00:20 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump threatens to pull US troops from South Korea over trade deficit - Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN2FnU2JNTEZGSFJWM2NTSGoxUlRsSHpMUGxsa2dPdFdwdENTV2VqZjNGclNHalFSWG44M3BnY05tRzJKMW1CU2ZkeElNLUlGTzYyQ0dZeUtJTHlKUFROa1Rzb09aYmF5ZUVsU3FwYlFRTFpqVl84LTh3QXJ6TFZ3aWthNkd6TXN2Q1BKYmdJdTY2ODlIdy14SERiQk9XeUIzNy10N1A2LUtsYk9YWFZNdtIBtgFBVV95cUxPM0RwOWxxTkVjYkJuTnYwYzZSQm9XU0JPakJjWGVRSEttUm1rQVVXQjlZaGZOTjl4T0tqSjBFNTJzQV9POUQwYm5TOXRzQ2gwZGFYa2oxVWJKUHhvQ3VhUWhpVFBaYjRNY2NZUXlXcV9WQklUZzdaLWlULTRtMFVZMmxtTWRPQXBwX3M0Smp4NS0yTlBkQ1gwMUJ6T0I0U2VCWUtRanJHR1JFcjBxS0ZVZEp0Qm9uQQ?oc=5",
    "ts": "Sat, 19 Dec 2026 09:00:25 GMT"
@@ -419,21 +425,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump administration hit with lawsuit over renaming Lake Ontario. Here’s what we know - CNN",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90VkdDMEJWclp2d0lGd2I4VFpRVDNSem9kRWVOZTc0TkNqVDFhc2lJaXkxRE9BLUFtd3VOS2xmNktYTjk0TXhQSV9SRG96Z2hCYkJoMlBqSzlxNDNHaWkwN3BUTzlRWUUxVWFyRXRMaTNfZFNTbng4?oc=5",
-   "ts": "Mon, 21 Dec 2026 08:00:20 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "New foreign minister says Trump trade gripes won't derail security deal - Korea JoongAng Daily",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaWZ6ZUF0NGNGUVRqcGotVnY2N2xZYXB4ZWdyT3FkZ1luTTJjQkpERVg1Skd5RThhbmVvVXFZS2JTQldFN2xKUktYa2ZkdW1VbmhWRDkzbkNaYWI3QnpZZFkxNHJWT0p2SnJYS1IxY0RKSzJhMEp3WTFwOU1wQkc2QnJ1Z0dHc1phSWVkWW9VR3dCVU5Zd2RJMDZuYmJKWmIxRXdhLW1CRW1HSVdtc0p2X1phRjRaMlB2alZCcg?oc=5",
    "ts": "Mon, 21 Dec 2026 08:47:05 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump Puts U.S. Troops in South Korea on the Trade Bargaining Table - Ag Bull Trading",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVE5LQmhBVVlaRVlKMnJuOS1YS2t2UVYtY19hMUpiYnROb05RZ3doU1pFSUROeXR3UjJncVd4bmlxNEJtdlhuV1lwVGRhd0lDOV9yRkNlNkZHY29Oc18tUWViQ0YtRTFPN0tiR0pOV3R5aEpZWmxWSFFjTjl6MVdMaVBlWmRsajFFbUJCRmZ3d1UxaVZI?oc=5",
-   "ts": "Mon, 21 Dec 2026 12:21:01 GMT"
   },
   {
    "src": "gnews",
@@ -449,15 +443,21 @@
   },
   {
    "src": "gnews",
+   "title": "US-China Trade, Chip Controls, and Cross-Strait Security - Hudson Institute",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2pLVjJ6TFhId2hKQmlvUjBleGlqZGVqbjkydzlrSWZyV25ZUHRwVVBRd3ZIdXdGajhCMVBHbmgxc0c1bHk0R3YzajkteGlnQ3FBNWFlT01TV3dySU1NX3Z6UC1mM19Vc0hWVlRycy1mcXVZNUZSZ1BVRFpXbDdGajA1YUVyb1FrV3ZwTC0xN0QzbDREQXA2b3RHU3hzQQ?oc=5",
+   "ts": "Tue, 15 Dec 2026 05:00:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China's vice premier says business ties with Japan need 'sound political foundation' - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZEZtS1lrTGpORHlQdlN5Z052b1BIang1Tm4zOUY5Z2RzSkxUZXo4eHg4aUY3bk43SW5temJwVVp2R1hlVTVLWnE2REU1ODRkQWVFZUMweUJqWjF4MWV3VXp2VXZKQW5vWDhHNXVKc3J2M2FjZ2VYZk91c29XR3plaFhqXzY0d2FHMUNDSDBkcDBVdS1WQmhSbHQwV1VpVEpGQTNSZlFJSmlDdXRhY1ZTZEhna0VwUGtORWc?oc=5",
    "ts": "Mon, 21 Dec 2026 12:52:52 GMT"
   },
   {
    "src": "gnews",
-   "title": "US-China Trade, Chip Controls, and Cross-Strait Security - Hudson Institute",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2pLVjJ6TFhId2hKQmlvUjBleGlqZGVqbjkydzlrSWZyV25ZUHRwVVBRd3ZIdXdGajhCMVBHbmgxc0c1bHk0R3YzajkteGlnQ3FBNWFlT01TV3dySU1NX3Z6UC1mM19Vc0hWVlRycy1mcXVZNUZSZ1BVRFpXbDdGajA1YUVyb1FrV3ZwTC0xN0QzbDREQXA2b3RHU3hzQQ?oc=5",
-   "ts": "Tue, 15 Dec 2026 05:00:00 GMT"
+   "title": "China resumes gallium exports to US after three years amid Trump-Xi trade talks - internationalfinance.com",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU192WWIwMGlIUGF0b2pMTFBTQWs5NlpwOWhrRk5kMTJCLXB4RjhDdkNQSlFFUlhnOGExX0JLWGF4ZmNidEw3VGZNNFgxLTFyNkM3cjdOdGVHU2Z2TGJ6aG9rLXloNjJESDFjUGlsU0t6VXpEcTJkcjl0UWRsVGtFZDQyQXhsT29xQWVyY3oxVTRrejBUU1Q0dS11TDJaU3k5UV9QZF9FVHB4dTRWdl9HZjFGTVg1RVpocVhhbnFna1c?oc=5",
+   "ts": "Mon, 21 Dec 2026 07:44:37 GMT"
   }
  ]
 }

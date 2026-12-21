@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-21T06:30:39Z",
+ "ts": "2026-12-21T06:45:22Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -401,6 +401,12 @@
   },
   {
    "src": "gnews",
+   "title": "JPMorgan Warns Old Tariffs Die Hard as Trump Rebuilds His Trade Wall - The Dark Side Of The Boom",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM1E1elAyNlp1bExkWXNMN2NEMTNmcmJLUmxPaDF2ZUlVT3pIYTNyQjNiazM5cjhFY0tXZUd4X3BqcVc4WGNCRnF4dFhLalFSNTZtSmZQUzlkS004UGxDSUhRcE13akl5YlV4eUh3Qno3dFo3eHBneV9ZeTJnR0t6M3FVUU5Gdw?oc=5",
+   "ts": "Mon, 21 Dec 2026 05:30:39 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump threatens U.S. troop withdrawal from South Korea - upi",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaEFGRTdRRFRzaVMwZkMyRjEwNHlkMkd0TGx1d3hlUl9oeWxFeXFjZmlhSnpDeEI3Tjh6bFhjeVpqQ2dpSjFsZzR2dUkwT3ZLZ1pPMUM1Yk9PR0ZJdUdzYUtqMEFEaWpmaGIxbFBFM2FvWHNxNlZUZFdkYi0zOUh6V0F1bEtDWXRGWkJ6dEJYMGM5dzlRVlpz0gGcAUFVX3lxTFBKSzVoc29oQ2RCeEk0dFM5Y3pQa2Z3ODUwWlZ4dFZoTVczcFBpN1JWbnl6SW5zNVNBLW5LX3p2eE1EaC1uUGV1b1dlYm9FVm9Fd3Bod3BsN3BBbnU4endiQklKUTZ2ZEdlVWNPUjlYbElzeVlWVUdNX1lLMkZwdVVYYjEtWHdoV0RwWE1aVzZKMEFXcEdtV29qdWtsSw?oc=5",
    "ts": "Mon, 21 Dec 2026 00:50:55 GMT"
@@ -431,6 +437,12 @@
   },
   {
    "src": "gnews",
+   "title": "Europe got tough on China in 2026. But is it ready to pay the price? - Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUUxIZXhaWFFVaDdBUnVEQ2EtMllNWWx4UnRLLXlYZnpHT3d6STJKVTRDbjBWa2M4Yk9pZ0dHS3JpUUsxYVJCc0hmQWViYUFZN2RoNTdUaFlxTjloUXRPeU1fR3Nxd0dZcmxFOUM3dmlMNWpDQWlRNy1UV09VeTN4enV1V1ZjbEpuUUVMVGYwVFZBQ2JvbWp1dkhMaVpCcExsVExkXw?oc=5",
+   "ts": "Mon, 21 Dec 2026 06:06:47 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump Extends 10% Tariff Baseline in Broad Use of Trade Powers - Financial Post",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEt0Mlp5d0tuTUI2VjRSZjE1emtXTnd2eFBDWC1landyaTF6LUpoelNrczNMdzV3S0dRdlRtOHpQRzhCVGlqM3NEUktjTEI0OVgxT0RzN0ZhUEprV0x0UE40MTRQSC1DaDlrdThjaUd4QUxSb1l3b0lsdzAwaHVSUEJmNEkzXy0tZGxJLWI0dXR5bFVuTEQxV3o0bVpQOGRhUVFvVzVOZGQ?oc=5",
    "ts": "Mon, 21 Dec 2026 06:17:50 GMT"
@@ -440,18 +452,6 @@
    "title": "Europe dreams of forcing China to compromise on trade - The Economist",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQXd2NVhHS1RuU2lKM0hvX3pMZWUxQ2lWWEF2ZzhxVi1PWEIxQUJGbTBSc0NwbzFocGVJQzFBMTFzNTVGZ2V2NS1GMmptWGpVdjNSMktZbF9OSWw4UkRBcDc5b3pzV0E2M1JqT1RrSlNNbHFEbktjUEFxdDY4QzBTbW1SYklmUU8xakM3eG5ScEQ1bTM1dHNRd1pRZkNzQQ?oc=5",
    "ts": "Thu, 17 Dec 2026 15:02:40 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China's export drive, trade barriers, EVs shape auto sector in 2026 | Daily Sabah - Daily Sabah",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY2ttbS1ESEx0M3JOM09oX2w1LU1IazhqRngtc3Ywem1SYzJmM0RaaVN0YTRwVmpFYy1iVnZjbnVPVDJELU5LYnVpR3Z6ekVJQTVWYmRxRWxmQzJ5bG5oUGpSbER6U1NJVlRoZHlBYm56S182cGQ0Q3FNV05qLU1pZy11MUtnVkswVmlhMlRNMzgxb2FxSzhDVkJNa0pNTUFkRkJpSGloeS1oX19sdlo2edIBtgFBVV95cUxQdXFkVHB1UzVlQ3g1MUhzMGxETzZVUTZMenZaWUJwZ0lkVkR3NS1qb3RTbGwwQ0g4S181dElNZlhFSmcyZWt6cDVMM3dMcUZhaW5VQUF0NU5hVG51ZUtnNkkzczk2WVlvRV9uOEtIaEJVU0taVV9TMS1PN0UwNEgxWDdXU3lRZG05elp5UE1fc05adkxnczlRMHM0WkFxNlBFa3BFY3c5cHN4MGNlaTdDdGM0UVc4Zw?oc=5",
-   "ts": "Sun, 20 Dec 2026 08:23:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Canadian Town Reverses American Flag Ban Amid Trump Trade War - Newsweek",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTFGVk1ncldsQy1WYXdhMXBpRkpaNHJrcHBteGdKZ3MxTlhWMmFMenhnOGdNWjdRcGlRUDRmVURDZXFnRDhuQkNqQ205MHRUbktlYXpIRlRwR09hSm1CcDdaZGRCaXlXWDlmNkJOQ2Y4alF3X1ZUa0x5ajFhQVI4ckNrM2Nfd2R2YVZTV2czVUtMdw?oc=5",
-   "ts": "Fri, 18 Dec 2026 16:08:00 GMT"
   },
   {
    "src": "gnews",

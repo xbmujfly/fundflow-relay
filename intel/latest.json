@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-21T01:45:19Z",
+ "ts": "2026-12-21T02:00:26Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -365,6 +364,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump Tower In Hà Nội, A Trade Deal In Miami, And The Corruption Question In Washington - The Vietnamese Magazine",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDc3Z3poa2pIVE9sclQ4dlItR00wVnJBbWpBRzhtbDZpa0RzVFdsZGx4dUFzZ0gtVk55WWtvdWF1dHMxUmxqek8wbEV3a2picHM0clFCWE5LN2dnazU3WkpXNE5WRUlaYzhrOHBsTG1rMEZvS0JzeFZhdzdhYUtSQUpHSldwZFlsdHJLUDIzRXBwd2JpRWxvWF9MQWdndVBNWXA2cGpLSUVVUWtiMHoxaUlsRERTbGhtRVNYYQ?oc=5",
+   "ts": "Mon, 21 Dec 2026 01:52:02 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more - Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDBHR1Vja0EyWTFPSWR4ZGNhVTJYRm1hV2hPM2RHM3F4cnZqdEhpSlJmSnpNQmpFQ0pfeXVmVDZNLW5SRFV2RWhCbXhZTnJQRlg4WmpzRFFCdWFEaUdZM3VqR0ctVUpZQjJ5MEJnQzQ3dktnOHp4c0k2dDlwV2JjWWxjYWJTY0JxT3JaRW9KbTJqNW9oU0Z4SXMyQnBzR1NLOFlnRjg4TlZXVmFDdng3WXFRa0bSAboBQVVfeXFMT05YOGh2R2cwSGlZcG55bmxGblhPUUVxcjFscVFQQ3JPSnVWYTZWQ0R3VEdpa2ZuNkNKb0tHMzQ5cjRzWXY5X2tsemtIRncxYkVET2NsOVhtOXdxQ3ZmNW5ySjI4U3F5UG9WM21YUzNtZXhTbUo4el9RaGhLbWNLc2ZLa3lESW54SUtPTVNiZWlUQllGckp4cGlqRkxUM242YjFjOXc0bFV1NEdPRE96WFFDMThfd0I1dE1B?oc=5",
    "ts": "Sun, 20 Dec 2026 16:06:31 GMT"
@@ -407,15 +412,15 @@
   },
   {
    "src": "gnews",
-   "title": "China's Winning From a Green Trade Boom That Trump Rejected - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR1R0S1I2OHdnXzV3VFo3VWtaQUhqTy1sM2pJSzJzVzF0czlxMlZ3eXZwWFVFWDhLNTIwc1A2ZHA1Y281Uk1oUDQzU2pwNEtudUNCeXFNYlc1THJEM2Z2Y3RaYkxiZzdlbXVoMXRnUEZFUVk2Z1NyNl9EVktBc185U0ZRNzVJMENWaXFDdHFQVE1uZm1FS0k1WE04THdnSlVINXlmcHVuWkc0VE9WTHpZ?oc=5",
-   "ts": "Sun, 20 Dec 2026 23:00:13 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump presses trade, defense demands at summit talks with Lee - Korea JoongAng Daily",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdXRYZU9KTGFWMjd2bTB4UmduLXdlUlY0Wm5fTzk4eEZNbXFpZkJCUWp0WW00N2RvX2RxTFYtdVB0VXYxVEc3WjFuRDYyeVZpQWE2eU5zM3dkak1kSDBzOXhKWlF6VzNKMWtmNnBJU0k5V1lZdWQ1dG9iMFRFeE04ekx6bjl1YlJaS1RkQ3VtZ1V6RmVKcDQybHBjSnlSZWtEXzBETWZJX3ppT1FFbjJJ?oc=5",
    "ts": "Sun, 20 Dec 2026 08:27:49 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Modi’s Trade Deals Won’t Save India From China Shock - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDMtdlN5WXpjVHBZRGMyOEZOcDdKbnlzcXZSaFo1MGt2bDRNVEQ3NzZSeUFQS2I1S3RtXzRCTGlrM0pBZ19XNThUbGwwQlNaY2tuaGN6N0NLNGhRd3dscnJWYVVrbXVNSDg4NjVxd0xsemNMWlpJam9Wam5yUjAwTmJ0NC03LVV5MVVKR29iUl9EYXdaQUhtMHpyMV9CUkZhWXM2bmJpUzZBZw?oc=5",
+   "ts": "Wed, 16 Dec 2026 22:00:33 GMT"
   },
   {
    "src": "gnews",
@@ -443,9 +448,9 @@
   },
   {
    "src": "gnews",
-   "title": "Modi’s Trade Deals Won’t Save India From China Shock - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDMtdlN5WXpjVHBZRGMyOEZOcDdKbnlzcXZSaFo1MGt2bDRNVEQ3NzZSeUFQS2I1S3RtXzRCTGlrM0pBZ19XNThUbGwwQlNaY2tuaGN6N0NLNGhRd3dscnJWYVVrbXVNSDg4NjVxd0xsemNMWlpJam9Wam5yUjAwTmJ0NC03LVV5MVVKR29iUl9EYXdaQUhtMHpyMV9CUkZhWXM2bmJpUzZBZw?oc=5",
-   "ts": "Wed, 16 Dec 2026 22:00:33 GMT"
+   "title": "China's Winning From a Green Trade Boom That Trump Rejected - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR1R0S1I2OHdnXzV3VFo3VWtaQUhqTy1sM2pJSzJzVzF0czlxMlZ3eXZwWFVFWDhLNTIwc1A2ZHA1Y281Uk1oUDQzU2pwNEtudUNCeXFNYlc1THJEM2Z2Y3RaYkxiZzdlbXVoMXRnUEZFUVk2Z1NyNl9EVktBc185U0ZRNzVJMENWaXFDdHFQVE1uZm1FS0k1WE04THdnSlVINXlmcHVuWkc0VE9WTHpZ?oc=5",
+   "ts": "Sun, 20 Dec 2026 23:00:13 GMT"
   },
   {
    "src": "gnews",
@@ -454,10 +459,124 @@
    "ts": "Sun, 20 Dec 2026 15:03:27 GMT"
   },
   {
-   "src": "gnews",
-   "title": "Retail sales and U.S.-China trade truce in focus. - CME Group",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaF9tWUt2RXBFUXBpcFVaWlBOd2x6NVRUam9ocFZPdFY4OGhSekp2b3FTc2xLd3Z2TXdrNnY1TnFtNHF1aVZVckpfN0V4MEU0REpBY0VsOUZvcDlYMXFkazFkdWhROUVkWHVRbmU0dHBGQmRDa3ZuU203ajdnOUFjc3c1TDhjUGN1MEpSX1JOWndPeXdMczFObW8wSXVJYWc1Z2xSanljbw?oc=5",
-   "ts": "Wed, 16 Dec 2026 06:08:39 GMT"
+   "src": "gdelt",
+   "title": "US welcomes Japan revised defense strategy",
+   "url": "https://sana.sy/en/international/2369992/",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Nelly Blasts AllHipHop Over Byron Donalds Performance",
+   "url": "https://allhiphop.com/news/nelly-allhiphop-byron-donalds-performance/",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Fewer offers , lower pay , longer bonds : Tech campus hiring falls up to 50 % at Indian colleges amid AI shift",
+   "url": "https://www.livemint.com/education/fewer-offers-lower-pay-longer-bonds-tech-campus-hiring-falls-up-to-50-at-indian-colleges-amid-ai-shift-11797780590371.html",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump : Election fraud and foreign interference report submitted , to be  declassified at the appropriate time  ",
+   "url": "https://www.oann.com/newsroom/trump-election-fraud-and-foreign-interference-report-submitted-to-be-declassified-at-the-appropriate-time/",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Andrew DeMillo : Arkansas has two very different paths to the 2028 White House race",
+   "url": "https://www.magnoliareporter.com/news_and_business/opinion/article_bd8dcd6b-27e3-45e1-ae6a-30125eec3b9a.html",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  No country has succeeded without good export : Montek Singh Ahluwalia welcomes India trade deals",
+   "url": "https://www.businesstoday.in/latest/economy/story/no-country-has-succeeded-without-good-exports-montek-singh-ahluwalia-welcomes-indias-trade-deals-574586-2026-12-20",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  Bibles , babies , borders and bullet : Hegseth describes his worldview at TPUSA event",
+   "url": "https://wgxa.tv/news/nation-world/bibles-babies-borders-and-bullets-hegseth-describes-his-worldview-at-tpusa-event-charlie-kirk-donald-trump-erika-kirk-make-america-great-again-secretary-of-war",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Israeli PM condemns violence at mass protest against his government",
+   "url": "https://www.ludlowadvertiser.co.uk/news/national/26833434.israeli-pm-condemns-violence-mass-protest-government/",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Sunday Sports Headlines and Scores presented by Barton Community College",
+   "url": "https://greatbendpost.com/posts/336266e1-d1f1-4141-b3c1-532075238cdf",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Belgian FA Considers Legal Action Against FIFA Over Balogun – Ghanamma . com",
+   "url": "https://www.ghanamma.com/2026/12/20/belgian-fa-considers-legal-action-against-fifa-over-balogun-210/",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "США уничтожили не менее 86 судов в рамках кампании против наркотрафика",
+   "url": "https://1news.az/news/20261220174513324-SSHA-unichtozhili-ne-menee-86-sudov-v-ramkakh-kampanii-protiv-narkotrafika",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  Bibles , babies , borders and bullet : Hegseth describes his worldview at TPUSA event",
+   "url": "https://komonews.com/news/nation-world/bibles-babies-borders-and-bullets-hegseth-describes-his-worldview-at-tpusa-event-charlie-kirk-donald-trump-erika-kirk-make-america-great-again-secretary-of-war",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  Bibles , babies , borders and bullet : Hegseth describes his worldview at TPUSA event",
+   "url": "https://cbs12.com/news/nation-world/bibles-babies-borders-and-bullets-hegseth-describes-his-worldview-at-tpusa-event-charlie-kirk-donald-trump-erika-kirk-make-america-great-again-secretary-of-war",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "WSJ : спецслужбы Европы стали скрывать от США планы Украины бить вглубь России",
+   "url": "https://news.mail.ru/politics/73548397/",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Семь из десяти американцев опасаются , что ИИ может спровоцировать серьезный кризис в США в 2027 году The Washington Post РБК",
+   "url": "https://www.rbc.ru/technology_and_media/20/12/2026/6b27f626f4862faa7f9a9be6",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+   "url": "https://www.bangordailynews.com/2026/12/20/nation/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Ohio Supreme Court upholds ban on gender - affirming care for minors",
+   "url": "https://www.fox7austin.com/news/ohio-supreme-court-gender-affirming-care-minors",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Senate Extends FISA Powers Until June 2027 | NewsRadio 1450 / 1370 WKIP",
+   "url": "https://1450wkip.iheart.com/content/2026-12-20-senate-extends-fisa-powers-until-june-2027/",
+   "ts": "20261220T174500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "VANCE HECKLED : Security Escorts Protesters Out After They Interrupt His AmericaFest Speech Over Cost Of Living And War With Iran",
+   "url": "https://www.theyeshivaworld.com/news/israel-news/2639172/vance-heckled-security-escorts-protesters-out-after-they-interrupt-his-americafest-speech-over-cost-of-living-and-war-with-iran.html",
+   "ts": "20261220T174500Z"
   }
  ]
 }

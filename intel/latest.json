@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-21T03:45:18Z",
+ "ts": "2026-12-21T04:00:23Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -412,15 +413,15 @@
   },
   {
    "src": "gnews",
-   "title": "China's export drive, trade barriers, EVs shape auto sector in 2026 | Daily Sabah - Daily Sabah",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY2ttbS1ESEx0M3JOM09oX2w1LU1IazhqRngtc3Ywem1SYzJmM0RaaVN0YTRwVmpFYy1iVnZjbnVPVDJELU5LYnVpR3Z6ekVJQTVWYmRxRWxmQzJ5bG5oUGpSbER6U1NJVlRoZHlBYm56S182cGQ0Q3FNV05qLU1pZy11MUtnVkswVmlhMlRNMzgxb2FxSzhDVkJNa0pNTUFkRkJpSGloeS1oX19sdlo2edIBtgFBVV95cUxQdXFkVHB1UzVlQ3g1MUhzMGxETzZVUTZMenZaWUJwZ0lkVkR3NS1qb3RTbGwwQ0g4S181dElNZlhFSmcyZWt6cDVMM3dMcUZhaW5VQUF0NU5hVG51ZUtnNkkzczk2WVlvRV9uOEtIaEJVU0taVV9TMS1PN0UwNEgxWDdXU3lRZG05elp5UE1fc05adkxnczlRMHM0WkFxNlBFa3BFY3c5cHN4MGNlaTdDdGM0UVc4Zw?oc=5",
-   "ts": "Sun, 20 Dec 2026 08:23:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Modi’s Trade Deals Won’t Save India From China Shock - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDMtdlN5WXpjVHBZRGMyOEZOcDdKbnlzcXZSaFo1MGt2bDRNVEQ3NzZSeUFQS2I1S3RtXzRCTGlrM0pBZ19XNThUbGwwQlNaY2tuaGN6N0NLNGhRd3dscnJWYVVrbXVNSDg4NjVxd0xsemNMWlpJam9Wam5yUjAwTmJ0NC03LVV5MVVKR29iUl9EYXdaQUhtMHpyMV9CUkZhWXM2bmJpUzZBZw?oc=5",
    "ts": "Wed, 16 Dec 2026 22:00:33 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China's export drive, trade barriers, EVs shape auto sector in 2026 | Daily Sabah - Daily Sabah",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY2ttbS1ESEx0M3JOM09oX2w1LU1IazhqRngtc3Ywem1SYzJmM0RaaVN0YTRwVmpFYy1iVnZjbnVPVDJELU5LYnVpR3Z6ekVJQTVWYmRxRWxmQzJ5bG5oUGpSbER6U1NJVlRoZHlBYm56S182cGQ0Q3FNV05qLU1pZy11MUtnVkswVmlhMlRNMzgxb2FxSzhDVkJNa0pNTUFkRkJpSGloeS1oX19sdlo2edIBtgFBVV95cUxQdXFkVHB1UzVlQ3g1MUhzMGxETzZVUTZMenZaWUJwZ0lkVkR3NS1qb3RTbGwwQ0g4S181dElNZlhFSmcyZWt6cDVMM3dMcUZhaW5VQUF0NU5hVG51ZUtnNkkzczk2WVlvRV9uOEtIaEJVU0taVV9TMS1PN0UwNEgxWDdXU3lRZG05elp5UE1fc05adkxnczlRMHM0WkFxNlBFa3BFY3c5cHN4MGNlaTdDdGM0UVc4Zw?oc=5",
+   "ts": "Sun, 20 Dec 2026 08:23:00 GMT"
   },
   {
    "src": "gnews",
@@ -442,15 +443,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump threatens to pull US troops from South Korea over trade deficit - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN2FnU2JNTEZGSFJWM2NTSGoxUlRsSHpMUGxsa2dPdFdwdENTV2VqZjNGclNHalFSWG44M3BnY05tRzJKMW1CU2ZkeElNLUlGTzYyQ0dZeUtJTHlKUFROa1Rzb09aYmF5ZUVsU3FwYlFRTFpqVl84LTh3QXJ6TFZ3aWthNkd6TXN2Q1BKYmdJdTY2ODlIdy14SERiQk9XeUIzNy10N1A2LUtsYk9YWFZNdtIBtgFBVV95cUxPM0RwOWxxTkVjYkJuTnYwYzZSQm9XU0JPakJjWGVRSEttUm1rQVVXQjlZaGZOTjl4T0tqSjBFNTJzQV9POUQwYm5TOXRzQ2gwZGFYa2oxVWJKUHhvQ3VhUWhpVFBaYjRNY2NZUXlXcV9WQklUZzdaLWlULTRtMFVZMmxtTWRPQXBwX3M0Smp4NS0yTlBkQ1gwMUJ6T0I0U2VCWUtRanJHR1JFcjBxS0ZVZEp0Qm9uQQ?oc=5",
-   "ts": "Sat, 19 Dec 2026 09:00:25 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Slump in China Tech Triggers Record Options Trading in Hong Kong - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONmp5bjdpUks2ZkJDaG9Cd1VjeGNwejFXZ2hKcUxSakNLc2tJaGp1bWs1enlVOGFoLTNPdW95RmRhREsxVVFKdHplUjJzS3B0WGFJbnNMTWxkMFhaVE0wNXp1MVRIM2RuNmxneHRtRnBIX0E0RTV6YnRGVW1ZVGViWV90RkVOb1dYZEJ5Y0IwY2gtVW9zZDVvUXd1RFhJR3BTYzN1cTVRLWwtZHRmYldVN1BYbkd4dw?oc=5",
-   "ts": "Mon, 21 Dec 2026 00:00:00 GMT"
+   "title": "Europe dreams of forcing China to compromise on trade - The Economist",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQXd2NVhHS1RuU2lKM0hvX3pMZWUxQ2lWWEF2ZzhxVi1PWEIxQUJGbTBSc0NwbzFocGVJQzFBMTFzNTVGZ2V2NS1GMmptWGpVdjNSMktZbF9OSWw4UkRBcDc5b3pzV0E2M1JqT1RrSlNNbHFEbktjUEFxdDY4QzBTbW1SYklmUU8xakM3eG5ScEQ1bTM1dHNRd1pRZkNzQQ?oc=5",
+   "ts": "Thu, 17 Dec 2026 15:02:40 GMT"
   },
   {
    "src": "gnews",
@@ -459,124 +454,10 @@
    "ts": "Sun, 20 Dec 2026 15:03:27 GMT"
   },
   {
-   "src": "gdelt",
-   "title": "US welcomes Japan revised defense strategy",
-   "url": "https://sana.sy/en/international/2369992/",
-   "ts": "20261220T174500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Nelly Blasts AllHipHop Over Byron Donalds Performance",
-   "url": "https://allhiphop.com/news/nelly-allhiphop-byron-donalds-performance/",
-   "ts": "20261220T174500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Fewer offers , lower pay , longer bonds : Tech campus hiring falls up to 50 % at Indian colleges amid AI shift",
-   "url": "https://www.livemint.com/education/fewer-offers-lower-pay-longer-bonds-tech-campus-hiring-falls-up-to-50-at-indian-colleges-amid-ai-shift-11797780590371.html",
-   "ts": "20261220T174500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump : Election fraud and foreign interference report submitted , to be  declassified at the appropriate time  ",
-   "url": "https://www.oann.com/newsroom/trump-election-fraud-and-foreign-interference-report-submitted-to-be-declassified-at-the-appropriate-time/",
-   "ts": "20261220T174500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Andrew DeMillo : Arkansas has two very different paths to the 2028 White House race",
-   "url": "https://www.magnoliareporter.com/news_and_business/opinion/article_bd8dcd6b-27e3-45e1-ae6a-30125eec3b9a.html",
-   "ts": "20261220T174500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  No country has succeeded without good export : Montek Singh Ahluwalia welcomes India trade deals",
-   "url": "https://www.businesstoday.in/latest/economy/story/no-country-has-succeeded-without-good-exports-montek-singh-ahluwalia-welcomes-indias-trade-deals-574586-2026-12-20",
-   "ts": "20261220T174500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  Bibles , babies , borders and bullet : Hegseth describes his worldview at TPUSA event",
-   "url": "https://wgxa.tv/news/nation-world/bibles-babies-borders-and-bullets-hegseth-describes-his-worldview-at-tpusa-event-charlie-kirk-donald-trump-erika-kirk-make-america-great-again-secretary-of-war",
-   "ts": "20261220T174500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Israeli PM condemns violence at mass protest against his government",
-   "url": "https://www.ludlowadvertiser.co.uk/news/national/26833434.israeli-pm-condemns-violence-mass-protest-government/",
-   "ts": "20261220T174500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
-   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal",
-   "ts": "20261220T174500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Sunday Sports Headlines and Scores presented by Barton Community College",
-   "url": "https://greatbendpost.com/posts/336266e1-d1f1-4141-b3c1-532075238cdf",
-   "ts": "20261220T174500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Belgian FA Considers Legal Action Against FIFA Over Balogun – Ghanamma . com",
-   "url": "https://www.ghanamma.com/2026/12/20/belgian-fa-considers-legal-action-against-fifa-over-balogun-210/",
-   "ts": "20261220T174500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "США уничтожили не менее 86 судов в рамках кампании против наркотрафика",
-   "url": "https://1news.az/news/20261220174513324-SSHA-unichtozhili-ne-menee-86-sudov-v-ramkakh-kampanii-protiv-narkotrafika",
-   "ts": "20261220T174500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  Bibles , babies , borders and bullet : Hegseth describes his worldview at TPUSA event",
-   "url": "https://komonews.com/news/nation-world/bibles-babies-borders-and-bullets-hegseth-describes-his-worldview-at-tpusa-event-charlie-kirk-donald-trump-erika-kirk-make-america-great-again-secretary-of-war",
-   "ts": "20261220T174500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  Bibles , babies , borders and bullet : Hegseth describes his worldview at TPUSA event",
-   "url": "https://cbs12.com/news/nation-world/bibles-babies-borders-and-bullets-hegseth-describes-his-worldview-at-tpusa-event-charlie-kirk-donald-trump-erika-kirk-make-america-great-again-secretary-of-war",
-   "ts": "20261220T174500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "WSJ : спецслужбы Европы стали скрывать от США планы Украины бить вглубь России",
-   "url": "https://news.mail.ru/politics/73548397/",
-   "ts": "20261220T174500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Семь из десяти американцев опасаются , что ИИ может спровоцировать серьезный кризис в США в 2027 году The Washington Post РБК",
-   "url": "https://www.rbc.ru/technology_and_media/20/12/2026/6b27f626f4862faa7f9a9be6",
-   "ts": "20261220T174500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
-   "url": "https://www.bangordailynews.com/2026/12/20/nation/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
-   "ts": "20261220T174500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Ohio Supreme Court upholds ban on gender - affirming care for minors",
-   "url": "https://www.fox7austin.com/news/ohio-supreme-court-gender-affirming-care-minors",
-   "ts": "20261220T174500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Senate Extends FISA Powers Until June 2027 | NewsRadio 1450 / 1370 WKIP",
-   "url": "https://1450wkip.iheart.com/content/2026-12-20-senate-extends-fisa-powers-until-june-2027/",
-   "ts": "20261220T174500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "VANCE HECKLED : Security Escorts Protesters Out After They Interrupt His AmericaFest Speech Over Cost Of Living And War With Iran",
-   "url": "https://www.theyeshivaworld.com/news/israel-news/2639172/vance-heckled-security-escorts-protesters-out-after-they-interrupt-his-americafest-speech-over-cost-of-living-and-war-with-iran.html",
-   "ts": "20261220T174500Z"
+   "src": "gnews",
+   "title": "Slump in China Tech Triggers Record Options Trading in Hong Kong - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONmp5bjdpUks2ZkJDaG9Cd1VjeGNwejFXZ2hKcUxSakNLc2tJaGp1bWs1enlVOGFoLTNPdW95RmRhREsxVVFKdHplUjJzS3B0WGFJbnNMTWxkMFhaVE0wNXp1MVRIM2RuNmxneHRtRnBIX0E0RTV6YnRGVW1ZVGViWV90RkVOb1dYZEJ5Y0IwY2gtVW9zZDVvUXd1RFhJR3BTYzN1cTVRLWwtZHRmYldVN1BYbkd4dw?oc=5",
+   "ts": "Mon, 21 Dec 2026 00:00:00 GMT"
   }
  ]
 }

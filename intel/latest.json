@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-21T12:30:38Z",
+ "ts": "2026-12-21T12:45:22Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -377,15 +377,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump’s Cabinet digests Lutnick’s finger-pointing - Semafor",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbmgyRVZrTWtCUDltYnhaQlhXRFJuOUg3Ymo0YzF6Qm9kZ1pyRFRrM3QxMnc4ZGdxcHhKN01MbFZWN2FWUTd5YTljbzVUR3JiU3dwaXlxemtaNGFjeGNRRDZ5UjY2UkVDVXVVVWNFcWNTaVFBOUNlQXFDOW9fOXRIMWphczMyV2FIYXluTE40Q1BreVRv?oc=5",
-   "ts": "Mon, 21 Dec 2026 10:11:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Why Trump’s Trade Shocks Will Ripple Long After He Leaves Office - WSJ",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcGxlNzAyTnYyZlJsQTZhTmZnR1hpdWNRMEIwSnZxTFRWdUdMZ1NTZkJvbDF1a2Q1ekVXMzZ6WWRQQUpLRFNVNTdLLWFGUzJldFNRM0Ytd2g0RThCZXJaLUFMSkJUZm93Wlc3YXg0Q3lsNk5IUHI2ckxhZkRWdXo3ZjlWRVhlTThsd25XYmFVWWtlQUthbHpxOEpkNXFPendCRFdsM21xZzI?oc=5",
    "ts": "Fri, 18 Dec 2026 19:02:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump’s Cabinet digests Lutnick’s finger-pointing - Semafor",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbmgyRVZrTWtCUDltYnhaQlhXRFJuOUg3Ymo0YzF6Qm9kZ1pyRFRrM3QxMnc4ZGdxcHhKN01MbFZWN2FWUTd5YTljbzVUR3JiU3dwaXlxemtaNGFjeGNRRDZ5UjY2UkVDVXVVVWNFcWNTaVFBOUNlQXFDOW9fOXRIMWphczMyV2FIYXluTE40Q1BreVRv?oc=5",
+   "ts": "Mon, 21 Dec 2026 10:11:00 GMT"
   },
   {
    "src": "gnews",
@@ -401,9 +401,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump administration hit with lawsuit over renaming Lake Ontario. Here’s what we know - CNN",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90VkdDMEJWclp2d0lGd2I4VFpRVDNSem9kRWVOZTc0TkNqVDFhc2lJaXkxRE9BLUFtd3VOS2xmNktYTjk0TXhQSV9SRG96Z2hCYkJoMlBqSzlxNDNHaWkwN3BUTzlRWUUxVWFyRXRMaTNfZFNTbng4?oc=5",
-   "ts": "Mon, 21 Dec 2026 08:00:20 GMT"
+   "title": "China signals extension of US trade war truce - Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWMzTTFjTFZqRkpUa3Zmc19wSkJqaEZYbWx2b0sxdlQzZTlZV3ExN3d2NG0wb3dlU21Zdi16bmtMRm90TFcwRERBQVNvNHNUSmt5V3YxcEZJNDlQTDdIY1cwT24xbWh6ejhZblRkUkVrU3JoTFUwdHc4UXVYWk9yb2dVaG8?oc=5",
+   "ts": "Thu, 17 Dec 2026 10:04:44 GMT"
   },
   {
    "src": "gnews",
@@ -422,6 +422,12 @@
    "title": "The US mid-term election and Trump's \"excess capacity\" tariff scam - Peterson Institute for International Economics",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0ZCdkJVNnc2SXY4Vm51bVNOYUs3dXVCV2c0Q3dOYmF6ZVExdFhtTDFNYk1XM0xvRklVUl90UlBwRmsxVEdMTFdUbjdpQTRpbFdQVHBHOVhSYWx6ay1LYmtCa2FVNXVkYl9fMUZJdGFsaEdTWE9QNHBaZ2JkVjdqdk0yek1EeWtYNlVvcm5FdFRzNFRBNXBWcUx0RWRnRFhuenJPVUhhYzlTSnNNcU1J?oc=5",
    "ts": "Fri, 18 Dec 2026 14:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump administration hit with lawsuit over renaming Lake Ontario. Here’s what we know - CNN",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90VkdDMEJWclp2d0lGd2I4VFpRVDNSem9kRWVOZTc0TkNqVDFhc2lJaXkxRE9BLUFtd3VOS2xmNktYTjk0TXhQSV9SRG96Z2hCYkJoMlBqSzlxNDNHaWkwN3BUTzlRWUUxVWFyRXRMaTNfZFNTbng4?oc=5",
+   "ts": "Mon, 21 Dec 2026 08:00:20 GMT"
   },
   {
    "src": "gnews",
@@ -452,12 +458,6 @@
    "title": "US-China Trade, Chip Controls, and Cross-Strait Security - Hudson Institute",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2pLVjJ6TFhId2hKQmlvUjBleGlqZGVqbjkydzlrSWZyV25ZUHRwVVBRd3ZIdXdGajhCMVBHbmgxc0c1bHk0R3YzajkteGlnQ3FBNWFlT01TV3dySU1NX3Z6UC1mM19Vc0hWVlRycy1mcXVZNUZSZ1BVRFpXbDdGajA1YUVyb1FrV3ZwTC0xN0QzbDREQXA2b3RHU3hzQQ?oc=5",
    "ts": "Tue, 15 Dec 2026 05:00:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Los Angeles container port set to break volume record after US-China trade truce - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZDhDNXN0bThNd0huYURmRXZJNS1BeXIxMUxoZHR5cFZuMWFLWjdkZlJYTFRPM2tNbWotcDRnbjBFVTJacGJhSy1XTklVYlR5ajdpVUg1eXZFYnlCSFVxNzVPQ1lUTnhlMTJ6VjlPSEpWQ1VzYk1QRnhnbDJoZ3ZxNURXSm1WaTNWRVhHRVVjWkpXdDdwMUdpVS1MQlZZdkRSSlNsV2VGNThrRmVSR1ZlOElsOTFLZlZjZ1dzVjI5d1RxX2IwaUZzeUN2Z1VYWk40eng1NQ?oc=5",
-   "ts": "Fri, 18 Dec 2026 19:11:30 GMT"
   }
  ]
 }

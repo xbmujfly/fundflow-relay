@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-21T23:30:21Z",
+ "ts": "2026-12-21T23:45:18Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -353,27 +353,21 @@
   },
   {
    "src": "gnews",
-   "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce. - MarketWatch",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMzdBbWV2MV9xV1pyeEFDRmlPV1pVRG5LWW1yWHU3VnVKZWdiNDdzMmR6Znp4VElHMUxLRnJYSUpNLTJxVm9nQTB6WDVrRjZTeDZWcm1sbXZJRG5VZzZzcmVCMmlhZ01NM0lvU25rR1BEa3dtdTY0dEQzRFduaWNfMnJqUllud19IYmlLQlRFZW1PMGlBdERwUUc4VGMyZGpwTUJEQTZNVC1DT2FoQW5YZEdVM1o1eVE0RlRibXpXMmJMYkJ3cVlyTzNUUGtIUGlyNjRXREktcndlNHdxeGUxYTBwZVF2Tk5k?oc=5",
-   "ts": "Mon, 21 Dec 2026 22:07:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill - NPR",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmJ4VzZpZTlQM1ItN0RjTWZaSW9BMDFVQWlrNVJiRVpVZTg2cVBiTUV1T0RpWWYzN2piLWdncEoxVVVuQ0dsTE5wLXg2TktWZmVZQmhfX0dpVGxwZ1F0WWRIVTVoYVdfcVgwMzUwN3NISXlNSEsxOFotUGxLX24yMU0tQi1LeVpBZmE4UGRaaw?oc=5",
    "ts": "Mon, 21 Dec 2026 22:29:58 GMT"
   },
   {
    "src": "gnews",
-   "title": "What job losses from free trade with China can teach us about preparing for AI - WBUR",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0RGpaWUphdlRBR2tSTWg2NWV6ZjJ4RjZuT21VbTNRSXRCS0xFTlBkdFFXQVhPWHFCVUt3M3ExazJPNjZsWjFOR2Z6VUJYTFFDYXoxQmprR0FTRDJUZTZOc2RkNmpvdnQ2SFlDdA?oc=5",
-   "ts": "Mon, 21 Dec 2026 17:01:19 GMT"
+   "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce. - MarketWatch",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMzdBbWV2MV9xV1pyeEFDRmlPV1pVRG5LWW1yWHU3VnVKZWdiNDdzMmR6Znp4VElHMUxLRnJYSUpNLTJxVm9nQTB6WDVrRjZTeDZWcm1sbXZJRG5VZzZzcmVCMmlhZ01NM0lvU25rR1BEa3dtdTY0dEQzRFduaWNfMnJqUllud19IYmlLQlRFZW1PMGlBdERwUUc4VGMyZGpwTUJEQTZNVC1DT2FoQW5YZEdVM1o1eVE0RlRibXpXMmJMYkJ3cVlyTzNUUGtIUGlyNjRXREktcndlNHdxeGUxYTBwZVF2Tk5k?oc=5",
+   "ts": "Mon, 21 Dec 2026 22:07:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "Why Trump’s Trade Shocks Will Ripple Long After He Leaves Office - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcGxlNzAyTnYyZlJsQTZhTmZnR1hpdWNRMEIwSnZxTFRWdUdMZ1NTZkJvbDF1a2Q1ekVXMzZ6WWRQQUpLRFNVNTdLLWFGUzJldFNRM0Ytd2g0RThCZXJaLUFMSkJUZm93Wlc3YXg0Q3lsNk5IUHI2ckxhZkRWdXo3ZjlWRVhlTThsd25XYmFVWWtlQUthbHpxOEpkNXFPendCRFdsM21xZzI?oc=5",
-   "ts": "Fri, 18 Dec 2026 19:02:00 GMT"
+   "title": "What job losses from free trade with China can teach us about preparing for AI - WBUR",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0RGpaWUphdlRBR2tSTWg2NWV6ZjJ4RjZuT21VbTNRSXRCS0xFTlBkdFFXQVhPWHFCVUt3M3ExazJPNjZsWjFOR2Z6VUJYTFFDYXoxQmprR0FTRDJUZTZOc2RkNmpvdnQ2SFlDdA?oc=5",
+   "ts": "Mon, 21 Dec 2026 17:01:19 GMT"
   },
   {
    "src": "gnews",
@@ -392,6 +386,12 @@
    "title": "China's vice premier says business ties with Japan need 'sound political foundation' - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZEZtS1lrTGpORHlQdlN5Z052b1BIang1Tm4zOUY5Z2RzSkxUZXo4eHg4aUY3bk43SW5temJwVVp2R1hlVTVLWnE2REU1ODRkQWVFZUMweUJqWjF4MWV3VXp2VXZKQW5vWDhHNXVKc3J2M2FjZ2VYZk91c29XR3plaFhqXzY0d2FHMUNDSDBkcDBVdS1WQmhSbHQwV1VpVEpGQTNSZlFJSmlDdXRhY1ZTZEhna0VwUGtORWc?oc=5",
    "ts": "Mon, 21 Dec 2026 12:52:52 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Why Trump’s Trade Shocks Will Ripple Long After He Leaves Office - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcGxlNzAyTnYyZlJsQTZhTmZnR1hpdWNRMEIwSnZxTFRWdUdMZ1NTZkJvbDF1a2Q1ekVXMzZ6WWRQQUpLRFNVNTdLLWFGUzJldFNRM0Ytd2g0RThCZXJaLUFMSkJUZm93Wlc3YXg0Q3lsNk5IUHI2ckxhZkRWdXo3ZjlWRVhlTThsd25XYmFVWWtlQUthbHpxOEpkNXFPendCRFdsM21xZzI?oc=5",
+   "ts": "Fri, 18 Dec 2026 19:02:00 GMT"
   },
   {
    "src": "gnews",
@@ -419,15 +419,21 @@
   },
   {
    "src": "gnews",
-   "title": "Europe got tough on China in 2026. But is it ready to pay the price? - Euronews.com",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUUxIZXhaWFFVaDdBUnVEQ2EtMllNWWx4UnRLLXlYZnpHT3d6STJKVTRDbjBWa2M4Yk9pZ0dHS3JpUUsxYVJCc0hmQWViYUFZN2RoNTdUaFlxTjloUXRPeU1fR3Nxd0dZcmxFOUM3dmlMNWpDQWlRNy1UV09VeTN4enV1V1ZjbEpuUUVMVGYwVFZBQ2JvbWp1dkhMaVpCcExsVExkXw?oc=5",
-   "ts": "Mon, 21 Dec 2026 06:06:47 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China vows measures against US laws to restrict AI chip exports - BBC",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Bel9pQm1wcDE5UzVkbTNOdjd3RlM3aENfc29HY0F6WWJEcDFVTUtlOFJiWWJNQWpXZjZXR0Y4WTFIX0ttcEFHbXowX0V1TGlPVllGTTNlbFdNcnc?oc=5",
    "ts": "Mon, 21 Dec 2026 15:54:41 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump threatens to pull US troops from South Korea over trade deficit - Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN2FnU2JNTEZGSFJWM2NTSGoxUlRsSHpMUGxsa2dPdFdwdENTV2VqZjNGclNHalFSWG44M3BnY05tRzJKMW1CU2ZkeElNLUlGTzYyQ0dZeUtJTHlKUFROa1Rzb09aYmF5ZUVsU3FwYlFRTFpqVl84LTh3QXJ6TFZ3aWthNkd6TXN2Q1BKYmdJdTY2ODlIdy14SERiQk9XeUIzNy10N1A2LUtsYk9YWFZNdtIBtgFBVV95cUxPM0RwOWxxTkVjYkJuTnYwYzZSQm9XU0JPakJjWGVRSEttUm1rQVVXQjlZaGZOTjl4T0tqSjBFNTJzQV9POUQwYm5TOXRzQ2gwZGFYa2oxVWJKUHhvQ3VhUWhpVFBaYjRNY2NZUXlXcV9WQklUZzdaLWlULTRtMFVZMmxtTWRPQXBwX3M0Smp4NS0yTlBkQ1gwMUJ6T0I0U2VCWUtRanJHR1JFcjBxS0ZVZEp0Qm9uQQ?oc=5",
+   "ts": "Sat, 19 Dec 2026 09:00:25 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Europe got tough on China in 2026. But is it ready to pay the price? - Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUUxIZXhaWFFVaDdBUnVEQ2EtMllNWWx4UnRLLXlYZnpHT3d6STJKVTRDbjBWa2M4Yk9pZ0dHS3JpUUsxYVJCc0hmQWViYUFZN2RoNTdUaFlxTjloUXRPeU1fR3Nxd0dZcmxFOUM3dmlMNWpDQWlRNy1UV09VeTN4enV1V1ZjbEpuUUVMVGYwVFZBQ2JvbWp1dkhMaVpCcExsVExkXw?oc=5",
+   "ts": "Mon, 21 Dec 2026 06:06:47 GMT"
   },
   {
    "src": "gnews",
@@ -443,21 +449,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump threatens to pull US troops from South Korea over trade deficit - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN2FnU2JNTEZGSFJWM2NTSGoxUlRsSHpMUGxsa2dPdFdwdENTV2VqZjNGclNHalFSWG44M3BnY05tRzJKMW1CU2ZkeElNLUlGTzYyQ0dZeUtJTHlKUFROa1Rzb09aYmF5ZUVsU3FwYlFRTFpqVl84LTh3QXJ6TFZ3aWthNkd6TXN2Q1BKYmdJdTY2ODlIdy14SERiQk9XeUIzNy10N1A2LUtsYk9YWFZNdtIBtgFBVV95cUxPM0RwOWxxTkVjYkJuTnYwYzZSQm9XU0JPakJjWGVRSEttUm1rQVVXQjlZaGZOTjl4T0tqSjBFNTJzQV9POUQwYm5TOXRzQ2gwZGFYa2oxVWJKUHhvQ3VhUWhpVFBaYjRNY2NZUXlXcV9WQklUZzdaLWlULTRtMFVZMmxtTWRPQXBwX3M0Smp4NS0yTlBkQ1gwMUJ6T0I0U2VCWUtRanJHR1JFcjBxS0ZVZEp0Qm9uQQ?oc=5",
-   "ts": "Sat, 19 Dec 2026 09:00:25 GMT"
+   "title": "Trump administration hit with lawsuit over renaming Lake Ontario | Here's what we know - ABC7 New York",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMU5HeFU3QXpJSFlhbkFsdzJIZ0c1alJjUEViZkdRX2NPWUMxN0NDYXp4Q1JiQ2h1SjRpTm9xWm9iV2kzNS04WFdpcS01ZmdqN1BVMjJ3UjhpaUdtU0UtVDQ5WGRlZHdrMUp4eHpxRFRla2s3X1Zhemo5am1FaXg2ZTVNN2psVlVyUnNjamY1TmZST2ZXSVpyUGVkRDl0UTZHelMtQ2xSdFc?oc=5",
+   "ts": "Mon, 21 Dec 2026 11:03:09 GMT"
   },
   {
    "src": "gnews",
    "title": "What Trump Should Do With His Final Two Years in Office - Council on Foreign Relations",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSVNtOEJtNFNRVVcwQW85d0JzU3NGY1ZRNHlabGJEeE1tdWlDWk5HLXVJOXNrTVRZdi1iVmMyUnNvZllURDFYdG03SVNVVGZoNzN0aFF1ejd1TW9jZU1HSncwNmJITzNOWVpHV1IxeFJ2cHBVRTg1Ymhwb3EtMmZLWkgtMVdmNDJBQzF3VA?oc=5",
    "ts": "Mon, 21 Dec 2026 12:41:23 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "How a new US bill aims to limit chip access for China's AI giants - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanIzWlFCdTZ1bE1DMmVWbkhhNjRxX0I4a3NfYWtRQWV5RVVhY1VNTTVpbzFtQlFMWjlzTjFIazVIanFlOWtaTHNMbnhWZFgtTGY4UzB6N0pkZHZkN1I4bzBmRk16cDVBU2NRWUt1M2pMVWtUdy1zN1RUbUE4Mjg3MXBDSGdoWk1ZRlJ6WEhqZXFUZ3NzMXFjX05TZWRHMWJWTDQyN2phSE9BNkdta1prY0I3LW1fTkU?oc=5",
-   "ts": "Mon, 21 Dec 2026 13:30:13 GMT"
   }
  ]
 }

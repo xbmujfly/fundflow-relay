@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-21T05:45:22Z",
+ "ts": "2026-12-21T06:00:36Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -371,6 +371,12 @@
   },
   {
    "src": "gnews",
+   "title": "China is winning from a green trade boom that Trump rejected - The Japan Times",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd3J6aGpWQ0cwTFlXaWpoTUFYcXd2ZzZBRmRHaWZmLXVnajBDaGRuNS1xaVFjc251QVU1WEhPVllVNG9Ib3o0aWZEX1g5R1BrOUp5cGpoQUhDb2sxazlvV3pIcVJiY1B0bkF5TzFWMEw4bFIwckxNQ3lnalExS2tRblQ4c2NoQ01qdHhabldqTQ?oc=5",
+   "ts": "Mon, 21 Dec 2026 00:50:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more - Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDBHR1Vja0EyWTFPSWR4ZGNhVTJYRm1hV2hPM2RHM3F4cnZqdEhpSlJmSnpNQmpFQ0pfeXVmVDZNLW5SRFV2RWhCbXhZTnJQRlg4WmpzRFFCdWFEaUdZM3VqR0ctVUpZQjJ5MEJnQzQ3dktnOHp4c0k2dDlwV2JjWWxjYWJTY0JxT3JaRW9KbTJqNW9oU0Z4SXMyQnBzR1NLOFlnRjg4TlZXVmFDdng3WXFRa0bSAboBQVVfeXFMT05YOGh2R2cwSGlZcG55bmxGblhPUUVxcjFscVFQQ3JPSnVWYTZWQ0R3VEdpa2ZuNkNKb0tHMzQ5cjRzWXY5X2tsemtIRncxYkVET2NsOVhtOXdxQ3ZmNW5ySjI4U3F5UG9WM21YUzNtZXhTbUo4el9RaGhLbWNLc2ZLa3lESW54SUtPTVNiZWlUQllGckp4cGlqRkxUM242YjFjOXc0bFV1NEdPRE96WFFDMThfd0I1dE1B?oc=5",
    "ts": "Sun, 20 Dec 2026 16:06:31 GMT"
@@ -392,12 +398,6 @@
    "title": "The US mid-term election and Trump's \"excess capacity\" tariff scam - Peterson Institute for International Economics",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0ZCdkJVNnc2SXY4Vm51bVNOYUs3dXVCV2c0Q3dOYmF6ZVExdFhtTDFNYk1XM0xvRklVUl90UlBwRmsxVEdMTFdUbjdpQTRpbFdQVHBHOVhSYWx6ay1LYmtCa2FVNXVkYl9fMUZJdGFsaEdTWE9QNHBaZ2JkVjdqdk0yek1EeWtYNlVvcm5FdFRzNFRBNXBWcUx0RWRnRFhuenJPVUhhYzlTSnNNcU1J?oc=5",
    "ts": "Fri, 18 Dec 2026 14:00:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China's Winning From a Green Trade Boom That Trump Rejected - Yahoo! Finance Canada",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNC1MZHptMGFBQmFmSlNCNnp3WElXdDlFOFFjQ0ZJREVCVllYeFEzbHdORVMzQTg2cEk3MmtlTWlyOFhOWTJXSGlyeVpFYmJkOW1jTXJiSlRhVkZmbzhwbGpCeXBOaGZ6eVZranJpeHktc1BZeHJRc3pEZnQxWkdHSlpmcTl2aE0?oc=5",
-   "ts": "Sun, 20 Dec 2026 23:00:13 GMT"
   },
   {
    "src": "gnews",
@@ -443,15 +443,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump presses trade, defense demands at summit talks with Lee - Korea JoongAng Daily",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdXRYZU9KTGFWMjd2bTB4UmduLXdlUlY0Wm5fTzk4eEZNbXFpZkJCUWp0WW00N2RvX2RxTFYtdVB0VXYxVEc3WjFuRDYyeVZpQWE2eU5zM3dkak1kSDBzOXhKWlF6VzNKMWtmNnBJU0k5V1lZdWQ1dG9iMFRFeE04ekx6bjl1YlJaS1RkQ3VtZ1V6RmVKcDQybHBjSnlSZWtEXzBETWZJX3ppT1FFbjJJ?oc=5",
-   "ts": "Sun, 20 Dec 2026 08:27:49 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Europe dreams of forcing China to compromise on trade - The Economist",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQXd2NVhHS1RuU2lKM0hvX3pMZWUxQ2lWWEF2ZzhxVi1PWEIxQUJGbTBSc0NwbzFocGVJQzFBMTFzNTVGZ2V2NS1GMmptWGpVdjNSMktZbF9OSWw4UkRBcDc5b3pzV0E2M1JqT1RrSlNNbHFEbktjUEFxdDY4QzBTbW1SYklmUU8xakM3eG5ScEQ1bTM1dHNRd1pRZkNzQQ?oc=5",
    "ts": "Thu, 17 Dec 2026 15:02:40 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump presses trade, defense demands at summit talks with Lee - Korea JoongAng Daily",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdXRYZU9KTGFWMjd2bTB4UmduLXdlUlY0Wm5fTzk4eEZNbXFpZkJCUWp0WW00N2RvX2RxTFYtdVB0VXYxVEc3WjFuRDYyeVZpQWE2eU5zM3dkak1kSDBzOXhKWlF6VzNKMWtmNnBJU0k5V1lZdWQ1dG9iMFRFeE04ekx6bjl1YlJaS1RkQ3VtZ1V6RmVKcDQybHBjSnlSZWtEXzBETWZJX3ppT1FFbjJJ?oc=5",
+   "ts": "Sun, 20 Dec 2026 08:27:49 GMT"
   },
   {
    "src": "gnews",

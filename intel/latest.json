@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T07:00:24Z",
+ "ts": "2026-12-22T07:15:18Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -370,6 +371,12 @@
   },
   {
    "src": "gnews",
+   "title": "US chip crackdown tests China trade truce ahead of Jan. 10 deadline - Nikkei Asia",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQmIzQWFiRnJZRlc0dEt3dkhJRTkydFJlajZ0ZXR5SUNaR1ItSmFqUHpBcjBqdThWeERobWw5RGhHTHBXNFNPVWZXaS1mVVhsNXF5THkwc2ZjSHdZeF9ZT3pUT2pRdXpRWThhT1pjNV9CWm8xeDZkSWFDbUtrOXdURGhhRXBXcDY2c3J2ZVJ3VEZlTzM4Y1dOeC1LclhVaEVqdEwzQklLQkEyajJPODBRQlVBdmw3dDF1UzdURHB2LUl0MG1WZUx4VTAyWUc1SGpRdXRFR0d2ajNFQQ?oc=5",
+   "ts": "Tue, 22 Dec 2026 07:06:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Japanese business delegation visits China in bid for better trade ties - South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcEIwT3pJTkh3VFhxMzJZMlR2TFdfVS01M18zQTNBdVNzNmVXTjhLdEpUNWs3Z19kaUhrRDNkSy1VVHBMTGpLVzdqZy1MZEFZUjR0Sk1mdmlCSGVFbnJ4WjQxZC12TmZrY1FtVEtSM1JlYUx2QnVIOHhfYTJRVGhzbmxHYnZHWi1CT010TXJWR1hXSTVGajEyNFVWWXlyS1FkZVZvWEtaNDB5TFAxem1VVFIxMk5McW5QSDBUUXd6bFBhZTJhMGZ1WmJtcWTSAcwBQVVfeXFMTk56MHpFSEFYYXUybEJCMzZVLXVoeGE4WlNGMFdHQkYxdFNWMm1OWDQxVV9GMkxlZ1dpaHhudUFmMFVTbXNqSm16RldVYW5UZ05EZjJKWnNrS3RjU3p0aXdYMkNtWFd0TFFjVkh0VTB5bU5RMlRZN1hUY1hYa0xMdE5DMXgtYWlHWnVGa3Bnd3cyMU40Tl9HU1paX24wZHhSZ0FTTUpMQTVDVF9uY1JLTERsMVV4NzFheFprNmF1QWF5MFQycHNQN0dXa2Z0?oc=5",
    "ts": "Tue, 22 Dec 2026 03:59:27 GMT"
@@ -397,6 +404,12 @@
    "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it? - The Guardian",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNVBZZTZGUW1aTE5NSXZkYjQ5SjZVZDZGRmNVTk9hLWlsMnhnNmdqdHlLVmh4a1ZKWVBYX3VsaWkwMk4yTlE3WTFDclF2S1RlVklsNWZWWHh4TUZ4YTVJTDd4NVgtdEpBMkdqTENRcDR6dVBtSkJEdFFneFpKUUNPSWxZbWt3Vjd6MWVqMUVvMVg5akFPMnp0RWctbmt6V3A1QVc2TXFrdw?oc=5",
    "ts": "Tue, 22 Dec 2026 04:08:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Clued-in | China's trade surplus is no free ride once the full bill is counted - People's Daily Online",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53XzVoVTdUWW5GX096NjBfZHZkREtERTlvNmJfb3BnVWZ4OUlFemFzZlRMR0FrbFpWRVBpSEQxdGFWSmluYUc1QjVhVmc4ejBTWWtJNVg0YzV3T29nTkljNVJkWQ?oc=5",
+   "ts": "Tue, 22 Dec 2026 05:29:00 GMT"
   },
   {
    "src": "gnews",
@@ -430,12 +443,6 @@
   },
   {
    "src": "gnews",
-   "title": "Trump threatens to pull US troops from South Korea over trade deficit - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN2FnU2JNTEZGSFJWM2NTSGoxUlRsSHpMUGxsa2dPdFdwdENTV2VqZjNGclNHalFSWG44M3BnY05tRzJKMW1CU2ZkeElNLUlGTzYyQ0dZeUtJTHlKUFROa1Rzb09aYmF5ZUVsU3FwYlFRTFpqVl84LTh3QXJ6TFZ3aWthNkd6TXN2Q1BKYmdJdTY2ODlIdy14SERiQk9XeUIzNy10N1A2LUtsYk9YWFZNdtIBtgFBVV95cUxPM0RwOWxxTkVjYkJuTnYwYzZSQm9XU0JPakJjWGVRSEttUm1rQVVXQjlZaGZOTjl4T0tqSjBFNTJzQV9POUQwYm5TOXRzQ2gwZGFYa2oxVWJKUHhvQ3VhUWhpVFBaYjRNY2NZUXlXcV9WQklUZzdaLWlULTRtMFVZMmxtTWRPQXBwX3M0Smp4NS0yTlBkQ1gwMUJ6T0I0U2VCWUtRanJHR1JFcjBxS0ZVZEp0Qm9uQQ?oc=5",
-   "ts": "Sat, 19 Dec 2026 09:00:25 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "India Finds Trade Allies in West to Counter China’s Dominance - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ1Y4X19PZnBTaUwyZ2IyaXhCYmM5ekxaWXpBaVZvSzk3cGlPeGduYWRpalRsNzU5cVRvc21ZR3BleUVaYVhwUG92UTEzOFJlNTVQVWdHSUlwUzZzX19TbDlBYXgtdU9lcGN3SVY1V081YmtuTWdnbzRybk51M3NwR2o0VFl6MGRiSDBIbmJqTzVlaG1aVGZlRXRBbF9LdUdnOTZ3UG1ad2R3YmFDOURtZVJn?oc=5",
    "ts": "Tue, 22 Dec 2026 05:11:00 GMT"
@@ -448,135 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "Morning Bid: Congress turns up the heat on the AI trade - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBENTFYYkV5cm1zRDktZ2tZOTB0aFFCWThEcTlBQk10ZWdJYVdyaW1CUWFwRW1HU1JGMjdLUHE4M29USEdYeF9Hbk13T3NldE9nd09nVVFYVnJzWFhMNVZ5cWpNSmxxV3JTSzhaUEVIeUVwQXVGSmVjaFlmSDNPdTg?oc=5",
-   "ts": "Tue, 22 Dec 2026 05:34:49 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "EU Needs Targeted Approach on China Trade Curbs, Bundesbank Says - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRHdJRDg0V0lqSkpONXFIUXMyY0MtRWVXdVBxenpKZU5fZGttOGM5WkYtR0dyWkttM1NYVC1ZZjdadGtlSk9ZMmhnWEVnd3dJMkJWWlpNVExoNlRUOTdvMmN5RjEtTHFuZEM5UjhtUzdFTlFveVE3dWhSMlAwUWhSdmM1OHZGaUQ5V0FjR01QX0RmUmk1RzZocmlfcVJLZ3VRMWxjYkVZbV9ZMnZmS0JPV00xVl8?oc=5",
    "ts": "Mon, 21 Dec 2026 11:00:00 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "Добычу газа на Чукотке рассчитывают продлить до 2039 года за счёт модернизации",
-   "url": "https://www.eastrussia.ru/news/dobychu-gaza-na-chukotke-rasschityvayut-prodlit-do-2039-goda-za-schyet-modernizatsii/",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Arab News | Red Cross says it will meet with White House following report its headquarters will be sold",
-   "url": "https://www.arabnews.com/world/red-cross-says-it-will-meet-with-white-house-following-report-its-headquarters-will-be-sold-3017357",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ИИ в госуправлении Китая : в ДВФУ изучили опыт пяти городов",
-   "url": "https://www.eastrussia.ru/news/ii-v-gosupravlenii-kitaya-v-dvfu-izuchili-opyt-pyati-gorodov/",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Kim Jong Un calls for more nuclear forces in 2027",
-   "url": "https://www.wmtw.com/article/kim-jong-un-nuclear-forces-2027-north-korea/74765213",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Hàn Quốc khẳng định thặng dư thương mại với Mỹ tăng chủ yếu do chíp bán dẫn",
-   "url": "https://world.kbs.co.kr/service/news_view.htm?lang=v&Seq_Code=73043",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "UK faces growing calls to tax AI before profits shift from workers to bots",
-   "url": "https://www.business-standard.com/world-news/uk-faces-growing-calls-to-tax-ai-before-profits-shift-from-workers-to-bots-126122200200_1.html",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "פגישת איזנקוט וטראמפ : כל מה שעל הפרק לפני ההמראה",
-   "url": "https://www.srugim.co.il/101019550-%D7%A8%D7%92%D7%A2-%D7%9C%D7%A4%D7%A0%D7%99-%D7%94%D7%94%D7%9E%D7%A8%D7%90%D7%94-%D7%94%D7%9E%D7%A1%D7%A8-%D7%A9%D7%9C-%D7%90%D7%99%D7%96%D7%A0%D7%A7%D7%95%D7%98",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "הפקודה שנתן נתניהו בדרכו החוצה מלמדת כמה הוא מסוכן לביטחון ישראל",
-   "url": "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/.highlight/000001a2-9a5a-d738-adb7-fe7a48520000",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Dems allege conservative Supreme Court candidate campaign violates federal law",
-   "url": "https://wupy101.com/news/2026/12/21/dems-allege-conservative-supreme-court-candidates-campaign-violates-federal-law",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "국회도서관 , 2026년도 올해의 책 10권 발표 … 선정 자료 108책을 기초 후보 목록으로 삼아",
-   "url": "https://womannews.net/detail.php?number=461843&thread=22r03r01",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump encourages parents to sign up their kids for Trump Accounts – NBC Connecticut",
-   "url": "https://www.nbcconnecticut.com/news/politics/president-trump/donald-trump-boosts-child-investment-accounts/3807763/",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Noel chegou mais cedo na Praça dos Três Poderes , menos para Bolsonaro",
-   "url": "https://www.em.com.br/colunistas/luiz-carlos-azedo/2026/12/7558103-noel-chegou-mais-cedo-na-praca-dos-tres-poderes-menos-para-bolsonaro.html",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Mexican Peso Firms Back Below 20 per Dollar",
-   "url": "https://www.riotimesonline.com/mexican-peso-firms-below-20-per-dollar-banxico-fix-december-2026/",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump administration touts surge of investment in Trump accounts",
-   "url": "https://www.kpax.com/life/money/trump-administration-touts-surge-of-investment-in-trump-accounts",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ΗΠΑ : Κυρώσεις στην κεντρική Αμερική με στόχο την κινεζική επιρροή",
-   "url": "https://www.kathimerini.gr/economy/international/564669664/ipa-kyroseis-stin-kentriki-ameriki-me-stocho-tin-kineziki-epirroi/",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "דיווח : המדען האיראני שחוסל הוביל את פרויקט הנשק הכימי",
-   "url": "https://www.srugim.co.il/101019552-%D7%93%D7%99%D7%95%D7%95%D7%97-%D7%94%D7%9E%D7%93%D7%A2%D7%9F-%D7%94%D7%90%D7%99%D7%A8%D7%90%D7%A0%D7%99-%D7%A9%D7%97%D7%95%D7%A1%D7%9C-%D7%94%D7%95%D7%91%D7%99%D7%9C-%D7%90%D7%AA",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Carburants dans le Val - dOise : où faire le plein dessence ou de gazole au meilleur prix ce mardi 22 décembre ? ",
-   "url": "https://www.leparisien.fr/economie/consommation/carburants-dans-le-val-doise-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-mardi-22-decembre-22-12-2026-7KJFCTDX6RB4TMER3NFOAQJQEU.php",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US Congress passes Bill to tighten chip exports in wake of Nvidia scandal",
-   "url": "https://www.business-standard.com/world-news/us-congress-passes-bill-to-tighten-chip-exports-in-wake-of-nvidia-scandal-126122200199_1.html",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Bitcoin Is About to Break One of Its Oldest Market Patterns",
-   "url": "https://bravenewcoin.com/insights/bitcoin-is-about-to-break-one-of-its-oldest-market-patterns",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Yön uutiskooste | Amirkhanin seksuaalirikosoikeudenkäynnissä kuullaan loppulausunnot",
-   "url": "https://www.karjalainen.fi/uutissuomalainen/10063878",
-   "ts": "20261222T063000Z"
   }
  ]
 }

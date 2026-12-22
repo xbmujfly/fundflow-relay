@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T04:30:19Z",
+ "ts": "2026-12-22T04:45:19Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -353,21 +352,33 @@
   },
   {
    "src": "gnews",
+   "title": "Trump Ties US Troops in Korea to Trade Gap as Lee Visits Mar-a-Lago - The Diplomat – Asia-Pacific Current Affairs Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbVNPUFI4X2l2MFRyRFdlWTZJMFRrN24xdkdkTDZENHdEcFhJaldaaE84M2RzMFR1bnNtYWpvN2JFOFI0cVFoN2lfUF9TbVdnSDlORDZ2MUVNeVI4cFBKT09zX2ZSTTdHclgtVFFRQXR3c3NyTFBvUHdfekRxQ1NUaHhBbnNSNlBheEY2YjJGR0U1T2x5elBZSXlFT1BZUmhyQXc?oc=5",
+   "ts": "Tue, 22 Dec 2026 04:33:43 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China accuses US of 'abusing export controls' in response to new chip restrictions - Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWVBZVXo0b1MtYlh1QjhTZEk0MC1NbjE3amNGMENqamE1SWFLblRwb3NZMFhrVHMyMDhycjh4SHZnUW1URHpmUThpaUIxZTMydDV3cmhoRVVyN1NER0lnVHdoVXhocmliX1J2amtIR3ZjcFdGTHV4eUNOSmVuUi1Scll3ckZWSTdSY05GVHJSRFNWck1qODZJRHRyN3RCQkVWeE1XQVZEVlRfUldpVVFGbk8xNVNSZEwyVWM0Yk9LUS11dGM5OGh2dVYwRDR3RHpsejJZ?oc=5",
    "ts": "Mon, 21 Dec 2026 22:01:46 GMT"
   },
   {
    "src": "gnews",
-   "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill - NPR",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmJ4VzZpZTlQM1ItN0RjTWZaSW9BMDFVQWlrNVJiRVpVZTg2cVBiTUV1T0RpWWYzN2piLWdncEoxVVVuQ0dsTE5wLXg2TktWZmVZQmhfX0dpVGxwZ1F0WWRIVTVoYVdfcVgwMzUwN3NISXlNSEsxOFotUGxLX24yMU0tQi1LeVpBZmE4UGRaaw?oc=5",
-   "ts": "Mon, 21 Dec 2026 22:29:58 GMT"
+   "title": "Japanese business delegation visits China in bid for improved trade ties - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcEIwT3pJTkh3VFhxMzJZMlR2TFdfVS01M18zQTNBdVNzNmVXTjhLdEpUNWs3Z19kaUhrRDNkSy1VVHBMTGpLVzdqZy1MZEFZUjR0Sk1mdmlCSGVFbnJ4WjQxZC12TmZrY1FtVEtSM1JlYUx2QnVIOHhfYTJRVGhzbmxHYnZHWi1CT010TXJWR1hXSTVGajEyNFVWWXlyS1FkZVZvWEtaNDB5TFAxem1VVFIxMk5McW5QSDBUUXd6bFBhZTJhMGZ1WmJtcWTSAcwBQVVfeXFMTk56MHpFSEFYYXUybEJCMzZVLXVoeGE4WlNGMFdHQkYxdFNWMm1OWDQxVV9GMkxlZ1dpaHhudUFmMFVTbXNqSm16RldVYW5UZ05EZjJKWnNrS3RjU3p0aXdYMkNtWFd0TFFjVkh0VTB5bU5RMlRZN1hUY1hYa0xMdE5DMXgtYWlHWnVGa3Bnd3cyMU40Tl9HU1paX24wZHhSZ0FTTUpMQTVDVF9uY1JLTERsMVV4NzFheFprNmF1QWF5MFQycHNQN0dXa2Z0?oc=5",
+   "ts": "Tue, 22 Dec 2026 03:59:27 GMT"
   },
   {
    "src": "gnews",
    "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it? - The Guardian",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNVBZZTZGUW1aTE5NSXZkYjQ5SjZVZDZGRmNVTk9hLWlsMnhnNmdqdHlLVmh4a1ZKWVBYX3VsaWkwMk4yTlE3WTFDclF2S1RlVklsNWZWWHh4TUZ4YTVJTDd4NVgtdEpBMkdqTENRcDR6dVBtSkJEdFFneFpKUUNPSWxZbWt3Vjd6MWVqMUVvMVg5akFPMnp0RWctbmt6V3A1QVc2TXFrdw?oc=5",
    "ts": "Tue, 22 Dec 2026 04:08:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill - NPR",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmJ4VzZpZTlQM1ItN0RjTWZaSW9BMDFVQWlrNVJiRVpVZTg2cVBiTUV1T0RpWWYzN2piLWdncEoxVVVuQ0dsTE5wLXg2TktWZmVZQmhfX0dpVGxwZ1F0WWRIVTVoYVdfcVgwMzUwN3NISXlNSEsxOFotUGxLX24yMU0tQi1LeVpBZmE4UGRaaw?oc=5",
+   "ts": "Mon, 21 Dec 2026 22:29:58 GMT"
   },
   {
    "src": "gnews",
@@ -383,15 +394,15 @@
   },
   {
    "src": "gnews",
-   "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce. - MarketWatch",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMzdBbWV2MV9xV1pyeEFDRmlPV1pVRG5LWW1yWHU3VnVKZWdiNDdzMmR6Znp4VElHMUxLRnJYSUpNLTJxVm9nQTB6WDVrRjZTeDZWcm1sbXZJRG5VZzZzcmVCMmlhZ01NM0lvU25rR1BEa3dtdTY0dEQzRFduaWNfMnJqUllud19IYmlLQlRFZW1PMGlBdERwUUc4VGMyZGpwTUJEQTZNVC1DT2FoQW5YZEdVM1o1eVE0RlRibXpXMmJMYkJ3cVlyTzNUUGtIUGlyNjRXREktcndlNHdxeGUxYTBwZVF2Tk5k?oc=5",
-   "ts": "Mon, 21 Dec 2026 22:07:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Why Trump’s Trade Shocks Will Ripple Long After He Leaves Office - WSJ",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcGxlNzAyTnYyZlJsQTZhTmZnR1hpdWNRMEIwSnZxTFRWdUdMZ1NTZkJvbDF1a2Q1ekVXMzZ6WWRQQUpLRFNVNTdLLWFGUzJldFNRM0Ytd2g0RThCZXJaLUFMSkJUZm93Wlc3YXg0Q3lsNk5IUHI2ckxhZkRWdXo3ZjlWRVhlTThsd25XYmFVWWtlQUthbHpxOEpkNXFPendCRFdsM21xZzI?oc=5",
    "ts": "Fri, 18 Dec 2026 19:02:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce. - MarketWatch",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMzdBbWV2MV9xV1pyeEFDRmlPV1pVRG5LWW1yWHU3VnVKZWdiNDdzMmR6Znp4VElHMUxLRnJYSUpNLTJxVm9nQTB6WDVrRjZTeDZWcm1sbXZJRG5VZzZzcmVCMmlhZ01NM0lvU25rR1BEa3dtdTY0dEQzRFduaWNfMnJqUllud19IYmlLQlRFZW1PMGlBdERwUUc4VGMyZGpwTUJEQTZNVC1DT2FoQW5YZEdVM1o1eVE0RlRibXpXMmJMYkJ3cVlyTzNUUGtIUGlyNjRXREktcndlNHdxeGUxYTBwZVF2Tk5k?oc=5",
+   "ts": "Mon, 21 Dec 2026 22:07:00 GMT"
   },
   {
    "src": "gnews",
@@ -431,18 +442,6 @@
   },
   {
    "src": "gnews",
-   "title": "Indonesia Can Remain Competitive Under 18% US Tariff: Trade Minister - Jakarta Globe",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOC12UUlHUWV5S1I5d1NSWVY2RE5SU2x5Mmd0czl2RjZxdmNjV1hGUmtTcDBnSWZnanhTYXNEeWJOQThjcC1YVlh5N0pnTFRPdzlOUWZqSmZYNGpVLUVKM2JqQlFyVTFIV3hVVHl1YnZkRnEtX3lYSDVkMnFwekRBQTg2eEgxUDJMVS11NC12WW8ySnZ6aHR0bm9iS1I4SG02?oc=5",
-   "ts": "Mon, 21 Dec 2026 15:55:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China vows measures against US laws to restrict AI chip exports - BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Bel9pQm1wcDE5UzVkbTNOdjd3RlM3aENfc29HY0F6WWJEcDFVTUtlOFJiWWJNQWpXZjZXR0Y4WTFIX0ttcEFHbXowX0V1TGlPVllGTTNlbFdNcnc?oc=5",
-   "ts": "Mon, 21 Dec 2026 15:54:41 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China Tells Japan Trade Ties Require Better Political Foundation - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN1hFeHpMdkloamNXaUI0V2NRSkFjaC02UDREbVRGNzRtS0pFRWxhczBla05vV0JfMHRkQVZ6WndUZDI0UHRXTGJjU1pSaE9RNjVjNmphN2lIZGFTeWRTd2Q2eVZfOVlGaWdXXzI2cHBuaXRLMTRwUF9WS3poOFVpQ0l0bWc1bnMxcEVYRHlieVJrb0FnUEZyOGVTblhyc09BQXNxTVpwUWRzd05lbVM2ekNYZ3U2UQ?oc=5",
    "ts": "Tue, 22 Dec 2026 03:05:00 GMT"
@@ -458,6 +457,126 @@
    "title": "India Finds Trade Allies in West to Counter China’s Dominance - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ1Y4X19PZnBTaUwyZ2IyaXhCYmM5ekxaWXpBaVZvSzk3cGlPeGduYWRpalRsNzU5cVRvc21ZR3BleUVaYVhwUG92UTEzOFJlNTVQVWdHSUlwUzZzX19TbDlBYXgtdU9lcGN3SVY1V081YmtuTWdnbzRybk51M3NwR2o0VFl6MGRiSDBIbmJqTzVlaG1aVGZlRXRBbF9LdUdnOTZ3UG1ad2R3YmFDOURtZVJn?oc=5",
    "ts": "Tue, 22 Dec 2026 02:30:00 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump plan to deport Somali refugees draws ire from refugee groups and community advocates",
+   "url": "https://www.clickorlando.com/news/national/2026/12/22/trump-plan-to-deport-somali-refugees-draws-ire-from-refugee-groups-and-community-advocates/",
+   "ts": "20261222T040000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Talarico tall tale about Christmas * WorldNetDaily * by Jerry Newcombe",
+   "url": "https://www.wnd.com/2026/12/talaricos-tall-tale-about-christmas/",
+   "ts": "20261222T040000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Tarifa de energia por horário será implantada a partir de 2028",
+   "url": "https://www.diariodigital.com.br/economia/tarifa-de-energia-por-horario-sera-implantada-a-partir-de-2028",
+   "ts": "20261222T040000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "封关周年余温未了 海南自贸局部回暖 融资客近期布局这些股 ( 名单 ) _ 东方财富网",
+   "url": "https://finance.eastmoney.com/a/202612223961146232.html",
+   "ts": "20261222T040000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Kim Jong Un calls for more nuclear forces in 2027",
+   "url": "https://www.mynbc5.com/article/kim-jong-un-nuclear-forces-2027-north-korea/74765213",
+   "ts": "20261222T040000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Fuerza Suma advierte que el acuerdo con Estados Unidos pone en riesgo la soberanía argentina y exige al Senado que lo rechace",
+   "url": "https://www.parlamentario.com/2026/12/21/fuerza-suma-advierte-que-el-acuerdo-con-estados-unidos-pone-en-riesgo-la-soberania-argentina-y-exige-al-senado-que-lo-rechace/",
+   "ts": "20261222T040000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "马斯克兑现  送股  承诺 920万美国儿童已收到SpaceX股票 _ 新浪科技 _ 新浪网",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-22/doc-inkeypiy2647621.shtml",
+   "ts": "20261222T040000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "일본 주일미군 분담금 , 바이든 때 끝낸 한국의 2배 … 1조엔대 후반  조율",
+   "url": "https://www.hani.co.kr/arti/international/international_general/1293107.html",
+   "ts": "20261222T040000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  마러라고 참사  국힘 비난에 이 대통령  국민 위한 일 뭔지 고심해 달라  ",
+   "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296394&PAGE_CD=N0002&CMPT_CD=M0112",
+   "ts": "20261222T040000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "米関税訴訟 、 プレステ購入者敗訴 還付金支払いの訴え退ける｜全国のニュース｜Web東奥",
+   "url": "https://www.toonippo.co.jp/articles/-/2429677",
+   "ts": "20261222T040000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump administration touts surge of investment in Trump accounts",
+   "url": "https://www.krtv.com/life/money/trump-administration-touts-surge-of-investment-in-trump-accounts",
+   "ts": "20261222T040000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Congress approves short - term extension of key spy authority",
+   "url": "https://www.news9.com/national-politics-oklahoma/congress-approves-short-term-extension-of-key-spy-authority",
+   "ts": "20261222T040000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "陶短房 ： 美國會通過中國汽車限制法案的背後",
+   "url": "https://www.hkcna.hk/hk/content/s6b28edefe4b08868105db040.html",
+   "ts": "20261222T040000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Delek , PBF refineries get $26 million in US Defense Production Act funds to expand fuel output",
+   "url": "https://whbl.com/2026/12/21/delek-pbf-refineries-get-26-million-in-us-defense-production-act-funds-to-expand-fuel-output/",
+   "ts": "20261222T040000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "U . S . Senate losing OBGYN from Kansas but gaining one from Minnesota",
+   "url": "https://jcpost.com/posts/fbc20769-0d49-4e40-ab98-8b3e921cea6c",
+   "ts": "20261222T040000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal – Ghanamma . com",
+   "url": "https://www.ghanamma.com/2026/12/22/us-congress-passes-ai-chip-export-restrictions-in-wake-of-nvidia-scandal-21/",
+   "ts": "20261222T040000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Europa propõe reintegrar Venezuela em sistema de preferências e reduzir tarifas",
+   "url": "https://sapo.pt/artigo/europa-propoe-reintegrar-venezuela-em-sistema-de-preferencias-e-reduzir-tarifas-6b29e9f9531a9fa317fc9362",
+   "ts": "20261222T040000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "创业板指下跌1 . 88 % 休闲食品领涨 海南板块走强 _ 东方财富网",
+   "url": "https://finance.eastmoney.com/a/202612223961146158.html",
+   "ts": "20261222T040000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  총기 제조사처럼 책임 없다 … 엔비디아 , 대중 반도체 밀수출 방관 의혹",
+   "url": "https://www.hani.co.kr/arti/international/international_general/1293109.html",
+   "ts": "20261222T040000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Colombia logra arancel cero para 16 productos con El Salvador – EntornoInteligente . com",
+   "url": "https://www.entornointeligente.com/colombia-logra-arancel-cero-para-16-productos-con-el-salvador/",
+   "ts": "20261222T040000Z"
   }
  ]
 }

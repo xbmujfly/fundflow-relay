@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T01:30:23Z",
+ "ts": "2026-12-22T01:45:21Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -163,61 +162,61 @@
    "src": "ustr",
    "title": "Weekly Trade Focus: APEC",
    "url": "https://ustr.gov/about-us/policy-offices/press-office/blog/weekly-trade-focus-apec",
-   "ts": ""
+   "ts": "Mon, 20 Jul 2009 18:28:39 +0000"
   },
   {
    "src": "ustr",
    "title": "U.S.-Colombia Trade Deal Draws Praise from American Farmers, Producers, and Manufacturers",
    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/us-colombia-trade-deal-draws-praise-american-farmers-producers-and-manufacturers",
-   "ts": ""
+   "ts": "Mon, 21 Dec 2026 20:26:30 +0000"
   },
   {
    "src": "ustr",
    "title": "President Trump Delivers Lasting Wins for American Farmers, Workers, and Businesses at the G20 Leaders’ Summit",
    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/president-trump-delivers-lasting-wins-american-farmers-workers-and-businesses-g20-leaders-summit",
-   "ts": ""
+   "ts": "Thu, 17 Dec 2026 00:11:44 +0000"
   },
   {
    "src": "ustr",
    "title": "Ambassador Greer Issues a Statement on Framework for Agreement on Reciprocal Trade with Colombia",
    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-framework-agreement-reciprocal-trade-colombia",
-   "ts": ""
+   "ts": "Wed, 16 Dec 2026 22:02:05 +0000"
   },
   {
    "src": "ustr",
    "title": "Fact Sheet: The United States and Colombia Reach a Framework for an Agreement on Reciprocal Trade",
    "url": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/december/fact-sheet-united-states-and-colombia-reach-framework-agreement-reciprocal-trade",
-   "ts": ""
+   "ts": "Wed, 16 Dec 2026 21:32:36 +0000"
   },
   {
    "src": "ustr",
    "title": "The United States Calls for a More Member-Driven World Trade Organization to Achieve Meaningful Reform and Secure Lasting Benefits for American Workers",
    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-calls-more-member-driven-world-trade-organization-achieve-meaningful-reform-and-secure",
-   "ts": ""
+   "ts": "Wed, 16 Dec 2026 15:51:38 +0000"
   },
   {
    "src": "ustr",
    "title": "Ambassador Greer Issues Statement on the U.S.-India Bilateral Trade Agreement",
    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement",
-   "ts": ""
+   "ts": "Mon, 14 Dec 2026 22:53:34 +0000"
   },
   {
    "src": "ustr",
    "title": "The United States Leads Group of Trading Partners in Calling for Greater Transparency at the World Trade Organization",
    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-leads-group-trading-partners-calling-greater-transparency-world-trade-organization",
-   "ts": ""
+   "ts": "Mon, 14 Dec 2026 16:47:23 +0000"
   },
   {
    "src": "ustr",
    "title": "USTR Makes Determinations in Section 301 Investigation of Mexico Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and",
-   "ts": ""
+   "ts": "Sat, 12 Dec 2026 04:56:30 +0000"
   },
   {
    "src": "ustr",
    "title": "Op-Ed by Ambassador Jamieson Greer: Why Trump’s targeted tariffs are needed",
    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/op-ed-ambassador-jamieson-greer-why-trumps-targeted-tariffs-are-needed",
-   "ts": ""
+   "ts": "Fri, 11 Dec 2026 13:41:02 +0000"
   },
   {
    "src": "fed",
@@ -413,15 +412,15 @@
   },
   {
    "src": "gnews",
-   "title": "Labor outsourcing schemes again drive North Korea-China trade in November - NK News",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcWpMbWlBS0gzRmM4N3V5MDlrNC0xcHNSU2R4X3Vxd2hvYjh6ZXpHaXhwOF9SQkZzME9NNWhWemVvZFI4SnhLcmlDOTI2ZWF1ZENQVnlHWThtdHFYd2JudDJLRXVtUVRYaGp4Y2xROUx5QlJXTjQzeTBlb1ZKR29adWJFQ0cwTWRRdGp4aUd4VjV2V0I0NnllbnVwMW03cVJ5Mms0?oc=5",
-   "ts": "Mon, 21 Dec 2026 04:10:24 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump threatens to pull US troops from South Korea over trade deficit - Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN2FnU2JNTEZGSFJWM2NTSGoxUlRsSHpMUGxsa2dPdFdwdENTV2VqZjNGclNHalFSWG44M3BnY05tRzJKMW1CU2ZkeElNLUlGTzYyQ0dZeUtJTHlKUFROa1Rzb09aYmF5ZUVsU3FwYlFRTFpqVl84LTh3QXJ6TFZ3aWthNkd6TXN2Q1BKYmdJdTY2ODlIdy14SERiQk9XeUIzNy10N1A2LUtsYk9YWFZNdtIBtgFBVV95cUxPM0RwOWxxTkVjYkJuTnYwYzZSQm9XU0JPakJjWGVRSEttUm1rQVVXQjlZaGZOTjl4T0tqSjBFNTJzQV9POUQwYm5TOXRzQ2gwZGFYa2oxVWJKUHhvQ3VhUWhpVFBaYjRNY2NZUXlXcV9WQklUZzdaLWlULTRtMFVZMmxtTWRPQXBwX3M0Smp4NS0yTlBkQ1gwMUJ6T0I0U2VCWUtRanJHR1JFcjBxS0ZVZEp0Qm9uQQ?oc=5",
    "ts": "Sat, 19 Dec 2026 09:00:25 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Labor outsourcing schemes again drive North Korea-China trade in November - NK News",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcWpMbWlBS0gzRmM4N3V5MDlrNC0xcHNSU2R4X3Vxd2hvYjh6ZXpHaXhwOF9SQkZzME9NNWhWemVvZFI4SnhLcmlDOTI2ZWF1ZENQVnlHWThtdHFYd2JudDJLRXVtUVRYaGp4Y2xROUx5QlJXTjQzeTBlb1ZKR29adWJFQ0cwTWRRdGp4aUd4VjV2V0I0NnllbnVwMW03cVJ5Mms0?oc=5",
+   "ts": "Mon, 21 Dec 2026 04:10:24 GMT"
   },
   {
    "src": "gnews",
@@ -458,6 +457,126 @@
    "title": "Why Trump’s Trade Shocks Will Ripple Long After He Leaves Office - WSJ",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcGxlNzAyTnYyZlJsQTZhTmZnR1hpdWNRMEIwSnZxTFRWdUdMZ1NTZkJvbDF1a2Q1ekVXMzZ6WWRQQUpLRFNVNTdLLWFGUzJldFNRM0Ytd2g0RThCZXJaLUFMSkJUZm93Wlc3YXg0Q3lsNk5IUHI2ckxhZkRWdXo3ZjlWRVhlTThsd25XYmFVWWtlQUthbHpxOEpkNXFPendCRFdsM21xZzI?oc=5",
    "ts": "Fri, 18 Dec 2026 19:02:00 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Ex - Olympian takes 1st step toward suing government for charging him with Reflecting Pool damage – WTOP News",
+   "url": "https://wtop.com/us-politics/2026/12/ex-olympian-takes-1st-step-toward-suing-government-for-charging-him-with-reflecting-pool-damage/",
+   "ts": "20261222T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "The lawsuits are starting . When could we see more Epstein files ? ",
+   "url": "https://www.wyomingpublicmedia.org/2026-12-21/the-lawsuits-are-starting-when-could-we-see-more-epstein-files",
+   "ts": "20261222T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Điều chỉnh khung thuế xuất khẩu đối với 6 nhóm hàng",
+   "url": "https://daidoanket.vn/dieu-chinh-khung-thue-xuat-khau-doi-voi-6-nhom-hang.html",
+   "ts": "20261222T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump celebrates exit of GOP impeachment backers as party falls into minority",
+   "url": "https://wchstv.com/news/nation-world/trump-celebrates-exit-of-gops-impeachment-backers-as-party-falls-into-minority-republican-congress-democrats-elections-rrt",
+   "ts": "20261222T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "China Ships 505 Kilograms of Gallium to a U . S . Market That Needs 20 Tons",
+   "url": "https://oilprice.com/Metals/Commodities/China-Ships-505-Kilograms-of-Gallium-to-a-US-Market-That-Needs-20-Tons.html",
+   "ts": "20261222T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Asian Tiger fragile growth spike - The HinduBusinessLine",
+   "url": "https://www.thehindubusinessline.com/opinion/asian-tigers-fragile-growth-spike/article71842148.ece",
+   "ts": "20261222T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US plans to send more military personnel to Guantanamo Bay as questions swirl about Cuba",
+   "url": "https://www.mesabitribune.com/ap/washington/us-plans-to-send-more-military-personnel-to-guantanamo-bay-as-questions-swirl-about-cuba/article_f82595be-9d50-5f2b-aa5f-ff55fd3ec7bd.html",
+   "ts": "20261222T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Yhdysvalloissa pttäjt hyväksyivät siruteknologian vientirajoituksien tiukentamisen – EU arvostelee",
+   "url": "https://www.kymensanomat.fi/uutissuomalainen/10063852",
+   "ts": "20261222T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Plantation stocks could rise on higher palm oil prices",
+   "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/plantation-stocks-could-rise-higher-palm-oil-prices-2027-regulatory-risks-loom",
+   "ts": "20261222T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Congress Passes AI Chip Export Restrictions | NewsTalk 600 KCOL",
+   "url": "https://600kcol.iheart.com/content/2026-12-21-congress-passes-ai-chip-export-restrictions/",
+   "ts": "20261222T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Farmers pleased to see Farm Bill on president desk for first time in eight years",
+   "url": "https://www.sdpb.org/politics/2026-12-21/farmers-pleased-to-see-farm-bill-on-presidents-desk-for-first-time-in-eight-years",
+   "ts": "20261222T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Iran claims missile and drone attack on US base in Kuwait as sirens sound",
+   "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
+   "ts": "20261222T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump Administration Unveils Online Name - Change Tool",
+   "url": "https://kfiam640.iheart.com/content/2026-12-21-trump-administration-unveils-online-name-change-tool/",
+   "ts": "20261222T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump impone arancel del 100 % a la antracita , con un límite del 15 % para Corea del Sur",
+   "url": "https://world.kbs.co.kr/service/news_view.htm?lang=s&Seq_Code=100603",
+   "ts": "20261222T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "New pop - up immigration courts cause fear and concern among immigrants and advocates",
+   "url": "https://www.tpr.org/border-immigration/2026-12-21/new-pop-up-immigration-courts-cause-fear-and-concern-among-immigrants-and-advocates",
+   "ts": "20261222T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Boebert Resigns From Congress Immediately | Newsradio WOOD 1300 and 106 . 9 FM",
+   "url": "https://woodradio.iheart.com/content/2026-12-21-boebert-resigns-from-congress-immediately/",
+   "ts": "20261222T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "2026 : The images that stayed with us",
+   "url": "https://www.wyomingpublicmedia.org/2026-12-21/2026-the-images-that-stayed-with-us",
+   "ts": "20261222T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+   "url": "http://www.goskagit.com/news/ap_business/2-spacex-shares-arrive-in-millions-of-trump-accounts-for-children/article_8feca306-35d3-5b44-8017-b30c96df3b62.html",
+   "ts": "20261222T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Los dueños de Transener le echan la culpa a los aires acondicionados por el apagón en el norte",
+   "url": "https://www.lapoliticaonline.com:443/energia/transener/",
+   "ts": "20261222T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Министр обороны временно возглавит правительство Израиля",
+   "url": "https://www.mk.ru/politics/2026/12/22/ministr-oborony-vremenno-vozglavit-pravitelstvo-izrailya.html",
+   "ts": "20261222T011500Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T12:00:22Z",
+ "ts": "2026-12-22T12:15:18Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -347,6 +347,12 @@
   },
   {
    "src": "gnews",
+   "title": "‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbTlvNkx6QVBVaW9Lc3FiVkNQWmZ5Zl9zeE5ONE8yS3QwZlRubnhncXBYMjhtLV9BWGNYbVUzcDNjOFlXWnY0WjNYX0ZoeHItdDRkb29pdEltUGd0TmRHQU5EX0RiMzlYVXA1ZGd4eXN0N3YzVVowSVBiQ3Z1UWk1VV9VU0xNM3lDY3c?oc=5",
+   "ts": "Tue, 22 Dec 2026 11:34:54 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "What the Next Congress Can Do About Trump’s Tariffs - Council on Foreign Relations",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdDNoUF9YQ3pNRVp6T1drWUsyNjNzWU1pM2MzNjhSTVpKQXpvbkNIcW5XQ2hsQ1pxWl9CQjJISmExcUlVSDN6QUtLRGp6MEFMVC05a1NfWVRfM29mN2x5SXNkdnhpckszeWlPUEZfOFJPNVZyRDQxakZOU3ZuaFJUTmx5WllXQQ?oc=5",
    "ts": "Mon, 21 Dec 2026 12:00:00 GMT"
@@ -365,21 +371,15 @@
   },
   {
    "src": "gnews",
-   "title": "China accuses US of 'abusing export controls' in response to new chip restrictions - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWVBZVXo0b1MtYlh1QjhTZEk0MC1NbjE3amNGMENqamE1SWFLblRwb3NZMFhrVHMyMDhycjh4SHZnUW1URHpmUThpaUIxZTMydDV3cmhoRVVyN1NER0lnVHdoVXhocmliX1J2amtIR3ZjcFdGTHV4eUNOSmVuUi1Scll3ckZWSTdSY05GVHJSRFNWck1qODZJRHRyN3RCQkVWeE1XQVZEVlRfUldpVVFGbk8xNVNSZEwyVWM0Yk9LUS11dGM5OGh2dVYwRDR3RHpsejJZ?oc=5",
-   "ts": "Mon, 21 Dec 2026 22:01:46 GMT"
+   "title": "Trump Signals the US-China Trade Deal Expiring Jan. 10 Could Be Extended. That Lifts a Risk Off Alibaba and PDD - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX0t6cWtxSUs1bkxQTlhGay1HOEI2UUhHWXV0N25TYVZlV05lT2t2YVU5R3hFb21KNjZYQVZDOTJhNzJXY19USGgtZGFmdklaRFlDTFZsMVNnb3N5Wld0dndQLVpQZzVhQUs4cWgwT3JWenllU2dFWER4Y01LMGsteE9RTXBTM0hOWllqeFFyS3dPdGR3LVc5eg?oc=5",
+   "ts": "Tue, 22 Dec 2026 06:40:00 GMT"
   },
   {
    "src": "gnews",
    "title": "Trump Ties US Troops in Korea to Trade Gap as Lee Visits Mar-a-Lago - The Diplomat – Asia-Pacific Current Affairs Magazine",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbVNPUFI4X2l2MFRyRFdlWTZJMFRrN24xdkdkTDZENHdEcFhJaldaaE84M2RzMFR1bnNtYWpvN2JFOFI0cVFoN2lfUF9TbVdnSDlORDZ2MUVNeVI4cFBKT09zX2ZSTTdHclgtVFFRQXR3c3NyTFBvUHdfekRxQ1NUaHhBbnNSNlBheEY2YjJGR0U1T2x5elBZSXlFT1BZUmhyQXc?oc=5",
    "ts": "Tue, 22 Dec 2026 04:33:43 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbTlvNkx6QVBVaW9Lc3FiVkNQWmZ5Zl9zeE5ONE8yS3QwZlRubnhncXBYMjhtLV9BWGNYbVUzcDNjOFlXWnY0WjNYX0ZoeHItdDRkb29pdEltUGd0TmRHQU5EX0RiMzlYVXA1ZGd4eXN0N3YzVVowSVBiQ3Z1UWk1VV9VU0xNM3lDY3c?oc=5",
-   "ts": "Tue, 22 Dec 2026 11:34:54 GMT"
   },
   {
    "src": "gnews",
@@ -395,15 +395,15 @@
   },
   {
    "src": "gnews",
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal - BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5",
-   "ts": "Tue, 22 Dec 2026 06:54:51 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Indiana Soybean Farmers Talk Trade with Buyers in China - Morning Ag Clips",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb2lUR3ZKdzZtMU5zWklTODNjTjVwY3RNcG9qZ0xEMFdUV3BXWkZndUVIbEpSdUVLR19hU1ZOQWVGVFV2TTlaNzJwWGtqR3F0YmFWRGxOeWFPR3ZHRzZEaWNGYmFZUzFlU1lSMVNsMnAyMXJrYW9Dby1KRFloN3N6Y1FDUmx2RWlFdTI2eFgySU4?oc=5",
    "ts": "Tue, 22 Dec 2026 09:43:22 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal - BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5",
+   "ts": "Tue, 22 Dec 2026 06:54:51 GMT"
   },
   {
    "src": "gnews",
@@ -419,15 +419,15 @@
   },
   {
    "src": "gnews",
-   "title": "Clued-in | China's trade surplus is no free ride once the full bill is counted - People's Daily Online",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53XzVoVTdUWW5GX096NjBfZHZkREtERTlvNmJfb3BnVWZ4OUlFemFzZlRMR0FrbFpWRVBpSEQxdGFWSmluYUc1QjVhVmc4ejBTWWtJNVg0YzV3T29nTkljNVJkWQ?oc=5",
-   "ts": "Tue, 22 Dec 2026 05:29:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China Tells Japan Trade Ties Need Correct Political Stance - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN1hFeHpMdkloamNXaUI0V2NRSkFjaC02UDREbVRGNzRtS0pFRWxhczBla05vV0JfMHRkQVZ6WndUZDI0UHRXTGJjU1pSaE9RNjVjNmphN2lIZGFTeWRTd2Q2eVZfOVlGaWdXXzI2cHBuaXRLMTRwUF9WS3poOFVpQ0l0bWc1bnMxcEVYRHlieVJrb0FnUEZyOGVTblhyc09BQXNxTVpwUWRzd05lbVM2ekNYZ3U2UQ?oc=5",
    "ts": "Tue, 22 Dec 2026 06:52:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China accuses US of 'abusing export controls' in response to new chip restrictions - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWVBZVXo0b1MtYlh1QjhTZEk0MC1NbjE3amNGMENqamE1SWFLblRwb3NZMFhrVHMyMDhycjh4SHZnUW1URHpmUThpaUIxZTMydDV3cmhoRVVyN1NER0lnVHdoVXhocmliX1J2amtIR3ZjcFdGTHV4eUNOSmVuUi1Scll3ckZWSTdSY05GVHJSRFNWck1qODZJRHRyN3RCQkVWeE1XQVZEVlRfUldpVVFGbk8xNVNSZEwyVWM0Yk9LUS11dGM5OGh2dVYwRDR3RHpsejJZ?oc=5",
+   "ts": "Mon, 21 Dec 2026 22:01:46 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "What job losses from free trade with China can teach us about preparing for AI - WBUR",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0RGpaWUphdlRBR2tSTWg2NWV6ZjJ4RjZuT21VbTNRSXRCS0xFTlBkdFFXQVhPWHFCVUt3M3ExazJPNjZsWjFOR2Z6VUJYTFFDYXoxQmprR0FTRDJUZTZOc2RkNmpvdnQ2SFlDdA?oc=5",
-   "ts": "Mon, 21 Dec 2026 17:01:19 GMT"
+   "title": "Clued-in | China's trade surplus is no free ride once the full bill is counted - People's Daily Online",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53XzVoVTdUWW5GX096NjBfZHZkREtERTlvNmJfb3BnVWZ4OUlFemFzZlRMR0FrbFpWRVBpSEQxdGFWSmluYUc1QjVhVmc4ejBTWWtJNVg0YzV3T29nTkljNVJkWQ?oc=5",
+   "ts": "Tue, 22 Dec 2026 05:29:00 GMT"
   }
  ]
 }

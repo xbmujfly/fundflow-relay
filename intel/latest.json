@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T00:30:20Z",
+ "ts": "2026-12-22T00:45:20Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -347,15 +347,15 @@
   },
   {
    "src": "gnews",
-   "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill - NPR",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmJ4VzZpZTlQM1ItN0RjTWZaSW9BMDFVQWlrNVJiRVpVZTg2cVBiTUV1T0RpWWYzN2piLWdncEoxVVVuQ0dsTE5wLXg2TktWZmVZQmhfX0dpVGxwZ1F0WWRIVTVoYVdfcVgwMzUwN3NISXlNSEsxOFotUGxLX24yMU0tQi1LeVpBZmE4UGRaaw?oc=5",
-   "ts": "Mon, 21 Dec 2026 22:29:58 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "EU Needs Targeted Approach on China Trade Curbs, Bundesbank Says - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRHdJRDg0V0lqSkpONXFIUXMyY0MtRWVXdVBxenpKZU5fZGttOGM5WkYtR0dyWkttM1NYVC1ZZjdadGtlSk9ZMmhnWEVnd3dJMkJWWlpNVExoNlRUOTdvMmN5RjEtTHFuZEM5UjhtUzdFTlFveVE3dWhSMlAwUWhSdmM1OHZGaUQ5V0FjR01QX0RmUmk1RzZocmlfcVJLZ3VRMWxjYkVZbV9ZMnZmS0JPV00xVl8?oc=5",
    "ts": "Mon, 21 Dec 2026 11:00:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill - NPR",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmJ4VzZpZTlQM1ItN0RjTWZaSW9BMDFVQWlrNVJiRVpVZTg2cVBiTUV1T0RpWWYzN2piLWdncEoxVVVuQ0dsTE5wLXg2TktWZmVZQmhfX0dpVGxwZ1F0WWRIVTVoYVdfcVgwMzUwN3NISXlNSEsxOFotUGxLX24yMU0tQi1LeVpBZmE4UGRaaw?oc=5",
+   "ts": "Mon, 21 Dec 2026 22:29:58 GMT"
   },
   {
    "src": "gnews",
@@ -365,15 +365,15 @@
   },
   {
    "src": "gnews",
-   "title": "What job losses from free trade with China can teach us about preparing for AI - WBUR",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0RGpaWUphdlRBR2tSTWg2NWV6ZjJ4RjZuT21VbTNRSXRCS0xFTlBkdFFXQVhPWHFCVUt3M3ExazJPNjZsWjFOR2Z6VUJYTFFDYXoxQmprR0FTRDJUZTZOc2RkNmpvdnQ2SFlDdA?oc=5",
-   "ts": "Mon, 21 Dec 2026 17:01:19 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump presses South Korea on trade gap, troop costs at summit - CNBC",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNlRHSUVDaEpXWngwMDNjM2V6VFZLYWxySUpvXzFoMC1IZFBvWk00am1sQW1ZV08yMTZYV0t5OEJvSDZkR2Fna3A0WWdoMG5KdHk1VmVXcWl5cUNQbm5vQWpHWVgwclU5bDZKWmtKX1Q3ZnA5NC1tYUp4MHQzTlNTeHZvS2toRUtDNWt6Nkh1ZVhIbWxsd3VhYnZKTHJhQdIBowFBVV95cUxNZlZOV3lia2lKS2tDWmIxVWFITGduNlItWVNwQXY3S1ZURWFGcWU4ZU8wS1RQLTdhRDI5UXM1ZnlTRi1CUUowdklaZ1NoVWNxYlFuYUhqSGlEWTFNQ2tOa1FmNFBwenoxa0JlcXFxZUZ3M0cyS0lGaTRzODBUVms2cUlEWjRSYTU4R0JMdnJrX05qbVBmN1VJb0pyMnVJdW1JSHYw?oc=5",
    "ts": "Sat, 19 Dec 2026 10:50:35 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "What job losses from free trade with China can teach us about preparing for AI - WBUR",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0RGpaWUphdlRBR2tSTWg2NWV6ZjJ4RjZuT21VbTNRSXRCS0xFTlBkdFFXQVhPWHFCVUt3M3ExazJPNjZsWjFOR2Z6VUJYTFFDYXoxQmprR0FTRDJUZTZOc2RkNmpvdnQ2SFlDdA?oc=5",
+   "ts": "Mon, 21 Dec 2026 17:01:19 GMT"
   },
   {
    "src": "gnews",
@@ -395,21 +395,9 @@
   },
   {
    "src": "gnews",
-   "title": "China vows measures against US laws to restrict AI chip exports - BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Bel9pQm1wcDE5UzVkbTNOdjd3RlM3aENfc29HY0F6WWJEcDFVTUtlOFJiWWJNQWpXZjZXR0Y4WTFIX0ttcEFHbXowX0V1TGlPVllGTTNlbFdNcnc?oc=5",
-   "ts": "Mon, 21 Dec 2026 15:54:41 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "How Could DiversifyEU Affect China-EU Trade and Investment in 2027? - China Briefing",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45TzZfblB6ejlmcWl0VGJMT3lzUUtLU3NqRXpBSGYxU0NoblVxWHVObWxGWk1oV084VVhpcWlaTklTMURiOWRybGFERUE1S3lmaUhLc3VFZlpWZ2dYUFhfUmM0S0RkcjB5UmptYVRmVTdqT05JYVRoQnNENDlJQW8?oc=5",
    "ts": "Mon, 21 Dec 2026 12:08:05 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Labor outsourcing schemes again drive North Korea-China trade in November - NK News",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcWpMbWlBS0gzRmM4N3V5MDlrNC0xcHNSU2R4X3Vxd2hvYjh6ZXpHaXhwOF9SQkZzME9NNWhWemVvZFI4SnhLcmlDOTI2ZWF1ZENQVnlHWThtdHFYd2JudDJLRXVtUVRYaGp4Y2xROUx5QlJXTjQzeTBlb1ZKR29adWJFQ0cwTWRRdGp4aUd4VjV2V0I0NnllbnVwMW03cVJ5Mms0?oc=5",
-   "ts": "Mon, 21 Dec 2026 04:10:24 GMT"
   },
   {
    "src": "gnews",
@@ -419,15 +407,27 @@
   },
   {
    "src": "gnews",
-   "title": "Indonesia Can Remain Competitive Under 18% US Tariff: Trade Minister - Jakarta Globe",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOC12UUlHUWV5S1I5d1NSWVY2RE5SU2x5Mmd0czl2RjZxdmNjV1hGUmtTcDBnSWZnanhTYXNEeWJOQThjcC1YVlh5N0pnTFRPdzlOUWZqSmZYNGpVLUVKM2JqQlFyVTFIV3hVVHl1YnZkRnEtX3lYSDVkMnFwekRBQTg2eEgxUDJMVS11NC12WW8ySnZ6aHR0bm9iS1I4SG02?oc=5",
-   "ts": "Mon, 21 Dec 2026 15:55:00 GMT"
+   "title": "Labor outsourcing schemes again drive North Korea-China trade in November - NK News",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcWpMbWlBS0gzRmM4N3V5MDlrNC0xcHNSU2R4X3Vxd2hvYjh6ZXpHaXhwOF9SQkZzME9NNWhWemVvZFI4SnhLcmlDOTI2ZWF1ZENQVnlHWThtdHFYd2JudDJLRXVtUVRYaGp4Y2xROUx5QlJXTjQzeTBlb1ZKR29adWJFQ0cwTWRRdGp4aUd4VjV2V0I0NnllbnVwMW03cVJ5Mms0?oc=5",
+   "ts": "Mon, 21 Dec 2026 04:10:24 GMT"
   },
   {
    "src": "gnews",
    "title": "Trump threatens to pull US troops from South Korea over trade deficit - Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN2FnU2JNTEZGSFJWM2NTSGoxUlRsSHpMUGxsa2dPdFdwdENTV2VqZjNGclNHalFSWG44M3BnY05tRzJKMW1CU2ZkeElNLUlGTzYyQ0dZeUtJTHlKUFROa1Rzb09aYmF5ZUVsU3FwYlFRTFpqVl84LTh3QXJ6TFZ3aWthNkd6TXN2Q1BKYmdJdTY2ODlIdy14SERiQk9XeUIzNy10N1A2LUtsYk9YWFZNdtIBtgFBVV95cUxPM0RwOWxxTkVjYkJuTnYwYzZSQm9XU0JPakJjWGVRSEttUm1rQVVXQjlZaGZOTjl4T0tqSjBFNTJzQV9POUQwYm5TOXRzQ2gwZGFYa2oxVWJKUHhvQ3VhUWhpVFBaYjRNY2NZUXlXcV9WQklUZzdaLWlULTRtMFVZMmxtTWRPQXBwX3M0Smp4NS0yTlBkQ1gwMUJ6T0I0U2VCWUtRanJHR1JFcjBxS0ZVZEp0Qm9uQQ?oc=5",
    "ts": "Sat, 19 Dec 2026 09:00:25 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China vows measures against US laws to restrict AI chip exports - BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Bel9pQm1wcDE5UzVkbTNOdjd3RlM3aENfc29HY0F6WWJEcDFVTUtlOFJiWWJNQWpXZjZXR0Y4WTFIX0ttcEFHbXowX0V1TGlPVllGTTNlbFdNcnc?oc=5",
+   "ts": "Mon, 21 Dec 2026 15:54:41 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Indonesia Can Remain Competitive Under 18% US Tariff: Trade Minister - Jakarta Globe",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOC12UUlHUWV5S1I5d1NSWVY2RE5SU2x5Mmd0czl2RjZxdmNjV1hGUmtTcDBnSWZnanhTYXNEeWJOQThjcC1YVlh5N0pnTFRPdzlOUWZqSmZYNGpVLUVKM2JqQlFyVTFIV3hVVHl1YnZkRnEtX3lYSDVkMnFwekRBQTg2eEgxUDJMVS11NC12WW8ySnZ6aHR0bm9iS1I4SG02?oc=5",
+   "ts": "Mon, 21 Dec 2026 15:55:00 GMT"
   },
   {
    "src": "gnews",
@@ -449,15 +449,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump administration hit with lawsuit over renaming Lake Ontario | Here's what we know - ABC7 New York",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMU5HeFU3QXpJSFlhbkFsdzJIZ0c1alJjUEViZkdRX2NPWUMxN0NDYXp4Q1JiQ2h1SjRpTm9xWm9iV2kzNS04WFdpcS01ZmdqN1BVMjJ3UjhpaUdtU0UtVDQ5WGRlZHdrMUp4eHpxRFRla2s3X1Zhemo5am1FaXg2ZTVNN2psVlVyUnNjamY1TmZST2ZXSVpyUGVkRDl0UTZHelMtQ2xSdFc?oc=5",
-   "ts": "Mon, 21 Dec 2026 11:03:09 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "What Trump Should Do With His Final Two Years in Office - Council on Foreign Relations",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSVNtOEJtNFNRVVcwQW85d0JzU3NGY1ZRNHlabGJEeE1tdWlDWk5HLXVJOXNrTVRZdi1iVmMyUnNvZllURDFYdG03SVNVVGZoNzN0aFF1ejd1TW9jZU1HSncwNmJITzNOWVpHV1IxeFJ2cHBVRTg1Ymhwb3EtMmZLWkgtMVdmNDJBQzF3VA?oc=5",
    "ts": "Mon, 21 Dec 2026 12:41:23 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "How a new US bill aims to limit chip access for China's AI giants - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanIzWlFCdTZ1bE1DMmVWbkhhNjRxX0I4a3NfYWtRQWV5RVVhY1VNTTVpbzFtQlFMWjlzTjFIazVIanFlOWtaTHNMbnhWZFgtTGY4UzB6N0pkZHZkN1I4bzBmRk16cDVBU2NRWUt1M2pMVWtUdy1zN1RUbUE4Mjg3MXBDSGdoWk1ZRlJ6WEhqZXFUZ3NzMXFjX05TZWRHMWJWTDQyN2phSE9BNkdta1prY0I3LW1fTkU?oc=5",
+   "ts": "Mon, 21 Dec 2026 13:30:13 GMT"
   }
  ]
 }

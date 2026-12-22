@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T11:30:18Z",
+ "ts": "2026-12-22T11:45:20Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -341,15 +341,15 @@
   },
   {
    "src": "gnews",
-   "title": "What the Next Congress Can Do About Trump’s Tariffs - Council on Foreign Relations",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdDNoUF9YQ3pNRVp6T1drWUsyNjNzWU1pM2MzNjhSTVpKQXpvbkNIcW5XQ2hsQ1pxWl9CQjJISmExcUlVSDN6QUtLRGp6MEFMVC05a1NfWVRfM29mN2x5SXNkdnhpckszeWlPUEZfOFJPNVZyRDQxakZOU3ZuaFJUTmx5WllXQQ?oc=5",
-   "ts": "Mon, 21 Dec 2026 12:00:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Canada diversifies trade in tariff-free sectors, while manufacturers struggle - Reuters",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQTRfNVVoSG5EMTRLYklMck5xM2JXVnJ4eS1OSFYwU2MybkNjQmctRXpxOXFJYktkMWs4Ykd3Y24tM2xXLW1fVVZId0hGc3o0dktBOVl4YndpVjhoalNZQ3d6SnpYN01Fby1LLXozdDljQ2Q4TjZTWElpbGVpTGM2VzRsY1VaY1UwWW83TUdQTm8zYlMwTk8za0pBUUNzZzhfV2pfMDh6NFl5akZWLWFwaFZxZ3I0R2VwUS1tUA?oc=5",
    "ts": "Tue, 22 Dec 2026 11:05:38 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "What the Next Congress Can Do About Trump’s Tariffs - Council on Foreign Relations",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdDNoUF9YQ3pNRVp6T1drWUsyNjNzWU1pM2MzNjhSTVpKQXpvbkNIcW5XQ2hsQ1pxWl9CQjJISmExcUlVSDN6QUtLRGp6MEFMVC05a1NfWVRfM29mN2x5SXNkdnhpckszeWlPUEZfOFJPNVZyRDQxakZOU3ZuaFJUTmx5WllXQQ?oc=5",
+   "ts": "Mon, 21 Dec 2026 12:00:00 GMT"
   },
   {
    "src": "gnews",
@@ -386,6 +386,12 @@
    "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill - NPR",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmJ4VzZpZTlQM1ItN0RjTWZaSW9BMDFVQWlrNVJiRVpVZTg2cVBiTUV1T0RpWWYzN2piLWdncEoxVVVuQ0dsTE5wLXg2TktWZmVZQmhfX0dpVGxwZ1F0WWRIVTVoYVdfcVgwMzUwN3NISXlNSEsxOFotUGxLX24yMU0tQi1LeVpBZmE4UGRaaw?oc=5",
    "ts": "Mon, 21 Dec 2026 22:29:58 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbTlvNkx6QVBVaW9Lc3FiVkNQWmZ5Zl9zeE5ONE8yS3QwZlRubnhncXBYMjhtLV9BWGNYbVUzcDNjOFlXWnY0WjNYX0ZoeHItdDRkb29pdEltUGd0TmRHQU5EX0RiMzlYVXA1ZGd4eXN0N3YzVVowSVBiQ3Z1UWk1VV9VU0xNM3lDY3c?oc=5",
+   "ts": "Tue, 22 Dec 2026 11:34:54 GMT"
   },
   {
    "src": "gnews",
@@ -443,15 +449,9 @@
   },
   {
    "src": "gnews",
-   "title": "G20 leaders diverge from Trump, US and China discuss trade - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
-   "ts": "Wed, 16 Dec 2026 18:30:45 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "What Trump Should Do With His Final Two Years in Office - Council on Foreign Relations",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSVNtOEJtNFNRVVcwQW85d0JzU3NGY1ZRNHlabGJEeE1tdWlDWk5HLXVJOXNrTVRZdi1iVmMyUnNvZllURDFYdG03SVNVVGZoNzN0aFF1ejd1TW9jZU1HSncwNmJITzNOWVpHV1IxeFJ2cHBVRTg1Ymhwb3EtMmZLWkgtMVdmNDJBQzF3VA?oc=5",
-   "ts": "Mon, 21 Dec 2026 12:41:23 GMT"
+   "title": "Morning Bid: Congress turns up the heat on the AI trade - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBENTFYYkV5cm1zRDktZ2tZOTB0aFFCWThEcTlBQk10ZWdJYVdyaW1CUWFwRW1HU1JGMjdLUHE4M29USEdYeF9Hbk13T3NldE9nd09nVVFYVnJzWFhMNVZ5cWpNSmxxV3JTSzhaUEVIeUVwQXVGSmVjaFlmSDNPdTg?oc=5",
+   "ts": "Tue, 22 Dec 2026 05:34:49 GMT"
   },
   {
    "src": "gnews",

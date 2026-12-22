@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T13:45:25Z",
+ "ts": "2026-12-22T14:00:24Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -341,6 +341,12 @@
   },
   {
    "src": "gnews",
+   "title": "Opinion | The art of the trade deal, sans Canada and Mexico - The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbUgyWTlRdEQwcUtFVnNRc1U1SE5YcjhnaHlBTWVQeS13SFNoZkk1Sm1VU3MtQV9kN01JMmpLbktVNXhmemhEQm5MV1RWVGxpS184SE5pQTNXZ0VVLVZjY3pTY2NOMmRKYU9mYnhuYlhkSzMyQ0FuX21nV19nYTFEZ19XN09xbjNTZHpWMWNWUHhtZE1QYklkS0RNeDN3NkV1SjhTN1VZMnFGZw?oc=5",
+   "ts": "Tue, 22 Dec 2026 13:47:17 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVR2eXhCeGx4WnNGdVh5dTVPSmVMaVUzck9TM3lsRjFCcWdMSTNIOEdIUlkyY0xnS19UR2FYbmxTZHg3TlFMbUR1Z2FjcE8wUDQ5eHBDQW9QOWdBd1FjNXZIaGRvMm1uaWZKZDY2OTdpbmREOHItWG1ySzFiYmVfaUdabG1odFAxN1ZESjFQTnNNanhfQ2k0ZG00U3BwOTJqRXIyTGZ6S0lHUTNLVXd6emJwN3o?oc=5",
    "ts": "Tue, 22 Dec 2026 11:30:31 GMT"
@@ -350,12 +356,6 @@
    "title": "Canada diversifies trade in tariff-free sectors, while manufacturers struggle - Reuters",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQTRfNVVoSG5EMTRLYklMck5xM2JXVnJ4eS1OSFYwU2MybkNjQmctRXpxOXFJYktkMWs4Ykd3Y24tM2xXLW1fVVZId0hGc3o0dktBOVl4YndpVjhoalNZQ3d6SnpYN01Fby1LLXozdDljQ2Q4TjZTWElpbGVpTGM2VzRsY1VaY1UwWW83TUdQTm8zYlMwTk8za0pBUUNzZzhfV2pfMDh6NFl5akZWLWFwaFZxZ3I0R2VwUS1tUA?oc=5",
    "ts": "Tue, 22 Dec 2026 11:16:17 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Opinion | The art of the trade deal, sans Canada and Mexico - The Washington Post",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbUgyWTlRdEQwcUtFVnNRc1U1SE5YcjhnaHlBTWVQeS13SFNoZkk1Sm1VU3MtQV9kN01JMmpLbktVNXhmemhEQm5MV1RWVGxpS184SE5pQTNXZ0VVLVZjY3pTY2NOMmRKYU9mYnhuYlhkSzMyQ0FuX21nV19nYTFEZ19XN09xbjNTZHpWMWNWUHhtZE1QYklkS0RNeDN3NkV1SjhTN1VZMnFGZw?oc=5",
-   "ts": "Tue, 22 Dec 2026 10:46:23 GMT"
   },
   {
    "src": "gnews",
@@ -425,15 +425,15 @@
   },
   {
    "src": "gnews",
-   "title": "North Korea-China trade hits nine-year high, reshaping diplomacy - NewsBreak: Local News & Alerts",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYVc4LWxGRk5zcHg5Snk0ZG5nYUhycW1iZVNyNHJzMEJxb2JiTVdqd2Nhczk2M2N3VHVjVEZZYzFnUHdfSThXYjhjUUdNZTh3OXlJZl9fT1lQNEtfUjFKTEFDMWFTbnk2cW4tcXFTbGtvMm9XaHhGeVdCbm1XdHV4azdTbG9xbzc3NUpYNV9KZGJkdHU4VzZnb0hheEVSUmp1ZWNWRmhqZkQyWExoQmJUcXludDQzNjh5V1o4?oc=5",
-   "ts": "Tue, 22 Dec 2026 01:18:41 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China Tells Japan Trade Ties Require Better Political Foundation - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN1hFeHpMdkloamNXaUI0V2NRSkFjaC02UDREbVRGNzRtS0pFRWxhczBla05vV0JfMHRkQVZ6WndUZDI0UHRXTGJjU1pSaE9RNjVjNmphN2lIZGFTeWRTd2Q2eVZfOVlGaWdXXzI2cHBuaXRLMTRwUF9WS3poOFVpQ0l0bWc1bnMxcEVYRHlieVJrb0FnUEZyOGVTblhyc09BQXNxTVpwUWRzd05lbVM2ekNYZ3U2UQ?oc=5",
    "ts": "Tue, 22 Dec 2026 06:52:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "G20 leaders diverge from Trump, US and China discuss trade - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+   "ts": "Wed, 16 Dec 2026 18:30:45 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "China’s Lock on Critical Minerals Is an Achilles’ Heel for U.S. Policymakers - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbTB1Y09adXpCcjVsblRnRjFVYUVlRHN2dWh2eHpDZmdpTUhlUDA4UUt5QnlTZ2dEQ0pTbGNGLWZXUDM0R3I3WER5ejdIM2lMelNtS0xGVkg5SF9RR1RFeWdNMXAwdFhZdDRxZG1zMFd0R28tRzA3ZFNVdnlQV0NYaDhyX2pWRjcwdEZnU0xjcFY3ZjBFZHB1aUV6MUZpODQ1V3M4NXlrT0JCN3VsZ294OXNpNA?oc=5",
-   "ts": "Tue, 22 Dec 2026 03:47:00 GMT"
+   "title": "North Korea-China trade hits nine-year high, reshaping diplomacy - NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYVc4LWxGRk5zcHg5Snk0ZG5nYUhycW1iZVNyNHJzMEJxb2JiTVdqd2Nhczk2M2N3VHVjVEZZYzFnUHdfSThXYjhjUUdNZTh3OXlJZl9fT1lQNEtfUjFKTEFDMWFTbnk2cW4tcXFTbGtvMm9XaHhGeVdCbm1XdHV4azdTbG9xbzc3NUpYNV9KZGJkdHU4VzZnb0hheEVSUmp1ZWNWRmhqZkQyWExoQmJUcXludDQzNjh5V1o4?oc=5",
+   "ts": "Tue, 22 Dec 2026 01:18:41 GMT"
   }
  ]
 }

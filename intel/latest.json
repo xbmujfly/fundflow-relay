@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T08:15:18Z",
+ "ts": "2026-12-22T08:30:19Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -353,15 +353,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump Ties US Troops in Korea to Trade Gap as Lee Visits Mar-a-Lago - The Diplomat – Asia-Pacific Current Affairs Magazine",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbVNPUFI4X2l2MFRyRFdlWTZJMFRrN24xdkdkTDZENHdEcFhJaldaaE84M2RzMFR1bnNtYWpvN2JFOFI0cVFoN2lfUF9TbVdnSDlORDZ2MUVNeVI4cFBKT09zX2ZSTTdHclgtVFFRQXR3c3NyTFBvUHdfekRxQ1NUaHhBbnNSNlBheEY2YjJGR0U1T2x5elBZSXlFT1BZUmhyQXc?oc=5",
-   "ts": "Tue, 22 Dec 2026 04:33:43 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China accuses US of 'abusing export controls' in response to new chip restrictions - Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWVBZVXo0b1MtYlh1QjhTZEk0MC1NbjE3amNGMENqamE1SWFLblRwb3NZMFhrVHMyMDhycjh4SHZnUW1URHpmUThpaUIxZTMydDV3cmhoRVVyN1NER0lnVHdoVXhocmliX1J2amtIR3ZjcFdGTHV4eUNOSmVuUi1Scll3ckZWSTdSY05GVHJSRFNWck1qODZJRHRyN3RCQkVWeE1XQVZEVlRfUldpVVFGbk8xNVNSZEwyVWM0Yk9LUS11dGM5OGh2dVYwRDR3RHpsejJZ?oc=5",
    "ts": "Mon, 21 Dec 2026 22:01:46 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump Ties US Troops in Korea to Trade Gap as Lee Visits Mar-a-Lago - The Diplomat – Asia-Pacific Current Affairs Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbVNPUFI4X2l2MFRyRFdlWTZJMFRrN24xdkdkTDZENHdEcFhJaldaaE84M2RzMFR1bnNtYWpvN2JFOFI0cVFoN2lfUF9TbVdnSDlORDZ2MUVNeVI4cFBKT09zX2ZSTTdHclgtVFFRQXR3c3NyTFBvUHdfekRxQ1NUaHhBbnNSNlBheEY2YjJGR0U1T2x5elBZSXlFT1BZUmhyQXc?oc=5",
+   "ts": "Tue, 22 Dec 2026 04:33:43 GMT"
   },
   {
    "src": "gnews",
@@ -395,15 +395,21 @@
   },
   {
    "src": "gnews",
+   "title": "Clued-in | China's trade surplus is no free ride once the full bill is counted - People's Daily Online",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53XzVoVTdUWW5GX096NjBfZHZkREtERTlvNmJfb3BnVWZ4OUlFemFzZlRMR0FrbFpWRVBpSEQxdGFWSmluYUc1QjVhVmc4ejBTWWtJNVg0YzV3T29nTkljNVJkWQ?oc=5",
+   "ts": "Tue, 22 Dec 2026 05:29:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "What job losses from free trade with China can teach us about preparing for AI - WBUR",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0RGpaWUphdlRBR2tSTWg2NWV6ZjJ4RjZuT21VbTNRSXRCS0xFTlBkdFFXQVhPWHFCVUt3M3ExazJPNjZsWjFOR2Z6VUJYTFFDYXoxQmprR0FTRDJUZTZOc2RkNmpvdnQ2SFlDdA?oc=5",
    "ts": "Mon, 21 Dec 2026 17:01:19 GMT"
   },
   {
    "src": "gnews",
-   "title": "Clued-in | China's trade surplus is no free ride once the full bill is counted - People's Daily Online",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53XzVoVTdUWW5GX096NjBfZHZkREtERTlvNmJfb3BnVWZ4OUlFemFzZlRMR0FrbFpWRVBpSEQxdGFWSmluYUc1QjVhVmc4ejBTWWtJNVg0YzV3T29nTkljNVJkWQ?oc=5",
-   "ts": "Tue, 22 Dec 2026 05:29:00 GMT"
+   "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce. - MarketWatch",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMzdBbWV2MV9xV1pyeEFDRmlPV1pVRG5LWW1yWHU3VnVKZWdiNDdzMmR6Znp4VElHMUxLRnJYSUpNLTJxVm9nQTB6WDVrRjZTeDZWcm1sbXZJRG5VZzZzcmVCMmlhZ01NM0lvU25rR1BEa3dtdTY0dEQzRFduaWNfMnJqUllud19IYmlLQlRFZW1PMGlBdERwUUc4VGMyZGpwTUJEQTZNVC1DT2FoQW5YZEdVM1o1eVE0RlRibXpXMmJMYkJ3cVlyTzNUUGtIUGlyNjRXREktcndlNHdxeGUxYTBwZVF2Tk5k?oc=5",
+   "ts": "Mon, 21 Dec 2026 22:07:00 GMT"
   },
   {
    "src": "gnews",
@@ -425,12 +431,6 @@
   },
   {
    "src": "gnews",
-   "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce. - MarketWatch",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMzdBbWV2MV9xV1pyeEFDRmlPV1pVRG5LWW1yWHU3VnVKZWdiNDdzMmR6Znp4VElHMUxLRnJYSUpNLTJxVm9nQTB6WDVrRjZTeDZWcm1sbXZJRG5VZzZzcmVCMmlhZ01NM0lvU25rR1BEa3dtdTY0dEQzRFduaWNfMnJqUllud19IYmlLQlRFZW1PMGlBdERwUUc4VGMyZGpwTUJEQTZNVC1DT2FoQW5YZEdVM1o1eVE0RlRibXpXMmJMYkJ3cVlyTzNUUGtIUGlyNjRXREktcndlNHdxeGUxYTBwZVF2Tk5k?oc=5",
-   "ts": "Mon, 21 Dec 2026 22:07:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Japanese business delegation visits China in bid for better trade ties - South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcEIwT3pJTkh3VFhxMzJZMlR2TFdfVS01M18zQTNBdVNzNmVXTjhLdEpUNWs3Z19kaUhrRDNkSy1VVHBMTGpLVzdqZy1MZEFZUjR0Sk1mdmlCSGVFbnJ4WjQxZC12TmZrY1FtVEtSM1JlYUx2QnVIOHhfYTJRVGhzbmxHYnZHWi1CT010TXJWR1hXSTVGajEyNFVWWXlyS1FkZVZvWEtaNDB5TFAxem1VVFIxMk5McW5QSDBUUXd6bFBhZTJhMGZ1WmJtcWTSAcwBQVVfeXFMTk56MHpFSEFYYXUybEJCMzZVLXVoeGE4WlNGMFdHQkYxdFNWMm1OWDQxVV9GMkxlZ1dpaHhudUFmMFVTbXNqSm16RldVYW5UZ05EZjJKWnNrS3RjU3p0aXdYMkNtWFd0TFFjVkh0VTB5bU5RMlRZN1hUY1hYa0xMdE5DMXgtYWlHWnVGa3Bnd3cyMU40Tl9HU1paX24wZHhSZ0FTTUpMQTVDVF9uY1JLTERsMVV4NzFheFprNmF1QWF5MFQycHNQN0dXa2Z0?oc=5",
    "ts": "Tue, 22 Dec 2026 03:59:27 GMT"
@@ -443,15 +443,15 @@
   },
   {
    "src": "gnews",
-   "title": "What Trump Should Do With His Final Two Years in Office - Council on Foreign Relations",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSVNtOEJtNFNRVVcwQW85d0JzU3NGY1ZRNHlabGJEeE1tdWlDWk5HLXVJOXNrTVRZdi1iVmMyUnNvZllURDFYdG03SVNVVGZoNzN0aFF1ejd1TW9jZU1HSncwNmJITzNOWVpHV1IxeFJ2cHBVRTg1Ymhwb3EtMmZLWkgtMVdmNDJBQzF3VA?oc=5",
-   "ts": "Mon, 21 Dec 2026 12:41:23 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Tower for trade deal: Vietnam takes advantage of Trump's private business - Nikkei Asia",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOU9BazluTkVxR3FPNzJFQVZtSGNmc2twcElYbUNNeC1qTTloT09NX2hQRUdNZXBEbnBkS1VIQmF4eC1zelpNdjFoV0NRVjB4OUZZemo5N2doWWtoV2xBQnVKeEVSWklOQWs0Y2JaRndjOVhTSEJSMm1PVnBVbGVTWE5XZkU0RUJ0WG9LdGdrQU4xY0J1N1FPajBZY3R0ckU3RHhvaElzRQ?oc=5",
    "ts": "Tue, 22 Dec 2026 08:05:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "What Trump Should Do With His Final Two Years in Office - Council on Foreign Relations",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSVNtOEJtNFNRVVcwQW85d0JzU3NGY1ZRNHlabGJEeE1tdWlDWk5HLXVJOXNrTVRZdi1iVmMyUnNvZllURDFYdG03SVNVVGZoNzN0aFF1ejd1TW9jZU1HSncwNmJITzNOWVpHV1IxeFJ2cHBVRTg1Ymhwb3EtMmZLWkgtMVdmNDJBQzF3VA?oc=5",
+   "ts": "Mon, 21 Dec 2026 12:41:23 GMT"
   },
   {
    "src": "gnews",

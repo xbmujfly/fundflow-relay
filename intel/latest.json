@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T00:00:19Z",
+ "ts": "2026-12-22T00:15:30Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -377,15 +377,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trade court extends IEEPA tariff refunds to importers who never sued, opening door to $30 billion - FreightWaves",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRk1uRkYtYmctaTRpbUczOEdDWUhNUG43QmFpWElvX0V4V2hxMGFGZW1Kci1KaHM1aTkzbWhfSEh6TDlMeDBrTGYzMjVWWGdlckNKcHNoU0NWZ1R5T2VvWHp5QkswM1JWVjVGNnFzS1BpanZsa052emxPcWFGakE1VTlLVE8tTXh1bWh1cnZRZThGYXRacjNCNUJZMmc5T1FCRkNaenY1dmJmOENWTE11SDBqbE5QdmVtdW56NnJCM0RhVTNHcTA5ZQ?oc=5",
-   "ts": "Mon, 21 Dec 2026 16:16:05 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Why Trump’s Trade Shocks Will Ripple Long After He Leaves Office - WSJ",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcGxlNzAyTnYyZlJsQTZhTmZnR1hpdWNRMEIwSnZxTFRWdUdMZ1NTZkJvbDF1a2Q1ekVXMzZ6WWRQQUpLRFNVNTdLLWFGUzJldFNRM0Ytd2g0RThCZXJaLUFMSkJUZm93Wlc3YXg0Q3lsNk5IUHI2ckxhZkRWdXo3ZjlWRVhlTThsd25XYmFVWWtlQUthbHpxOEpkNXFPendCRFdsM21xZzI?oc=5",
    "ts": "Fri, 18 Dec 2026 19:02:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trade court extends IEEPA tariff refunds to importers who never sued, opening door to $30 billion - FreightWaves",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRk1uRkYtYmctaTRpbUczOEdDWUhNUG43QmFpWElvX0V4V2hxMGFGZW1Kci1KaHM1aTkzbWhfSEh6TDlMeDBrTGYzMjVWWGdlckNKcHNoU0NWZ1R5T2VvWHp5QkswM1JWVjVGNnFzS1BpanZsa052emxPcWFGakE1VTlLVE8tTXh1bWh1cnZRZThGYXRacjNCNUJZMmc5T1FCRkNaenY1dmJmOENWTE11SDBqbE5QdmVtdW56NnJCM0RhVTNHcTA5ZQ?oc=5",
+   "ts": "Mon, 21 Dec 2026 16:16:05 GMT"
   },
   {
    "src": "gnews",
@@ -395,15 +395,21 @@
   },
   {
    "src": "gnews",
-   "title": "Labor outsourcing schemes again drive North Korea-China trade in November - NK News",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcWpMbWlBS0gzRmM4N3V5MDlrNC0xcHNSU2R4X3Vxd2hvYjh6ZXpHaXhwOF9SQkZzME9NNWhWemVvZFI4SnhLcmlDOTI2ZWF1ZENQVnlHWThtdHFYd2JudDJLRXVtUVRYaGp4Y2xROUx5QlJXTjQzeTBlb1ZKR29adWJFQ0cwTWRRdGp4aUd4VjV2V0I0NnllbnVwMW03cVJ5Mms0?oc=5",
-   "ts": "Mon, 21 Dec 2026 04:10:24 GMT"
+   "title": "China vows measures against US laws to restrict AI chip exports - BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Bel9pQm1wcDE5UzVkbTNOdjd3RlM3aENfc29HY0F6WWJEcDFVTUtlOFJiWWJNQWpXZjZXR0Y4WTFIX0ttcEFHbXowX0V1TGlPVllGTTNlbFdNcnc?oc=5",
+   "ts": "Mon, 21 Dec 2026 15:54:41 GMT"
   },
   {
    "src": "gnews",
    "title": "How Could DiversifyEU Affect China-EU Trade and Investment in 2027? - China Briefing",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45TzZfblB6ejlmcWl0VGJMT3lzUUtLU3NqRXpBSGYxU0NoblVxWHVObWxGWk1oV084VVhpcWlaTklTMURiOWRybGFERUE1S3lmaUhLc3VFZlpWZ2dYUFhfUmM0S0RkcjB5UmptYVRmVTdqT05JYVRoQnNENDlJQW8?oc=5",
    "ts": "Mon, 21 Dec 2026 12:08:05 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Labor outsourcing schemes again drive North Korea-China trade in November - NK News",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcWpMbWlBS0gzRmM4N3V5MDlrNC0xcHNSU2R4X3Vxd2hvYjh6ZXpHaXhwOF9SQkZzME9NNWhWemVvZFI4SnhLcmlDOTI2ZWF1ZENQVnlHWThtdHFYd2JudDJLRXVtUVRYaGp4Y2xROUx5QlJXTjQzeTBlb1ZKR29adWJFQ0cwTWRRdGp4aUd4VjV2V0I0NnllbnVwMW03cVJ5Mms0?oc=5",
+   "ts": "Mon, 21 Dec 2026 04:10:24 GMT"
   },
   {
    "src": "gnews",
@@ -419,21 +425,9 @@
   },
   {
    "src": "gnews",
-   "title": "China vows measures against US laws to restrict AI chip exports - BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Bel9pQm1wcDE5UzVkbTNOdjd3RlM3aENfc29HY0F6WWJEcDFVTUtlOFJiWWJNQWpXZjZXR0Y4WTFIX0ttcEFHbXowX0V1TGlPVllGTTNlbFdNcnc?oc=5",
-   "ts": "Mon, 21 Dec 2026 15:54:41 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump threatens to pull US troops from South Korea over trade deficit - Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN2FnU2JNTEZGSFJWM2NTSGoxUlRsSHpMUGxsa2dPdFdwdENTV2VqZjNGclNHalFSWG44M3BnY05tRzJKMW1CU2ZkeElNLUlGTzYyQ0dZeUtJTHlKUFROa1Rzb09aYmF5ZUVsU3FwYlFRTFpqVl84LTh3QXJ6TFZ3aWthNkd6TXN2Q1BKYmdJdTY2ODlIdy14SERiQk9XeUIzNy10N1A2LUtsYk9YWFZNdtIBtgFBVV95cUxPM0RwOWxxTkVjYkJuTnYwYzZSQm9XU0JPakJjWGVRSEttUm1rQVVXQjlZaGZOTjl4T0tqSjBFNTJzQV9POUQwYm5TOXRzQ2gwZGFYa2oxVWJKUHhvQ3VhUWhpVFBaYjRNY2NZUXlXcV9WQklUZzdaLWlULTRtMFVZMmxtTWRPQXBwX3M0Smp4NS0yTlBkQ1gwMUJ6T0I0U2VCWUtRanJHR1JFcjBxS0ZVZEp0Qm9uQQ?oc=5",
    "ts": "Sat, 19 Dec 2026 09:00:25 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump’s Cabinet digests Lutnick’s finger-pointing - Semafor",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbmgyRVZrTWtCUDltYnhaQlhXRFJuOUg3Ymo0YzF6Qm9kZ1pyRFRrM3QxMnc4ZGdxcHhKN01MbFZWN2FWUTd5YTljbzVUR3JiU3dwaXlxemtaNGFjeGNRRDZ5UjY2UkVDVXVVVWNFcWNTaVFBOUNlQXFDOW9fOXRIMWphczMyV2FIYXluTE40Q1BreVRv?oc=5",
-   "ts": "Mon, 21 Dec 2026 10:11:00 GMT"
   },
   {
    "src": "gnews",
@@ -443,15 +437,21 @@
   },
   {
    "src": "gnews",
+   "title": "Trump’s Cabinet digests Lutnick’s finger-pointing - Semafor",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbmgyRVZrTWtCUDltYnhaQlhXRFJuOUg3Ymo0YzF6Qm9kZ1pyRFRrM3QxMnc4ZGdxcHhKN01MbFZWN2FWUTd5YTljbzVUR3JiU3dwaXlxemtaNGFjeGNRRDZ5UjY2UkVDVXVVVWNFcWNTaVFBOUNlQXFDOW9fOXRIMWphczMyV2FIYXluTE40Q1BreVRv?oc=5",
+   "ts": "Mon, 21 Dec 2026 10:11:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "The First Big Polymarket Insider Trading Trial of the Trump Era Ended With an Unexpected Twist - Slate",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcVZhRm10YzFMYkJZdWllS2lEZVhZVkN0aU55dFJ1MXBsdHVUS0x3ZTNfSW96QUZ4cFhMVlljb2hudFZVWEREejYwWUdXb2Q4NUFSa0N3QmJ0SkxHTmxRcUJlbV9qM1ltN1N0dmFvZ1NXWUlrUnBQM19hMmxmUVR0bk96RGlWbVdoRE5TV1ZfSEdTbVlJdC1MS2hhYVRuVE5KM2FkTw?oc=5",
    "ts": "Mon, 21 Dec 2026 18:45:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump administration hit with lawsuit over renaming Lake Ontario | Here's what we know - ABC7 New York",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMU5HeFU3QXpJSFlhbkFsdzJIZ0c1alJjUEViZkdRX2NPWUMxN0NDYXp4Q1JiQ2h1SjRpTm9xWm9iV2kzNS04WFdpcS01ZmdqN1BVMjJ3UjhpaUdtU0UtVDQ5WGRlZHdrMUp4eHpxRFRla2s3X1Zhemo5am1FaXg2ZTVNN2psVlVyUnNjamY1TmZST2ZXSVpyUGVkRDl0UTZHelMtQ2xSdFc?oc=5",
-   "ts": "Mon, 21 Dec 2026 11:03:09 GMT"
+   "title": "Trump says US to extend trade truce with China - Politico",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QUHd5eVdwNGhTWDJxUVhpVVJTX1BQMG4yc2pmbHFhUVVBaWdtamt1T3NNSXl2cU9TR3YwZWhlY2lGbWV5T2xabDFoVURCSV9NTUF5dE5PRHpBZ21uVFhJcEFKdXRaUHU0Ym5tbzNIRUVqLWJxd3ZTLUIwWDFfQQ?oc=5",
+   "ts": "Thu, 10 Dec 2026 08:00:00 GMT"
   },
   {
    "src": "gnews",

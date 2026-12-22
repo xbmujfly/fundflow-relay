@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T09:00:23Z",
+ "ts": "2026-12-22T09:15:21Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -346,6 +347,12 @@
   },
   {
    "src": "gnews",
+   "title": "US chip crackdown tests China trade truce ahead of Jan. 10 deadline - Nikkei Asia",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQmIzQWFiRnJZRlc0dEt3dkhJRTkydFJlajZ0ZXR5SUNaR1ItSmFqUHpBcjBqdThWeERobWw5RGhHTHBXNFNPVWZXaS1mVVhsNXF5THkwc2ZjSHdZeF9ZT3pUT2pRdXpRWThhT1pjNV9CWm8xeDZkSWFDbUtrOXdURGhhRXBXcDY2c3J2ZVJ3VEZlTzM4Y1dOeC1LclhVaEVqdEwzQklLQkEyajJPODBRQlVBdmw3dDF1UzdURHB2LUl0MG1WZUx4VTAyWUc1SGpRdXRFR0d2ajNFQQ?oc=5",
+   "ts": "Tue, 22 Dec 2026 07:06:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China Tells Japan Trade Ties Require Better Political Foundation - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN1hFeHpMdkloamNXaUI0V2NRSkFjaC02UDREbVRGNzRtS0pFRWxhczBla05vV0JfMHRkQVZ6WndUZDI0UHRXTGJjU1pSaE9RNjVjNmphN2lIZGFTeWRTd2Q2eVZfOVlGaWdXXzI2cHBuaXRLMTRwUF9WS3poOFVpQ0l0bWc1bnMxcEVYRHlieVJrb0FnUEZyOGVTblhyc09BQXNxTVpwUWRzd05lbVM2ekNYZ3U2UQ?oc=5",
    "ts": "Tue, 22 Dec 2026 06:52:00 GMT"
@@ -361,12 +368,6 @@
    "title": "China accuses US of 'abusing export controls' in response to new chip restrictions - Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWVBZVXo0b1MtYlh1QjhTZEk0MC1NbjE3amNGMENqamE1SWFLblRwb3NZMFhrVHMyMDhycjh4SHZnUW1URHpmUThpaUIxZTMydDV3cmhoRVVyN1NER0lnVHdoVXhocmliX1J2amtIR3ZjcFdGTHV4eUNOSmVuUi1Scll3ckZWSTdSY05GVHJSRFNWck1qODZJRHRyN3RCQkVWeE1XQVZEVlRfUldpVVFGbk8xNVNSZEwyVWM0Yk9LUS11dGM5OGh2dVYwRDR3RHpsejJZ?oc=5",
    "ts": "Mon, 21 Dec 2026 22:01:46 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US chip crackdown tests China trade truce ahead of Jan. 10 deadline - Nikkei Asia",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQmIzQWFiRnJZRlc0dEt3dkhJRTkydFJlajZ0ZXR5SUNaR1ItSmFqUHpBcjBqdThWeERobWw5RGhHTHBXNFNPVWZXaS1mVVhsNXF5THkwc2ZjSHdZeF9ZT3pUT2pRdXpRWThhT1pjNV9CWm8xeDZkSWFDbUtrOXdURGhhRXBXcDY2c3J2ZVJ3VEZlTzM4Y1dOeC1LclhVaEVqdEwzQklLQkEyajJPODBRQlVBdmw3dDF1UzdURHB2LUl0MG1WZUx4VTAyWUc1SGpRdXRFR0d2ajNFQQ?oc=5",
-   "ts": "Tue, 22 Dec 2026 07:06:00 GMT"
   },
   {
    "src": "gnews",
@@ -430,9 +431,9 @@
   },
   {
    "src": "gnews",
-   "title": "Japanese business delegation visits China in bid for better trade ties - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcEIwT3pJTkh3VFhxMzJZMlR2TFdfVS01M18zQTNBdVNzNmVXTjhLdEpUNWs3Z19kaUhrRDNkSy1VVHBMTGpLVzdqZy1MZEFZUjR0Sk1mdmlCSGVFbnJ4WjQxZC12TmZrY1FtVEtSM1JlYUx2QnVIOHhfYTJRVGhzbmxHYnZHWi1CT010TXJWR1hXSTVGajEyNFVWWXlyS1FkZVZvWEtaNDB5TFAxem1VVFIxMk5McW5QSDBUUXd6bFBhZTJhMGZ1WmJtcWTSAcwBQVVfeXFMTk56MHpFSEFYYXUybEJCMzZVLXVoeGE4WlNGMFdHQkYxdFNWMm1OWDQxVV9GMkxlZ1dpaHhudUFmMFVTbXNqSm16RldVYW5UZ05EZjJKWnNrS3RjU3p0aXdYMkNtWFd0TFFjVkh0VTB5bU5RMlRZN1hUY1hYa0xMdE5DMXgtYWlHWnVGa3Bnd3cyMU40Tl9HU1paX24wZHhSZ0FTTUpMQTVDVF9uY1JLTERsMVV4NzFheFprNmF1QWF5MFQycHNQN0dXa2Z0?oc=5",
-   "ts": "Tue, 22 Dec 2026 03:59:27 GMT"
+   "title": "Trump Hits 100% Tariff on Imported Anthracite Coal in Push to Protect US Steel, Gives Key Trading Partner - Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWlh6dUg0NGZtU3FJYXRLRGdsTW1tbnB4LUZGbmNQellfZTVlRFNmS0pQWVlsZWpIZ05MUnpFZDQ1Tm1pVjZ0ZW5IYVBLZmt6cnFZai1tRS1LZTdBNGxXTGs5QzRsWVpMdlFjVXJFVXl6MkhIZnRETE1UNXVyelRTS1YyYlVfQmljVDVUTlU4QzVDZEZFMkstUjRIT2IxaHdyQ2lQOEJnWVlDeVVhR1ptUlNOTEJqTVU3ZkF5aVZHenhfTWxYSUdBTl9Ha0dyemNlLTE2Sm1JcS1Bb3BqdF9DYnJmbVlLd1JfbVhfYS16SXRsQVJMaVpXbWFGTTBPb3c?oc=5",
+   "ts": "Tue, 22 Dec 2026 07:57:42 GMT"
   },
   {
    "src": "gnews",
@@ -457,126 +458,6 @@
    "title": "EU Needs Targeted Approach on China Trade Curbs, Bundesbank Says - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRHdJRDg0V0lqSkpONXFIUXMyY0MtRWVXdVBxenpKZU5fZGttOGM5WkYtR0dyWkttM1NYVC1ZZjdadGtlSk9ZMmhnWEVnd3dJMkJWWlpNVExoNlRUOTdvMmN5RjEtTHFuZEM5UjhtUzdFTlFveVE3dWhSMlAwUWhSdmM1OHZGaUQ5V0FjR01QX0RmUmk1RzZocmlfcVJLZ3VRMWxjYkVZbV9ZMnZmS0JPV00xVl8?oc=5",
    "ts": "Mon, 21 Dec 2026 11:00:00 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "Добычу газа на Чукотке рассчитывают продлить до 2039 года за счёт модернизации",
-   "url": "https://www.eastrussia.ru/news/dobychu-gaza-na-chukotke-rasschityvayut-prodlit-do-2039-goda-za-schyet-modernizatsii/",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Arab News | Red Cross says it will meet with White House following report its headquarters will be sold",
-   "url": "https://www.arabnews.com/world/red-cross-says-it-will-meet-with-white-house-following-report-its-headquarters-will-be-sold-3017357",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ИИ в госуправлении Китая : в ДВФУ изучили опыт пяти городов",
-   "url": "https://www.eastrussia.ru/news/ii-v-gosupravlenii-kitaya-v-dvfu-izuchili-opyt-pyati-gorodov/",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Kim Jong Un calls for more nuclear forces in 2027",
-   "url": "https://www.wmtw.com/article/kim-jong-un-nuclear-forces-2027-north-korea/74765213",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Hàn Quốc khẳng định thặng dư thương mại với Mỹ tăng chủ yếu do chíp bán dẫn",
-   "url": "https://world.kbs.co.kr/service/news_view.htm?lang=v&Seq_Code=73043",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "UK faces growing calls to tax AI before profits shift from workers to bots",
-   "url": "https://www.business-standard.com/world-news/uk-faces-growing-calls-to-tax-ai-before-profits-shift-from-workers-to-bots-126122200200_1.html",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "פגישת איזנקוט וטראמפ : כל מה שעל הפרק לפני ההמראה",
-   "url": "https://www.srugim.co.il/101019550-%D7%A8%D7%92%D7%A2-%D7%9C%D7%A4%D7%A0%D7%99-%D7%94%D7%94%D7%9E%D7%A8%D7%90%D7%94-%D7%94%D7%9E%D7%A1%D7%A8-%D7%A9%D7%9C-%D7%90%D7%99%D7%96%D7%A0%D7%A7%D7%95%D7%98",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "הפקודה שנתן נתניהו בדרכו החוצה מלמדת כמה הוא מסוכן לביטחון ישראל",
-   "url": "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/.highlight/000001a2-9a5a-d738-adb7-fe7a48520000",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Dems allege conservative Supreme Court candidate campaign violates federal law",
-   "url": "https://wupy101.com/news/2026/12/21/dems-allege-conservative-supreme-court-candidates-campaign-violates-federal-law",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "국회도서관 , 2026년도 올해의 책 10권 발표 … 선정 자료 108책을 기초 후보 목록으로 삼아",
-   "url": "https://womannews.net/detail.php?number=461843&thread=22r03r01",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump encourages parents to sign up their kids for Trump Accounts – NBC Connecticut",
-   "url": "https://www.nbcconnecticut.com/news/politics/president-trump/donald-trump-boosts-child-investment-accounts/3807763/",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Noel chegou mais cedo na Praça dos Três Poderes , menos para Bolsonaro",
-   "url": "https://www.em.com.br/colunistas/luiz-carlos-azedo/2026/12/7558103-noel-chegou-mais-cedo-na-praca-dos-tres-poderes-menos-para-bolsonaro.html",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Mexican Peso Firms Back Below 20 per Dollar",
-   "url": "https://www.riotimesonline.com/mexican-peso-firms-below-20-per-dollar-banxico-fix-december-2026/",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump administration touts surge of investment in Trump accounts",
-   "url": "https://www.kpax.com/life/money/trump-administration-touts-surge-of-investment-in-trump-accounts",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ΗΠΑ : Κυρώσεις στην κεντρική Αμερική με στόχο την κινεζική επιρροή",
-   "url": "https://www.kathimerini.gr/economy/international/564669664/ipa-kyroseis-stin-kentriki-ameriki-me-stocho-tin-kineziki-epirroi/",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "דיווח : המדען האיראני שחוסל הוביל את פרויקט הנשק הכימי",
-   "url": "https://www.srugim.co.il/101019552-%D7%93%D7%99%D7%95%D7%95%D7%97-%D7%94%D7%9E%D7%93%D7%A2%D7%9F-%D7%94%D7%90%D7%99%D7%A8%D7%90%D7%A0%D7%99-%D7%A9%D7%97%D7%95%D7%A1%D7%9C-%D7%94%D7%95%D7%91%D7%99%D7%9C-%D7%90%D7%AA",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Carburants dans le Val - dOise : où faire le plein dessence ou de gazole au meilleur prix ce mardi 22 décembre ? ",
-   "url": "https://www.leparisien.fr/economie/consommation/carburants-dans-le-val-doise-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-mardi-22-decembre-22-12-2026-7KJFCTDX6RB4TMER3NFOAQJQEU.php",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US Congress passes Bill to tighten chip exports in wake of Nvidia scandal",
-   "url": "https://www.business-standard.com/world-news/us-congress-passes-bill-to-tighten-chip-exports-in-wake-of-nvidia-scandal-126122200199_1.html",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Bitcoin Is About to Break One of Its Oldest Market Patterns",
-   "url": "https://bravenewcoin.com/insights/bitcoin-is-about-to-break-one-of-its-oldest-market-patterns",
-   "ts": "20261222T063000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Yön uutiskooste | Amirkhanin seksuaalirikosoikeudenkäynnissä kuullaan loppulausunnot",
-   "url": "https://www.karjalainen.fi/uutissuomalainen/10063878",
-   "ts": "20261222T063000Z"
   }
  ]
 }

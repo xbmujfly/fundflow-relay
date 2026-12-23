@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-23T01:45:21Z",
+ "ts": "2026-12-23T02:00:23Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -407,12 +407,6 @@
   },
   {
    "src": "gnews",
-   "title": "New export controls put global AI chip industry on edge, rattling markets - NBC News",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkRKZjZrbXVMSm51czE1XzRNeXl1T0VFQ2Y4WmJWdW9UZVAwdGNUMDlyVEVoS1hGaFlpTEx2NmwzYmx4eHk0dlVzbHZVNk9tSGhscDRFTktqU1E5ckpobmRoVjhIOFF4M25aanBfeGtCR1FqNGZOdzVtQzN6NGV3MkJvZnVnaTFLaC0yMnZvNjZRMHNMX2tj?oc=5",
-   "ts": "Tue, 22 Dec 2026 21:17:29 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "News China exporting cheaper goods to the US as more tariffs loom - The Loadstar",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUjVOemk2eFlxWnRVcTYtaEc3XzF5Z2NONGtCemFHUTByTFZQSmV3Q1YwUllicUQ1VmFPbVRsdWdNZXBtZXNaY2taTHdXb2NIM3VBMXhpQ2Y3WWV6SGljZjQ3UG9zLXN4SzNaYVJHOFpqSmJGVnZxajFtbFBYNjRSYUh4RWVtUG1aYzJhYnhB?oc=5",
    "ts": "Tue, 22 Dec 2026 12:13:37 GMT"
@@ -443,9 +437,9 @@
   },
   {
    "src": "gnews",
-   "title": "Commission launches WTO dispute against China’s imposition of definitive countervailing duties on dairy products - policy.trade.ec.europa.eu",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT3F2b0hOWmYwVF92djhiT2sweTRNYUJlSFRLWVFDMVZPRm11cEpzTmR5R3dtNTNFb0lLVmRjUmxhTjNJM1E1cHk1VGVuODMtNU5uUEVQSER4ajh4MHdhZFRxeTAtRS1DY2VtTXpZNjZvb004TUh0ZWJLRm5sTmRoNWwyODFTUjNWUmxyMXJYSFFrd3dzc0ZDWTJvaGw1aUJuUlFqdnptWFUta1BkZDRkSl9od2w4c0FXVU9yaHVHamZwTU9zYTRIa1E3Qml0aWlRQkp3bVJOaFU2QlhITDlMMDRnWQ?oc=5",
-   "ts": "Mon, 21 Dec 2026 14:01:49 GMT"
+   "title": "New export controls put global AI chip industry on edge, rattling markets - NBC News",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkRKZjZrbXVMSm51czE1XzRNeXl1T0VFQ2Y4WmJWdW9UZVAwdGNUMDlyVEVoS1hGaFlpTEx2NmwzYmx4eHk0dlVzbHZVNk9tSGhscDRFTktqU1E5ckpobmRoVjhIOFF4M25aanBfeGtCR1FqNGZOdzVtQzN6NGV3MkJvZnVnaTFLaC0yMnZvNjZRMHNMX2tj?oc=5",
+   "ts": "Tue, 22 Dec 2026 21:17:29 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +449,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump says will extend China trade truce - AFP.com",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95LXdBZTNDN1g0a1JXRTczbGY1OUZIMXIzS3dZcWNkRkgxWXJxZ21ldFVaZU12UWxrc0tnemtCeEdYaVM0SVZjdm1Bdw?oc=5",
-   "ts": "Sun, 20 Dec 2026 02:56:57 GMT"
+   "title": "China Tells Japan Trade Ties Require Better Political Foundation - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN1hFeHpMdkloamNXaUI0V2NRSkFjaC02UDREbVRGNzRtS0pFRWxhczBla05vV0JfMHRkQVZ6WndUZDI0UHRXTGJjU1pSaE9RNjVjNmphN2lIZGFTeWRTd2Q2eVZfOVlGaWdXXzI2cHBuaXRLMTRwUF9WS3poOFVpQ0l0bWc1bnMxcEVYRHlieVJrb0FnUEZyOGVTblhyc09BQXNxTVpwUWRzd05lbVM2ekNYZ3U2UQ?oc=5",
+   "ts": "Tue, 22 Dec 2026 06:52:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Commission launches WTO dispute against China’s imposition of definitive countervailing duties on dairy products - policy.trade.ec.europa.eu",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT3F2b0hOWmYwVF92djhiT2sweTRNYUJlSFRLWVFDMVZPRm11cEpzTmR5R3dtNTNFb0lLVmRjUmxhTjNJM1E1cHk1VGVuODMtNU5uUEVQSER4ajh4MHdhZFRxeTAtRS1DY2VtTXpZNjZvb004TUh0ZWJLRm5sTmRoNWwyODFTUjNWUmxyMXJYSFFrd3dzc0ZDWTJvaGw1aUJuUlFqdnptWFUta1BkZDRkSl9od2w4c0FXVU9yaHVHamZwTU9zYTRIa1E3Qml0aWlRQkp3bVJOaFU2QlhITDlMMDRnWQ?oc=5",
+   "ts": "Mon, 21 Dec 2026 14:01:49 GMT"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-23T13:30:22Z",
+ "ts": "2026-12-23T13:45:20Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -352,9 +352,15 @@
   },
   {
    "src": "gnews",
-   "title": "New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVR2eXhCeGx4WnNGdVh5dTVPSmVMaVUzck9TM3lsRjFCcWdMSTNIOEdIUlkyY0xnS19UR2FYbmxTZHg3TlFMbUR1Z2FjcE8wUDQ5eHBDQW9QOWdBd1FjNXZIaGRvMm1uaWZKZDY2OTdpbmREOHItWG1ySzFiYmVfaUdabG1odFAxN1ZESjFQTnNNanhfQ2k0ZG00U3BwOTJqRXIyTGZ6S0lHUTNLVXd6emJwN3o?oc=5",
-   "ts": "Wed, 23 Dec 2026 03:30:00 GMT"
+   "title": "US-China Trade Escalation Threats Fly Into the Holidays - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONFpiZUFkbW5RcXRJME9reExyY1FNTlpOSmdGVDg1bElLTlZtM2JocE5URUpuZmNSWmo3ZXZvbUdvNExZbjYwZzRIbm1ZelpCSWRJV0JORUJMOEpkNzhIYTRkZDBfZTdBT2VZd2JJN25oQXh2aWY5X05HT3NiTVVmeHhCbFpIVDFuaVpYSA?oc=5",
+   "ts": "Wed, 23 Dec 2026 12:00:01 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "PIIE's most read pieces of 2026 - Peterson Institute for International Economics",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORzlXVEE3MjZZaExWR0JJUW9aSW0tN1ZmeHRWQkk2djdneGhySU5xSjdKTTJBNWc5UzJISzY0WnhJUkRrdDkzbV9hbmRGOThHZS1Ldnk5Y2lTZ3lYRVF0Y3BSNXMwMmRDUXo2MVlfTm1LZE1rWWhsWmNlY1JjbTlkUG5Dd1g?oc=5",
+   "ts": "Wed, 23 Dec 2026 13:44:27 GMT"
   },
   {
    "src": "gnews",
@@ -382,21 +388,27 @@
   },
   {
    "src": "gnews",
-   "title": "What the Next Congress Can Do About Trump’s Tariffs - Council on Foreign Relations",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdDNoUF9YQ3pNRVp6T1drWUsyNjNzWU1pM2MzNjhSTVpKQXpvbkNIcW5XQ2hsQ1pxWl9CQjJISmExcUlVSDN6QUtLRGp6MEFMVC05a1NfWVRfM29mN2x5SXNkdnhpckszeWlPUEZfOFJPNVZyRDQxakZOU3ZuaFJUTmx5WllXQQ?oc=5",
-   "ts": "Mon, 21 Dec 2026 12:00:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Family values: Trump sons’ business dealings in Democrats’ sights in 2027 - The Guardian",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeTI2TWNmVDVYZ3gtYnQ3MFlwVGxiczY1bTNHU2Z3OHF0NWNMTTlZcGdFbjd3NUVmSWFrRkFfMFlwcTQ4bHVjRkJyM195R1U5eXBiTGJMckNkU0hjMnBCazY4WkwxWGxsZUgxWkV0a1VDRTkwRW9nV1RqODNrX3VXdXdpYUZUYXVxN2VPUmtYb2pSOVd3?oc=5",
    "ts": "Wed, 23 Dec 2026 13:02:00 GMT"
   },
   {
    "src": "gnews",
+   "title": "What the Next Congress Can Do About Trump’s Tariffs - Council on Foreign Relations",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdDNoUF9YQ3pNRVp6T1drWUsyNjNzWU1pM2MzNjhSTVpKQXpvbkNIcW5XQ2hsQ1pxWl9CQjJISmExcUlVSDN6QUtLRGp6MEFMVC05a1NfWVRfM29mN2x5SXNkdnhpckszeWlPUEZfOFJPNVZyRDQxakZOU3ZuaFJUTmx5WllXQQ?oc=5",
+   "ts": "Mon, 21 Dec 2026 12:00:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "[What might 2027 bring?] China spooks EU into economic nationalism - EUobserver",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONlptQXpqN2pybWplWUNJWk9vb0pyaWlSQXVBd1Y3Y1ExeFo5TWdCR3RMSkhlbC1ua1hNdVhLMGJNYmRLbU5DZkhkZjdZRXJsYWpNZWtrRERLVmp3VkNoNkhqV2ctenp5NEM4d1d6dHhtblB2MUVyN2p3UVdUeklTaTc1TjlCb25IaDNDZ0lvM2xVWVhDSHBwcHZn?oc=5",
    "ts": "Wed, 23 Dec 2026 10:12:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "OPINION: The South Caucasus Needs More Than Trump’s Trade Route - Kyiv Post",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42QjRIQzVfU1B1LVhldmhjUVlHTm1Day1USUJEZXo1RUJLbnJRNlRUR3QzQkV5bVlaX2RvVGZlaWg1TjJuMU5IQ0xFSE0waHc?oc=5",
+   "ts": "Wed, 23 Dec 2026 12:34:12 GMT"
   },
   {
    "src": "gnews",
@@ -412,12 +424,6 @@
   },
   {
    "src": "gnews",
-   "title": "OPINION: The South Caucasus Needs More Than Trump’s Trade Route - Kyiv Post",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42QjRIQzVfU1B1LVhldmhjUVlHTm1Day1USUJEZXo1RUJLbnJRNlRUR3QzQkV5bVlaX2RvVGZlaWg1TjJuMU5IQ0xFSE0waHc?oc=5",
-   "ts": "Wed, 23 Dec 2026 12:34:12 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump says chip export control bill could ignite a trade war - Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTTZROWtwWFY4bGZ3QkN0VVV5NVJ1X0FMS1Ntb2NYWlRZV2pOLVB2OFMya2Y3WDdJckNoM3c1YklNVVpvWUxFZ2txck9leXZwaUthZXJBZU10SElVUUpTbmJkWXpyRE1XSG9ieTJYZGVob1lNalJsRGxLQ2o5RXNTY0JaSlBNdWR2bHlqZ09VR1VVZG5zMHQzdG05QzFRSXZINUZZekxYT19DZWJuZDBSMVl1SUNCUG05?oc=5",
    "ts": "Wed, 23 Dec 2026 11:13:45 GMT"
@@ -430,15 +436,15 @@
   },
   {
    "src": "gnews",
-   "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOelBSUmI0T3RXV0FRTkcxY3U5N2tOS01ObVdyUnhFTjktdFZiV0ZvYzRtNVg3VjBMamV5MUlqOHYtQk1HaFM0VzR4ci1vQnE3VnRMN21hSGw3SmswQnhoMUhCMXVremM5ZE9wbUtWcWF4TVBRMHVEaWdhWjc0VVZ6XzNKb0diN1hrZUU4Z1dMT1JaZmVOeGJYUVFB?oc=5",
-   "ts": "Wed, 23 Dec 2026 01:11:17 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump Warns Chip Export Bill Could Trigger Trade War with China - Ag Bull Trading",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc0x3WFFacGh4a1FlcUZlWG5WZkN2UmFwS1dQTHVyYWFZdWEyVkJhSERoT1lOTDBZTTZMaG41bmx2aTJUNnhhYUF4M3lvR3BJMFY2cjRVRThYOUxaSVpNcXpZUEY3UmIwY1U1Y0JlZE9pRmlQaXBwNmlRNkhjYldnamYyYnptb3J4YTktTTkwZEw?oc=5",
    "ts": "Wed, 23 Dec 2026 13:01:28 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOelBSUmI0T3RXV0FRTkcxY3U5N2tOS01ObVdyUnhFTjktdFZiV0ZvYzRtNVg3VjBMamV5MUlqOHYtQk1HaFM0VzR4ci1vQnE3VnRMN21hSGw3SmswQnhoMUhCMXVremM5ZE9wbUtWcWF4TVBRMHVEaWdhWjc0VVZ6XzNKb0diN1hrZUU4Z1dMT1JaZmVOeGJYUVFB?oc=5",
+   "ts": "Wed, 23 Dec 2026 01:11:17 GMT"
   },
   {
    "src": "gnews",
@@ -448,15 +454,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump warns that chips bill passed unanimously by the House could drive down stocks - Fox Business",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZDk4TTRVYTlMenExaDRhVVQzdG9IMVpfeXNkZXRiNjVKZ3hDbDVjMXhPLXVtMnVua2lkNTJ1YmtjeEVnbU5sRDd2Y25aeC02QnRPZmNwY2tORm5hRXJZTURmcE55WGFITGphbFdHcFV5S2x0akMxSUYySXRUNlpRT3Fmbk5jcFl2T25RQ1RtbjUwWlJ2WUtnalpqNEFtWGZZMC1iVmhoWnUtUEFF0gGyAUFVX3lxTE1DcjNUdHl6cGtLUVZvZVpZWmw3eVo0cGlZOXp1TkFlMGY1Q05PS3oyZGlIWERIazNiZGdOckNRSXozdFpISXpsWWNEWjRCMi03Z3Bnd3U4Z0JCWmhndG15Q2k3RDV1V2piOGVHeW1NVzZhVlpiMWhrNTdvNldyQzdUOVljVHMtYXNKdTBCWVJfRVhURl9QcVJRaERjcWZZU1VqY1AteFVtV0l6V2NnUHUtQ3c?oc=5",
-   "ts": "Wed, 23 Dec 2026 12:21:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US-China Trade Escalation Threats Fly Into the Holidays - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONFpiZUFkbW5RcXRJME9reExyY1FNTlpOSmdGVDg1bElLTlZtM2JocE5URUpuZmNSWmo3ZXZvbUdvNExZbjYwZzRIbm1ZelpCSWRJV0JORUJMOEpkNzhIYTRkZDBfZTdBT2VZd2JJN25oQXh2aWY5X05HT3NiTVVmeHhCbFpIVDFuaVpYSA?oc=5",
-   "ts": "Wed, 23 Dec 2026 12:00:01 GMT"
+   "title": "New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVR2eXhCeGx4WnNGdVh5dTVPSmVMaVUzck9TM3lsRjFCcWdMSTNIOEdIUlkyY0xnS19UR2FYbmxTZHg3TlFMbUR1Z2FjcE8wUDQ5eHBDQW9QOWdBd1FjNXZIaGRvMm1uaWZKZDY2OTdpbmREOHItWG1ySzFiYmVfaUdabG1odFAxN1ZESjFQTnNNanhfQ2k0ZG00U3BwOTJqRXIyTGZ6S0lHUTNLVXd6emJwN3o?oc=5",
+   "ts": "Wed, 23 Dec 2026 03:30:00 GMT"
   },
   {
    "src": "gdelt",

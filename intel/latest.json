@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-23T10:00:25Z",
+ "ts": "2026-12-23T10:15:34Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
   }
  },
  "items": [
@@ -341,6 +341,12 @@
   },
   {
    "src": "gnews",
+   "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
+   "ts": "Wed, 23 Dec 2026 08:47:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVR2eXhCeGx4WnNGdVh5dTVPSmVMaVUzck9TM3lsRjFCcWdMSTNIOEdIUlkyY0xnS19UR2FYbmxTZHg3TlFMbUR1Z2FjcE8wUDQ5eHBDQW9QOWdBd1FjNXZIaGRvMm1uaWZKZDY2OTdpbmREOHItWG1ySzFiYmVfaUdabG1odFAxN1ZESjFQTnNNanhfQ2k0ZG00U3BwOTJqRXIyTGZ6S0lHUTNLVXd6emJwN3o?oc=5",
    "ts": "Wed, 23 Dec 2026 03:30:00 GMT"
@@ -350,6 +356,12 @@
    "title": "Grains Collapse as China Trade Tensions Trump Brazil Weather: Live Cattle Correct - AgWeb",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWlZ3QTkyZ2ZNOVRkVm9FaU4zVjBoOXBBM0pyNW82V0tZa3ozRlpYTmpjTDJmeThHQXNOMWxNSF9hM0ZUUXlmekotcDNkX29wT1RSY0lDYzl1RU1veEZGUFdmdnA1SnJxZE92bEpTbnBvaF9oUTJGejF2dlA1bTEyT1NWcVhpQk1qVmJpRTQ2S2FLMXlmWk1wZDMtejVBeTNobFg5YUZ4TGtjanM?oc=5",
    "ts": "Wed, 23 Dec 2026 02:56:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump reportedly warns AI chip export curbs risk ‘large scale trade war’ - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZUVZsZld6QkNHdDdsdHdncnd3NTdsdnlpRXNkdWJlZUV2djhyX0N3NHBqWFJ0cWxQb1BrRWh2dWJmcm9vUnZPZHQ4LTgweTRIU0J4R0h2Q2FKYmhFN2FqZW45aWFxRkhsbjJHenBnRlBRY2ZEa0tPWFB5Y2huU3PSAYQBQVVfeXFMT0VWeGZ4ZFgtZ01qTUlpUkNPbEdYM1ppVGNaNEhLMnl6RlM1d0NNWmlGRzJWM09EbkdoSVcwaUotU0puWXQ2X1RDY2RQUHpKQ3VMSVEzMlJWRUFkNDVSSmFCbVA0N3U5cFdrYUU3X1QzU2dXNGNncHVTY1Npb3dhTk83Rlhu?oc=5",
+   "ts": "Wed, 23 Dec 2026 09:57:33 GMT"
   },
   {
    "src": "gnews",
@@ -371,21 +383,15 @@
   },
   {
    "src": "gnews",
-   "title": "Section 232 Tariff on Imports of Anthracite Coal to be Imposed Jan. 11 - Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRUttLWtUSGlzZWJsTVlvWkJWb05JZDVnd2REc2ZBM294WHROcUg4TzRVWGc2VGhTa0xWOE81bG5nTUJ2SktlYmlza1h5V1FwYzg4WmlicXVfcDBHUXVLeUNKMndIWmk3MUJxTGRfSl9nSE50SWdFaHY2eUFiWEt6SDdxYjJabTMzSnFIWWVMSmVvN3BaVTRycmxsNlZvaG5sTENPZFZvN3JIdXExYkpQcFpjNHRPanVJbVkyS0xoTW9lSHhtX3IzaG1HMEZjQ2FIZGJJeEVITzE?oc=5",
-   "ts": "Tue, 22 Dec 2026 19:55:55 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
-   "ts": "Wed, 23 Dec 2026 08:47:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Taking stock of the trade war: Here’s where things stand as Trump’s 50% auto tariffs loom - Yahoo! Finance Canada",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaThNTDJwS2JrV2JzYjdJcEk3TlJEcXliOEY4UnJXUzRGYUFaRGtGVnM2SklTVmYwTWQwV0RIalA3TXdGQ2xScUhNZEk4XzRVT3FKUnV2bF9JejJpblNONXpCT0xxMDdZSzd1SVZ3UlZIZ2dhOWlrY3NOZkhWVi0ySFUxQQ?oc=5",
    "ts": "Tue, 22 Dec 2026 17:40:55 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump Hesitates on AI Chip Export Bill, Warns of Escalating US-China Trade Tensions - Modern Diplomacy",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYmtyUDA4VHYxNVEwNHV6enVFZVVEME5GcVZuUThUZS1kbThaODNDVFBMSVNVSFIzZ01fZlBDcUNZN25QaXFpbXNmdk40TVdzR1NKWmdQOGVQTW9ZaE1nUTRRVTQ2SEZMVGNiT280cDNEZkZzUGc1VExlbVp6aUd1X1FvSHVZZkdRUkFYcXVVYV9TVHZIZi1IMXRyZFlzZXZwQmlfN2NUWWQweHktQ2Jud2VUSWgwRmtTVHlUREZn?oc=5",
+   "ts": "Wed, 23 Dec 2026 10:07:04 GMT"
   },
   {
    "src": "gnews",
@@ -425,27 +431,21 @@
   },
   {
    "src": "gnews",
+   "title": "Trump warns China chip export bill could spark trade war - report (SPY) - Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcWlBdG0xWHBfTUppX1Q4MzhUYWFJVFpjMEFGbGIyVEZscExhZEFuXzBaY2hsYld3YkJzUkhVOFRQMjZqYXhFLWg5azZfQUZuTjZiNGNGMUVIYkQxLWJnWk0wZExKMGZpUWpoTXJxWWRKakdSXy1zdWNTVEZYWktmQlZTSW8yRTdONjlwZTRBbVJycXg1NF9yX0lyY1lHbU9ha1ZUdThiUFp0NDhDZnJYRUttdkttbnNoZWpLU2pYaw?oc=5",
+   "ts": "Wed, 23 Dec 2026 10:09:50 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "China and US need trade rules that outlast a truce - China Daily",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nWFE3ZlVYS25fVDdBMFJ5emI0ZVptVUN6RnBZbEZtSDhIX2JlZDhzS3V0WURhU1JpclY2WVdTUzhtN1Y4NDF4VTRnbVg3R0xFYTZtS1JZRlR2YkNQcDBYbTR5N2I4aU1OczlFaVJSajQtYWRJalhDTlJabURnUQ?oc=5",
    "ts": "Wed, 23 Dec 2026 02:19:46 GMT"
   },
   {
    "src": "gnews",
-   "title": "Commission launches WTO dispute against China’s imposition of definitive countervailing duties on dairy products - policy.trade.ec.europa.eu",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT3F2b0hOWmYwVF92djhiT2sweTRNYUJlSFRLWVFDMVZPRm11cEpzTmR5R3dtNTNFb0lLVmRjUmxhTjNJM1E1cHk1VGVuODMtNU5uUEVQSER4ajh4MHdhZFRxeTAtRS1DY2VtTXpZNjZvb004TUh0ZWJLRm5sTmRoNWwyODFTUjNWUmxyMXJYSFFrd3dzc0ZDWTJvaGw1aUJuUlFqdnptWFUta1BkZDRkSl9od2w4c0FXVU9yaHVHamZwTU9zYTRIa1E3Qml0aWlRQkp3bVJOaFU2QlhITDlMMDRnWQ?oc=5",
-   "ts": "Mon, 21 Dec 2026 14:01:49 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "EU won’t rule out trade action over US bill targeting chip equipment sales to China - EUobserver",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeEJ3NlJfbWNWZDNxdjNadl81MVQ4U1JqblhWb1k5YWxiaV94Yk9RTnBPSGxDaktCTXR6VFBVMG5PVW0wZUY1c3FuQTVraWN0SjF4UEI0OXRVQ1FRcmlHMUxSenR6QXZldUdZOXp2d2w4SC1OZmNRZDFjVndOdkwwRF9BbUh6MVpSUVRIaXl1ZS1RcjdwTEp3M19jeHQyRU96VXlqNWVWcW1taFFWXzg3RUotbw?oc=5",
-   "ts": "Tue, 22 Dec 2026 14:59:49 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump says will extend China trade truce - AFP.com",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95LXdBZTNDN1g0a1JXRTczbGY1OUZIMXIzS3dZcWNkRkgxWXJxZ21ldFVaZU12UWxrc0tnemtCeEdYaVM0SVZjdm1Bdw?oc=5",
-   "ts": "Sun, 20 Dec 2026 02:56:57 GMT"
+   "title": "Democrats, DSA join Republicans to escalate trade war against China - World Socialist Web Site",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OQ3NQMER0b3BCWFNvOUVtbWVFM1V4NmVKRnR3YmtPQUxReEtkTEZOemhmWDE4Y2JXWXB0R2c5dG9NZnBlMlJFLTlHdHZtLXpkS21kdXhzRlpsdTV3UHdlaXVST0VnMTJs?oc=5",
+   "ts": "Wed, 23 Dec 2026 03:04:30 GMT"
   },
   {
    "src": "gnews",

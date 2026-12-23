@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-23T08:15:18Z",
+ "ts": "2026-12-23T08:45:18Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -341,7 +341,7 @@
   },
   {
    "src": "gnews",
-   "title": "New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back - Bloomberg.com",
+   "title": "New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVR2eXhCeGx4WnNGdVh5dTVPSmVMaVUzck9TM3lsRjFCcWdMSTNIOEdIUlkyY0xnS19UR2FYbmxTZHg3TlFMbUR1Z2FjcE8wUDQ5eHBDQW9QOWdBd1FjNXZIaGRvMm1uaWZKZDY2OTdpbmREOHItWG1ySzFiYmVfaUdabG1odFAxN1ZESjFQTnNNanhfQ2k0ZG00U3BwOTJqRXIyTGZ6S0lHUTNLVXd6emJwN3o?oc=5",
    "ts": "Wed, 23 Dec 2026 03:30:00 GMT"
   },
@@ -383,15 +383,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump says he’s undecided on AI chip export restrictions passed by Congress - Politico",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc0NVdXhFRk9McHJkNlo0VnZrMjc2NV9OZHJHSHpNM3N6OHN3dVVoRXN6bFBWWUNMRDI5WUdxeVR0ODdkZlRkcHY2WHNOaTlOTUU4YzZCWjZHMF92TUxBS0JpS0xxTUhBNDZwWlVtbE5IelpKc0xveTZQZG1CelY1Qi0tZ0d0dHRMSTY1N2RacEp2UzlKSFdRYzk2WnZ6NGtqQXB1SUs1Qkl5OWMzLWZiSi1ZTU9oUQ?oc=5",
-   "ts": "Tue, 22 Dec 2026 23:54:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Soybean prices fall 2% as US-China chip dispute renews agricultural trade fears - AgroLatam",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTWJLaS1FblQyOHF3aWxjVV9rRzZvQWo2NmZPWkdkRElhWkhVNllQRGxlMktER3J3dVBVNzZIZ0I3eko1Nmc1VjVhX2tkMW51M3dnM2w4ZXZsN0pZY2YtOGZBZngyS1hmLVFlV3gxTXFTNUQtcWEtekoxVU81Q0Z0dGFFSTlpa0ZvVU1EQTd5YVRWLXJmd0l2bU5Gd3hMUGFraHNIRmR0WXFWU0lDZzFybGxMOEE?oc=5",
    "ts": "Tue, 22 Dec 2026 21:48:06 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump says he’s undecided on AI chip export restrictions passed by Congress - Politico",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc0NVdXhFRk9McHJkNlo0VnZrMjc2NV9OZHJHSHpNM3N6OHN3dVVoRXN6bFBWWUNMRDI5WUdxeVR0ODdkZlRkcHY2WHNOaTlOTUU4YzZCWjZHMF92TUxBS0JpS0xxTUhBNDZwWlVtbE5IelpKc0xveTZQZG1CelY1Qi0tZ0d0dHRMSTY1N2RacEp2UzlKSFdRYzk2WnZ6NGtqQXB1SUs1Qkl5OWMzLWZiSi1ZTU9oUQ?oc=5",
+   "ts": "Tue, 22 Dec 2026 23:54:00 GMT"
   },
   {
    "src": "gnews",
@@ -413,21 +413,21 @@
   },
   {
    "src": "gnews",
-   "title": "EU won’t rule out trade action over US bill targeting chip equipment sales to China - EUobserver",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeEJ3NlJfbWNWZDNxdjNadl81MVQ4U1JqblhWb1k5YWxiaV94Yk9RTnBPSGxDaktCTXR6VFBVMG5PVW0wZUY1c3FuQTVraWN0SjF4UEI0OXRVQ1FRcmlHMUxSenR6QXZldUdZOXp2d2w4SC1OZmNRZDFjVndOdkwwRF9BbUh6MVpSUVRIaXl1ZS1RcjdwTEp3M19jeHQyRU96VXlqNWVWcW1taFFWXzg3RUotbw?oc=5",
-   "ts": "Tue, 22 Dec 2026 14:59:49 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Agents take the wheel: Robinhood’s AI trading leap draws contrast with China - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTlZ2OFZIS1FfcVRBemwwYzFpa1p4RlY4ZzJXMEhrS1FLTmE5cnQ2bUgxbWpVUmRZOG9CUG12M3FtbDhKVzM2VHduRUh2OExrRmlkaktkNkM5MnRMWjFxbm1DZFVMai05amM4RzFBSG5xQlduckduTDVzbDBQNDBSXy1DUTA2TXp1THh3WG14Z0ZaalotWG9DRFhyNUo0RjRGWnpFdW1tTE92bEtoQmVGVWl1cWZMQk1VUktnZDNsdVBnbnByYU9qOGlTMDlFd9IBzgFBVV95cUxOTUxGUFZlcl9ERVUtc2JWQ2M1UGpjWXBEZEk0NDVLT2h2M1RDXzlHbkRyS01KZWVGTEhEa2tpSEVsSHZWdXBwNW40UjNKVWQ3TXNwaWViTXk1a2RsaXgzZmxVZVQ5S2NyeFpQQU5PRG9oenAwN3Y4MUdiT21LZXpZVmhtbEw2ZVFMS1g4Y0stYldWdnkwZzhiTW5kTUQ5VWdkOWlabTBNNllHTVBxZnhQOUx1cEdCQVhpZXoyVlNySnlMZ1pCTkNsbWVONEVXdw?oc=5",
-   "ts": "Wed, 23 Dec 2026 04:00:09 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China and US need trade rules that outlast a truce - China Daily",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nWFE3ZlVYS25fVDdBMFJ5emI0ZVptVUN6RnBZbEZtSDhIX2JlZDhzS3V0WURhU1JpclY2WVdTUzhtN1Y4NDF4VTRnbVg3R0xFYTZtS1JZRlR2YkNQcDBYbTR5N2I4aU1OczlFaVJSajQtYWRJalhDTlJabURnUQ?oc=5",
    "ts": "Wed, 23 Dec 2026 02:19:46 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Tariff thaw: China’s Geely takes first big step into Canada with electric SUVs - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ2NPSUhZcHhtSDV5X3RaMTVHRE5udXZHZ1NfVVdBMDE5MlBiSENfRXFhZG0zN3VPVEN2b21HRlFFMktwQXYtbFVORW5VSFVKTkFSd1NoTG9qYmVwd3o1TmNsMHdxNXU5UGIwbDAwallWY0x6ZExCV0ZkMGVoUEtabXFYb3RXSVd2NmZ3MDJRYmRpSmtvMHdNejRQejBySkpSNUxldThkMlpRWXhKbndCeG55TlBZaDhqcU0wYWlSMUUtaGw3RFRmeEhJeDZPeS1OQl9HeHRxX3gtSU3SAdsBQVVfeXFMUFhHTVFlMHQ3WTlJQXVjeFU5UktxSG1CUFdnRFBEOTR6Q3d4MHdaOWc2eWdfVnpoQUdmR2ZJS0NwX3ZXU3lnSGIyX2tVaUJHWGdqZXY3eGxKVzZJNWlsQXJWVERtMVdTdTRGSUVxbXJsSGZTZ0szRDQ3dG1FazhpWk93am4taWF1WUo4dTVIZm9iOHRlQTRlQXJBVzJtOUJUdWFTUEJiWVdtcmxRNjdlTUNvYmUweUVjVzRpMHVLY3NSS2tSVGs0aW5qcXdPeFluMm54YXRKb0NWSE1v?oc=5",
+   "ts": "Wed, 23 Dec 2026 07:00:07 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "EU won’t rule out trade action over US bill targeting chip equipment sales to China - EUobserver",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeEJ3NlJfbWNWZDNxdjNadl81MVQ4U1JqblhWb1k5YWxiaV94Yk9RTnBPSGxDaktCTXR6VFBVMG5PVW0wZUY1c3FuQTVraWN0SjF4UEI0OXRVQ1FRcmlHMUxSenR6QXZldUdZOXp2d2w4SC1OZmNRZDFjVndOdkwwRF9BbUh6MVpSUVRIaXl1ZS1RcjdwTEp3M19jeHQyRU96VXlqNWVWcW1taFFWXzg3RUotbw?oc=5",
+   "ts": "Tue, 22 Dec 2026 14:59:49 GMT"
   },
   {
    "src": "gnews",
@@ -437,7 +437,7 @@
   },
   {
    "src": "gnews",
-   "title": "Trump Cornered Over Chip Curbs That Risk Blowback by Xi, Allies - Bloomberg.com",
+   "title": "Trump Cornered Over Chip Curbs That Risk Blowback by Xi, Allies - Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd2NqekdENGRXYzJFby1kVUlScVhINVRfLXVVMVMtWTFya211c1QydjZuNXRNYmVLRkIwZDFiUjNoZ3dmWGJnQ1JnTWJicXFiQUZYRGcwUGpFbWtadnVIdy1RUElIdHEyVFdXS2NzdWN1b3pQVE1aTVlwYkxhNl9tbmk2LWZMb1pWcG4td1dpLWFlRFgwUTBxSDhXSUZDSTRudnprYnpHVFdHMHRjOWRpQkRXcw?oc=5",
    "ts": "Wed, 23 Dec 2026 00:25:00 GMT"
   },
@@ -449,9 +449,9 @@
   },
   {
    "src": "gnews",
-   "title": "Tariff thaw: China’s Geely takes first big step into Canada with electric SUVs - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ2NPSUhZcHhtSDV5X3RaMTVHRE5udXZHZ1NfVVdBMDE5MlBiSENfRXFhZG0zN3VPVEN2b21HRlFFMktwQXYtbFVORW5VSFVKTkFSd1NoTG9qYmVwd3o1TmNsMHdxNXU5UGIwbDAwallWY0x6ZExCV0ZkMGVoUEtabXFYb3RXSVd2NmZ3MDJRYmRpSmtvMHdNejRQejBySkpSNUxldThkMlpRWXhKbndCeG55TlBZaDhqcU0wYWlSMUUtaGw3RFRmeEhJeDZPeS1OQl9HeHRxX3gtSU3SAdsBQVVfeXFMUFhHTVFlMHQ3WTlJQXVjeFU5UktxSG1CUFdnRFBEOTR6Q3d4MHdaOWc2eWdfVnpoQUdmR2ZJS0NwX3ZXU3lnSGIyX2tVaUJHWGdqZXY3eGxKVzZJNWlsQXJWVERtMVdTdTRGSUVxbXJsSGZTZ0szRDQ3dG1FazhpWk93am4taWF1WUo4dTVIZm9iOHRlQTRlQXJBVzJtOUJUdWFTUEJiWVdtcmxRNjdlTUNvYmUweUVjVzRpMHVLY3NSS2tSVGs0aW5qcXdPeFluMm54YXRKb0NWSE1v?oc=5",
-   "ts": "Wed, 23 Dec 2026 07:00:07 GMT"
+   "title": "Agents take the wheel: Robinhood’s AI trading leap draws contrast with China - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTlZ2OFZIS1FfcVRBemwwYzFpa1p4RlY4ZzJXMEhrS1FLTmE5cnQ2bUgxbWpVUmRZOG9CUG12M3FtbDhKVzM2VHduRUh2OExrRmlkaktkNkM5MnRMWjFxbm1DZFVMai05amM4RzFBSG5xQlduckduTDVzbDBQNDBSXy1DUTA2TXp1THh3WG14Z0ZaalotWG9DRFhyNUo0RjRGWnpFdW1tTE92bEtoQmVGVWl1cWZMQk1VUktnZDNsdVBnbnByYU9qOGlTMDlFd9IBzgFBVV95cUxOTUxGUFZlcl9ERVUtc2JWQ2M1UGpjWXBEZEk0NDVLT2h2M1RDXzlHbkRyS01KZWVGTEhEa2tpSEVsSHZWdXBwNW40UjNKVWQ3TXNwaWViTXk1a2RsaXgzZmxVZVQ5S2NyeFpQQU5PRG9oenAwN3Y4MUdiT21LZXpZVmhtbEw2ZVFMS1g4Y0stYldWdnkwZzhiTW5kTUQ5VWdkOWlabTBNNllHTVBxZnhQOUx1cEdCQVhpZXoyVlNySnlMZ1pCTkNsbWVONEVXdw?oc=5",
+   "ts": "Wed, 23 Dec 2026 04:00:09 GMT"
   },
   {
    "src": "gnews",

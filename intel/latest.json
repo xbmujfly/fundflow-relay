@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-23T12:30:19Z",
+ "ts": "2026-12-23T12:45:19Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -359,15 +358,9 @@
   },
   {
    "src": "gnews",
-   "title": "Canada diversifies trade in tariff-free sectors, while manufacturers struggle - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQTRfNVVoSG5EMTRLYklMck5xM2JXVnJ4eS1OSFYwU2MybkNjQmctRXpxOXFJYktkMWs4Ykd3Y24tM2xXLW1fVVZId0hGc3o0dktBOVl4YndpVjhoalNZQ3d6SnpYN01Fby1LLXozdDljQ2Q4TjZTWElpbGVpTGM2VzRsY1VaY1UwWW83TUdQTm8zYlMwTk8za0pBUUNzZzhfV2pfMDh6NFl5akZWLWFwaFZxZ3I0R2VwUS1tUA?oc=5",
-   "ts": "Tue, 22 Dec 2026 21:17:32 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump warns China chip curbs could force trade war, hinting at veto - Axios",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5",
-   "ts": "Wed, 23 Dec 2026 12:09:51 GMT"
+   "ts": "Wed, 23 Dec 2026 12:34:33 GMT"
   },
   {
    "src": "gnews",
@@ -395,15 +388,9 @@
   },
   {
    "src": "gnews",
-   "title": "USTR’s Proposed Tariffs and What They Mean for the US-Taiwan Trade Deal - Global Taiwan Institute",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VTFUwbjllcDkyUURjcWtua3h4Y2JMMjlYbXJmY2ZGNGxnS0RTMGlWQUpYalEtekpBS1g5Ym9OOHZBamhzUEdhSTBjUDlaVnJ0V3RKREFwOVkxdFcwdlRwRXpaZGZzdk0?oc=5",
-   "ts": "Tue, 22 Dec 2026 21:26:18 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Section 232 Tariff on Imports of Anthracite Coal to be Imposed Jan. 11 - Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRUttLWtUSGlzZWJsTVlvWkJWb05JZDVnd2REc2ZBM294WHROcUg4TzRVWGc2VGhTa0xWOE81bG5nTUJ2SktlYmlza1h5V1FwYzg4WmlicXVfcDBHUXVLeUNKMndIWmk3MUJxTGRfSl9nSE50SWdFaHY2eUFiWEt6SDdxYjJabTMzSnFIWWVMSmVvN3BaVTRycmxsNlZvaG5sTENPZFZvN3JIdXExYkpQcFpjNHRPanVJbVkyS0xoTW9lSHhtX3IzaG1HMEZjQ2FIZGJJeEVITzE?oc=5",
-   "ts": "Tue, 22 Dec 2026 19:55:55 GMT"
+   "title": "Trump Hesitates on AI Chip Export Bill, Warns of Escalating US-China Trade Tensions - Modern Diplomacy",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYmtyUDA4VHYxNVEwNHV6enVFZVVEME5GcVZuUThUZS1kbThaODNDVFBMSVNVSFIzZ01fZlBDcUNZN25QaXFpbXNmdk40TVdzR1NKWmdQOGVQTW9ZaE1nUTRRVTQ2SEZMVGNiT280cDNEZkZzUGc1VExlbVp6aUd1X1FvSHVZZkdRUkFYcXVVYV9TVHZIZi1IMXRyZFlzZXZwQmlfN2NUWWQweHktQ2Jud2VUSWgwRmtTVHlUREZn?oc=5",
+   "ts": "Wed, 23 Dec 2026 10:07:04 GMT"
   },
   {
    "src": "gnews",
@@ -413,15 +400,27 @@
   },
   {
    "src": "gnews",
-   "title": "Trump Hesitates on AI Chip Export Bill, Warns of Escalating US-China Trade Tensions - Modern Diplomacy",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYmtyUDA4VHYxNVEwNHV6enVFZVVEME5GcVZuUThUZS1kbThaODNDVFBMSVNVSFIzZ01fZlBDcUNZN25QaXFpbXNmdk40TVdzR1NKWmdQOGVQTW9ZaE1nUTRRVTQ2SEZMVGNiT280cDNEZkZzUGc1VExlbVp6aUd1X1FvSHVZZkdRUkFYcXVVYV9TVHZIZi1IMXRyZFlzZXZwQmlfN2NUWWQweHktQ2Jud2VUSWgwRmtTVHlUREZn?oc=5",
-   "ts": "Wed, 23 Dec 2026 10:07:04 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump warns China chip export bill could spark trade war - report (SPY) - Seeking Alpha",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRThVTnhDemw1UkZCT3Q4N1BtRFNNR1JUemFxa0t3dGE4bWRtUTFoN0pvbGx6M1lob29nRERmSW0tczBRT3ozR2xiWW9TSTBidDVwdFhSZm5GQzMwZ2NGWExBQnh3YkZfa0ZiTVZLZkJZSkFENkJrem8wQ3VDQU8wUEpxeVJWTk0tQ2FTVTFJbTVGckQ5U3pvSjdCbnc1blR1YzlPbnRB?oc=5",
    "ts": "Wed, 23 Dec 2026 10:09:50 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "OPINION: The South Caucasus Needs More Than Trump’s Trade Route - Kyiv Post",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEOUNnanJxV1piY2Y2cGVWcUhVQ2l4SWhNdTNMOWRKSXhsNTlaSDNHZ0o3emg1S0JCTTdmWWpEMzZMYWZOaHhTT1pRaw?oc=5",
+   "ts": "Wed, 23 Dec 2026 12:34:12 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "First Thing Today | Trump says chip export ban would risk ‘large-scale trade war’ - Pro Farmer",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONXdDcHRmY21Hc0M3RzE3dl9Ta2owV1RYZjFoUUtUT0FHZ0lsYm1HTkV0WDhvQURzeTlESFN2MFJoZVFTVlFIc1ZwcmVqUHlDSHJiT0xNVDRoOVdBN1czUXVwelg0T3hzcjAyVjBKbHY0dUlfaEM1TUlvdXFhc2d0UDVyQ3FzNGVMM2NVWDFoUFc5cy1uUlh0aWZzS1FsTDdiSXBzVVNWX1l0WUtCaW0zRkRtZ3JwSl80bThmZk5fbHZBclRZ?oc=5",
+   "ts": "Wed, 23 Dec 2026 12:20:11 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOelBSUmI0T3RXV0FRTkcxY3U5N2tOS01ObVdyUnhFTjktdFZiV0ZvYzRtNVg3VjBMamV5MUlqOHYtQk1HaFM0VzR4ci1vQnE3VnRMN21hSGw3SmswQnhoMUhCMXVremM5ZE9wbUtWcWF4TVBRMHVEaWdhWjc0VVZ6XzNKb0diN1hrZUU4Z1dMT1JaZmVOeGJYUVFB?oc=5",
+   "ts": "Wed, 23 Dec 2026 01:11:17 GMT"
   },
   {
    "src": "gnews",
@@ -431,9 +430,9 @@
   },
   {
    "src": "gnews",
-   "title": "China imposes hefty fines on Japanese firms for illegal critical mineral exports - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVUlEMjFkbFlWMjEwSFljWWVZclJBaXRRbzEyd2luSGc1bGdhZmI3WUNpZGc5NWtVSng0TmstU0VIT1dhTlpfZk8tSnU2QjZNc3NFZzlRdV9nMkNpNUhCa0NBMXlFdEYzNVh2Rkd0M0d1SWVpQklaZVNJeWxGU01fbmExQW1yLUJxSXpZZ0lKWGFxbnZRZHE5WjVPZmxfX1oyekNpWURXa2VWSmo0Wnhfb3k1M1pSak5JcElqV25jS3QxaFVRSEFabW5HZ25Ndw?oc=5",
-   "ts": "Wed, 23 Dec 2026 11:30:04 GMT"
+   "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
+   "ts": "Wed, 23 Dec 2026 10:10:56 GMT"
   },
   {
    "src": "gnews",
@@ -443,21 +442,141 @@
   },
   {
    "src": "gnews",
+   "title": "China imposes hefty fines on Japanese firms for illegal critical mineral exports - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVUlEMjFkbFlWMjEwSFljWWVZclJBaXRRbzEyd2luSGc1bGdhZmI3WUNpZGc5NWtVSng0TmstU0VIT1dhTlpfZk8tSnU2QjZNc3NFZzlRdV9nMkNpNUhCa0NBMXlFdEYzNVh2Rkd0M0d1SWVpQklaZVNJeWxGU01fbmExQW1yLUJxSXpZZ0lKWGFxbnZRZHE5WjVPZmxfX1oyekNpWURXa2VWSmo0Wnhfb3k1M1pSak5JcElqV25jS3QxaFVRSEFabW5HZ25Ndw?oc=5",
+   "ts": "Wed, 23 Dec 2026 11:30:04 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "US-China Trade Escalation Threats Fly Into the Holidays - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONFpiZUFkbW5RcXRJME9reExyY1FNTlpOSmdGVDg1bElLTlZtM2JocE5URUpuZmNSWmo3ZXZvbUdvNExZbjYwZzRIbm1ZelpCSWRJV0JORUJMOEpkNzhIYTRkZDBfZTdBT2VZd2JJN25oQXh2aWY5X05HT3NiTVVmeHhCbFpIVDFuaVpYSA?oc=5",
    "ts": "Wed, 23 Dec 2026 12:00:01 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trade Year in Review: Low-Value Imports, False Claims Act, Tariffs, Broker Fees - Sandler, Travis & Rosenberg, P.A.",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSHZreGtVQ2t5REw2Yk9helo4a2tMNDgtM3FjeFBrZVdCUllQazNCOU9kSTZ1TnRwa2p6NkFhdks0d2U3MkRpNXNWcXFWZkZoc05CUzF3ZF90SGEzdGdyQV9nWEplUGk0Q21mM0RIYnNTS3Qtd0l5djhQMVNDS1U0Z3Z2YmctMlgydWt5UG8xU1BTUzgzTldkdGFVRmRXWUIwN19neWtMLUY2N3pINHhwNXdYY3BfLWhyMURYOHZ1c2loMEt1UHcwaXk4TUtvdWxzWVoyQlRoa3pmU3pEYi1ZTw?oc=5",
-   "ts": "Tue, 22 Dec 2026 19:55:24 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump Cornered Over Chip Curbs That Risk Blowback by Xi, Allies - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd2NqekdENGRXYzJFby1kVUlScVhINVRfLXVVMVMtWTFya211c1QydjZuNXRNYmVLRkIwZDFiUjNoZ3dmWGJnQ1JnTWJicXFiQUZYRGcwUGpFbWtadnVIdy1RUElIdHEyVFdXS2NzdWN1b3pQVE1aTVlwYkxhNl9tbmk2LWZMb1pWcG4td1dpLWFlRFgwUTBxSDhXSUZDSTRudnprYnpHVFdHMHRjOWRpQkRXcw?oc=5",
    "ts": "Wed, 23 Dec 2026 11:54:34 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Sonoma Water Applauds Congressional Passage of $63 Million in Federal Water Infrastructure Authorizations",
+   "url": "https://sonomasun.com/2026/12/22/sonoma-water-applauds-congressional-passage-of-63-million-in-federal-water-infrastructure-authorizations/",
+   "ts": "20261222T181500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Congress passes legislation to increase restrictions on exports to China",
+   "url": "https://wset.com/news/nation-world/congress-passes-legislation-to-increase-restrictions-on-exports-to-china-ai-senate-banking-committee-chuck-schumer-chinese-communist-party-donald-trump-rrt",
+   "ts": "20261222T181500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Drops for Nvidia and other chip stocks threaten Wall Street 4 - day winning streak",
+   "url": "http://www.reflector.com/news/national/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/article_2eda43b2-b926-58af-b704-021bdd4b6321.html",
+   "ts": "20261222T181500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Will Shonbrun : NSPM - 7 – Trump Poison Pill - Sonoma Valley Sun",
+   "url": "https://sonomasun.com/2026/12/22/will-shonbrun-nspm-7-trumps-poison-pill/",
+   "ts": "20261222T181500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
+   "url": "https://cedarnews.net/newstasks/1322707/democrats-vow-block-sale-american-red-cross/",
+   "ts": "20261222T181500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "How news editors across the country picked U . S . tariffs as CP top 2026 story",
+   "url": "https://www.pentictonherald.ca/news/national_news/article_4aafb034-aef9-5df3-a6d9-07b26e4029d1.html",
+   "ts": "20261222T181500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "China warns US .; it will take  all necessary measure to protect Cuba",
+   "url": "https://www.surinametimes.com/artikel/china-warns-us.-it-will-take-all-necessary-measures-to-protect-cuba",
+   "ts": "20261222T181500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "CDC estimates it will take three to seven years for US to regain measles elimination status",
+   "url": "https://abc17news.com/cnn-health/2026/12/22/cdc-estimates-it-will-take-three-to-seven-years-for-us-to-regain-measles-elimination-status/",
+   "ts": "20261222T181500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump administration wants to pay some parents to stay at home with their kids",
+   "url": "https://www.wcpo.com/politics/the-president/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children",
+   "ts": "20261222T181500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Father , public defender and educator : Oregon new House majority leader has worn many hats",
+   "url": "https://dailyastorian.com/2026/12/22/father-public-defender-and-educator-oregons-new-house-majority-leader-has-worn-many-hats/",
+   "ts": "20261222T181500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Consumer Confidence Drops Amid Inflation Concerns",
+   "url": "https://wgiram.iheart.com/content/2026-12-22-consumer-confidence-drops-amid-inflation-concerns/",
+   "ts": "20261222T181500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Armenia va organiza un referendum privind aderarea la Uniunea Europeană și aprobarea noii Constituții",
+   "url": "https://news.yam.md/ro/story/100020757",
+   "ts": "20261222T181500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump Accounts : How to claim your child SpaceX shares , $1 , 000 deposit",
+   "url": "https://www.fox10phoenix.com/news/who-is-eligible-trump-accounts-what-parents-need-know-after-spacex-deposit",
+   "ts": "20261222T181500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US government agrees to sell century - old DC headquarters of Red Cross to Trump library foundation",
+   "url": "https://www.kfvs12.com/2026/12/22/us-government-agrees-sell-century-old-red-cross-headquarters/",
+   "ts": "20261222T181500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Congress passes legislation to increase restrictions on exports to China",
+   "url": "https://katv.com/news/nation-world/congress-passes-legislation-to-increase-restrictions-on-exports-to-china-ai-senate-banking-committee-chuck-schumer-chinese-communist-party-donald-trump-rrt",
+   "ts": "20261222T181500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "How California actually changed under Gavin Newsom policies in 11 big numbers",
+   "url": "https://www.mv-voice.com/calmatters/2026/12/22/how-california-actually-changed-under-gavin-newsoms-policies-in-11-big-numbers/",
+   "ts": "20261222T181500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "DeSantis Spokesman Denies Report Governor Said He Wont Run in 2028",
+   "url": "https://www.theepochtimes.com/us/desantis-spokesman-denies-report-governor-said-he-wont-run-in-2028-post-6139991",
+   "ts": "20261222T181500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Apple Has Left Nvidia Behind in 2026 . Is the AI King Losing Its Crown ? ",
+   "url": "https://www.aol.com/articles/apple-left-nvidia-behind-2026-173355000.html",
+   "ts": "20261222T181500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Se cayó la sesión del Senado por el acuerdo comercial entre Argentina y Estados Unidos",
+   "url": "https://www.diariopanorama.com/noticia/577129/se-cayo-sesion-senado-acuerdo-comercial-entre-argentina-estados-unidos",
+   "ts": "20261222T181500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump Opposes Renaming Chicago Jackson Park for Jesse Jackson",
+   "url": "https://thesource.com/2026/12/22/trump-opposes-jesse-jackson-park-renaming-chicago/",
+   "ts": "20261222T181500Z"
   }
  ]
 }

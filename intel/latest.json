@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-23T11:45:22Z",
+ "ts": "2026-12-23T12:00:26Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -383,6 +383,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump warns China chip export bill could spark trade war - report (SPY) - Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRThVTnhDemw1UkZCT3Q4N1BtRFNNR1JUemFxa0t3dGE4bWRtUTFoN0pvbGx6M1lob29nRERmSW0tczBRT3ozR2xiWW9TSTBidDVwdFhSZm5GQzMwZ2NGWExBQnh3YkZfa0ZiTVZLZkJZSkFENkJrem8wQ3VDQU8wUEpxeVJWTk0tQ2FTVTFJbTVGckQ5U3pvSjdCbnc1blR1YzlPbnRB?oc=5",
+   "ts": "Wed, 23 Dec 2026 10:09:50 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "[What might 2027 bring?] China spooks EU into economic nationalism - EUobserver",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONlptQXpqN2pybWplWUNJWk9vb0pyaWlSQXVBd1Y3Y1ExeFo5TWdCR3RMSkhlbC1ua1hNdVhLMGJNYmRLbU5DZkhkZjdZRXJsYWpNZWtrRERLVmp3VkNoNkhqV2ctenp5NEM4d1d6dHhtblB2MUVyN2p3UVdUeklTaTc1TjlCb25IaDNDZ0lvM2xVWVhDSHBwcHZn?oc=5",
    "ts": "Wed, 23 Dec 2026 10:12:00 GMT"
@@ -392,12 +398,6 @@
    "title": "Trump Hesitates on AI Chip Export Bill, Warns of Escalating US-China Trade Tensions - Modern Diplomacy",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYmtyUDA4VHYxNVEwNHV6enVFZVVEME5GcVZuUThUZS1kbThaODNDVFBMSVNVSFIzZ01fZlBDcUNZN25QaXFpbXNmdk40TVdzR1NKWmdQOGVQTW9ZaE1nUTRRVTQ2SEZMVGNiT280cDNEZkZzUGc1VExlbVp6aUd1X1FvSHVZZkdRUkFYcXVVYV9TVHZIZi1IMXRyZFlzZXZwQmlfN2NUWWQweHktQ2Jud2VUSWgwRmtTVHlUREZn?oc=5",
    "ts": "Wed, 23 Dec 2026 10:07:04 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump warns China chip export bill could spark trade war - report (SPY) - Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRThVTnhDemw1UkZCT3Q4N1BtRFNNR1JUemFxa0t3dGE4bWRtUTFoN0pvbGx6M1lob29nRERmSW0tczBRT3ozR2xiWW9TSTBidDVwdFhSZm5GQzMwZ2NGWExBQnh3YkZfa0ZiTVZLZkJZSkFENkJrem8wQ3VDQU8wUEpxeVJWTk0tQ2FTVTFJbTVGckQ5U3pvSjdCbnc1blR1YzlPbnRB?oc=5",
-   "ts": "Wed, 23 Dec 2026 10:09:50 GMT"
   },
   {
    "src": "gnews",
@@ -431,21 +431,15 @@
   },
   {
    "src": "gnews",
-   "title": "Tariff thaw: China’s Geely takes first big step into Canada with electric SUVs - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ2NPSUhZcHhtSDV5X3RaMTVHRE5udXZHZ1NfVVdBMDE5MlBiSENfRXFhZG0zN3VPVEN2b21HRlFFMktwQXYtbFVORW5VSFVKTkFSd1NoTG9qYmVwd3o1TmNsMHdxNXU5UGIwbDAwallWY0x6ZExCV0ZkMGVoUEtabXFYb3RXSVd2NmZ3MDJRYmRpSmtvMHdNejRQejBySkpSNUxldThkMlpRWXhKbndCeG55TlBZaDhqcU0wYWlSMUUtaGw3RFRmeEhJeDZPeS1OQl9HeHRxX3gtSU3SAdsBQVVfeXFMUFhHTVFlMHQ3WTlJQXVjeFU5UktxSG1CUFdnRFBEOTR6Q3d4MHdaOWc2eWdfVnpoQUdmR2ZJS0NwX3ZXU3lnSGIyX2tVaUJHWGdqZXY3eGxKVzZJNWlsQXJWVERtMVdTdTRGSUVxbXJsSGZTZ0szRDQ3dG1FazhpWk93am4taWF1WUo4dTVIZm9iOHRlQTRlQXJBVzJtOUJUdWFTUEJiWVdtcmxRNjdlTUNvYmUweUVjVzRpMHVLY3NSS2tSVGs0aW5qcXdPeFluMm54YXRKb0NWSE1v?oc=5",
-   "ts": "Wed, 23 Dec 2026 07:00:07 GMT"
+   "title": "China imposes hefty fines on Japanese firms for illegal critical mineral exports - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVUlEMjFkbFlWMjEwSFljWWVZclJBaXRRbzEyd2luSGc1bGdhZmI3WUNpZGc5NWtVSng0TmstU0VIT1dhTlpfZk8tSnU2QjZNc3NFZzlRdV9nMkNpNUhCa0NBMXlFdEYzNVh2Rkd0M0d1SWVpQklaZVNJeWxGU01fbmExQW1yLUJxSXpZZ0lKWGFxbnZRZHE5WjVPZmxfX1oyekNpWURXa2VWSmo0Wnhfb3k1M1pSak5JcElqV25jS3QxaFVRSEFabW5HZ25Ndw?oc=5",
+   "ts": "Wed, 23 Dec 2026 11:30:04 GMT"
   },
   {
    "src": "gnews",
    "title": "US Chip Export Limits Pose a Threat to China Trade Truce - Asia Financial",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTllZYXg1bWZ2X1pCSHdGYVJldTZSb0FGMFg5OE44Q0UwUGJ0NU9IVzl3R0VMbkpLbXZSZGFlekx5cVdXU2pLeWdYMTFFWkZrcy1PbnAxdlZRa3Z5Nk1vXzNwblJXWkd4QW41VUNHSnNhaGlVQlBRRmNFUTFnVHUyYXpidkprR3hWUVBwVEhyOA?oc=5",
    "ts": "Tue, 22 Dec 2026 17:56:31 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Commission launches WTO dispute against China’s imposition of definitive countervailing duties on dairy products - policy.trade.ec.europa.eu",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT3F2b0hOWmYwVF92djhiT2sweTRNYUJlSFRLWVFDMVZPRm11cEpzTmR5R3dtNTNFb0lLVmRjUmxhTjNJM1E1cHk1VGVuODMtNU5uUEVQSER4ajh4MHdhZFRxeTAtRS1DY2VtTXpZNjZvb004TUh0ZWJLRm5sTmRoNWwyODFTUjNWUmxyMXJYSFFrd3dzc0ZDWTJvaGw1aUJuUlFqdnptWFUta1BkZDRkSl9od2w4c0FXVU9yaHVHamZwTU9zYTRIa1E3Qml0aWlRQkp3bVJOaFU2QlhITDlMMDRnWQ?oc=5",
-   "ts": "Mon, 21 Dec 2026 14:01:49 GMT"
   },
   {
    "src": "gnews",
@@ -458,6 +452,12 @@
    "title": "‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs - The New York Times",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbTlvNkx6QVBVaW9Lc3FiVkNQWmZ5Zl9zeE5ONE8yS3QwZlRubnhncXBYMjhtLV9BWGNYbVUzcDNjOFlXWnY0WjNYX0ZoeHItdDRkb29pdEltUGd0TmRHQU5EX0RiMzlYVXA1ZGd4eXN0N3YzVVowSVBiQ3Z1UWk1VV9VU0xNM3lDY3c?oc=5",
    "ts": "Tue, 22 Dec 2026 15:54:21 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Tariff thaw: China’s Geely takes first big step into Canada with electric SUVs - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ2NPSUhZcHhtSDV5X3RaMTVHRE5udXZHZ1NfVVdBMDE5MlBiSENfRXFhZG0zN3VPVEN2b21HRlFFMktwQXYtbFVORW5VSFVKTkFSd1NoTG9qYmVwd3o1TmNsMHdxNXU5UGIwbDAwallWY0x6ZExCV0ZkMGVoUEtabXFYb3RXSVd2NmZ3MDJRYmRpSmtvMHdNejRQejBySkpSNUxldThkMlpRWXhKbndCeG55TlBZaDhqcU0wYWlSMUUtaGw3RFRmeEhJeDZPeS1OQl9HeHRxX3gtSU3SAdsBQVVfeXFMUFhHTVFlMHQ3WTlJQXVjeFU5UktxSG1CUFdnRFBEOTR6Q3d4MHdaOWc2eWdfVnpoQUdmR2ZJS0NwX3ZXU3lnSGIyX2tVaUJHWGdqZXY3eGxKVzZJNWlsQXJWVERtMVdTdTRGSUVxbXJsSGZTZ0szRDQ3dG1FazhpWk93am4taWF1WUo4dTVIZm9iOHRlQTRlQXJBVzJtOUJUdWFTUEJiWVdtcmxRNjdlTUNvYmUweUVjVzRpMHVLY3NSS2tSVGs0aW5qcXdPeFluMm54YXRKb0NWSE1v?oc=5",
+   "ts": "Wed, 23 Dec 2026 07:00:07 GMT"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-23T06:00:26Z",
+ "ts": "2026-12-23T06:15:22Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -389,6 +389,12 @@
   },
   {
    "src": "gnews",
+   "title": "‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbTlvNkx6QVBVaW9Lc3FiVkNQWmZ5Zl9zeE5ONE8yS3QwZlRubnhncXBYMjhtLV9BWGNYbVUzcDNjOFlXWnY0WjNYX0ZoeHItdDRkb29pdEltUGd0TmRHQU5EX0RiMzlYVXA1ZGd4eXN0N3YzVVowSVBiQ3Z1UWk1VV9VU0xNM3lDY3c?oc=5",
+   "ts": "Tue, 22 Dec 2026 15:54:21 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "US Chip Export Limits Pose a Threat to China Trade Truce - Asia Financial",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTllZYXg1bWZ2X1pCSHdGYVJldTZSb0FGMFg5OE44Q0UwUGJ0NU9IVzl3R0VMbkpLbXZSZGFlekx5cVdXU2pLeWdYMTFFWkZrcy1PbnAxdlZRa3Z5Nk1vXzNwblJXWkd4QW41VUNHSnNhaGlVQlBRRmNFUTFnVHUyYXpidkprR3hWUVBwVEhyOA?oc=5",
    "ts": "Tue, 22 Dec 2026 17:56:31 GMT"
@@ -407,9 +413,9 @@
   },
   {
    "src": "gnews",
-   "title": "‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbTlvNkx6QVBVaW9Lc3FiVkNQWmZ5Zl9zeE5ONE8yS3QwZlRubnhncXBYMjhtLV9BWGNYbVUzcDNjOFlXWnY0WjNYX0ZoeHItdDRkb29pdEltUGd0TmRHQU5EX0RiMzlYVXA1ZGd4eXN0N3YzVVowSVBiQ3Z1UWk1VV9VU0xNM3lDY3c?oc=5",
-   "ts": "Tue, 22 Dec 2026 11:34:55 GMT"
+   "title": "Agents take the wheel: Robinhood’s AI trading leap draws contrast with China - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTlZ2OFZIS1FfcVRBemwwYzFpa1p4RlY4ZzJXMEhrS1FLTmE5cnQ2bUgxbWpVUmRZOG9CUG12M3FtbDhKVzM2VHduRUh2OExrRmlkaktkNkM5MnRMWjFxbm1DZFVMai05amM4RzFBSG5xQlduckduTDVzbDBQNDBSXy1DUTA2TXp1THh3WG14Z0ZaalotWG9DRFhyNUo0RjRGWnpFdW1tTE92bEtoQmVGVWl1cWZMQk1VUktnZDNsdVBnbnByYU9qOGlTMDlFd9IBzgFBVV95cUxOTUxGUFZlcl9ERVUtc2JWQ2M1UGpjWXBEZEk0NDVLT2h2M1RDXzlHbkRyS01KZWVGTEhEa2tpSEVsSHZWdXBwNW40UjNKVWQ3TXNwaWViTXk1a2RsaXgzZmxVZVQ5S2NyeFpQQU5PRG9oenAwN3Y4MUdiT21LZXpZVmhtbEw2ZVFMS1g4Y0stYldWdnkwZzhiTW5kTUQ5VWdkOWlabTBNNllHTVBxZnhQOUx1cEdCQVhpZXoyVlNySnlMZ1pCTkNsbWVONEVXdw?oc=5",
+   "ts": "Wed, 23 Dec 2026 04:00:09 GMT"
   },
   {
    "src": "gnews",
@@ -425,21 +431,9 @@
   },
   {
    "src": "gnews",
-   "title": "Agents take the wheel: Robinhood’s AI trading leap draws contrast with China - South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTlZ2OFZIS1FfcVRBemwwYzFpa1p4RlY4ZzJXMEhrS1FLTmE5cnQ2bUgxbWpVUmRZOG9CUG12M3FtbDhKVzM2VHduRUh2OExrRmlkaktkNkM5MnRMWjFxbm1DZFVMai05amM4RzFBSG5xQlduckduTDVzbDBQNDBSXy1DUTA2TXp1THh3WG14Z0ZaalotWG9DRFhyNUo0RjRGWnpFdW1tTE92bEtoQmVGVWl1cWZMQk1VUktnZDNsdVBnbnByYU9qOGlTMDlFd9IBzgFBVV95cUxOTUxGUFZlcl9ERVUtc2JWQ2M1UGpjWXBEZEk0NDVLT2h2M1RDXzlHbkRyS01KZWVGTEhEa2tpSEVsSHZWdXBwNW40UjNKVWQ3TXNwaWViTXk1a2RsaXgzZmxVZVQ5S2NyeFpQQU5PRG9oenAwN3Y4MUdiT21LZXpZVmhtbEw2ZVFMS1g4Y0stYldWdnkwZzhiTW5kTUQ5VWdkOWlabTBNNllHTVBxZnhQOUx1cEdCQVhpZXoyVlNySnlMZ1pCTkNsbWVONEVXdw?oc=5",
-   "ts": "Wed, 23 Dec 2026 04:00:09 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "News China exporting cheaper goods to the US as more tariffs loom - The Loadstar",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUjVOemk2eFlxWnRVcTYtaEc3XzF5Z2NONGtCemFHUTByTFZQSmV3Q1YwUllicUQ1VmFPbVRsdWdNZXBtZXNaY2taTHdXb2NIM3VBMXhpQ2Y3WWV6SGljZjQ3UG9zLXN4SzNaYVJHOFpqSmJGVnZxajFtbFBYNjRSYUh4RWVtUG1aYzJhYnhB?oc=5",
    "ts": "Tue, 22 Dec 2026 12:13:37 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US chip crackdown tests China trade truce ahead of Jan. 10 deadline - Nikkei Asia",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQmIzQWFiRnJZRlc0dEt3dkhJRTkydFJlajZ0ZXR5SUNaR1ItSmFqUHpBcjBqdThWeERobWw5RGhHTHBXNFNPVWZXaS1mVVhsNXF5THkwc2ZjSHdZeF9ZT3pUT2pRdXpRWThhT1pjNV9CWm8xeDZkSWFDbUtrOXdURGhhRXBXcDY2c3J2ZVJ3VEZlTzM4Y1dOeC1LclhVaEVqdEwzQklLQkEyajJPODBRQlVBdmw3dDF1UzdURHB2LUl0MG1WZUx4VTAyWUc1SGpRdXRFR0d2ajNFQQ?oc=5",
-   "ts": "Tue, 22 Dec 2026 07:06:00 GMT"
   },
   {
    "src": "gnews",
@@ -449,9 +443,15 @@
   },
   {
    "src": "gnews",
-   "title": "New export controls put global AI chip industry on edge, rattling markets - NBC News",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkRKZjZrbXVMSm51czE1XzRNeXl1T0VFQ2Y4WmJWdW9UZVAwdGNUMDlyVEVoS1hGaFlpTEx2NmwzYmx4eHk0dlVzbHZVNk9tSGhscDRFTktqU1E5ckpobmRoVjhIOFF4M25aanBfeGtCR1FqNGZOdzVtQzN6NGV3MkJvZnVnaTFLaC0yMnZvNjZRMHNMX2tj?oc=5",
-   "ts": "Tue, 22 Dec 2026 21:17:29 GMT"
+   "title": "Commission launches WTO dispute against China’s imposition of definitive countervailing duties on dairy products - policy.trade.ec.europa.eu",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT3F2b0hOWmYwVF92djhiT2sweTRNYUJlSFRLWVFDMVZPRm11cEpzTmR5R3dtNTNFb0lLVmRjUmxhTjNJM1E1cHk1VGVuODMtNU5uUEVQSER4ajh4MHdhZFRxeTAtRS1DY2VtTXpZNjZvb004TUh0ZWJLRm5sTmRoNWwyODFTUjNWUmxyMXJYSFFrd3dzc0ZDWTJvaGw1aUJuUlFqdnptWFUta1BkZDRkSl9od2w4c0FXVU9yaHVHamZwTU9zYTRIa1E3Qml0aWlRQkp3bVJOaFU2QlhITDlMMDRnWQ?oc=5",
+   "ts": "Mon, 21 Dec 2026 14:01:49 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "China accuses US of 'abusing export controls' in response to new chip restrictions - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWVBZVXo0b1MtYlh1QjhTZEk0MC1NbjE3amNGMENqamE1SWFLblRwb3NZMFhrVHMyMDhycjh4SHZnUW1URHpmUThpaUIxZTMydDV3cmhoRVVyN1NER0lnVHdoVXhocmliX1J2amtIR3ZjcFdGTHV4eUNOSmVuUi1Scll3ckZWSTdSY05GVHJSRFNWck1qODZJRHRyN3RCQkVWeE1XQVZEVlRfUldpVVFGbk8xNVNSZEwyVWM0Yk9LUS11dGM5OGh2dVYwRDR3RHpsejJZ?oc=5",
+   "ts": "Tue, 22 Dec 2026 11:09:12 GMT"
   },
   {
    "src": "gnews",

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-23T04:30:35Z",
+ "ts": "2026-12-23T04:45:20Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -395,6 +395,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump says he’s undecided on AI chip export restrictions passed by Congress - Politico",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc0NVdXhFRk9McHJkNlo0VnZrMjc2NV9OZHJHSHpNM3N6OHN3dVVoRXN6bFBWWUNMRDI5WUdxeVR0ODdkZlRkcHY2WHNOaTlOTUU4YzZCWjZHMF92TUxBS0JpS0xxTUhBNDZwWlVtbE5IelpKc0xveTZQZG1CelY1Qi0tZ0d0dHRMSTY1N2RacEp2UzlKSFdRYzk2WnZ6NGtqQXB1SUs1Qkl5OWMzLWZiSi1ZTU9oUQ?oc=5",
+   "ts": "Tue, 22 Dec 2026 23:54:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "US Chip Export Limits Pose a Threat to China Trade Truce - Asia Financial",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTllZYXg1bWZ2X1pCSHdGYVJldTZSb0FGMFg5OE44Q0UwUGJ0NU9IVzl3R0VMbkpLbXZSZGFlekx5cVdXU2pLeWdYMTFFWkZrcy1PbnAxdlZRa3Z5Nk1vXzNwblJXWkd4QW41VUNHSnNhaGlVQlBRRmNFUTFnVHUyYXpidkprR3hWUVBwVEhyOA?oc=5",
    "ts": "Tue, 22 Dec 2026 17:56:31 GMT"
@@ -413,15 +419,15 @@
   },
   {
    "src": "gnews",
-   "title": "News China exporting cheaper goods to the US as more tariffs loom - The Loadstar",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUjVOemk2eFlxWnRVcTYtaEc3XzF5Z2NONGtCemFHUTByTFZQSmV3Q1YwUllicUQ1VmFPbVRsdWdNZXBtZXNaY2taTHdXb2NIM3VBMXhpQ2Y3WWV6SGljZjQ3UG9zLXN4SzNaYVJHOFpqSmJGVnZxajFtbFBYNjRSYUh4RWVtUG1aYzJhYnhB?oc=5",
-   "ts": "Tue, 22 Dec 2026 12:13:37 GMT"
+   "title": "Democrats, DSA join Republicans to escalate trade war against China - World Socialist Web Site",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OQ3NQMER0b3BCWFNvOUVtbWVFM1V4NmVKRnR3YmtPQUxReEtkTEZOemhmWDE4Y2JXWXB0R2c5dG9NZnBlMlJFLTlHdHZtLXpkS21kdXhzRlpsdTV3UHdlaXVST0VnMTJs?oc=5",
+   "ts": "Wed, 23 Dec 2026 03:04:30 GMT"
   },
   {
    "src": "gnews",
-   "title": "US chip crackdown tests China trade truce ahead of Jan. 10 deadline - Nikkei Asia",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQmIzQWFiRnJZRlc0dEt3dkhJRTkydFJlajZ0ZXR5SUNaR1ItSmFqUHpBcjBqdThWeERobWw5RGhHTHBXNFNPVWZXaS1mVVhsNXF5THkwc2ZjSHdZeF9ZT3pUT2pRdXpRWThhT1pjNV9CWm8xeDZkSWFDbUtrOXdURGhhRXBXcDY2c3J2ZVJ3VEZlTzM4Y1dOeC1LclhVaEVqdEwzQklLQkEyajJPODBRQlVBdmw3dDF1UzdURHB2LUl0MG1WZUx4VTAyWUc1SGpRdXRFR0d2ajNFQQ?oc=5",
-   "ts": "Tue, 22 Dec 2026 07:06:00 GMT"
+   "title": "News China exporting cheaper goods to the US as more tariffs loom - The Loadstar",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUjVOemk2eFlxWnRVcTYtaEc3XzF5Z2NONGtCemFHUTByTFZQSmV3Q1YwUllicUQ1VmFPbVRsdWdNZXBtZXNaY2taTHdXb2NIM3VBMXhpQ2Y3WWV6SGljZjQ3UG9zLXN4SzNaYVJHOFpqSmJGVnZxajFtbFBYNjRSYUh4RWVtUG1aYzJhYnhB?oc=5",
+   "ts": "Tue, 22 Dec 2026 12:13:37 GMT"
   },
   {
    "src": "gnews",
@@ -431,27 +437,21 @@
   },
   {
    "src": "gnews",
+   "title": "US chip crackdown tests China trade truce ahead of Jan. 10 deadline - Nikkei Asia",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQmIzQWFiRnJZRlc0dEt3dkhJRTkydFJlajZ0ZXR5SUNaR1ItSmFqUHpBcjBqdThWeERobWw5RGhHTHBXNFNPVWZXaS1mVVhsNXF5THkwc2ZjSHdZeF9ZT3pUT2pRdXpRWThhT1pjNV9CWm8xeDZkSWFDbUtrOXdURGhhRXBXcDY2c3J2ZVJ3VEZlTzM4Y1dOeC1LclhVaEVqdEwzQklLQkEyajJPODBRQlVBdmw3dDF1UzdURHB2LUl0MG1WZUx4VTAyWUc1SGpRdXRFR0d2ajNFQQ?oc=5",
+   "ts": "Tue, 22 Dec 2026 07:06:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Commission launches WTO dispute against China’s imposition of definitive countervailing duties on dairy products - policy.trade.ec.europa.eu",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT3F2b0hOWmYwVF92djhiT2sweTRNYUJlSFRLWVFDMVZPRm11cEpzTmR5R3dtNTNFb0lLVmRjUmxhTjNJM1E1cHk1VGVuODMtNU5uUEVQSER4ajh4MHdhZFRxeTAtRS1DY2VtTXpZNjZvb004TUh0ZWJLRm5sTmRoNWwyODFTUjNWUmxyMXJYSFFrd3dzc0ZDWTJvaGw1aUJuUlFqdnptWFUta1BkZDRkSl9od2w4c0FXVU9yaHVHamZwTU9zYTRIa1E3Qml0aWlRQkp3bVJOaFU2QlhITDlMMDRnWQ?oc=5",
+   "ts": "Mon, 21 Dec 2026 14:01:49 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Brussels takes China’s dairy tariffs to global trade watchdog - EU Perspectives",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUVFTMXBfZVA3UXhhOW5QeE5OTW1fSTdldTRYN0dVenpVM2dmT1RXSGk4Q1BtVl9lVGlWb1ZmRHE5NExxWGpfRDRVa1pyTVB5V2tyeU5Lay01NFhUTW5ZSDVvaC1feEczelVqNFRhR2lfYXY4VHd3RzhlczdRdVFNZmlqRlQ0Y0JLc05zRXRFd3U2ZC1xY1l2WHJiYw?oc=5",
    "ts": "Tue, 22 Dec 2026 13:04:19 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Congress Passes Chip Restrictions. Here’s How China Could Respond. - Barron's",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaFBVTzdQMGt5LTg3RHVKdUVrb1U2RWJVcjRLbTZuNEx5NWV3RWczaUc2TmNnVk1abmd4VnhJRE41ZnREc3hTaG9tNk1YclVEZk5YM3lxU0puSXlyNTBvTUMxTlFDdld0bldfYjhXUjl1WlFYQWhJR3gwWDFCWGFwS0tmMTQzYUVMLTluaFdrTkRIbThjUWFFbncxLWo?oc=5",
-   "ts": "Tue, 22 Dec 2026 19:37:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump to sign first farm bill since 2018 - CBS News",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBISDVwbmk1d2FmSEVrbFZkYnNxSms4dXRqOXpLYXZIMXh5WnRlNWhxSFYzanBySWxMT1lEQTNDVy13UTdYU1FpR0QwUk5OZ2RFdFRSaC16NTVRdmtXVlhj?oc=5",
-   "ts": "Tue, 22 Dec 2026 21:00:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China and EU criticise US move to restrict AI chip exports - BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5",
-   "ts": "Tue, 22 Dec 2026 14:38:28 GMT"
   },
   {
    "src": "gnews",

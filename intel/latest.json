@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-23T10:15:34Z",
+ "ts": "2026-12-23T10:30:34Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -383,15 +383,21 @@
   },
   {
    "src": "gnews",
-   "title": "Taking stock of the trade war: Here’s where things stand as Trump’s 50% auto tariffs loom - Yahoo! Finance Canada",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaThNTDJwS2JrV2JzYjdJcEk3TlJEcXliOEY4UnJXUzRGYUFaRGtGVnM2SklTVmYwTWQwV0RIalA3TXdGQ2xScUhNZEk4XzRVT3FKUnV2bF9JejJpblNONXpCT0xxMDdZSzd1SVZ3UlZIZ2dhOWlrY3NOZkhWVi0ySFUxQQ?oc=5",
-   "ts": "Tue, 22 Dec 2026 17:40:55 GMT"
+   "title": "[What might 2027 bring?] China spooks EU into economic nationalism - EUobserver",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONlptQXpqN2pybWplWUNJWk9vb0pyaWlSQXVBd1Y3Y1ExeFo5TWdCR3RMSkhlbC1ua1hNdVhLMGJNYmRLbU5DZkhkZjdZRXJsYWpNZWtrRERLVmp3VkNoNkhqV2ctenp5NEM4d1d6dHhtblB2MUVyN2p3UVdUeklTaTc1TjlCb25IaDNDZ0lvM2xVWVhDSHBwcHZn?oc=5",
+   "ts": "Wed, 23 Dec 2026 10:12:00 GMT"
   },
   {
    "src": "gnews",
    "title": "Trump Hesitates on AI Chip Export Bill, Warns of Escalating US-China Trade Tensions - Modern Diplomacy",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYmtyUDA4VHYxNVEwNHV6enVFZVVEME5GcVZuUThUZS1kbThaODNDVFBMSVNVSFIzZ01fZlBDcUNZN25QaXFpbXNmdk40TVdzR1NKWmdQOGVQTW9ZaE1nUTRRVTQ2SEZMVGNiT280cDNEZkZzUGc1VExlbVp6aUd1X1FvSHVZZkdRUkFYcXVVYV9TVHZIZi1IMXRyZFlzZXZwQmlfN2NUWWQweHktQ2Jud2VUSWgwRmtTVHlUREZn?oc=5",
    "ts": "Wed, 23 Dec 2026 10:07:04 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Taking stock of the trade war: Here’s where things stand as Trump’s 50% auto tariffs loom - Yahoo! Finance Canada",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaThNTDJwS2JrV2JzYjdJcEk3TlJEcXliOEY4UnJXUzRGYUFaRGtGVnM2SklTVmYwTWQwV0RIalA3TXdGQ2xScUhNZEk4XzRVT3FKUnV2bF9JejJpblNONXpCT0xxMDdZSzd1SVZ3UlZIZ2dhOWlrY3NOZkhWVi0ySFUxQQ?oc=5",
+   "ts": "Tue, 22 Dec 2026 17:40:55 GMT"
   },
   {
    "src": "gnews",
@@ -432,14 +438,8 @@
   {
    "src": "gnews",
    "title": "Trump warns China chip export bill could spark trade war - report (SPY) - Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcWlBdG0xWHBfTUppX1Q4MzhUYWFJVFpjMEFGbGIyVEZscExhZEFuXzBaY2hsYld3YkJzUkhVOFRQMjZqYXhFLWg5azZfQUZuTjZiNGNGMUVIYkQxLWJnWk0wZExKMGZpUWpoTXJxWWRKakdSXy1zdWNTVEZYWktmQlZTSW8yRTdONjlwZTRBbVJycXg1NF9yX0lyY1lHbU9ha1ZUdThiUFp0NDhDZnJYRUttdkttbnNoZWpLU2pYaw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRThVTnhDemw1UkZCT3Q4N1BtRFNNR1JUemFxa0t3dGE4bWRtUTFoN0pvbGx6M1lob29nRERmSW0tczBRT3ozR2xiWW9TSTBidDVwdFhSZm5GQzMwZ2NGWExBQnh3YkZfa0ZiTVZLZkJZSkFENkJrem8wQ3VDQU8wUEpxeVJWTk0tQ2FTVTFJbTVGckQ5U3pvSjdCbnc1blR1YzlPbnRB?oc=5",
    "ts": "Wed, 23 Dec 2026 10:09:50 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China and US need trade rules that outlast a truce - China Daily",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nWFE3ZlVYS25fVDdBMFJ5emI0ZVptVUN6RnBZbEZtSDhIX2JlZDhzS3V0WURhU1JpclY2WVdTUzhtN1Y4NDF4VTRnbVg3R0xFYTZtS1JZRlR2YkNQcDBYbTR5N2I4aU1OczlFaVJSajQtYWRJalhDTlJabURnUQ?oc=5",
-   "ts": "Wed, 23 Dec 2026 02:19:46 GMT"
   },
   {
    "src": "gnews",
@@ -449,15 +449,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump Cornered Over Chip Curbs That Risk Blowback by Xi, Allies - Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd2NqekdENGRXYzJFby1kVUlScVhINVRfLXVVMVMtWTFya211c1QydjZuNXRNYmVLRkIwZDFiUjNoZ3dmWGJnQ1JnTWJicXFiQUZYRGcwUGpFbWtadnVIdy1RUElIdHEyVFdXS2NzdWN1b3pQVE1aTVlwYkxhNl9tbmk2LWZMb1pWcG4td1dpLWFlRFgwUTBxSDhXSUZDSTRudnprYnpHVFdHMHRjOWRpQkRXcw?oc=5",
-   "ts": "Wed, 23 Dec 2026 00:25:00 GMT"
+   "title": "‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbTlvNkx6QVBVaW9Lc3FiVkNQWmZ5Zl9zeE5ONE8yS3QwZlRubnhncXBYMjhtLV9BWGNYbVUzcDNjOFlXWnY0WjNYX0ZoeHItdDRkb29pdEltUGd0TmRHQU5EX0RiMzlYVXA1ZGd4eXN0N3YzVVowSVBiQ3Z1UWk1VV9VU0xNM3lDY3c?oc=5",
+   "ts": "Tue, 22 Dec 2026 15:54:21 GMT"
   },
   {
    "src": "gnews",
-   "title": "EU Needs Targeted Approach on China Trade Curbs, Bundesbank Says - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRHdJRDg0V0lqSkpONXFIUXMyY0MtRWVXdVBxenpKZU5fZGttOGM5WkYtR0dyWkttM1NYVC1ZZjdadGtlSk9ZMmhnWEVnd3dJMkJWWlpNVExoNlRUOTdvMmN5RjEtTHFuZEM5UjhtUzdFTlFveVE3dWhSMlAwUWhSdmM1OHZGaUQ5V0FjR01QX0RmUmk1RzZocmlfcVJLZ3VRMWxjYkVZbV9ZMnZmS0JPV00xVl8?oc=5",
-   "ts": "Mon, 21 Dec 2026 11:00:00 GMT"
+   "title": "Trump Cornered Over Chip Curbs That Risk Blowback by Xi, Allies - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd2NqekdENGRXYzJFby1kVUlScVhINVRfLXVVMVMtWTFya211c1QydjZuNXRNYmVLRkIwZDFiUjNoZ3dmWGJnQ1JnTWJicXFiQUZYRGcwUGpFbWtadnVIdy1RUElIdHEyVFdXS2NzdWN1b3pQVE1aTVlwYkxhNl9tbmk2LWZMb1pWcG4td1dpLWFlRFgwUTBxSDhXSUZDSTRudnprYnpHVFdHMHRjOWRpQkRXcw?oc=5",
+   "ts": "Wed, 23 Dec 2026 00:25:00 GMT"
   }
  ]
 }

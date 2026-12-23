@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-23T07:00:34Z",
+ "ts": "2026-12-23T07:15:20Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -377,21 +377,15 @@
   },
   {
    "src": "gnews",
-   "title": "Soybean prices fall 2% as US-China chip dispute renews agricultural trade fears - AgroLatam",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTWJLaS1FblQyOHF3aWxjVV9rRzZvQWo2NmZPWkdkRElhWkhVNllQRGxlMktER3J3dVBVNzZIZ0I3eko1Nmc1VjVhX2tkMW51M3dnM2w4ZXZsN0pZY2YtOGZBZngyS1hmLVFlV3gxTXFTNUQtcWEtekoxVU81Q0Z0dGFFSTlpa0ZvVU1EQTd5YVRWLXJmd0l2bU5Gd3hMUGFraHNIRmR0WXFWU0lDZzFybGxMOEE?oc=5",
-   "ts": "Tue, 22 Dec 2026 21:48:06 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Trump says he’s undecided on AI chip export restrictions passed by Congress - Politico",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc0NVdXhFRk9McHJkNlo0VnZrMjc2NV9OZHJHSHpNM3N6OHN3dVVoRXN6bFBWWUNMRDI5WUdxeVR0ODdkZlRkcHY2WHNOaTlOTUU4YzZCWjZHMF92TUxBS0JpS0xxTUhBNDZwWlVtbE5IelpKc0xveTZQZG1CelY1Qi0tZ0d0dHRMSTY1N2RacEp2UzlKSFdRYzk2WnZ6NGtqQXB1SUs1Qkl5OWMzLWZiSi1ZTU9oUQ?oc=5",
    "ts": "Tue, 22 Dec 2026 23:54:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbTlvNkx6QVBVaW9Lc3FiVkNQWmZ5Zl9zeE5ONE8yS3QwZlRubnhncXBYMjhtLV9BWGNYbVUzcDNjOFlXWnY0WjNYX0ZoeHItdDRkb29pdEltUGd0TmRHQU5EX0RiMzlYVXA1ZGd4eXN0N3YzVVowSVBiQ3Z1UWk1VV9VU0xNM3lDY3c?oc=5",
-   "ts": "Tue, 22 Dec 2026 15:54:21 GMT"
+   "title": "Soybean prices fall 2% as US-China chip dispute renews agricultural trade fears - AgroLatam",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTWJLaS1FblQyOHF3aWxjVV9rRzZvQWo2NmZPWkdkRElhWkhVNllQRGxlMktER3J3dVBVNzZIZ0I3eko1Nmc1VjVhX2tkMW51M3dnM2w4ZXZsN0pZY2YtOGZBZngyS1hmLVFlV3gxTXFTNUQtcWEtekoxVU81Q0Z0dGFFSTlpa0ZvVU1EQTd5YVRWLXJmd0l2bU5Gd3hMUGFraHNIRmR0WXFWU0lDZzFybGxMOEE?oc=5",
+   "ts": "Tue, 22 Dec 2026 21:48:06 GMT"
   },
   {
    "src": "gnews",
@@ -413,21 +407,21 @@
   },
   {
    "src": "gnews",
-   "title": "Democrats, DSA join Republicans to escalate trade war against China - World Socialist Web Site",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OQ3NQMER0b3BCWFNvOUVtbWVFM1V4NmVKRnR3YmtPQUxReEtkTEZOemhmWDE4Y2JXWXB0R2c5dG9NZnBlMlJFLTlHdHZtLXpkS21kdXhzRlpsdTV3UHdlaXVST0VnMTJs?oc=5",
-   "ts": "Wed, 23 Dec 2026 03:04:30 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "China and US need trade rules that outlast a truce - China Daily",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nWFE3ZlVYS25fVDdBMFJ5emI0ZVptVUN6RnBZbEZtSDhIX2JlZDhzS3V0WURhU1JpclY2WVdTUzhtN1Y4NDF4VTRnbVg3R0xFYTZtS1JZRlR2YkNQcDBYbTR5N2I4aU1OczlFaVJSajQtYWRJalhDTlJabURnUQ?oc=5",
    "ts": "Wed, 23 Dec 2026 02:19:46 GMT"
   },
   {
    "src": "gnews",
-   "title": "News China exporting cheaper goods to the US as more tariffs loom - The Loadstar",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUjVOemk2eFlxWnRVcTYtaEc3XzF5Z2NONGtCemFHUTByTFZQSmV3Q1YwUllicUQ1VmFPbVRsdWdNZXBtZXNaY2taTHdXb2NIM3VBMXhpQ2Y3WWV6SGljZjQ3UG9zLXN4SzNaYVJHOFpqSmJGVnZxajFtbFBYNjRSYUh4RWVtUG1aYzJhYnhB?oc=5",
-   "ts": "Tue, 22 Dec 2026 12:13:37 GMT"
+   "title": "‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbTlvNkx6QVBVaW9Lc3FiVkNQWmZ5Zl9zeE5ONE8yS3QwZlRubnhncXBYMjhtLV9BWGNYbVUzcDNjOFlXWnY0WjNYX0ZoeHItdDRkb29pdEltUGd0TmRHQU5EX0RiMzlYVXA1ZGd4eXN0N3YzVVowSVBiQ3Z1UWk1VV9VU0xNM3lDY3c?oc=5",
+   "ts": "Tue, 22 Dec 2026 11:34:55 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Democrats, DSA join Republicans to escalate trade war against China - World Socialist Web Site",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OQ3NQMER0b3BCWFNvOUVtbWVFM1V4NmVKRnR3YmtPQUxReEtkTEZOemhmWDE4Y2JXWXB0R2c5dG9NZnBlMlJFLTlHdHZtLXpkS21kdXhzRlpsdTV3UHdlaXVST0VnMTJs?oc=5",
+   "ts": "Wed, 23 Dec 2026 03:04:30 GMT"
   },
   {
    "src": "gnews",
@@ -452,6 +446,12 @@
    "title": "China accuses US of 'abusing export controls' in response to new chip restrictions - Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWVBZVXo0b1MtYlh1QjhTZEk0MC1NbjE3amNGMENqamE1SWFLblRwb3NZMFhrVHMyMDhycjh4SHZnUW1URHpmUThpaUIxZTMydDV3cmhoRVVyN1NER0lnVHdoVXhocmliX1J2amtIR3ZjcFdGTHV4eUNOSmVuUi1Scll3ckZWSTdSY05GVHJSRFNWck1qODZJRHRyN3RCQkVWeE1XQVZEVlRfUldpVVFGbk8xNVNSZEwyVWM0Yk9LUS11dGM5OGh2dVYwRDR3RHpsejJZ?oc=5",
    "ts": "Tue, 22 Dec 2026 11:09:12 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Tariff thaw: China’s Geely takes first big step into Canada with electric SUVs - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ2NPSUhZcHhtSDV5X3RaMTVHRE5udXZHZ1NfVVdBMDE5MlBiSENfRXFhZG0zN3VPVEN2b21HRlFFMktwQXYtbFVORW5VSFVKTkFSd1NoTG9qYmVwd3o1TmNsMHdxNXU5UGIwbDAwallWY0x6ZExCV0ZkMGVoUEtabXFYb3RXSVd2NmZ3MDJRYmRpSmtvMHdNejRQejBySkpSNUxldThkMlpRWXhKbndCeG55TlBZaDhqcU0wYWlSMUUtaGw3RFRmeEhJeDZPeS1OQl9HeHRxX3gtSU3SAdsBQVVfeXFMUFhHTVFlMHQ3WTlJQXVjeFU5UktxSG1CUFdnRFBEOTR6Q3d4MHdaOWc2eWdfVnpoQUdmR2ZJS0NwX3ZXU3lnSGIyX2tVaUJHWGdqZXY3eGxKVzZJNWlsQXJWVERtMVdTdTRGSUVxbXJsSGZTZ0szRDQ3dG1FazhpWk93am4taWF1WUo4dTVIZm9iOHRlQTRlQXJBVzJtOUJUdWFTUEJiWVdtcmxRNjdlTUNvYmUweUVjVzRpMHVLY3NSS2tSVGs0aW5qcXdPeFluMm54YXRKb0NWSE1v?oc=5",
+   "ts": "Wed, 23 Dec 2026 07:00:07 GMT"
   },
   {
    "src": "gnews",

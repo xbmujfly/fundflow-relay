@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-23T14:30:28Z",
+ "ts": "2026-12-23T14:45:19Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -343,13 +343,19 @@
    "src": "gnews",
    "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War - WSJ",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
-   "ts": "Wed, 23 Dec 2026 12:58:00 GMT"
+   "ts": "Wed, 23 Dec 2026 08:58:02 GMT"
   },
   {
    "src": "gnews",
    "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’ - CNBC",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZUVZsZld6QkNHdDdsdHdncnd3NTdsdnlpRXNkdWJlZUV2djhyX0N3NHBqWFJ0cWxQb1BrRWh2dWJmcm9vUnZPZHQ4LTgweTRIU0J4R0h2Q2FKYmhFN2FqZW45aWFxRkhsbjJHenBnRlBRY2ZEa0tPWFB5Y2huU3PSAYQBQVVfeXFMT0VWeGZ4ZFgtZ01qTUlpUkNPbEdYM1ppVGNaNEhLMnl6RlM1d0NNWmlGRzJWM09EbkdoSVcwaUotU0puWXQ2X1RDY2RQUHpKQ3VMSVEzMlJWRUFkNDVSSmFCbVA0N3U5cFdrYUU3X1QzU2dXNGNncHVTY1Npb3dhTk83Rlhu?oc=5",
    "ts": "Wed, 23 Dec 2026 09:57:33 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump warns China chip curbs could force trade war, hinting at veto - Axios",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5",
+   "ts": "Wed, 23 Dec 2026 12:34:33 GMT"
   },
   {
    "src": "gnews",
@@ -371,21 +377,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump warns China chip curbs could force trade war, hinting at veto - Axios",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5",
-   "ts": "Wed, 23 Dec 2026 12:34:33 GMT"
+   "title": "Why Micron’s Immunity to the U.S.–China Trade War Is Cracking - Barron's",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWlN1TVBFZ1J2WUZnS1lxRzBXNmFmWnlicG9sUGpFQ01CVS1Lc2RWNlF1cW02bFlPYmFWUlVZRkxieFNsdl9pNW04YTlqMWpZQ2pMRS0xSGJfNGlMRDB6clEwbDhDa2Z1LXZMV0o2eW5fb3FjUmlCUW9yUlZfLW10aVpn?oc=5",
+   "ts": "Wed, 23 Dec 2026 13:52:30 GMT"
   },
   {
    "src": "gnews",
    "title": "Grains Collapse as China Trade Tensions Trump Brazil Weather: Live Cattle Correct - AgWeb",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWlZ3QTkyZ2ZNOVRkVm9FaU4zVjBoOXBBM0pyNW82V0tZa3ozRlpYTmpjTDJmeThHQXNOMWxNSF9hM0ZUUXlmekotcDNkX29wT1RSY0lDYzl1RU1veEZGUFdmdnA1SnJxZE92bEpTbnBvaF9oUTJGejF2dlA1bTEyT1NWcVhpQk1qVmJpRTQ2S2FLMXlmWk1wZDMtejVBeTNobFg5YUZ4TGtjanM?oc=5",
    "ts": "Wed, 23 Dec 2026 02:56:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Why Micron’s Immunity to the U.S.–China Trade War Is Cracking - Barron's",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWlN1TVBFZ1J2WUZnS1lxRzBXNmFmWnlicG9sUGpFQ01CVS1Lc2RWNlF1cW02bFlPYmFWUlVZRkxieFNsdl9pNW04YTlqMWpZQ2pMRS0xSGJfNGlMRDB6clEwbDhDa2Z1LXZMV0o2eW5fb3FjUmlCUW9yUlZfLW10aVpn?oc=5",
-   "ts": "Wed, 23 Dec 2026 13:52:30 GMT"
   },
   {
    "src": "gnews",
@@ -404,6 +404,12 @@
    "title": "‘New Cold War’ in AI? How US chip bill could endanger trade truce with China - South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYWhUdFRUZlhrWkxWSEU5aDk0eWhlWlR4aHlBUG8xanZ2N3dlTktPYjRDZE5PMzgzWXBMbURlalRPLXFaNVpfUDI1amt2NzllZW1QeUQ1a3U4aXlMTmt6NU5QMUtnMThiMFFTSlFKODBKTk5Jdlc4bC1LcFFIMkR2T2I4UU5WTndBcko2Zm56T2kzb1V1UWxQV1dnZHZZTGNBMW5UVU1BUzdTd3dWaHBFYURSLWJ1NjVtNmNKbWVQbXFrM3B4TjBUdkVuUTJmWDloaGxqMUprU1p3d9IB2gFBVV95cUxQa3lnWTZZVGVwTTh2ajhfcG9sOUJvdDNIemV6Njl1cmRwTEhuUlFsVDBmZE5IZzd1WGttU3d1Z2xzUlZWWmhwOWdaY0R6cERVM0tLMGlmSFBaWFF5bU1zS1V1eGJ3T0xnVDhRaTd1N1ozUlVlUjVKRS12OGRWTVMzZExQdFNnN3RaWU5qQkduaUhEbGJLMGtzWXNCazhEWkRqeHdMaDNGWnNCTlMycXZFZHZhVnY3WmFMdUVnMHJLa3dVZmhNbno3NWNNRmlZZ0lYTTZ2ZEo0Tjc4QQ?oc=5",
    "ts": "Wed, 23 Dec 2026 14:00:06 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump says chip export control bill could ignite a trade war - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTTZROWtwWFY4bGZ3QkN0VVV5NVJ1X0FMS1Ntb2NYWlRZV2pOLVB2OFMya2Y3WDdJckNoM3c1YklNVVpvWUxFZ2txck9leXZwaUthZXJBZU10SElVUUpTbmJkWXpyRE1XSG9ieTJYZGVob1lNalJsRGxLQ2o5RXNTY0JaSlBNdWR2bHlqZ09VR1VVZG5zMHQzdG05QzFRSXZINUZZekxYT19DZWJuZDBSMVl1SUNCUG05?oc=5",
+   "ts": "Wed, 23 Dec 2026 11:13:45 GMT"
   },
   {
    "src": "gnews",
@@ -443,21 +449,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump says chip export control bill could ignite a trade war - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTTZROWtwWFY4bGZ3QkN0VVV5NVJ1X0FMS1Ntb2NYWlRZV2pOLVB2OFMya2Y3WDdJckNoM3c1YklNVVpvWUxFZ2txck9leXZwaUthZXJBZU10SElVUUpTbmJkWXpyRE1XSG9ieTJYZGVob1lNalJsRGxLQ2o5RXNTY0JaSlBNdWR2bHlqZ09VR1VVZG5zMHQzdG05QzFRSXZINUZZekxYT19DZWJuZDBSMVl1SUNCUG05?oc=5",
-   "ts": "Wed, 23 Dec 2026 11:13:45 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump Warns Chip Export Bill Could Trigger Trade War with China - Ag Bull Trading",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc0x3WFFacGh4a1FlcUZlWG5WZkN2UmFwS1dQTHVyYWFZdWEyVkJhSERoT1lOTDBZTTZMaG41bmx2aTJUNnhhYUF4M3lvR3BJMFY2cjRVRThYOUxaSVpNcXpZUEY3UmIwY1U1Y0JlZE9pRmlQaXBwNmlRNkhjYldnamYyYnptb3J4YTktTTkwZEw?oc=5",
-   "ts": "Wed, 23 Dec 2026 13:01:28 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVR2eXhCeGx4WnNGdVh5dTVPSmVMaVUzck9TM3lsRjFCcWdMSTNIOEdIUlkyY0xnS19UR2FYbmxTZHg3TlFMbUR1Z2FjcE8wUDQ5eHBDQW9QOWdBd1FjNXZIaGRvMm1uaWZKZDY2OTdpbmREOHItWG1ySzFiYmVfaUdabG1odFAxN1ZESjFQTnNNanhfQ2k0ZG00U3BwOTJqRXIyTGZ6S0lHUTNLVXd6emJwN3o?oc=5",
    "ts": "Wed, 23 Dec 2026 03:30:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Rare earth stocks jump on prospects of US-China trade tension flare-up - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWTBNRFZWZE1ILTJYZWQxX2hsRHFtVG9nTHdlUHQxU1Fvc2p0Mjg0S1hmdmFkS0IyTjFFU1Q4V3F2UnBFUmtvQU14YjNHWXNMQy1xVXAzZkZ4ODI3MTdJZnYwcXpPNEdMazlZcm83UF83MGNIZmFWQ19zX2NwQVEyQUNiYm8zdVczRV9RNGFCTk9NVGNjSzRRVm9hMGxjLUM1WFlJYm0yR2JFVHNtcGNqenJaSWs2MUdFMGR1OUFMNTBIRm41R0E?oc=5",
+   "ts": "Wed, 23 Dec 2026 14:32:02 GMT"
   }
  ]
 }

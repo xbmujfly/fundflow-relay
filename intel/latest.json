@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-24T00:30:28Z",
+ "ts": "2026-12-24T00:45:29Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -10,8 +10,9 @@
    "n": 10
   },
   "fed": {
-   "ok": true,
-   "n": 20
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 404: Not Found"
   },
   "reuters": {
    "ok": false,
@@ -39,6 +40,12 @@
   }
  },
  "items": [
+  {
+   "src": "whitehouse",
+   "title": "Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/",
+   "ts": "Wed, 23 Dec 2026 23:25:06 +0000"
+  },
   {
    "src": "whitehouse",
    "title": "PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
@@ -154,12 +161,6 @@
    "ts": "Sat, 21 Nov 2026 02:31:05 +0000"
   },
   {
-   "src": "whitehouse",
-   "title": "Nominations Sent to the Senate",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-a864/",
-   "ts": "Mon, 16 Nov 2026 20:50:09 +0000"
-  },
-  {
    "src": "ustr",
    "title": "Weekly Trade Focus: APEC",
    "url": "https://ustr.gov/about-us/policy-offices/press-office/blog/weekly-trade-focus-apec",
@@ -220,126 +221,6 @@
    "ts": "Mon, 14 Dec 2026 16:47:23 +0000"
   },
   {
-   "src": "fed",
-   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revisin",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-   "ts": "Mon, 21 Dec 2026 21:00:00 GMT"
-  },
-  {
-   "src": "fed",
-   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-   "ts": "Thu, 17 Dec 2026 20:30:00 GMT"
-  },
-  {
-   "src": "fed",
-   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-   "ts": "Thu, 17 Dec 2026 16:00:00 GMT"
-  },
-  {
-   "src": "fed",
-   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-   "ts": "Thu, 17 Dec 2026 16:00:00 GMT"
-  },
-  {
-   "src": "fed",
-   "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-   "ts": "Fri, 11 Dec 2026 16:00:00 GMT"
-  },
-  {
-   "src": "fed",
-   "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-   "ts": "Thu, 10 Dec 2026 16:45:00 GMT"
-  },
-  {
-   "src": "fed",
-   "title": "Federal Reserve issues FOMC statement",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-   "ts": "Wed, 9 Dec 2026 19:00:00 GMT"
-  },
-  {
-   "src": "fed",
-   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-   "ts": "Wed, 9 Dec 2026 19:00:00 GMT"
-  },
-  {
-   "src": "fed",
-   "title": "Federal Reserve Board announces approval of application by First Bancorp",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-   "ts": "Fri, 4 Dec 2026 21:30:00 GMT"
-  },
-  {
-   "src": "fed",
-   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastruc",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-   "ts": "Tue, 1 Dec 2026 21:00:00 GMT"
-  },
-  {
-   "src": "fed",
-   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-   "ts": "Wed, 25 Nov 2026 20:00:00 GMT"
-  },
-  {
-   "src": "fed",
-   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-   "ts": "Wed, 25 Nov 2026 20:00:00 GMT"
-  },
-  {
-   "src": "fed",
-   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-   "ts": "Tue, 24 Nov 2026 19:00:00 GMT"
-  },
-  {
-   "src": "fed",
-   "title": "Federal Reserve announces College Fed Challenge winners",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-   "ts": "Fri, 20 Nov 2026 21:15:00 GMT"
-  },
-  {
-   "src": "fed",
-   "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
-   "ts": "Fri, 20 Nov 2026 15:00:00 GMT"
-  },
-  {
-   "src": "fed",
-   "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
-   "ts": "Thu, 19 Nov 2026 16:00:00 GMT"
-  },
-  {
-   "src": "fed",
-   "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-   "ts": "Wed, 18 Nov 2026 19:00:00 GMT"
-  },
-  {
-   "src": "fed",
-   "title": "Agencies extend comment period for proposed third-party risk management guidance",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
-   "ts": "Fri, 13 Nov 2026 21:15:00 GMT"
-  },
-  {
-   "src": "fed",
-   "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check ",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
-   "ts": "Thu, 12 Nov 2026 18:30:00 GMT"
-  },
-  {
-   "src": "fed",
-   "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-   "ts": "Thu, 12 Nov 2026 17:45:00 GMT"
-  },
-  {
    "src": "gnews",
    "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
@@ -365,15 +246,15 @@
   },
   {
    "src": "gnews",
-   "title": "US and China agree to extend trade truce for another six months - The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeUROLVp6OUFwU2pSenAtVkRvUG1DcXkwZ1JQdlpnZjFDWFZTSHNfWkt3VC1zVWhRUXg0Q19HRnNlT1IyZEpMMW82UWxnRG9WVndVLVBaU0FCUWRLX2lXT0h0LTBkVEhqSWItOHpPNWRpU1dLbUQ1SnR1SXVrRF9FZw?oc=5",
-   "ts": "Wed, 23 Dec 2026 22:48:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US and China extend trade truce by another six months - CNN",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3djY0bWJzZkNLN1o1M093TVY0WUtmdjN1SVllZjJhVnNseFh4S0ttYUVEQ29LemQwdUlvX2xEcHlRdjliTWVPZWRqTGNmTGNqZzNKMVZ0Sk9lYjFEWk1EWGpyYXQ3SmtxS0x5RVZXM1l6LThBc1E?oc=5",
    "ts": "Wed, 23 Dec 2026 21:41:20 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US and China agree to extend trade truce for another six months - The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeUROLVp6OUFwU2pSenAtVkRvUG1DcXkwZ1JQdlpnZjFDWFZTSHNfWkt3VC1zVWhRUXg0Q19HRnNlT1IyZEpMMW82UWxnRG9WVndVLVBaU0FCUWRLX2lXT0h0LTBkVEhqSWItOHpPNWRpU1dLbUQ1SnR1SXVrRF9FZw?oc=5",
+   "ts": "Wed, 23 Dec 2026 22:48:00 GMT"
   },
   {
    "src": "gnews",
@@ -419,12 +300,6 @@
   },
   {
    "src": "gnews",
-   "title": "Extending China trade truce crucial for U.S. red meat exports - Feedstuffs",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN0FoUE9wb211RHg1cVdWMWtMbC1mLURiR1FJWkZRRDRaQktkUFRObDRzSHE1bnNhZ0R1aWJJeGpVWjc1MjdUbkpPcHpkdk1UUS1FOEo1c2R3TjNhcXRyVFBiSW1PcFFVM1ZINEpzd1ZaQzhMV3pZNGEyRGlTdzNQTU1IVzZ3OUpEXzFCSXk5MHBfblZ0UzJQd00wTFp5NU9uMkc0TEhMS01OSVNqYXgxdGpwNlZvMi1MTUd3eDN3?oc=5",
-   "ts": "Wed, 23 Dec 2026 17:58:20 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US, China agree to extend trade truce 6 more months - Politico",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNallHa1M1cGEySGxSSzNLa01ONTBQei1fazZBZnVSLU9XWVNHSjJjTnNyQ05DMTlMOVFneVFFXzFDVW9vbjgweWJsNFJmTHBrVFJKNDlqZkozRWNsYklGbTlHeFRlNE5yTDJlbnBfcFlWWTBlaHZXQlBkZVVNb080dVkxblVYNU5lc0lvVGp5UEo4RDdyT1JHbGFCZ3FwLW9Ra3ptVQ?oc=5",
    "ts": "Wed, 23 Dec 2026 21:58:00 GMT"
@@ -457,7 +332,13 @@
    "src": "gnews",
    "title": "Trump warns China chip curbs could force trade war, hinting at veto - Axios",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5",
-   "ts": "Wed, 23 Dec 2026 12:12:19 GMT"
+   "ts": "Wed, 23 Dec 2026 12:36:37 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "'Fast Money' traders react to extension of U.S.-China trade truce - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbjUwRkZGMFBPX3hwOG1mZDBKbFY1ZGhhX3Bma1BCVUNEREVVZXdsVVhoYkotNWVMbzQ2UUR2WXpIY1duNkRsVTdiSFNCTDR0VjNyelJ3SG5XV0I4MFhDOWJ6Q0V3ano4amRnbHFWMGFGcEdOVnFsaEVQeEJiWVlvTkNhaTRCNzc0MDQ5UDdqSlpTaW43b09WUVU2MXF1eXRFSWs0YUtteU8?oc=5",
+   "ts": "Wed, 23 Dec 2026 22:18:44 GMT"
   }
  ]
 }

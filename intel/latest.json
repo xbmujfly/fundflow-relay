@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-24T15:45:26Z",
+ "ts": "2026-12-24T23:00:29Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,12 +33,17 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
+  {
+   "src": "whitehouse",
+   "title": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+   "ts": "Thu, 24 Dec 2026 17:30:00 +0000"
+  },
   {
    "src": "whitehouse",
    "title": "Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research",
@@ -152,12 +157,6 @@
    "title": "NATIONAL ADOPTION MONTH, 2026",
    "url": "https://www.whitehouse.gov/presidential-actions/2026/11/national-adoption-month-2026/",
    "ts": "Sat, 21 Nov 2026 02:31:38 +0000"
-  },
-  {
-   "src": "whitehouse",
-   "title": "PROTECTING THE EXECUTIVE’S PRIVILEGES AND ENHANCING EFFICIENCIES IN FEDERAL CONTRACTING",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/11/protecting-the-executives-privileges-and-enhancing-efficiencies-in-federal-contracting/",
-   "ts": "Sat, 21 Nov 2026 02:31:05 +0000"
   },
   {
    "src": "ustr",
@@ -341,93 +340,33 @@
   },
   {
    "src": "gnews",
+   "title": "U.S. and China Extend Trade Truce to July - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWkF6dC1aQXVRWldhcXRMemJzZ3VSTEllLTZzakdPNWVpb1ZhR1J0dGdSbmttUHRMNjRnQzBSczNla0Q5SmtzamdpelV6dGtuR1dVc1hYejBzbFkyOEhZZ0gteUFlWVJJSGNZQlNHbEFLN29yU1ZlbUZ1RDlmclNTc2lIRW0taVVYQWRLaW9Jdw?oc=5",
+   "ts": "Thu, 24 Dec 2026 19:32:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+   "ts": "Thu, 24 Dec 2026 18:42:23 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "US and China agree to extend trade truce by six months - BBC",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1X3l4NWdPQUNGU1MyLUw0cHRnNl9SME9HYzVMQ1owekxxOUM2X0lDWVI5bllqUWdjOEozN1hYaWlpeEgwQ0UxWmVLd1BkdVBTTXV4VmpBZFkxSjQ?oc=5",
    "ts": "Thu, 24 Dec 2026 14:25:11 GMT"
   },
   {
    "src": "gnews",
-   "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-   "ts": "Thu, 24 Dec 2026 12:42:36 GMT"
+   "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
+   "ts": "Wed, 23 Dec 2026 20:16:41 GMT"
   },
   {
    "src": "gnews",
-   "title": "U.S. and China Extend Trade Truce to July - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWkF6dC1aQXVRWldhcXRMemJzZ3VSTEllLTZzakdPNWVpb1ZhR1J0dGdSbmttUHRMNjRnQzBSczNla0Q5SmtzamdpelV6dGtuR1dVc1hYejBzbFkyOEhZZ0gteUFlWVJJSGNZQlNHbEFLN29yU1ZlbUZ1RDlmclNTc2lIRW0taVVYQWRLaW9Jdw?oc=5",
-   "ts": "Thu, 24 Dec 2026 06:37:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months - PBS",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTk9DR0hxVUFIQk1GZjg5NXNtVWt2c1J4cnJOaV9FVjZuZHpVWERLa2pKNGlodGhGWTk2dlo4VWEwVmZsMnJLUVNqWklIT0k1V05LMGRsd0tpRFJqUnlkSDBHbnhjM0FzaWhHaWRDdnlsc25SYjVkV0E1ZS1nRUdWWWkzUHlWV3NhQmlSZTlxRXY2WHRPTDVybWVRUFczeFozUWhmM1I0aWFZUjY3QkZJYTlLejg5R2NnS2xySzVoMkNETW1tZEVhMEtqcE9qRmc?oc=5",
-   "ts": "Wed, 23 Dec 2026 22:24:08 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US and China agree to extend their trade truce for 6 months - AP News",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
-   "ts": "Thu, 24 Dec 2026 15:05:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVpMSlk5ZkhaSUJUUHNTOUpHRkRwU0ZPV01hZkZiQnEtOUdwUEtRX09qWU1hQ0JJTXhTNDhpT0llQjg2WHQzR3RFTE1ZeHZvLXFVbDY5Nzlhckd5QlFSaE5tM2Vocy1QMnY2N2M2ZXBpdTZFVHNnd2J2WW9ESjBaUGEtNi1KUlF1WVlnUtIBkgFBVV95cUxQaHRPandkRTQyeGZGZ3lELXJuOC1YLTNuNkVMVnYxVWhWY1pTMF9JSmI4OVlHSnVPOURKQkplbDhfQmh3dFo5dnRTNGVFZWdxcUFWaHFmTWE5MTFzd25Vcld0SXBmMHRwbDZzQXRYc1g1dEp6bENaRWU1SlJ5RmJER1lpZkFpV2JDMVlVSmwyVWI2QQ?oc=5",
-   "ts": "Wed, 23 Dec 2026 21:05:15 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US and China extend trade truce by 6 months - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0ZWUlFiWkFRc3d3RVBlbVJEbUxUeWtPX3Q4MWpIMkNuc2FiYi1DUTQ4MzNlb1BPWXkxZUhxQWZ1ZWVZUHctRzdDc2kxWmVXUk1Fb0lzSzczV3Z6WjJxdGhhb2F2cU1kUXVyTVRUOHI5Yk5icHhqUjQyVEpwUkJiRGlvVDU2MGZaTzV5OHo1ZWhiaVVsZFNON0szMTdQV2piZkF5MkFJcHowMXFqTExmMDJJNDnSAboBQVVfeXFMTnM5eFhqeUFSSnhBV2htMFp4bnV2alJBNFVuZTZTLWJEMzF1Y3FaUDFLc29aOGltcXB1ekIwbGFkZTM2Y3p0N1pfQ09JZk56R0V3TE5DRzZCaXJVUzk0RDFTZVNqVjNVMFA2YnhMV1ZkdFNQamJHZEwtMDVTYzhDTlVPRmpDQ25lb0F5SDhRZG9Gb0YwMVAyd091X24zZ1RjdEhlOGVoNC1ka3ByZlJ1eGtYUDRBUy1sYUtn?oc=5",
-   "ts": "Thu, 24 Dec 2026 07:33:38 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US and China agree to extend trade truce for another six months - The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeUROLVp6OUFwU2pSenAtVkRvUG1DcXkwZ1JQdlpnZjFDWFZTSHNfWkt3VC1zVWhRUXg0Q19HRnNlT1IyZEpMMW82UWxnRG9WVndVLVBaU0FCUWRLX2lXT0h0LTBkVEhqSWItOHpPNWRpU1dLbUQ1SnR1SXVrRF9FZw?oc=5",
-   "ts": "Wed, 23 Dec 2026 22:48:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "China Extends US Trade Truce, Delaying Showdown Over Chips - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3VxNEJJODl4NDVwZ3NHa0YzcmdFZWJtX09KckFwb0tuMEJNeHItdEJBeEdaRF9fbkVzal9YQXRPZXpBM01OamlXQTRzVDZ4em1BT2NQZ21KNEdzTmJ5SVFJeWVHTTE0ZklGd2VzRkZGeHExN2ZlNEN3elhMNmhJNi1DWmZuTWFWLVZucmJYZXlqc0xOY0RVeDJWVEV5UmtMQ2hKbTEzQVpEU1NGM0RvVnNnaw?oc=5",
-   "ts": "Thu, 24 Dec 2026 09:42:37 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Stock Futures Edge Higher After U.S., China Extend Trade Truce - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5",
-   "ts": "Thu, 24 Dec 2026 12:21:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US and China extend trade truce by another six months - CNN",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3djY0bWJzZkNLN1o1M093TVY0WUtmdjN1SVllZjJhVnNseFh4S0ttYUVEQ29LemQwdUlvX2xEcHlRdjliTWVPZWRqTGNmTGNqZzNKMVZ0Sk9lYjFEWk1EWGpyYXQ3SmtxS0x5RVZXM1l6LThBc1E?oc=5",
-   "ts": "Wed, 23 Dec 2026 21:41:20 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Santa Rally remains on track as China trade truce boosts stocks globally - Fortune",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZjNKUUN0Y1hpYnQ2Y2E0S1dmbDY1a01vUENac2RaYnhPN3dza1pqZ3RuMl9sbDhERlRFTDNCMHVrWEhmUFRlZTRBQ0o0YzA4T25ncEM2M0ZUQTNvR21oellWVjlDU3dLM3d5dWV1d0ZRdDV6T01kOXdPQkU2TEpXWDljQmJxVUJUYXVKTWd2SUZsWFgzck0zLUFXZ1V2NjYzQmp3aHpYUQ?oc=5",
-   "ts": "Thu, 24 Dec 2026 10:57:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Dollar eyes best year since 2022, yuan rises on trade truce - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
-   "ts": "Thu, 24 Dec 2026 14:41:43 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US and China Agree to Extend Trade Truce by Another Six Months - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
-   "ts": "Thu, 24 Dec 2026 04:45:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "President Trump announces six-month extension of U.S.-China trade truce: What you need to know - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMmhvd2xVSG9iZlVzQVF3R2pmSlNhNDFvbGViRXVSbVQ3VFFGQWhESm9xSDJBNHpYOVJ4Z19pWWU2b2pmVnpNOXBNMml1WmVnZWlZVHBIOTJ1Q1BDY2J6eUFNQlRIWGF4Z1ZiX3h4ZUc0VnFjSlhIOXhXTzNzQS1VWkM3UkV6ZnV5UEYyVEUyMlU2NXg4VmpEZWZWbFpPbnl4MVBVc3JIN0VlZUdGVjl2Y1A5OUI?oc=5",
-   "ts": "Thu, 24 Dec 2026 14:17:43 GMT"
+   "title": "U.S. and China agree to extend their trade truce for 6 months - NPR",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sNU9QYTdpSU9GUzNlejZjdnBUTk5ETlRYakVWZHZRZjJWZXdyZ0w2ak1GeC05ai1vMF9MMVJSQTJ3NW9TUVlkU1JCbG5VMTRGLWVTaXZWWXBDNFBfLUplZy1ZZ0h1aWt4a0ZyWG1lWlpqdnE5UE1vcDh0NG9XQQ?oc=5",
+   "ts": "Thu, 24 Dec 2026 06:33:05 GMT"
   },
   {
    "src": "gnews",
@@ -437,27 +376,207 @@
   },
   {
    "src": "gnews",
+   "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months - PBS",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTk9DR0hxVUFIQk1GZjg5NXNtVWt2c1J4cnJOaV9FVjZuZHpVWERLa2pKNGlodGhGWTk2dlo4VWEwVmZsMnJLUVNqWklIT0k1V05LMGRsd0tpRFJqUnlkSDBHbnhjM0FzaWhHaWRDdnlsc25SYjVkV0E1ZS1nRUdWWWkzUHlWV3NhQmlSZTlxRXY2WHRPTDVybWVRUFczeFozUWhmM1I0aWFZUjY3QkZJYTlLejg5R2NnS2xySzVoMkNETW1tZEVhMEtqcE9qRmc?oc=5",
+   "ts": "Wed, 23 Dec 2026 22:24:08 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US and China extend trade truce by 6 months - Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0ZWUlFiWkFRc3d3RVBlbVJEbUxUeWtPX3Q4MWpIMkNuc2FiYi1DUTQ4MzNlb1BPWXkxZUhxQWZ1ZWVZUHctRzdDc2kxWmVXUk1Fb0lzSzczV3Z6WjJxdGhhb2F2cU1kUXVyTVRUOHI5Yk5icHhqUjQyVEpwUkJiRGlvVDU2MGZaTzV5OHo1ZWhiaVVsZFNON0szMTdQV2piZkF5MkFJcHowMXFqTExmMDJJNDnSAboBQVVfeXFMTnM5eFhqeUFSSnhBV2htMFp4bnV2alJBNFVuZTZTLWJEMzF1Y3FaUDFLc29aOGltcXB1ekIwbGFkZTM2Y3p0N1pfQ09JZk56R0V3TE5DRzZCaXJVUzk0RDFTZVNqVjNVMFA2YnhMV1ZkdFNQamJHZEwtMDVTYzhDTlVPRmpDQ25lb0F5SDhRZG9Gb0YwMVAyd091X24zZ1RjdEhlOGVoNC1ka3ByZlJ1eGtYUDRBUy1sYUtn?oc=5",
+   "ts": "Thu, 24 Dec 2026 07:33:38 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Stocks rise on US-China trade truce in thin pre-Christmas trade - AFP.com",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGVwdkxGekVSaUQwSmZudVg1a01YblNib3poblVxN0VmQndPeTZ2R3BncUc1QURKMXFRTGpMOGZ1WGZMVl9aVHoyWXJPVG9WNEY0X1haWW0zdHR6VmhrdmwwWmNBSlJ3U3RNRUt0YnFjYzVGYk92VUpNY1VhOGgzM2tUYkZCN1E?oc=5",
+   "ts": "Thu, 24 Dec 2026 14:15:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill - CNBC",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVpMSlk5ZkhaSUJUUHNTOUpHRkRwU0ZPV01hZkZiQnEtOUdwUEtRX09qWU1hQ0JJTXhTNDhpT0llQjg2WHQzR3RFTE1ZeHZvLXFVbDY5Nzlhckd5QlFSaE5tM2Vocy1QMnY2N2M2ZXBpdTZFVHNnd2J2WW9ESjBaUGEtNi1KUlF1WVlnUtIBkgFBVV95cUxQaHRPandkRTQyeGZGZ3lELXJuOC1YLTNuNkVMVnYxVWhWY1pTMF9JSmI4OVlHSnVPOURKQkplbDhfQmh3dFo5dnRTNGVFZWdxcUFWaHFmTWE5MTFzd25Vcld0SXBmMHRwbDZzQXRYc1g1dEp6bENaRWU1SlJ5RmJER1lpZkFpV2JDMVlVSmwyVWI2QQ?oc=5",
+   "ts": "Wed, 23 Dec 2026 21:05:15 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "Trump and Xi extend U.S.-China trade truce, with farmers and chips both held hostage - Fortune",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNemp6VGNfVFAxZFR4cWJxcjNhMUQxdDVNQXMzbHhfd0l6RzZKTUw0OFN1TFpFMl84eGMzV0N6a2VfX3F1dGN5T1c2ZVVqTmFPSzRnb1NTRWJqR2pSa0pUR011cFh5ZC1UbUpqcHktQTB3TzB1dktCRkQ0QnZ2RGx2YlJfME1LU1l0QklSSlA3SXJwVkRXR1E?oc=5",
    "ts": "Thu, 24 Dec 2026 15:15:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "SNAPSHOT Wall St opens higher as US-China trade truce brings Christmas cheer - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
-   "ts": "Thu, 24 Dec 2026 14:38:12 GMT"
+   "title": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNazN3RHowSUtGbWExUGRiX3ZBMTFQNFFraU8yUmNOd3ZEQUpfdXE1Y3Q1UFk3UVZuVVBDSmdYRi03TVA1N2ktXzZMSkNXZ0ZWQS04aFBBTXluclFYUlpUaldFdGJvZUx2bW93NHozUUcyQ1lBYUdRRndYbmxWaHVFTXF3U0pBSFdJODFRQUVweEpsY05iMjBnZkV1WjRZZlJuczZJR1pMdUdGNnRBdGxjZGNzRXNIMU1NREtINA?oc=5",
+   "ts": "Thu, 24 Dec 2026 17:12:09 GMT"
   },
   {
    "src": "gnews",
-   "title": "Trump announces six-month extension of the U.S.-China trade truce - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZnNwWnp1RVdMZ3RXaTdpX1A5Y05EbGJTQkJSMjdncktwaDVJWlZRYXYtVHV5eC1tOWJzaXZFcWIyeEl1dS1zNXo0aUpTZURmeEFzQ3hDY0dzT2cwbTl4d2JwZjFyc1lnVUdIX2dMUEtWQW5yWFlzSnQ2UFRrWjhIS19PN29IUnBEM19Wd3hPeUg4enBNdmlabHdYZWNQcHFFMWFCQkNNMlVmR1h4?oc=5",
-   "ts": "Thu, 24 Dec 2026 11:15:36 GMT"
+   "title": "China Extends US Trade Truce, Delaying Showdown Over Chips - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3VxNEJJODl4NDVwZ3NHa0YzcmdFZWJtX09KckFwb0tuMEJNeHItdEJBeEdaRF9fbkVzal9YQXRPZXpBM01OamlXQTRzVDZ4em1BT2NQZ21KNEdzTmJ5SVFJeWVHTTE0ZklGd2VzRkZGeHExN2ZlNEN3elhMNmhJNi1DWmZuTWFWLVZucmJYZXlqc0xOY0RVeDJWVEV5UmtMQ2hKbTEzQVpEU1NGM0RvVnNnaw?oc=5",
+   "ts": "Thu, 24 Dec 2026 09:42:37 GMT"
   },
   {
    "src": "gnews",
-   "title": "Stocks get Christmas lift from US-China trade truce, dollar firm - Reuters",
+   "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+   "ts": "Wed, 23 Dec 2026 08:40:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US and China Agree to Extend Trade Truce by Another Six Months - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
+   "ts": "Thu, 24 Dec 2026 04:45:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Stocks Rise After U.S., China Extend Trade Truce - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5",
+   "ts": "Thu, 24 Dec 2026 15:34:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-   "ts": "Thu, 24 Dec 2026 13:19:26 GMT"
+   "ts": "Thu, 24 Dec 2026 19:41:31 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+   "ts": "Thu, 24 Dec 2026 18:56:25 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
+   "ts": "Thu, 24 Dec 2026 21:39:47 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US and China agree to extend trade truce for another six months - The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeUROLVp6OUFwU2pSenAtVkRvUG1DcXkwZ1JQdlpnZjFDWFZTSHNfWkt3VC1zVWhRUXg0Q19HRnNlT1IyZEpMMW82UWxnRG9WVndVLVBaU0FCUWRLX2lXT0h0LTBkVEhqSWItOHpPNWRpU1dLbUQ1SnR1SXVrRF9FZw?oc=5",
+   "ts": "Wed, 23 Dec 2026 22:48:00 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+   "url": "https://toronto.citynews.ca/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/",
+   "ts": "20261224T164500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "NYT узнала , как стройка раскрыла секреты бункера Трампа",
+   "url": "https://news.mail.ru/politics/73604137/",
+   "ts": "20261224T164500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
+   "url": "https://www.canoncitydailyrecord.com/2026/12/24/retailers-cost-cutting-holidays/",
+   "ts": "20261224T164500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US and China announce six - month trade truce extension",
+   "url": "https://www.centralwesterndaily.com.au/story/9414038/us-and-china-announce-six-month-trade-truce-extension/",
+   "ts": "20261224T164500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US and China agree to extend their trade truce for 6 months",
+   "url": "https://www.jdnews.com/us-and-china-agree-to-extend-their-trade-truce-for-6-months/article_f589e5cd-55d6-5dc1-ad36-af5802768acd.html",
+   "ts": "20261224T164500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+   "url": "https://rewind943.com/news/030030-thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/",
+   "ts": "20261224T164500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "US Fed likely to raise interest rates twice in early 2027 , tighter policy could weigh on emerging markets : EY - Parthenon Chief Economist",
+   "url": "http://www.parisguardian.com/news/279522504/us-fed-likely-to-raise-interest-rates-twice-in-early-2027-tighter-policy-could-weigh-on-emerging-markets-ey-parthenon-chief-economist",
+   "ts": "20261224T164500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Feds eye reshuffling of public land agencies",
+   "url": "https://www.columbian.com/news/2026/dec/24/feds-eye-reshuffling-of-public-land-agencies/",
+   "ts": "20261224T164500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Динамический тариф на электроэнергию кто сможет на него перейти в Украине",
+   "url": "https://glavred.info/economics/vibir-tarifu-na-svitlo-komu-zaproponuyut-novi-umovi-ta-chi-viyde-zekonomiti-10823891.html",
+   "ts": "20261224T164500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trouble in COMMIE - VILLE ?! HA ! Mamdani Actually Does ONE Sane Thing and the DSA Completely FLIPS OUT",
+   "url": "https://twitchy.com/samj/2026/12/24/dsa-turning-on-mamdani-n2435708",
+   "ts": "20261224T164500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "How BAD Is Adam Schiff at Math ? Blaming Trump for  Home Alone 2  Ice Cream Sundae BAD ( and LOL ) ",
+   "url": "https://twitchy.com/samj/2026/12/24/schiff-ice-cream-home-alone-2-n2435706",
+   "ts": "20261224T164500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "What to Know About Trump Meeting With Israel Eisenkot",
+   "url": "https://www.deccanchronicle.com/news/current-affairs/what-to-know-about-trumps-meeting-with-israels-eisenkot-2017155",
+   "ts": "20261224T164500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
+   "url": "https://www.broomfieldenterprise.com/2026/12/24/retailers-cost-cutting-holidays/",
+   "ts": "20261224T164500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Florida Judge Dismisses Lawsuit Over Trump Library | Sports Radio 800 KXIC",
+   "url": "https://kxic.iheart.com/content/2026-12-24-florida-judge-dismisses-lawsuit-over-trump-library/",
+   "ts": "20261224T164500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Чингиз Абдуллаев об Ильхаме Алиеве : Принципиальность , настойчивость , выдающийся интеллект ИНТЕРВЬЮ",
+   "url": "https://vesti.az/politika/cingiz-abdullaev-ob-ilxame-alieve-principialnost-nastoicivost-vydaiushhiisia-intellekt-interviu-637855",
+   "ts": "20261224T164500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "SpaceX Links Ukraine Satellite Speed Limits to Drone Warfare Use",
+   "url": "https://www.deccanchronicle.com/news/current-affairs/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use-2017158",
+   "ts": "20261224T164500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Pratique auto . Shopping , dîner , vacances : quelles sont les règles de stationnement à connaître  ? ",
+   "url": "https://www.lejsl.com/magazine-automobile/2026/12/24/shopping-diner-vacances-quelles-sont-les-regles-de-stationnement-a-connaitre",
+   "ts": "20261224T164500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  When does the consumer get relief ? Amanda Clinton worried over latest utility tariff hikes",
+   "url": "https://www.myjoyonline.com/when-does-the-consumer-get-relief-amanda-clinton-worried-over-latest-utility-tariff-hikes/",
+   "ts": "20261224T164500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "ارتفاع العملات المشفرة .. وبتكوين فوق 48 ألف دولار",
+   "url": "https://www.albayan.ae/economy/business/world-economy/1574093",
+   "ts": "20261224T164500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  圣诞老人行情  启动 大型科技股多数走高 网安ETF再冲新高 | 今夜看点 _ 基金动态 _ 基金 _ 中金在线",
+   "url": "http://fund.cnfol.com/jijindongtai/20261224/32454340.shtml",
+   "ts": "20261224T164500Z"
   }
  ]
 }

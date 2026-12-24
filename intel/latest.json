@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-24T09:00:32Z",
+ "ts": "2026-12-24T09:15:45Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -341,6 +341,12 @@
   },
   {
    "src": "gnews",
+   "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
+   "ts": "Wed, 23 Dec 2026 12:58:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "U.S. and China Extend Trade Truce to July - The New York Times",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWkF6dC1aQXVRWldhcXRMemJzZ3VSTEllLTZzakdPNWVpb1ZhR1J0dGdSbmttUHRMNjRnQzBSczNla0Q5SmtzamdpelV6dGtuR1dVc1hYejBzbFkyOEhZZ0gteUFlWVJJSGNZQlNHbEFLN29yU1ZlbUZ1RDlmclNTc2lIRW0taVVYQWRLaW9Jdw?oc=5",
    "ts": "Thu, 24 Dec 2026 07:43:12 GMT"
@@ -419,12 +425,6 @@
   },
   {
    "src": "gnews",
-   "title": "U.S., China Extend Trade Truce for 6 Months. What It Means for Stocks. - Barron's",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR2JhaXZmT3pTZExRWkxvUV9ieU9memtNSUtSMGwtbE9wazdKdHFoVW5UYTV3X2VHRXlVMGRZTnRqSVNXanpvMzN3VVdVX1dGNnNmdTFrWDhTckJSTnBfdU9kNGQtWFlTUGxWVHNzbXpKQU9KNk1MLVlGbjY1VlMzcWtjSQ?oc=5",
-   "ts": "Wed, 23 Dec 2026 23:27:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Shares advance on US-China trade truce extension and a rally by US stocks - KSAT",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGl5bU90QzNMS2VGTGo2ajFGRFc0X0pwa2hxOXlYMlJPazhBWjZSaDg2MGR4QnN1SUdMTXlMN0FXRllfaGhoS1ZhTWd2dkc3S1VReEM4ZDdMU2N3QkxRLTdoTk1lbC12VjRRb1dfTmVmZ2dodF9scjVwdGR6bjcya0I1aE5VUUh4azRZUlNkc0NoUExCemJKZzdvSWxHeXhJb3hMOVZSSGJRS0lDRW1kVWNwQmVhdw?oc=5",
    "ts": "Thu, 24 Dec 2026 08:21:32 GMT"
@@ -437,9 +437,9 @@
   },
   {
    "src": "gnews",
-   "title": "US and China agree 6-month extension to trade truce - Financial Times",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUNrTVNfbVBTRzk4dE9ueEFmMnhMQS1IdERYbmJfUWFjOWIzeV9qbG9Rak5LV244VktQUnVpY2lJOGU1TG43TzU2YUhOUWlReWYyN2U0RTgySjZrX1NySjVIZEFzS1VkdHowSjVXeXNTVmVwZ0F1SlNoSms5TklwX2ZrZGY?oc=5",
-   "ts": "Wed, 23 Dec 2026 21:04:43 GMT"
+   "title": "U.S., China Extend Trade Truce for 6 Months. What It Means for Stocks. - Barron's",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR2JhaXZmT3pTZExRWkxvUV9ieU9memtNSUtSMGwtbE9wazdKdHFoVW5UYTV3X2VHRXlVMGRZTnRqSVNXanpvMzN3VVdVX1dGNnNmdTFrWDhTckJSTnBfdU9kNGQtWFlTUGxWVHNzbXpKQU9KNk1MLVlGbjY1VlMzcWtjSQ?oc=5",
+   "ts": "Wed, 23 Dec 2026 23:27:00 GMT"
   },
   {
    "src": "gnews",

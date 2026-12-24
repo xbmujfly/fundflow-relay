@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-24T04:00:31Z",
+ "ts": "2026-12-24T04:15:44Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -431,12 +431,6 @@
   },
   {
    "src": "gnews",
-   "title": "U.S. and China agree to extend trade truce by 6 months - Axios",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZQmxCVWZSVjhGeVF1VFZKMHRMc1NORW83cDZfVmZldjdFOGlFS2Z3eE5SbV9JX1BCWkJmZGZSUFZ5LWVKRnh6dll4RVJXVk9YUm1hZDN4Y25ibGFfR1pJTUJyX2Q5N1E?oc=5",
-   "ts": "Wed, 23 Dec 2026 21:46:47 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US, China to extend trade truce for six months despite chip tensions - Reuters",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
    "ts": "Thu, 24 Dec 2026 02:29:16 GMT"
@@ -452,6 +446,12 @@
    "title": "U.S. Extends Trade Truce With China to July - WSJ",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWHFTNnBIZlIwdGVtc1A2aElNTWdFb0plTHo1aG44RE5HRk1icC02el82aXJuRVZlZUNrWXlCakZmRWRJR0tCRXFXZXdHUU5wc2JTNHZxWmNFT3R4M19tM0NQMnU2X2QyQTV6eU5NTlNscFAyZEM3N3g0RTNEZ044dEhNYmZNVzdnZEJR?oc=5",
    "ts": "Wed, 23 Dec 2026 23:23:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcC13YjVmR256UDBvYWh6T0dKbW1fQ1NpQzRnaFk2djU0eVVPUXRGVGdIZkxyVDFzRkF5R2JCVW1tQnd0eG5PWWNTRGdXWHNWd1BFUy10VG5nMGs5QlVNREprS1VyaHNSV05yYTN5XzNXNTAxVU90bmdkZ3hUVWhjWWlpRU90akR6bGhn?oc=5",
+   "ts": "Thu, 24 Dec 2026 01:57:22 GMT"
   },
   {
    "src": "gnews",

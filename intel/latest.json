@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-24T13:30:30Z",
+ "ts": "2026-12-24T13:45:32Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -383,21 +383,15 @@
   },
   {
    "src": "gnews",
-   "title": "Stock Futures Edge Higher After U.S., China Extend Trade Truce - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5",
-   "ts": "Thu, 24 Dec 2026 12:21:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump administration extends China trade truce - The Washington Post",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX1RwWXBOUGluZUpicThsSmJZLUE4YkV1Qm5NOS1xbEF1ekpjQlZTMVo2Z1A4alRacU55bWJVbzRSRERER3dTLUxjWG5MX3o4STM0OUxhSDlvTXpuS0xwWVhkbzNNSENqYV9pTEM5QjdTVmFCNFU1TDJDSXdaalVjZHVtenl4VERFSTBjMzBIa0FaeE1paTJ1UVNKRHNmUlU?oc=5",
-   "ts": "Thu, 24 Dec 2026 07:11:04 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US and China extend trade truce by another six months - CNN",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3djY0bWJzZkNLN1o1M093TVY0WUtmdjN1SVllZjJhVnNseFh4S0ttYUVEQ29LemQwdUlvX2xEcHlRdjliTWVPZWRqTGNmTGNqZzNKMVZ0Sk9lYjFEWk1EWGpyYXQ3SmtxS0x5RVZXM1l6LThBc1E?oc=5",
    "ts": "Wed, 23 Dec 2026 21:41:20 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Stock Futures Edge Higher After U.S., China Extend Trade Truce - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5",
+   "ts": "Thu, 24 Dec 2026 12:21:00 GMT"
   },
   {
    "src": "gnews",
@@ -413,6 +407,12 @@
   },
   {
    "src": "gnews",
+   "title": "Santa Rally remains on track as China trade truce boosts stocks globally - Fortune",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZjNKUUN0Y1hpYnQ2Y2E0S1dmbDY1a01vUENac2RaYnhPN3dza1pqZ3RuMl9sbDhERlRFTDNCMHVrWEhmUFRlZTRBQ0o0YzA4T25ncEM2M0ZUQTNvR21oellWVjlDU3dLM3d5dWV1d0ZRdDV6T01kOXdPQkU2TEpXWDljQmJxVUJUYXVKTWd2SUZsWFgzck0zLUFXZ1V2NjYzQmp3aHpYUQ?oc=5",
+   "ts": "Thu, 24 Dec 2026 10:57:00 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "US, China agree to extend trade truce for another 6 months, Trump says - Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQVgzWU5BeTBzbFlJUTM5blRtZ2w5eE1sTnJ6anZWX0RrbnhKN0R6cDl4MkFGNVNXMkNDaTV2bGpHR0I2bEJsaTFyVmlFSGxub0JwaG9CcUFTTWhqNnFrMkMxVUpEYWZtdmpPZ0UtTkd5LV9ZR2kxdk9yY0FIWnREdzlVQm9ITlRBX2JXb3BqRFR3UnpfRmxxVS0wamZtbk13dkRESGpnVURnZnA3QjNWbmhyejJnTGUxM2hnY0ZHWkEyUS1VY2QwQy11TFQ?oc=5",
    "ts": "Wed, 23 Dec 2026 22:48:01 GMT"
@@ -425,13 +425,13 @@
   },
   {
    "src": "gnews",
-   "title": "US, China trade truce lends Christmas lift to stocks - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
-   "ts": "Thu, 24 Dec 2026 04:48:52 GMT"
+   "title": "US-China trade truce gives stocks Christmas lift - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+   "ts": "Thu, 24 Dec 2026 11:22:23 GMT"
   },
   {
    "src": "gnews",
-   "title": "China Threatens to Retaliate Against US Over Latest Tech Curbs - Bloomberg.com",
+   "title": "China Extends US Trade Truce, Delaying Showdown Over Chips - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3VxNEJJODl4NDVwZ3NHa0YzcmdFZWJtX09KckFwb0tuMEJNeHItdEJBeEdaRF9fbkVzal9YQXRPZXpBM01OamlXQTRzVDZ4em1BT2NQZ21KNEdzTmJ5SVFJeWVHTTE0ZklGd2VzRkZGeHExN2ZlNEN3elhMNmhJNi1DWmZuTWFWLVZucmJYZXlqc0xOY0RVeDJWVEV5UmtMQ2hKbTEzQVpEU1NGM0RvVnNnaw?oc=5",
    "ts": "Thu, 24 Dec 2026 09:42:37 GMT"
   },
@@ -439,7 +439,7 @@
    "src": "gnews",
    "title": "First Thing: US-China trade ‘truce’ extended amid chip law tension - The Guardian",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3NKVk41Ul9qMUUwdC01THEyQnpkMFlySkpId0hLaUdTLTQ0YThDdVlwWm5zVzdYTUVicHdyQU1NV0I3NjBDanltaVFqaHFpSklQbTlNZWRfY2dBUk1qRlFnOXlwY240ejVZa21DSHFBQ0ZfeG1COUNWbkpqRlRFOVItRTVPRWk3MkQyMjNRV3pDWGNGaVNoVVFkSTBzOGZidHNvU0JpMUhfN1JTRHFHODZ3?oc=5",
-   "ts": "Thu, 24 Dec 2026 10:43:00 GMT"
+   "ts": "Thu, 24 Dec 2026 13:38:00 GMT"
   },
   {
    "src": "gnews",
@@ -449,9 +449,9 @@
   },
   {
    "src": "gnews",
-   "title": "US-China trade truce gives stocks Christmas lift - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-   "ts": "Thu, 24 Dec 2026 11:22:23 GMT"
+   "title": "US, China trade truce lends Christmas lift to stocks - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+   "ts": "Thu, 24 Dec 2026 04:48:52 GMT"
   },
   {
    "src": "gnews",

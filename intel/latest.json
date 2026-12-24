@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-24T01:00:29Z",
+ "ts": "2026-12-24T01:15:29Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -349,7 +349,7 @@
    "src": "gnews",
    "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
-   "ts": "Wed, 23 Dec 2026 20:16:41 GMT"
+   "ts": "Wed, 23 Dec 2026 12:58:00 GMT"
   },
   {
    "src": "gnews",
@@ -431,6 +431,12 @@
   },
   {
    "src": "gnews",
+   "title": "Trump administration extends China trade truce - The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX1RwWXBOUGluZUpicThsSmJZLUE4YkV1Qm5NOS1xbEF1ekpjQlZTMVo2Z1A4alRacU55bWJVbzRSRERER3dTLUxjWG5MX3o4STM0OUxhSDlvTXpuS0xwWVhkbzNNSENqYV9pTEM5QjdTVmFCNFU1TDJDSXdaalVjZHVtenl4VERFSTBjMzBIa0FaeE1paTJ1UVNKRHNmUlU?oc=5",
+   "ts": "Thu, 24 Dec 2026 01:09:42 GMT"
+  },
+  {
+   "src": "gnews",
    "title": "US, China to extend trade truce for six months despite chip tensions - Reuters",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
    "ts": "Thu, 24 Dec 2026 00:17:14 GMT"
@@ -446,12 +452,6 @@
    "title": "U.S. Extends Trade Truce With China to July - WSJ",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWHFTNnBIZlIwdGVtc1A2aElNTWdFb0plTHo1aG44RE5HRk1icC02el82aXJuRVZlZUNrWXlCakZmRWRJR0tCRXFXZXdHUU5wc2JTNHZxWmNFT3R4M19tM0NQMnU2X2QyQTV6eU5NTlNscFAyZEM3N3g0RTNEZ044dEhNYmZNVzdnZEJR?oc=5",
    "ts": "Wed, 23 Dec 2026 23:23:00 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Trump warns China chip curbs could force trade war, hinting at veto - Axios",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5",
-   "ts": "Wed, 23 Dec 2026 12:36:37 GMT"
   },
   {
    "src": "gnews",

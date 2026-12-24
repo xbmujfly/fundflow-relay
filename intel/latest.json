@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-24T02:30:34Z",
+ "ts": "2026-12-24T02:45:30Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -383,21 +382,15 @@
   },
   {
    "src": "gnews",
-   "title": "US-China trade truce extended by six months, Bessent says - BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1X3l4NWdPQUNGU1MyLUw0cHRnNl9SME9HYzVMQ1owekxxOUM2X0lDWVI5bllqUWdjOEozN1hYaWlpeEgwQ0UxWmVLd1BkdVBTTXV4VmpBZFkxSjQ?oc=5",
-   "ts": "Wed, 23 Dec 2026 23:38:51 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "Bessent announces extension of US-China trade deal - The Hill",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcF85a25qRDh3UG0zMkMzT3dEb1lhNU9fZXFMeVFGNDNBY1lYV3dpSzBHNFBFS0gwcFRUTHVOVDRRYm1BaWJTQ21uWmY3VC1Najc4VkZ6OFlvOUpQS3lTSHhSYmh5a2U5cC1VakFIV0dfcENnN1ZZbkZXTU0zbThwa0FtQ3F4R24t0gGOAUFVX3lxTE1CSEJwREZxaHBNZFprZmtHSzQ0emstR2NqUEZKUGdyek0xU1ByV3VPUHVPTkEzOUh6VGZuSEc3UlQ4bXR5YVlSWHlCRDJtSkpZVUV1ZG5sZUZGbTIybWt3dHNIQUxmOHc1WEt2aXF6OXdNdHBKZ0N0UnVPc0FZckJsMTQzcVlTeHRTMjJQWlE?oc=5",
-   "ts": "Wed, 23 Dec 2026 21:55:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US and China agree 6-month extension to trade truce - Financial Times",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUNrTVNfbVBTRzk4dE9ueEFmMnhMQS1IdERYbmJfUWFjOWIzeV9qbG9Rak5LV244VktQUnVpY2lJOGU1TG43TzU2YUhOUWlReWYyN2U0RTgySjZrX1NySjVIZEFzS1VkdHowSjVXeXNTVmVwZ0F1SlNoSms5TklwX2ZrZGY?oc=5",
    "ts": "Wed, 23 Dec 2026 21:04:43 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US-China trade truce extended by six months, Bessent says - BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1X3l4NWdPQUNGU1MyLUw0cHRnNl9SME9HYzVMQ1owekxxOUM2X0lDWVI5bllqUWdjOEozN1hYaWlpeEgwQ0UxWmVLd1BkdVBTTXV4VmpBZFkxSjQ?oc=5",
+   "ts": "Wed, 23 Dec 2026 23:38:51 GMT"
   },
   {
    "src": "gnews",
@@ -410,6 +403,18 @@
    "title": "US and China Agree to Extend Trade Truce by Another Six Months - Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
    "ts": "Wed, 23 Dec 2026 22:12:56 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Trump administration extends China trade truce - The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX1RwWXBOUGluZUpicThsSmJZLUE4YkV1Qm5NOS1xbEF1ekpjQlZTMVo2Z1A4alRacU55bWJVbzRSRERER3dTLUxjWG5MX3o4STM0OUxhSDlvTXpuS0xwWVhkbzNNSENqYV9pTEM5QjdTVmFCNFU1TDJDSXdaalVjZHVtenl4VERFSTBjMzBIa0FaeE1paTJ1UVNKRHNmUlU?oc=5",
+   "ts": "Thu, 24 Dec 2026 02:39:42 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Bessent announces extension of US-China trade deal - The Hill",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcF85a25qRDh3UG0zMkMzT3dEb1lhNU9fZXFMeVFGNDNBY1lYV3dpSzBHNFBFS0gwcFRUTHVOVDRRYm1BaWJTQ21uWmY3VC1Najc4VkZ6OFlvOUpQS3lTSHhSYmh5a2U5cC1VakFIV0dfcENnN1ZZbkZXTU0zbThwa0FtQ3F4R24t0gGOAUFVX3lxTE1CSEJwREZxaHBNZFprZmtHSzQ0emstR2NqUEZKUGdyek0xU1ByV3VPUHVPTkEzOUh6VGZuSEc3UlQ4bXR5YVlSWHlCRDJtSkpZVUV1ZG5sZUZGbTIybWt3dHNIQUxmOHc1WEt2aXF6OXdNdHBKZ0N0UnVPc0FZckJsMTQzcVlTeHRTMjJQWlE?oc=5",
+   "ts": "Wed, 23 Dec 2026 21:55:00 GMT"
   },
   {
    "src": "gnews",
@@ -428,12 +433,6 @@
    "title": "US and China extend trade truce by 6 months, Trump administration says - Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0ZWUlFiWkFRc3d3RVBlbVJEbUxUeWtPX3Q4MWpIMkNuc2FiYi1DUTQ4MzNlb1BPWXkxZUhxQWZ1ZWVZUHctRzdDc2kxWmVXUk1Fb0lzSzczV3Z6WjJxdGhhb2F2cU1kUXVyTVRUOHI5Yk5icHhqUjQyVEpwUkJiRGlvVDU2MGZaTzV5OHo1ZWhiaVVsZFNON0szMTdQV2piZkF5MkFJcHowMXFqTExmMDJJNDnSAboBQVVfeXFMTnM5eFhqeUFSSnhBV2htMFp4bnV2alJBNFVuZTZTLWJEMzF1Y3FaUDFLc29aOGltcXB1ekIwbGFkZTM2Y3p0N1pfQ09JZk56R0V3TE5DRzZCaXJVUzk0RDFTZVNqVjNVMFA2YnhMV1ZkdFNQamJHZEwtMDVTYzhDTlVPRmpDQ25lb0F5SDhRZG9Gb0YwMVAyd091X24zZ1RjdEhlOGVoNC1ka3ByZlJ1eGtYUDRBUy1sYUtn?oc=5",
    "ts": "Thu, 24 Dec 2026 00:47:32 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "The U.S.-China Trade Truce Has Been Extended. These Stocks Still Face Risks. - Barron's",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa1JpVUh4TVhGMWZscE0ydF9CNG5JVnkzWFlaV1dyNENzVE1IcmZOWnRxOFk5RFVSaUV1WXRsUGt6Yk5Jd1JjZXRYWFFuWm9IS3JSOTY1dl8tdTlQcmVfOEZ6Wjc0blVLTUZ6Q3ZzZlQxQzdhVFR5Zy1UQXZ3WURUamNJeTZ0VVBzdEd6WkJwZFlqY2tXQmc?oc=5",
-   "ts": "Wed, 23 Dec 2026 22:31:00 GMT"
   },
   {
    "src": "gnews",
@@ -458,6 +457,126 @@
    "title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China - The New York Times",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcC13YjVmR256UDBvYWh6T0dKbW1fQ1NpQzRnaFk2djU0eVVPUXRGVGdIZkxyVDFzRkF5R2JCVW1tQnd0eG5PWWNTRGdXWHNWd1BFUy10VG5nMGs5QlVNREprS1VyaHNSV05yYTN5XzNXNTAxVU90bmdkZ3hUVWhjWWlpRU90akR6bGhn?oc=5",
    "ts": "Thu, 24 Dec 2026 01:57:22 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump says U . S . & China extend trade truce for 6 months",
+   "url": "https://wpde.com/news/nation-world/trump-says-us-china-extend-trade-truce-for-6-months-busan-agreement-chinese-leader-xi-jinping-tariffs-exports-politics-president-donald-trump",
+   "ts": "20261224T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
+   "url": "http://www.philippinetimes.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
+   "ts": "20261224T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump signs farm bill into law",
+   "url": "http://www.bignewsnetwork.com/news/279521685/trump-signs-farm-bill-into-law",
+   "ts": "20261224T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Germany Pushes TikTok to Enter European Ownership Talks",
+   "url": "https://www.theepochtimes.com/world/germany-pushes-tiktok-to-enter-european-ownership-talks-6140777",
+   "ts": "20261224T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Australian lamb exports face new US tariff threat under potential Trump administration trade measures",
+   "url": "https://www.afr.com/world/north-america/trump-trade-watchdog-urges-new-tariff-hit-to-australian-lamb-20261224-p61ol2",
+   "ts": "20261224T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump administration says the US , China have agreed to extend their trade truce",
+   "url": "https://www.wcvb.com/article/us-china-tariff-truce-extended-until-2027/74785538",
+   "ts": "20261224T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Here How Many People Tesla Employs in Texas",
+   "url": "https://townhall.com/news/amy-curtis/2026/12/23/tesla-employees-in-texas-n2688540",
+   "ts": "20261224T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+   "url": "http://www.dailyadvance.com/news/national/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article_0a98130b-5d3e-5ce7-a39c-f56d0796bd03.html",
+   "ts": "20261224T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Conservatives Used to Believe in Creative Destruction",
+   "url": "https://townhall.com/news/dmitri-bolt/2026/12/23/creative-destruction-is-the-key-to-propserity-n2688605",
+   "ts": "20261224T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "The Trump administration is reorganizing public land agencies",
+   "url": "https://www.wyomingpublicmedia.org/natural-resources-energy/2026-12-23/the-trump-administration-is-reorganizing-national-parks-and-public-land-agencies",
+   "ts": "20261224T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump signs 5 - year farm bill into law",
+   "url": "https://www.wsbradio.com/news/business/5-year-farm-bill/XEBJLFXBJI2OBKWPG3XSOQ535E/",
+   "ts": "20261224T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Hampshire County apparently spared , but advocates see troubling shift in ICE tactics after Springfield - area surge",
+   "url": "https://amherstbulletin.com/2026/12/15/hampshire-county-apparently-spared-but-advocates-see-troubling-shift-in-ice-tactics-after-springfield-area-surge/",
+   "ts": "20261224T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions",
+   "url": "https://1190kex.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/",
+   "ts": "20261224T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Washington Reacts to Clint Eastwood Death – Including Trump and Secret Service",
+   "url": "https://townhall.com/news/cameron-arcand/2026/12/23/washington-reacts-to-clint-eastwoods-death-including-trump-and-secret-service-n2688640",
+   "ts": "20261224T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Pres Trump Signs Farm Bill Into Law | PowerTalk 1360 KFIV",
+   "url": "https://powertalk1360.iheart.com/content/2026-12-23-pres-trump-signs-farm-bill-into-law/",
+   "ts": "20261224T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "New wind in Trump ally Burgum oil - rich home state despite federal roadblocks",
+   "url": "https://www.rechargenews.com/onshore-wind/new-wind-in-trump-ally-burgum-s-oil-rich-home-state-despite-federal-roadblocks/2-1-2093260",
+   "ts": "20261224T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Somali refugees offered $3 , 000 and a flight to leave US by Feb . 15 or face deportation",
+   "url": "https://wpde.com/news/nation-world/somali-refugees-offered-3000-and-a-flight-to-leave-us-by-feb-15-or-face-deportation-markwayne-mullin-ice",
+   "ts": "20261224T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Blanche Faces Epstein File Deadline Thursday",
+   "url": "https://wrko.iheart.com/content/2026-12-23-blanche-faces-epstein-file-deadline-thursday/",
+   "ts": "20261224T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "임웅순 외교장관 , 미 국무장관과 첫 통화 … 내년 1월 방미  ",
+   "url": "https://www.hani.co.kr/arti/politics/politics_general/1293469.html",
+   "ts": "20261224T011500Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "ترامب بعد اجتماعه بآيزنكوت : لا خطط فورية لمزيد من العمليات العسكرية في إيران",
+   "url": "https://www.bbc.com/arabic/articles/crpddvvdej80o",
+   "ts": "20261224T011500Z"
   }
  ]
 }

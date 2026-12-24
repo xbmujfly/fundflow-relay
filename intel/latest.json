@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-24T07:45:31Z",
+ "ts": "2026-12-24T08:00:30Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -348,7 +349,13 @@
    "src": "gnews",
    "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-   "ts": "Thu, 24 Dec 2026 06:36:16 GMT"
+   "ts": "Thu, 24 Dec 2026 07:46:59 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "U.S. and China Extend Trade Truce to July - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWkF6dC1aQXVRWldhcXRMemJzZ3VSTEllLTZzakdPNWVpb1ZhR1J0dGdSbmttUHRMNjRnQzBSczNla0Q5SmtzamdpelV6dGtuR1dVc1hYejBzbFkyOEhZZ0gteUFlWVJJSGNZQlNHbEFLN29yU1ZlbUZ1RDlmclNTc2lIRW0taVVYQWRLaW9Jdw?oc=5",
+   "ts": "Thu, 24 Dec 2026 07:41:15 GMT"
   },
   {
    "src": "gnews",
@@ -365,7 +372,7 @@
   {
    "src": "gnews",
    "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVpMSlk5ZkhaSUJUUHNTOUpHRkRwU0ZPV01hZkZiQnEtOUdwUEtRX09qWU1hQ0JJTXhTNDhpT0llQjg2WHQzR3RFTE1ZeHZvLXFVbDY5Nzlhckd5QlFSaE5tM2Vocy1QMnY2N2M2ZXBpdTZFVHNnd2J2WW9ESjBaUGEtNi1KUlF1WVlnUg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVpMSlk5ZkhaSUJUUHNTOUpHRkRwU0ZPV01hZkZiQnEtOUdwUEtRX09qWU1hQ0JJTXhTNDhpT0llQjg2WHQzR3RFTE1ZeHZvLXFVbDY5Nzlhckd5QlFSaE5tM2Vocy1QMnY2N2M2ZXBpdTZFVHNnd2J2WW9ESjBaUGEtNi1KUlF1WVlnUtIBkgFBVV95cUxQaHRPandkRTQyeGZGZ3lELXJuOC1YLTNuNkVMVnYxVWhWY1pTMF9JSmI4OVlHSnVPOURKQkplbDhfQmh3dFo5dnRTNGVFZWdxcUFWaHFmTWE5MTFzd25Vcld0SXBmMHRwbDZzQXRYc1g1dEp6bENaRWU1SlJ5RmJER1lpZkFpV2JDMVlVSmwyVWI2QQ?oc=5",
    "ts": "Wed, 23 Dec 2026 21:05:15 GMT"
   },
   {
@@ -418,27 +425,21 @@
   },
   {
    "src": "gnews",
-   "title": "U.S. and China Extend Trade Truce to July - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWkF6dC1aQXVRWldhcXRMemJzZ3VSTEllLTZzakdPNWVpb1ZhR1J0dGdSbmttUHRMNjRnQzBSczNla0Q5SmtzamdpelV6dGtuR1dVc1hYejBzbFkyOEhZZ0gteUFlWVJJSGNZQlNHbEFLN29yU1ZlbUZ1RDlmclNTc2lIRW0taVVYQWRLaW9Jdw?oc=5",
-   "ts": "Wed, 23 Dec 2026 22:40:21 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "U.S., China Extend Trade Truce for 6 Months. What It Means for Stocks. - Barron's",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR2JhaXZmT3pTZExRWkxvUV9ieU9memtNSUtSMGwtbE9wazdKdHFoVW5UYTV3X2VHRXlVMGRZTnRqSVNXanpvMzN3VVdVX1dGNnNmdTFrWDhTckJSTnBfdU9kNGQtWFlTUGxWVHNzbXpKQU9KNk1MLVlGbjY1VlMzcWtjSQ?oc=5",
    "ts": "Wed, 23 Dec 2026 23:27:00 GMT"
   },
   {
    "src": "gnews",
-   "title": "US and China agree 6-month extension to trade truce - Financial Times",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUNrTVNfbVBTRzk4dE9ueEFmMnhMQS1IdERYbmJfUWFjOWIzeV9qbG9Rak5LV244VktQUnVpY2lJOGU1TG43TzU2YUhOUWlReWYyN2U0RTgySjZrX1NySjVIZEFzS1VkdHowSjVXeXNTVmVwZ0F1SlNoSms5TklwX2ZrZGY?oc=5",
-   "ts": "Wed, 23 Dec 2026 21:04:43 GMT"
+   "title": "US, China extend trade truce by six months amid AI chip tensions - DW.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONm85THlHU3Q1cUtNY2RFRmw1Q3pnV0FicS1zcDdmWlY2aV84cnNmbDJUeVNRSTk2bUZHSE5seEJCeDc5UFB3NWUxelo4RU9YZ2JWR191NWh1ZkF1b3o3SjZXRlNPekJkVGJjRXpoelVVSi1wOUx2NnVveEFnM0ZmVmVVUC1SQ3FnS2lkN2hKZnItRnpaUk1YMkJUYXfSAZwBQVVfeXFMT1RiOURlMlB4cE1Vc0t2My1oOHRKXzJnbVM4dERsWnRTT0VRdmk4VXg3Rk92U0dKYVdaeWN0VnA1dmRJcnN2bC1Xd29jOVlKRE1qQXp3b3d0TkQ5dGZmeWR1b2l5WWQzQkdtZjVGblQ0MWZ1R1FjZ3NzUVJGUjlHQldabnFUMVF0XzgxLVhFUVNoaW42V1Q0dDRyQldy?oc=5",
+   "ts": "Thu, 24 Dec 2026 03:40:25 GMT"
   },
   {
    "src": "gnews",
-   "title": "US, China extend trade truce by six months amid AI chip tensions - DW.com",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONm85THlHU3Q1cUtNY2RFRmw1Q3pnV0FicS1zcDdmWlY2aV84cnNmbDJUeVNRSTk2bUZHSE5seEJCeDc5UFB3NWUxelo4RU9YZ2JWR191NWh1ZkF1b3o3SjZXRlNPekJkVGJjRXpoelVVSi1wOUx2NnVveEFnM0ZmVmVVUC1SQ3FnS2lkN2hKZnItRnpaUk1YMkJUYXfSAZwBQVVfeXFMT1RiOURlMlB4cE1Vc0t2My1oOHRKXzJnbVM4dERsWnRTT0VRdmk4VXg3Rk92U0dKYVdaeWN0VnA1dmRJcnN2bC1Xd29jOVlKRE1qQXp3b3d0TkQ5dGZmeWR1b2l5WWQzQkdtZjVGblQ0MWZ1R1FjZ3NzUVJGUjlHQldabnFUMVF0XzgxLVhFUVNoaW42V1Q0dDRyQldy?oc=5",
-   "ts": "Thu, 24 Dec 2026 04:44:01 GMT"
+   "title": "US and China agree 6-month extension to trade truce - Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUNrTVNfbVBTRzk4dE9ueEFmMnhMQS1IdERYbmJfUWFjOWIzeV9qbG9Rak5LV244VktQUnVpY2lJOGU1TG43TzU2YUhOUWlReWYyN2U0RTgySjZrX1NySjVIZEFzS1VkdHowSjVXeXNTVmVwZ0F1SlNoSms5TklwX2ZrZGY?oc=5",
+   "ts": "Wed, 23 Dec 2026 21:04:43 GMT"
   },
   {
    "src": "gnews",
@@ -457,126 +458,6 @@
    "title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China - The New York Times",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcC13YjVmR256UDBvYWh6T0dKbW1fQ1NpQzRnaFk2djU0eVVPUXRGVGdIZkxyVDFzRkF5R2JCVW1tQnd0eG5PWWNTRGdXWHNWd1BFUy10VG5nMGs5QlVNREprS1VyaHNSV05yYTN5XzNXNTAxVU90bmdkZ3hUVWhjWWlpRU90akR6bGhn?oc=5",
    "ts": "Thu, 24 Dec 2026 01:57:23 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump says U . S . & China extend trade truce for 6 months",
-   "url": "https://wpde.com/news/nation-world/trump-says-us-china-extend-trade-truce-for-6-months-busan-agreement-chinese-leader-xi-jinping-tariffs-exports-politics-president-donald-trump",
-   "ts": "20261224T011500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
-   "url": "http://www.philippinetimes.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
-   "ts": "20261224T011500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump signs farm bill into law",
-   "url": "http://www.bignewsnetwork.com/news/279521685/trump-signs-farm-bill-into-law",
-   "ts": "20261224T011500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Germany Pushes TikTok to Enter European Ownership Talks",
-   "url": "https://www.theepochtimes.com/world/germany-pushes-tiktok-to-enter-european-ownership-talks-6140777",
-   "ts": "20261224T011500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Australian lamb exports face new US tariff threat under potential Trump administration trade measures",
-   "url": "https://www.afr.com/world/north-america/trump-trade-watchdog-urges-new-tariff-hit-to-australian-lamb-20261224-p61ol2",
-   "ts": "20261224T011500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump administration says the US , China have agreed to extend their trade truce",
-   "url": "https://www.wcvb.com/article/us-china-tariff-truce-extended-until-2027/74785538",
-   "ts": "20261224T011500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Here How Many People Tesla Employs in Texas",
-   "url": "https://townhall.com/news/amy-curtis/2026/12/23/tesla-employees-in-texas-n2688540",
-   "ts": "20261224T011500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
-   "url": "http://www.dailyadvance.com/news/national/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article_0a98130b-5d3e-5ce7-a39c-f56d0796bd03.html",
-   "ts": "20261224T011500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Conservatives Used to Believe in Creative Destruction",
-   "url": "https://townhall.com/news/dmitri-bolt/2026/12/23/creative-destruction-is-the-key-to-propserity-n2688605",
-   "ts": "20261224T011500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "The Trump administration is reorganizing public land agencies",
-   "url": "https://www.wyomingpublicmedia.org/natural-resources-energy/2026-12-23/the-trump-administration-is-reorganizing-national-parks-and-public-land-agencies",
-   "ts": "20261224T011500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump signs 5 - year farm bill into law",
-   "url": "https://www.wsbradio.com/news/business/5-year-farm-bill/XEBJLFXBJI2OBKWPG3XSOQ535E/",
-   "ts": "20261224T011500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Hampshire County apparently spared , but advocates see troubling shift in ICE tactics after Springfield - area surge",
-   "url": "https://amherstbulletin.com/2026/12/15/hampshire-county-apparently-spared-but-advocates-see-troubling-shift-in-ice-tactics-after-springfield-area-surge/",
-   "ts": "20261224T011500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions",
-   "url": "https://1190kex.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/",
-   "ts": "20261224T011500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Washington Reacts to Clint Eastwood Death – Including Trump and Secret Service",
-   "url": "https://townhall.com/news/cameron-arcand/2026/12/23/washington-reacts-to-clint-eastwoods-death-including-trump-and-secret-service-n2688640",
-   "ts": "20261224T011500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Pres Trump Signs Farm Bill Into Law | PowerTalk 1360 KFIV",
-   "url": "https://powertalk1360.iheart.com/content/2026-12-23-pres-trump-signs-farm-bill-into-law/",
-   "ts": "20261224T011500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "New wind in Trump ally Burgum oil - rich home state despite federal roadblocks",
-   "url": "https://www.rechargenews.com/onshore-wind/new-wind-in-trump-ally-burgum-s-oil-rich-home-state-despite-federal-roadblocks/2-1-2093260",
-   "ts": "20261224T011500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Somali refugees offered $3 , 000 and a flight to leave US by Feb . 15 or face deportation",
-   "url": "https://wpde.com/news/nation-world/somali-refugees-offered-3000-and-a-flight-to-leave-us-by-feb-15-or-face-deportation-markwayne-mullin-ice",
-   "ts": "20261224T011500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Blanche Faces Epstein File Deadline Thursday",
-   "url": "https://wrko.iheart.com/content/2026-12-23-blanche-faces-epstein-file-deadline-thursday/",
-   "ts": "20261224T011500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "임웅순 외교장관 , 미 국무장관과 첫 통화 … 내년 1월 방미  ",
-   "url": "https://www.hani.co.kr/arti/politics/politics_general/1293469.html",
-   "ts": "20261224T011500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ترامب بعد اجتماعه بآيزنكوت : لا خطط فورية لمزيد من العمليات العسكرية في إيران",
-   "url": "https://www.bbc.com/arabic/articles/crpddvvdej80o",
-   "ts": "20261224T011500Z"
   }
  ]
 }

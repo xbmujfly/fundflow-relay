@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-24T02:00:30Z",
+ "ts": "2026-12-24T02:15:46Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -341,12 +341,6 @@
   },
   {
    "src": "gnews",
-   "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
-   "ts": "Wed, 23 Dec 2026 21:19:49 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
    "ts": "Wed, 23 Dec 2026 12:58:00 GMT"
@@ -362,6 +356,12 @@
    "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill - CNBC",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVpMSlk5ZkhaSUJUUHNTOUpHRkRwU0ZPV01hZkZiQnEtOUdwUEtRX09qWU1hQ0JJTXhTNDhpT0llQjg2WHQzR3RFTE1ZeHZvLXFVbDY5Nzlhckd5QlFSaE5tM2Vocy1QMnY2N2M2ZXBpdTZFVHNnd2J2WW9ESjBaUGEtNi1KUlF1WVlnUtIBkgFBVV95cUxQaHRPandkRTQyeGZGZ3lELXJuOC1YLTNuNkVMVnYxVWhWY1pTMF9JSmI4OVlHSnVPOURKQkplbDhfQmh3dFo5dnRTNGVFZWdxcUFWaHFmTWE5MTFzd25Vcld0SXBmMHRwbDZzQXRYc1g1dEp6bENaRWU1SlJ5RmJER1lpZkFpV2JDMVlVSmwyVWI2QQ?oc=5",
    "ts": "Wed, 23 Dec 2026 21:05:15 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "US, China to extend trade truce for six months despite chip tensions - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+   "ts": "Thu, 24 Dec 2026 00:17:14 GMT"
   },
   {
    "src": "gnews",
@@ -392,12 +392,6 @@
    "title": "US and China agree 6-month extension to trade truce - Financial Times",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUNrTVNfbVBTRzk4dE9ueEFmMnhMQS1IdERYbmJfUWFjOWIzeV9qbG9Rak5LV244VktQUnVpY2lJOGU1TG43TzU2YUhOUWlReWYyN2U0RTgySjZrX1NySjVIZEFzS1VkdHowSjVXeXNTVmVwZ0F1SlNoSms5TklwX2ZrZGY?oc=5",
    "ts": "Wed, 23 Dec 2026 21:04:43 GMT"
-  },
-  {
-   "src": "gnews",
-   "title": "US-China trade truce extended by six months, Bessent says - BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1X3l4NWdPQUNGU1MyLUw0cHRnNl9SME9HYzVMQ1owekxxOUM2X0lDWVI5bllqUWdjOEozN1hYaWlpeEgwQ0UxWmVLd1BkdVBTTXV4VmpBZFkxSjQ?oc=5",
-   "ts": "Wed, 23 Dec 2026 23:38:51 GMT"
   },
   {
    "src": "gnews",
@@ -443,9 +437,15 @@
   },
   {
    "src": "gnews",
-   "title": "US, China to extend trade truce for six months despite chip tensions - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-   "ts": "Thu, 24 Dec 2026 00:17:14 GMT"
+   "title": "Trump administration extends China trade truce - The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX1RwWXBOUGluZUpicThsSmJZLUE4YkV1Qm5NOS1xbEF1ekpjQlZTMVo2Z1A4alRacU55bWJVbzRSRERER3dTLUxjWG5MX3o4STM0OUxhSDlvTXpuS0xwWVhkbzNNSENqYV9pTEM5QjdTVmFCNFU1TDJDSXdaalVjZHVtenl4VERFSTBjMzBIa0FaeE1paTJ1UVNKRHNmUlU?oc=5",
+   "ts": "Thu, 24 Dec 2026 01:34:44 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "U.S., China to extend trade truce by six months, Bessent says - Farm Progress",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQmVkNFZ3Z0dWNnhyYTd3eWRqTHFyMXowb3htWmc2N0tmTGhNNHR3MlRoZjcxZllhVVpJOW5CZWxQcDQyZkozTVpPMjhiajhhY05vUk9wbWNBZ2JUV0xLRGhJUGJCcW1meWRFT2piLW9leldoZ1lPbnpvWnV5TkxWaGVDVHFFSnUzbUdkN2pHdWVaLUdCQ1luaDJJZE5scThm?oc=5",
+   "ts": "Wed, 23 Dec 2026 22:34:40 GMT"
   },
   {
    "src": "gnews",

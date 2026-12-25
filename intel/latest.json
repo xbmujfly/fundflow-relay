@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-25T14:16:26Z",
+ "ts": "2026-12-25T14:31:06Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -29,13 +29,13 @@
    "err": "HTTPError: HTTP Error 403: Forbidden"
   },
   "gnews": {
-   "ok": true,
-   "n": 25
-  },
-  "gdelt": {
    "ok": false,
    "n": 0,
    "err": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "gdelt": {
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -340,124 +340,124 @@
    "ts": "Thu, 12 Nov 2026 17:45:00 GMT"
   },
   {
-   "src": "gnews",
-   "title": "U.S. and China extend trade truce for 6 months - NPR",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZzRHa2c0cnFxSWhxMFZrSUdpalhGT1FzYWpuV2lmM1czSmlyZUFNRDA1dnFkX0x3RGI0TUtuaXUtM1NwSXFHYWF2UXY3b1FKajc4am1kUHA1UXBnbHVhMC1zWXk0QlZMVjRSYzYzaWJ0Z0VDdUJGVUV0RDhIMnRUcE1sa3RKTW85YmRXcXk5U2dhcmV2?oc=5",
-   "ts": "Fri, 25 Dec 2026 09:46:55 GMT"
+   "src": "gdelt",
+   "title": "Geotimes - სიახლეები",
+   "url": "https://www.geotimes.ge/?m=5&news_id=134344",
+   "ts": "20261225T120000Z"
   },
   {
-   "src": "gnews",
-   "title": "Trump faces latest deadline in Canada trade war - Politico",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGF3Q25lclB1aE1FYy1pcTZDMVJnaGQ0ckpZMFBnNUdzd0xRZ0c4UTFBVGhZanFtU2k0ei1MaEp2VnZWcTR1VURwYlNKQTR6RjZDWWlKWWU2VVM5OVo5bVdfY2RhTlRaUHpGNzRwdHZ4LWRHOE9EOHNKOW5mTk8tVlZnblRad2xjR25XUUstSENxZ2YzbnhfUEc4TTlkdw?oc=5",
-   "ts": "Fri, 25 Dec 2026 12:00:00 GMT"
+   "src": "gdelt",
+   "title": "Trump Bows to DC Reality : Ill Sign the Chips Bill",
+   "url": "https://www.newser.com/story/402279/trump-bows-to-dc-reality-ill-sign-the-chips-bill.html",
+   "ts": "20261225T120000Z"
   },
   {
-   "src": "gnews",
-   "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVpMSlk5ZkhaSUJUUHNTOUpHRkRwU0ZPV01hZkZiQnEtOUdwUEtRX09qWU1hQ0JJTXhTNDhpT0llQjg2WHQzR3RFTE1ZeHZvLXFVbDY5Nzlhckd5QlFSaE5tM2Vocy1QMnY2N2M2ZXBpdTZFVHNnd2J2WW9ESjBaUGEtNi1KUlF1WVlnUtIBkgFBVV95cUxQaHRPandkRTQyeGZGZ3lELXJuOC1YLTNuNkVMVnYxVWhWY1pTMF9JSmI4OVlHSnVPOURKQkplbDhfQmh3dFo5dnRTNGVFZWdxcUFWaHFmTWE5MTFzd25Vcld0SXBmMHRwbDZzQXRYc1g1dEp6bENaRWU1SlJ5RmJER1lpZkFpV2JDMVlVSmwyVWI2QQ?oc=5",
-   "ts": "Wed, 23 Dec 2026 21:05:15 GMT"
+   "src": "gdelt",
+   "title": "  Models are now smarter than people : Sam Altman sounds alarm as fears grow AI will spiral out of control",
+   "url": "https://www.the-independent.com/tech/sam-altman-openai-ai-regulation-b3108350.html",
+   "ts": "20261225T120000Z"
   },
   {
-   "src": "gnews",
-   "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months - PBS",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTk9DR0hxVUFIQk1GZjg5NXNtVWt2c1J4cnJOaV9FVjZuZHpVWERLa2pKNGlodGhGWTk2dlo4VWEwVmZsMnJLUVNqWklIT0k1V05LMGRsd0tpRFJqUnlkSDBHbnhjM0FzaWhHaWRDdnlsc25SYjVkV0E1ZS1nRUdWWWkzUHlWV3NhQmlSZTlxRXY2WHRPTDVybWVRUFczeFozUWhmM1I0aWFZUjY3QkZJYTlLejg5R2NnS2xySzVoMkNETW1tZEVhMEtqcE9qRmc?oc=5",
-   "ts": "Wed, 23 Dec 2026 22:24:08 GMT"
+   "src": "gdelt",
+   "title": "Άφωνος ο Τραμπ : 8χρονος δεν είχε ιδέα ποια είναι η Μελάνια – Δείτε βίντεο",
+   "url": "https://www.inewsgr.com/379/afonos-o-trab-8chronos-den-eiche-idea-poia-einai-i-melania--deite-vinteo.htm",
+   "ts": "20261225T120000Z"
   },
   {
-   "src": "gnews",
-   "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
-   "ts": "Wed, 23 Dec 2026 12:58:00 GMT"
+   "src": "gdelt",
+   "title": "Trump Weighs Military Action Against Cuba , With Decision Expected in the  Next Couple of Weeks  ",
+   "url": "https://www.ibtimes.co.uk/trump-us-military-action-cuba-decision-weeks-1840867",
+   "ts": "20261225T120000Z"
   },
   {
-   "src": "gnews",
-   "title": "US, China extend trade truce but Trump says he'll let controls on computer chip exports become law - AP News",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
-   "ts": "Thu, 24 Dec 2026 19:02:00 GMT"
+   "src": "gdelt",
+   "title": "Правда ли развелся Хабиб Нурмагомедов : слухи и реакция бойца на них | Москва",
+   "url": "https://fedpress.ru/news/77/society/3465270",
+   "ts": "20261225T120000Z"
   },
   {
-   "src": "gnews",
-   "title": "US and China agree to extend trade truce by six months - BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1X3l4NWdPQUNGU1MyLUw0cHRnNl9SME9HYzVMQ1owekxxOUM2X0lDWVI5bllqUWdjOEozN1hYaWlpeEgwQ0UxWmVLd1BkdVBTTXV4VmpBZFkxSjQ?oc=5",
-   "ts": "Thu, 24 Dec 2026 14:25:11 GMT"
+   "src": "gdelt",
+   "title": "Tbilisidə suyun qiyməti 2 dəfəyə yaxın bahalaşır",
+   "url": "https://news.day.az/azerinews/1883973.html",
+   "ts": "20261225T120000Z"
   },
   {
-   "src": "gnews",
-   "title": "U.S. and China Extend Trade Truce to July - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWkF6dC1aQXVRWldhcXRMemJzZ3VSTEllLTZzakdPNWVpb1ZhR1J0dGdSbmttUHRMNjRnQzBSczNla0Q5SmtzamdpelV6dGtuR1dVc1hYejBzbFkyOEhZZ0gteUFlWVJJSGNZQlNHbEFLN29yU1ZlbUZ1RDlmclNTc2lIRW0taVVYQWRLaW9Jdw?oc=5",
-   "ts": "Wed, 23 Dec 2026 22:40:21 GMT"
+   "src": "gdelt",
+   "title": "Geotimes - სიახლეები",
+   "url": "https://www.geotimes.ge/?m=5&news_id=134344&cat_id=23",
+   "ts": "20261225T120000Z"
   },
   {
-   "src": "gnews",
-   "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-   "ts": "Wed, 23 Dec 2026 21:18:00 GMT"
+   "src": "gdelt",
+   "title": "Geotimes - სიახლეები",
+   "url": "https://www.geotimes.ge/?m=5&news_id=134345&cat_id=23",
+   "ts": "20261225T120000Z"
   },
   {
-   "src": "gnews",
-   "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUWRkc3p0bmRnLVNJU1E3VHA2eDRoVHBKYXdiTlp6dWxrSmtPLUdUTVp6ZG9FVG5XVkt2b2d0ZEU0STRIb1JWV1U4aTF1OG1vZUFweUI5RVBWWDNna1o0TFdUcm1ySERJNWdRUFVuSm5UUEFPWUF5em1jLUlXdkdEQ21sT1RWWVZDdnVYNzBqUzhhZWFrc2l3WE1USVZMaUxYM1MzWGVuUHBZdHNZdGpRTnU5SdIBuAFBVV95cUxNdFhfQVFtUVNnME9YYlJRUHZnSXBuU0RpR1pPOVlQN01SclpNTlVYMmlpQ0ZTOHhMV2c3MC16aWhLOEtoaWhlUVJScjEyaE1QYW93c24tVEFaRUltQ0FHXzNPUXhXX25nZGw0SHVSNUN2Mm9CdFhsdDVBZzExcHU2VHJBb0ZDdHF2cE9kUHNvMGVCZnZpYUhETnFLbzd6ZjFjaTZlUlpsMU80SVNEaG1MYjhILUlJYk9t?oc=5",
-   "ts": "Fri, 25 Dec 2026 05:06:03 GMT"
+   "src": "gdelt",
+   "title": "Tổng thống Donald Trump cam kết ký dự luật siết kiểm soát xuất khẩu chip",
+   "url": "https://vietbao.vn/tong-thong-donald-trump-cam-ket-ky-du-luat-siet-kiem-soat-xuat-khau-chip-620004.html",
+   "ts": "20261225T120000Z"
   },
   {
-   "src": "gnews",
-   "title": "What Has Trump’s Trade War Ever Done For Us? - Foreign Policy",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTmlUcFJLSlRTcVhJUFE1M1VwVW9EZVB4RHlJYWJCVDc3ZzJzSXRidGhyWHoyS20yUEpDNUdsV1VqZ19RZzRfeFI2cVZ3ZWc0WnB1Mmg5bnZ0aVEyYjZrNjVOS1pHM1pUVWdCTUVFYXFpaEhvbU9FRUJWYWJ5UVB6aGUzcVdmZzFBREY5M01nY1A?oc=5",
-   "ts": "Fri, 25 Dec 2026 11:01:25 GMT"
+   "src": "gdelt",
+   "title": "الصين تحذر واشنطن من ضرب كوبا",
+   "url": "https://www.hespress.com/%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%85%D9%86-%D8%B6%D8%B1%D8%A8-%D9%83%D9%88%D8%A8%D8%A7-1861262.html",
+   "ts": "20261225T120000Z"
   },
   {
-   "src": "gnews",
-   "title": "US and China agree to extend trade truce for another six months - The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeUROLVp6OUFwU2pSenAtVkRvUG1DcXkwZ1JQdlpnZjFDWFZTSHNfWkt3VC1zVWhRUXg0Q19HRnNlT1IyZEpMMW82UWxnRG9WVndVLVBaU0FCUWRLX2lXT0h0LTBkVEhqSWItOHpPNWRpU1dLbUQ1SnR1SXVrRF9FZw?oc=5",
-   "ts": "Wed, 23 Dec 2026 22:48:00 GMT"
+   "src": "gdelt",
+   "title": "Стоимость проезда в автобусах Сургута вырастет до 45 рублей",
+   "url": "https://sitv.ru/arhiv/news/stoimost-proezda-v-avtobusax-surguta-vyrastet-do-45-rubley/",
+   "ts": "20261225T120000Z"
   },
   {
-   "src": "gnews",
-   "title": "China trade truce extended - ABC7 New York",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5blNtajYyaG1CdjAzV3Y2dE4wQjlzUjFHWkZLVUk4dWpNS2t6WGdCcXY1bC04Nk85U1p6WFROOFBNeUhNUWR6T2N5S0dEb2c?oc=5",
-   "ts": "Thu, 24 Dec 2026 22:44:41 GMT"
+   "src": "gdelt",
+   "title": "US and Israel shift to covert tactics against Iran as Senate summons Hegseth",
+   "url": "https://www.bankingnews.gr/diethni/articles/919183/us-and-israel-shift-to-covert-tactics-against-iran-as-senate-summons-hegseth%20title=",
+   "ts": "20261225T120000Z"
   },
   {
-   "src": "gnews",
-   "title": "U.S. Extends Trade Truce With China to July - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWHFTNnBIZlIwdGVtc1A2aElNTWdFb0plTHo1aG44RE5HRk1icC02el82aXJuRVZlZUNrWXlCakZmRWRJR0tCRXFXZXdHUU5wc2JTNHZxWmNFT3R4M19tM0NQMnU2X2QyQTV6eU5NTlNscFAyZEM3N3g0RTNEZ044dEhNYmZNVzdnZEJR?oc=5",
-   "ts": "Thu, 24 Dec 2026 07:08:00 GMT"
+   "src": "gdelt",
+   "title": "Pete Hegseth Appoints Ryan Higgins To Lead Pentagon Religious Affairs Office After Christmas Prayer",
+   "url": "https://www.ibtimes.co.uk/hegseth-appoints-ryan-higgins-pentagon-religious-affairs-1840848",
+   "ts": "20261225T120000Z"
   },
   {
-   "src": "gnews",
-   "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’ - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZUVZsZld6QkNHdDdsdHdncnd3NTdsdnlpRXNkdWJlZUV2djhyX0N3NHBqWFJ0cWxQb1BrRWh2dWJmcm9vUnZPZHQ4LTgweTRIU0J4R0h2Q2FKYmhFN2FqZW45aWFxRkhsbjJHenBnRlBRY2ZEa0tPWFB5Y2huU3PSAYQBQVVfeXFMT0VWeGZ4ZFgtZ01qTUlpUkNPbEdYM1ppVGNaNEhLMnl6RlM1d0NNWmlGRzJWM09EbkdoSVcwaUotU0puWXQ2X1RDY2RQUHpKQ3VMSVEzMlJWRUFkNDVSSmFCbVA0N3U5cFdrYUU3X1QzU2dXNGNncHVTY1Npb3dhTk83Rlhu?oc=5",
-   "ts": "Wed, 23 Dec 2026 09:57:33 GMT"
+   "src": "gdelt",
+   "title": "US wildlife officials were left in the dark when Trump upended an endangered species law",
+   "url": "https://www.independent.co.uk/news/world/americas/donald-trump-supreme-court-one-fish-and-wildlife-service-national-oceanic-and-atmospheric-administration-b3108288.html",
+   "ts": "20261225T120000Z"
   },
   {
-   "src": "gnews",
-   "title": "US-China trade ‘truce’ extended amid chip law tension | First Thing - The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3NKVk41Ul9qMUUwdC01THEyQnpkMFlySkpId0hLaUdTLTQ0YThDdVlwWm5zVzdYTUVicHdyQU1NV0I3NjBDanltaVFqaHFpSklQbTlNZWRfY2dBUk1qRlFnOXlwY240ejVZa21DSHFBQ0ZfeG1COUNWbkpqRlRFOVItRTVPRWk3MkQyMjNRV3pDWGNGaVNoVVFkSTBzOGZidHNvU0JpMUhfN1JTRHFHODZ3?oc=5",
-   "ts": "Thu, 24 Dec 2026 13:38:00 GMT"
+   "src": "gdelt",
+   "title": "Donald Trump discusses Home Alone 2 and Iran in chats with children and military",
+   "url": "https://www.southwalesguardian.co.uk/news/national/26847339.donald-trump-discusses-home-alone-2-iran-chats-children-military/",
+   "ts": "20261225T120000Z"
   },
   {
-   "src": "gnews",
-   "title": "US and China extend trade truce by 6 months - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0ZWUlFiWkFRc3d3RVBlbVJEbUxUeWtPX3Q4MWpIMkNuc2FiYi1DUTQ4MzNlb1BPWXkxZUhxQWZ1ZWVZUHctRzdDc2kxWmVXUk1Fb0lzSzczV3Z6WjJxdGhhb2F2cU1kUXVyTVRUOHI5Yk5icHhqUjQyVEpwUkJiRGlvVDU2MGZaTzV5OHo1ZWhiaVVsZFNON0szMTdQV2piZkF5MkFJcHowMXFqTExmMDJJNDnSAboBQVVfeXFMTnM5eFhqeUFSSnhBV2htMFp4bnV2alJBNFVuZTZTLWJEMzF1Y3FaUDFLc29aOGltcXB1ekIwbGFkZTM2Y3p0N1pfQ09JZk56R0V3TE5DRzZCaXJVUzk0RDFTZVNqVjNVMFA2YnhMV1ZkdFNQamJHZEwtMDVTYzhDTlVPRmpDQ25lb0F5SDhRZG9Gb0YwMVAyd091X24zZ1RjdEhlOGVoNC1ka3ByZlJ1eGtYUDRBUy1sYUtn?oc=5",
-   "ts": "Thu, 24 Dec 2026 07:33:38 GMT"
+   "src": "gdelt",
+   "title": "ICE Officer Facing Lawsuit Over Renee Good Death",
+   "url": "https://1150wima.iheart.com/content/2026-12-25-ice-officer-facing-lawsuit-over-renee-goods-death/",
+   "ts": "20261225T120000Z"
   },
   {
-   "src": "gnews",
-   "title": "Christmas Storm Clears, US-China Extend Trade Truce, Winter Viruses Surge - NPR",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcXl2UWp3ZlVIb1RoZzlTbGhhNm55OUI0cnEzMmhkZTlqS0Vjemd4dDc5b21BX0ZESFBWSFMtZEZ3OHRTNGd3Q0JRckFpamhjcWJzall3b2JqTnRXR0lZQ05tRVkyQThWYW40OTdod25JRVhhT3dSYllQMmg3NjFGX3VBRko1SWR1Q2IzQ3NRMW9DOEQwQnNGWDM4WDNRVUN4T1pJOVBraWhGZ2J1N3MzZmdGaXV2R3M?oc=5",
-   "ts": "Fri, 25 Dec 2026 10:24:53 GMT"
+   "src": "gdelt",
+   "title": "How  love thy neighbor  became a political rallying cry – Ghanamma . com",
+   "url": "https://www.ghanamma.com/2026/12/25/how-love-thy-neighbor-became-a-political-rallying-cry-4/",
+   "ts": "20261225T120000Z"
   },
   {
-   "src": "gnews",
-   "title": "U.S. and China extend trade truce by 6 months in surprise announcement - NBC News",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUtla2x6OHlPcTdMVmVPU0c3RU9NcG5ud00tVFVIYVFLYU5CaWs4TDJtU2hIbWNnaWhGWDR3SXNMZmdyR1E1WlhwaURnd0ZKVEJVNHRMS2Fxc3pNT0tmOGZfbG9Ed0NSa0Vsc2huTDQ2bkgwbF9uQTJFUVhlZWJiUjQtTml6UHhORmU1dVFzeDdpTG0wa1F5OG9PeTdsanhpUEo5SndrczJFTXVmQXdF?oc=5",
-   "ts": "Wed, 23 Dec 2026 21:18:23 GMT"
+   "src": "gdelt",
+   "title": "How Donald Trump Shaped Mark Carney Popularity in 2026",
+   "url": "https://www.newsweek.com/donald-trump-shaped-mark-carneys-popularity-2026-12860915",
+   "ts": "20261225T120000Z"
   },
   {
-   "src": "gnews",
-   "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
-   "ts": "Thu, 24 Dec 2026 21:39:47 GMT"
+   "src": "gdelt",
+   "title": "ΗΠΑ – Κίνα : Πόλεμος για την τεχνητή νοημοσύνη με όπλα τα μικροτσίπ και τις σπάνιες γαίες",
+   "url": "https://www.sofokleousin.gr/techin/ipa-kina-polemos-gia-tin-texniti-noimosyni-me-opla-ta-mikrotsip-k",
+   "ts": "20261225T120000Z"
   }
  ]
 }

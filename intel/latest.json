@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-25T05:15:31Z",
+ "ts": "2026-12-25T05:30:35Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -340,12 +341,6 @@
   },
   {
    "src": "gnews",
-   "title": "U.S. and China Extend Trade Truce to July - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWkF6dC1aQXVRWldhcXRMemJzZ3VSTEllLTZzakdPNWVpb1ZhR1J0dGdSbmttUHRMNjRnQzBSczNla0Q5SmtzamdpelV6dGtuR1dVc1hYejBzbFkyOEhZZ0gteUFlWVJJSGNZQlNHbEFLN29yU1ZlbUZ1RDlmclNTc2lIRW0taVVYQWRLaW9Jdw?oc=5",
-   "ts": "Thu, 24 Dec 2026 19:32:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US and China agree to extend trade truce by six months - BBC",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1X3l4NWdPQUNGU1MyLUw0cHRnNl9SME9HYzVMQ1owekxxOUM2X0lDWVI5bllqUWdjOEozN1hYaWlpeEgwQ0UxWmVLd1BkdVBTTXV4VmpBZFkxSjQ?oc=5",
    "ts": "Thu, 24 Dec 2026 14:25:11 GMT"
@@ -391,6 +386,12 @@
    "title": "Trump and Xi extend U.S.-China trade truce, with farmers and chips both held hostage - Fortune",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNemp6VGNfVFAxZFR4cWJxcjNhMUQxdDVNQXMzbHhfd0l6RzZKTUw0OFN1TFpFMl84eGMzV0N6a2VfX3F1dGN5T1c2ZVVqTmFPSzRnb1NTRWJqR2pSa0pUR011cFh5ZC1UbUpqcHktQTB3TzB1dktCRkQ0QnZ2RGx2YlJfME1LU1l0QklSSlA3SXJwVkRXR1E?oc=5",
    "ts": "Thu, 24 Dec 2026 15:15:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "U.S. and China Extend Trade Truce to July - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWkF6dC1aQXVRWldhcXRMemJzZ3VSTEllLTZzakdPNWVpb1ZhR1J0dGdSbmttUHRMNjRnQzBSczNla0Q5SmtzamdpelV6dGtuR1dVc1hYejBzbFkyOEhZZ0gteUFlWVJJSGNZQlNHbEFLN29yU1ZlbUZ1RDlmclNTc2lIRW0taVVYQWRLaW9Jdw?oc=5",
+   "ts": "Wed, 23 Dec 2026 22:40:21 GMT"
   },
   {
    "src": "gnews",
@@ -454,129 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "Stocks Supported by US-China Trade Truce Extension - Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZUtBY213TEZJTlF2d0xlazV1Z2l1VkNOM2s0b05LRmQ3TUJfcGdaM3E1R3JwWkR0Z1BERFBpMVBRNzN2c290YjR4eS1YeF9FTkYxNkQ0RnpLanZpTGlhTkM1QWo0aDFWaF9wS3RKSnh5Sk1feXl4bHQyRjZRb0lBUnJoVzc2Zw?oc=5",
-   "ts": "Thu, 24 Dec 2026 21:53:00 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-   "url": "https://toronto.citynews.ca/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/",
-   "ts": "20261224T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "NYT узнала , как стройка раскрыла секреты бункера Трампа",
-   "url": "https://news.mail.ru/politics/73604137/",
-   "ts": "20261224T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
-   "url": "https://www.canoncitydailyrecord.com/2026/12/24/retailers-cost-cutting-holidays/",
-   "ts": "20261224T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US and China announce six - month trade truce extension",
-   "url": "https://www.centralwesterndaily.com.au/story/9414038/us-and-china-announce-six-month-trade-truce-extension/",
-   "ts": "20261224T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US and China agree to extend their trade truce for 6 months",
-   "url": "https://www.jdnews.com/us-and-china-agree-to-extend-their-trade-truce-for-6-months/article_f589e5cd-55d6-5dc1-ad36-af5802768acd.html",
-   "ts": "20261224T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
-   "url": "https://rewind943.com/news/030030-thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/",
-   "ts": "20261224T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US Fed likely to raise interest rates twice in early 2027 , tighter policy could weigh on emerging markets : EY - Parthenon Chief Economist",
-   "url": "http://www.parisguardian.com/news/279522504/us-fed-likely-to-raise-interest-rates-twice-in-early-2027-tighter-policy-could-weigh-on-emerging-markets-ey-parthenon-chief-economist",
-   "ts": "20261224T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Feds eye reshuffling of public land agencies",
-   "url": "https://www.columbian.com/news/2026/dec/24/feds-eye-reshuffling-of-public-land-agencies/",
-   "ts": "20261224T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Динамический тариф на электроэнергию кто сможет на него перейти в Украине",
-   "url": "https://glavred.info/economics/vibir-tarifu-na-svitlo-komu-zaproponuyut-novi-umovi-ta-chi-viyde-zekonomiti-10823891.html",
-   "ts": "20261224T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trouble in COMMIE - VILLE ?! HA ! Mamdani Actually Does ONE Sane Thing and the DSA Completely FLIPS OUT",
-   "url": "https://twitchy.com/samj/2026/12/24/dsa-turning-on-mamdani-n2435708",
-   "ts": "20261224T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "How BAD Is Adam Schiff at Math ? Blaming Trump for  Home Alone 2  Ice Cream Sundae BAD ( and LOL ) ",
-   "url": "https://twitchy.com/samj/2026/12/24/schiff-ice-cream-home-alone-2-n2435706",
-   "ts": "20261224T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "What to Know About Trump Meeting With Israel Eisenkot",
-   "url": "https://www.deccanchronicle.com/news/current-affairs/what-to-know-about-trumps-meeting-with-israels-eisenkot-2017155",
-   "ts": "20261224T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
-   "url": "https://www.broomfieldenterprise.com/2026/12/24/retailers-cost-cutting-holidays/",
-   "ts": "20261224T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Florida Judge Dismisses Lawsuit Over Trump Library | Sports Radio 800 KXIC",
-   "url": "https://kxic.iheart.com/content/2026-12-24-florida-judge-dismisses-lawsuit-over-trump-library/",
-   "ts": "20261224T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Чингиз Абдуллаев об Ильхаме Алиеве : Принципиальность , настойчивость , выдающийся интеллект ИНТЕРВЬЮ",
-   "url": "https://vesti.az/politika/cingiz-abdullaev-ob-ilxame-alieve-principialnost-nastoicivost-vydaiushhiisia-intellekt-interviu-637855",
-   "ts": "20261224T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "SpaceX Links Ukraine Satellite Speed Limits to Drone Warfare Use",
-   "url": "https://www.deccanchronicle.com/news/current-affairs/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use-2017158",
-   "ts": "20261224T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Pratique auto . Shopping , dîner , vacances : quelles sont les règles de stationnement à connaître  ? ",
-   "url": "https://www.lejsl.com/magazine-automobile/2026/12/24/shopping-diner-vacances-quelles-sont-les-regles-de-stationnement-a-connaitre",
-   "ts": "20261224T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  When does the consumer get relief ? Amanda Clinton worried over latest utility tariff hikes",
-   "url": "https://www.myjoyonline.com/when-does-the-consumer-get-relief-amanda-clinton-worried-over-latest-utility-tariff-hikes/",
-   "ts": "20261224T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ارتفاع العملات المشفرة .. وبتكوين فوق 48 ألف دولار",
-   "url": "https://www.albayan.ae/economy/business/world-economy/1574093",
-   "ts": "20261224T164500Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  圣诞老人行情  启动 大型科技股多数走高 网安ETF再冲新高 | 今夜看点 _ 基金动态 _ 基金 _ 中金在线",
-   "url": "http://fund.cnfol.com/jijindongtai/20261224/32454340.shtml",
-   "ts": "20261224T164500Z"
+   "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill - Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUWRkc3p0bmRnLVNJU1E3VHA2eDRoVHBKYXdiTlp6dWxrSmtPLUdUTVp6ZG9FVG5XVkt2b2d0ZEU0STRIb1JWV1U4aTF1OG1vZUFweUI5RVBWWDNna1o0TFdUcm1ySERJNWdRUFVuSm5UUEFPWUF5em1jLUlXdkdEQ21sT1RWWVZDdnVYNzBqUzhhZWFrc2l3WE1USVZMaUxYM1MzWGVuUHBZdHNZdGpRTnU5SdIBuAFBVV95cUxNdFhfQVFtUVNnME9YYlJRUHZnSXBuU0RpR1pPOVlQN01SclpNTlVYMmlpQ0ZTOHhMV2c3MC16aWhLOEtoaWhlUVJScjEyaE1QYW93c24tVEFaRUltQ0FHXzNPUXhXX25nZGw0SHVSNUN2Mm9CdFhsdDVBZzExcHU2VHJBb0ZDdHF2cE9kUHNvMGVCZnZpYUhETnFLbzd6ZjFjaTZlUlpsMU80SVNEaG1MYjhILUlJYk9t?oc=5",
+   "ts": "Fri, 25 Dec 2026 05:03:45 GMT"
   }
  ]
 }

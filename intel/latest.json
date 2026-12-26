@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-26T03:46:16Z",
+ "ts": "2026-12-26T04:01:08Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,8 +33,9 @@
    "n": 25
   },
   "gdelt": {
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -348,7 +349,7 @@
    "src": "gnews",
    "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
-   "ts": "Wed, 23 Dec 2026 20:16:41 GMT"
+   "ts": "Wed, 23 Dec 2026 12:58:00 GMT"
   },
   {
    "src": "gnews",
@@ -400,15 +401,15 @@
   },
   {
    "src": "gnews",
-   "title": "Bessent: China trade truce extended - The Fence Post",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95VVBQM2FXZzhGTEVOdThNdWtGdktfV2VoNG5UZHNTd2NacVBBcVJDbWdwNW5pcnV0RGY4SnpZUzlNeWpKR1BpaTM2N3J3RDJfc1Z2eGpTYW1wMEZWUHk0UUlQUDFTeWRVMzRjRUlCNHVLRnJhR09ibg?oc=5",
-   "ts": "Fri, 25 Dec 2026 19:48:36 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US, China extend trade truce but Trump says he'll let controls on computer chip exports become law - AP News",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
    "ts": "Thu, 24 Dec 2026 19:02:00 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "Bessent: China trade truce extended - The Fence Post",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95VVBQM2FXZzhGTEVOdThNdWtGdktfV2VoNG5UZHNTd2NacVBBcVJDbWdwNW5pcnV0RGY4SnpZUzlNeWpKR1BpaTM2N3J3RDJfc1Z2eGpTYW1wMEZWUHk0UUlQUDFTeWRVMzRjRUlCNHVLRnJhR09ibg?oc=5",
+   "ts": "Fri, 25 Dec 2026 19:48:36 GMT"
   },
   {
    "src": "gnews",
@@ -457,126 +458,6 @@
    "title": "Trump and Xi extend U.S.-China trade truce, with farmers and chips both held hostage - Fortune",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNemp6VGNfVFAxZFR4cWJxcjNhMUQxdDVNQXMzbHhfd0l6RzZKTUw0OFN1TFpFMl84eGMzV0N6a2VfX3F1dGN5T1c2ZVVqTmFPSzRnb1NTRWJqR2pSa0pUR011cFh5ZC1UbUpqcHktQTB3TzB1dktCRkQ0QnZ2RGx2YlJfME1LU1l0QklSSlA3SXJwVkRXR1E?oc=5",
    "ts": "Thu, 24 Dec 2026 15:15:00 GMT"
-  },
-  {
-   "src": "gdelt",
-   "title": "Geotimes - სიახლეები",
-   "url": "https://www.geotimes.ge/?m=5&news_id=134344",
-   "ts": "20261225T120000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump Bows to DC Reality : Ill Sign the Chips Bill",
-   "url": "https://www.newser.com/story/402279/trump-bows-to-dc-reality-ill-sign-the-chips-bill.html",
-   "ts": "20261225T120000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "  Models are now smarter than people : Sam Altman sounds alarm as fears grow AI will spiral out of control",
-   "url": "https://www.the-independent.com/tech/sam-altman-openai-ai-regulation-b3108350.html",
-   "ts": "20261225T120000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Άφωνος ο Τραμπ : 8χρονος δεν είχε ιδέα ποια είναι η Μελάνια – Δείτε βίντεο",
-   "url": "https://www.inewsgr.com/379/afonos-o-trab-8chronos-den-eiche-idea-poia-einai-i-melania--deite-vinteo.htm",
-   "ts": "20261225T120000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Trump Weighs Military Action Against Cuba , With Decision Expected in the  Next Couple of Weeks  ",
-   "url": "https://www.ibtimes.co.uk/trump-us-military-action-cuba-decision-weeks-1840867",
-   "ts": "20261225T120000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Правда ли развелся Хабиб Нурмагомедов : слухи и реакция бойца на них | Москва",
-   "url": "https://fedpress.ru/news/77/society/3465270",
-   "ts": "20261225T120000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Tbilisidə suyun qiyməti 2 dəfəyə yaxın bahalaşır",
-   "url": "https://news.day.az/azerinews/1883973.html",
-   "ts": "20261225T120000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Geotimes - სიახლეები",
-   "url": "https://www.geotimes.ge/?m=5&news_id=134344&cat_id=23",
-   "ts": "20261225T120000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Geotimes - სიახლეები",
-   "url": "https://www.geotimes.ge/?m=5&news_id=134345&cat_id=23",
-   "ts": "20261225T120000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Tổng thống Donald Trump cam kết ký dự luật siết kiểm soát xuất khẩu chip",
-   "url": "https://vietbao.vn/tong-thong-donald-trump-cam-ket-ky-du-luat-siet-kiem-soat-xuat-khau-chip-620004.html",
-   "ts": "20261225T120000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "الصين تحذر واشنطن من ضرب كوبا",
-   "url": "https://www.hespress.com/%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%85%D9%86-%D8%B6%D8%B1%D8%A8-%D9%83%D9%88%D8%A8%D8%A7-1861262.html",
-   "ts": "20261225T120000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Стоимость проезда в автобусах Сургута вырастет до 45 рублей",
-   "url": "https://sitv.ru/arhiv/news/stoimost-proezda-v-avtobusax-surguta-vyrastet-do-45-rubley/",
-   "ts": "20261225T120000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US and Israel shift to covert tactics against Iran as Senate summons Hegseth",
-   "url": "https://www.bankingnews.gr/diethni/articles/919183/us-and-israel-shift-to-covert-tactics-against-iran-as-senate-summons-hegseth%20title=",
-   "ts": "20261225T120000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Pete Hegseth Appoints Ryan Higgins To Lead Pentagon Religious Affairs Office After Christmas Prayer",
-   "url": "https://www.ibtimes.co.uk/hegseth-appoints-ryan-higgins-pentagon-religious-affairs-1840848",
-   "ts": "20261225T120000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "US wildlife officials were left in the dark when Trump upended an endangered species law",
-   "url": "https://www.independent.co.uk/news/world/americas/donald-trump-supreme-court-one-fish-and-wildlife-service-national-oceanic-and-atmospheric-administration-b3108288.html",
-   "ts": "20261225T120000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "Donald Trump discusses Home Alone 2 and Iran in chats with children and military",
-   "url": "https://www.southwalesguardian.co.uk/news/national/26847339.donald-trump-discusses-home-alone-2-iran-chats-children-military/",
-   "ts": "20261225T120000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ICE Officer Facing Lawsuit Over Renee Good Death",
-   "url": "https://1150wima.iheart.com/content/2026-12-25-ice-officer-facing-lawsuit-over-renee-goods-death/",
-   "ts": "20261225T120000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "How  love thy neighbor  became a political rallying cry – Ghanamma . com",
-   "url": "https://www.ghanamma.com/2026/12/25/how-love-thy-neighbor-became-a-political-rallying-cry-4/",
-   "ts": "20261225T120000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "How Donald Trump Shaped Mark Carney Popularity in 2026",
-   "url": "https://www.newsweek.com/donald-trump-shaped-mark-carneys-popularity-2026-12860915",
-   "ts": "20261225T120000Z"
-  },
-  {
-   "src": "gdelt",
-   "title": "ΗΠΑ – Κίνα : Πόλεμος για την τεχνητή νοημοσύνη με όπλα τα μικροτσίπ και τις σπάνιες γαίες",
-   "url": "https://www.sofokleousin.gr/techin/ipa-kina-polemos-gia-tin-texniti-noimosyni-me-opla-ta-mikrotsip-k",
-   "ts": "20261225T120000Z"
   }
  ]
 }

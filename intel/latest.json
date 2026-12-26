@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-26T08:16:08Z",
+ "ts": "2026-12-26T08:31:12Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -33,9 +33,8 @@
    "n": 25
   },
   "gdelt": {
-   "ok": false,
-   "n": 0,
-   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "n": 30
   }
  },
  "items": [
@@ -353,9 +352,9 @@
   },
   {
    "src": "gnews",
-   "title": "What Has Trump’s Trade War Ever Done For Us? - Foreign Policy",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTmlUcFJLSlRTcVhJUFE1M1VwVW9EZVB4RHlJYWJCVDc3ZzJzSXRidGhyWHoyS20yUEpDNUdsV1VqZ19RZzRfeFI2cVZ3ZWc0WnB1Mmg5bnZ0aVEyYjZrNjVOS1pHM1pUVWdCTUVFYXFpaEhvbU9FRUJWYWJ5UVB6aGUzcVdmZzFBREY5M01nY1A?oc=5",
-   "ts": "Fri, 25 Dec 2026 20:55:05 GMT"
+   "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months - PBS",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTk9DR0hxVUFIQk1GZjg5NXNtVWt2c1J4cnJOaV9FVjZuZHpVWERLa2pKNGlodGhGWTk2dlo4VWEwVmZsMnJLUVNqWklIT0k1V05LMGRsd0tpRFJqUnlkSDBHbnhjM0FzaWhHaWRDdnlsc25SYjVkV0E1ZS1nRUdWWWkzUHlWV3NhQmlSZTlxRXY2WHRPTDVybWVRUFczeFozUWhmM1I0aWFZUjY3QkZJYTlLejg5R2NnS2xySzVoMkNETW1tZEVhMEtqcE9qRmc?oc=5",
+   "ts": "Wed, 23 Dec 2026 22:24:08 GMT"
   },
   {
    "src": "gnews",
@@ -365,15 +364,15 @@
   },
   {
    "src": "gnews",
-   "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months - PBS",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTk9DR0hxVUFIQk1GZjg5NXNtVWt2c1J4cnJOaV9FVjZuZHpVWERLa2pKNGlodGhGWTk2dlo4VWEwVmZsMnJLUVNqWklIT0k1V05LMGRsd0tpRFJqUnlkSDBHbnhjM0FzaWhHaWRDdnlsc25SYjVkV0E1ZS1nRUdWWWkzUHlWV3NhQmlSZTlxRXY2WHRPTDVybWVRUFczeFozUWhmM1I0aWFZUjY3QkZJYTlLejg5R2NnS2xySzVoMkNETW1tZEVhMEtqcE9qRmc?oc=5",
-   "ts": "Wed, 23 Dec 2026 22:24:08 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "U.S. and China agree to extend their trade truce for 6 months - NPR",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sNU9QYTdpSU9GUzNlejZjdnBUTk5ETlRYakVWZHZRZjJWZXdyZ0w2ak1GeC05ai1vMF9MMVJSQTJ3NW9TUVlkU1JCbG5VMTRGLWVTaXZWWXBDNFBfLUplZy1ZZ0h1aWt4a0ZyWG1lWlpqdnE5UE1vcDh0NG9XQQ?oc=5",
    "ts": "Thu, 24 Dec 2026 06:33:05 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "What Has Trump’s Trade War Ever Done For Us? - Foreign Policy",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTmlUcFJLSlRTcVhJUFE1M1VwVW9EZVB4RHlJYWJCVDc3ZzJzSXRidGhyWHoyS20yUEpDNUdsV1VqZ19RZzRfeFI2cVZ3ZWc0WnB1Mmg5bnZ0aVEyYjZrNjVOS1pHM1pUVWdCTUVFYXFpaEhvbU9FRUJWYWJ5UVB6aGUzcVdmZzFBREY5M01nY1A?oc=5",
+   "ts": "Fri, 25 Dec 2026 20:55:05 GMT"
   },
   {
    "src": "gnews",
@@ -458,6 +457,126 @@
    "title": "Bessent: China trade truce extended - The Fence Post",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95VVBQM2FXZzhGTEVOdThNdWtGdktfV2VoNG5UZHNTd2NacVBBcVJDbWdwNW5pcnV0RGY4SnpZUzlNeWpKR1BpaTM2N3J3RDJfc1Z2eGpTYW1wMEZWUHk0UUlQUDFTeWRVMzRjRUlCNHVLRnJhR09ibg?oc=5",
    "ts": "Fri, 25 Dec 2026 19:48:36 GMT"
+  },
+  {
+   "src": "gdelt",
+   "title": "Is a Cuba Invasion Imminent ? New Warship Sighting Hints Something Big Is Going Down . ",
+   "url": "https://redstate.com/kyle-becker/2026/12/25/is-a-cuba-invasion-imminent-new-warship-sighting-hints-something-big-is-going-down-n2210891",
+   "ts": "20261226T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "特朗普改口會簽晶片出口法案 Blackwell Rubin 留美國 H200 有條件售華",
+   "url": "https://unwire.hk/2026/12/26/trump-ai-chip-export-bill-nvidia-h200/ai/",
+   "ts": "20261226T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Beyond tariffs : India next seafood revolution starts at the pond",
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/beyond-tariffs-indias-next-seafood-revolution-starts-at-the-pond/article71856663.ece",
+   "ts": "20261226T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "RIGHT SPEAK : How The Trump Admin Can Crack Down Further On Food Stamp Fraud : Ending BBCE Tightens the Front Door ; the Trump Administration Still Needs an Enforcement Plan to Lock the Back",
+   "url": "http://www.rightspeak.net/2026/12/how-trump-admin-can-crack-down-further.html",
+   "ts": "20261226T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "DeWine says Ramaswamy ad likely caused other Republican losses",
+   "url": "https://www.timesleaderonline.com/news/local-news/2026/12/dewine-says-ramaswamy-ad-likely-caused-other-republican-losses/",
+   "ts": "20261226T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+   "url": "https://www.kcci.com/article/trump-questions-suspected-russian-sabotage-serbia-blasts/74795019",
+   "ts": "20261226T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Households urged to seek out fixed deals ahead of January 1 energy price jump",
+   "url": "https://www.clactonandfrintongazette.co.uk/news/national/26847518.households-urged-seek-fixed-deals-ahead-january-1-energy-price-jump/",
+   "ts": "20261226T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Thế giới 2026 : Kinh tế toàn cầu và cuộc chuyển dịch những động lực tăng trưởng",
+   "url": "https://baotintuc.vn/kinh-te-toan-cau-va-cuoc-chuyen-dich-nhung-dong-luc-tang-truong-post1414149.html",
+   "ts": "20261226T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Households urged to seek out fixed deals ahead of January 1 energy price jump",
+   "url": "https://www.southwalesguardian.co.uk/news/national/26847518.households-urged-seek-fixed-deals-ahead-january-1-energy-price-jump/",
+   "ts": "20261226T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "King Charles warns AI must not eclipse humanity in Christmas message – Ghanamma . com",
+   "url": "https://www.ghanamma.com/2026/12/26/king-charles-warns-ai-must-not-eclipse-humanity-in-christmas-message/",
+   "ts": "20261226T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Households urged to seek out fixed deals ahead of January 1 energy price jump",
+   "url": "https://www.london-now.co.uk/news/national/26847518.households-urged-seek-fixed-deals-ahead-january-1-energy-price-jump/",
+   "ts": "20261226T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Russian missiles pummel Ukraine as Christmas truce ends",
+   "url": "https://www.wisn.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
+   "ts": "20261226T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Households urged to seek out fixed deals ahead of January 1 energy price jump",
+   "url": "https://www.redditchadvertiser.co.uk/news/national/26847518.households-urged-seek-fixed-deals-ahead-january-1-energy-price-jump/",
+   "ts": "20261226T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Αμερικανικό πολεμικό πλοίο εντοπίστηκε ανοιχτά της Κούβας - Φόβοι για επέμβαση",
+   "url": "https://www.sigmalive.com/news/international/1343294/amerikaniko-polemiko-plio-entopistike-anoikhta-tis-kouvas-fovoi-ghia-epemvasi",
+   "ts": "20261226T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Ζώδια σήμερα Σάββατο 26 Δεκεμβρίου από την Άντα Λεούση : Γιορτινές εκπλήξεις για τους Σκορπιούς , φλερτ για τους Αιγόκερους",
+   "url": "https://www.espressonews.gr/zwdia/540542/ta-zodia-apo-tin-anta-leoysi-giortines-ekplixeis-gia-toys-skorpioys-flert-gia-toys-aigokeroys/",
+   "ts": "20261226T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "У берегов Кубы заметили плавучую базу ВМС США",
+   "url": "https://www.rbc.ru/politics/26/12/2026/6b2f50e0141c732d706a7f20",
+   "ts": "20261226T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "Households urged to seek out fixed deals ahead of January 1 energy price jump",
+   "url": "https://www.maldonandburnhamstandard.co.uk/news/national/26847518.households-urged-seek-fixed-deals-ahead-january-1-energy-price-jump/",
+   "ts": "20261226T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "AI  거품  터진다면 ?… 미국은 경기둔화 수준 , 아시아는 큰 충격  ",
+   "url": "https://www.hani.co.kr/arti/economy/global/1293753.html",
+   "ts": "20261226T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "  G20서 전쟁 얘기 왜 꺼내나 … 푸틴 , 영국 총리에  뒤끝  ",
+   "url": "https://www.segye.com:443/newsView/20261226501929",
+   "ts": "20261226T063000Z"
+  },
+  {
+   "src": "gdelt",
+   "title": "RIGHT SPEAK : SCOTUS Digs Into Ohio City Bid To Regulate In - Home Prayer Group :  You seem to have thrown [ your client ] right under the bus , Justice Gorsuch told University Height Attorney",
+   "url": "http://www.rightspeak.net/2026/12/switch-with-sunday-post-scotus-digs.html",
+   "ts": "20261226T063000Z"
   }
  ]
 }

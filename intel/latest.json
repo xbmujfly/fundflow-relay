@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-26T07:01:07Z",
+ "ts": "2026-12-26T07:16:05Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -371,9 +371,9 @@
   },
   {
    "src": "gnews",
-   "title": "U.S. and China extend trade truce for 6 months - NPR",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZzRHa2c0cnFxSWhxMFZrSUdpalhGT1FzYWpuV2lmM1czSmlyZUFNRDA1dnFkX0x3RGI0TUtuaXUtM1NwSXFHYWF2UXY3b1FKajc4am1kUHA1UXBnbHVhMC1zWXk0QlZMVjRSYzYzaWJ0Z0VDdUJGVUV0RDhIMnRUcE1sa3RKTW85YmRXcXk5U2dhcmV2?oc=5",
-   "ts": "Fri, 25 Dec 2026 09:46:55 GMT"
+   "title": "U.S. and China agree to extend their trade truce for 6 months - NPR",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sNU9QYTdpSU9GUzNlejZjdnBUTk5ETlRYakVWZHZRZjJWZXdyZ0w2ak1GeC05ai1vMF9MMVJSQTJ3NW9TUVlkU1JCbG5VMTRGLWVTaXZWWXBDNFBfLUplZy1ZZ0h1aWt4a0ZyWG1lWlpqdnE5UE1vcDh0NG9XQQ?oc=5",
+   "ts": "Thu, 24 Dec 2026 06:33:05 GMT"
   },
   {
    "src": "gnews",
@@ -401,12 +401,6 @@
   },
   {
    "src": "gnews",
-   "title": "US, China extend trade truce but Trump says he'll let controls on computer chip exports become law - AP News",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
-   "ts": "Thu, 24 Dec 2026 19:02:00 GMT"
-  },
-  {
-   "src": "gnews",
    "title": "US, China agree to extend trade truce for another 6 months, Trump says - Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQVgzWU5BeTBzbFlJUTM5blRtZ2w5eE1sTnJ6anZWX0RrbnhKN0R6cDl4MkFGNVNXMkNDaTV2bGpHR0I2bEJsaTFyVmlFSGxub0JwaG9CcUFTTWhqNnFrMkMxVUpEYWZtdmpPZ0UtTkd5LV9ZR2kxdk9yY0FIWnREdzlVQm9ITlRBX2JXb3BqRFR3UnpfRmxxVS0wamZtbk13dkRESGpnVURnZnA3QjNWbmhyejJnTGUxM2hnY0ZHWkEyUS1VY2QwQy11TFQ?oc=5",
    "ts": "Wed, 23 Dec 2026 22:48:01 GMT"
@@ -428,6 +422,12 @@
    "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
    "ts": "Thu, 24 Dec 2026 16:18:21 GMT"
+  },
+  {
+   "src": "gnews",
+   "title": "U.S. and China extend trade truce for 6 months - NPR",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZzRHa2c0cnFxSWhxMFZrSUdpalhGT1FzYWpuV2lmM1czSmlyZUFNRDA1dnFkX0x3RGI0TUtuaXUtM1NwSXFHYWF2UXY3b1FKajc4am1kUHA1UXBnbHVhMC1zWXk0QlZMVjRSYzYzaWJ0Z0VDdUJGVUV0RDhIMnRUcE1sa3RKTW85YmRXcXk5U2dhcmV2?oc=5",
+   "ts": "Fri, 25 Dec 2026 09:46:55 GMT"
   },
   {
    "src": "gnews",

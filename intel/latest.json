@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-26T08:01:09Z",
+ "ts": "2026-12-26T08:16:08Z",
  "sources": {
   "whitehouse": {
    "ok": true,
@@ -35,7 +35,7 @@
   "gdelt": {
    "ok": false,
    "n": 0,
-   "err": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  },
  "items": [
@@ -437,9 +437,9 @@
   },
   {
    "src": "gnews",
-   "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’ - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZUVZsZld6QkNHdDdsdHdncnd3NTdsdnlpRXNkdWJlZUV2djhyX0N3NHBqWFJ0cWxQb1BrRWh2dWJmcm9vUnZPZHQ4LTgweTRIU0J4R0h2Q2FKYmhFN2FqZW45aWFxRkhsbjJHenBnRlBRY2ZEa0tPWFB5Y2huU3PSAYQBQVVfeXFMT0VWeGZ4ZFgtZ01qTUlpUkNPbEdYM1ppVGNaNEhLMnl6RlM1d0NNWmlGRzJWM09EbkdoSVcwaUotU0puWXQ2X1RDY2RQUHpKQ3VMSVEzMlJWRUFkNDVSSmFCbVA0N3U5cFdrYUU3X1QzU2dXNGNncHVTY1Npb3dhTk83Rlhu?oc=5",
-   "ts": "Wed, 23 Dec 2026 09:57:33 GMT"
+   "title": "China Extends US Trade Truce, Delaying Showdown Over Chips - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3VxNEJJODl4NDVwZ3NHa0YzcmdFZWJtX09KckFwb0tuMEJNeHItdEJBeEdaRF9fbkVzal9YQXRPZXpBM01OamlXQTRzVDZ4em1BT2NQZ21KNEdzTmJ5SVFJeWVHTTE0ZklGd2VzRkZGeHExN2ZlNEN3elhMNmhJNi1DWmZuTWFWLVZucmJYZXlqc0xOY0RVeDJWVEV5UmtMQ2hKbTEzQVpEU1NGM0RvVnNnaw?oc=5",
+   "ts": "Thu, 24 Dec 2026 09:42:37 GMT"
   },
   {
    "src": "gnews",
@@ -455,9 +455,9 @@
   },
   {
    "src": "gnews",
-   "title": "China Extends US Trade Truce, Delaying Showdown Over Chips - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3VxNEJJODl4NDVwZ3NHa0YzcmdFZWJtX09KckFwb0tuMEJNeHItdEJBeEdaRF9fbkVzal9YQXRPZXpBM01OamlXQTRzVDZ4em1BT2NQZ21KNEdzTmJ5SVFJeWVHTTE0ZklGd2VzRkZGeHExN2ZlNEN3elhMNmhJNi1DWmZuTWFWLVZucmJYZXlqc0xOY0RVeDJWVEV5UmtMQ2hKbTEzQVpEU1NGM0RvVnNnaw?oc=5",
-   "ts": "Thu, 24 Dec 2026 09:42:37 GMT"
+   "title": "Bessent: China trade truce extended - The Fence Post",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95VVBQM2FXZzhGTEVOdThNdWtGdktfV2VoNG5UZHNTd2NacVBBcVJDbWdwNW5pcnV0RGY4SnpZUzlNeWpKR1BpaTM2N3J3RDJfc1Z2eGpTYW1wMEZWUHk0UUlQUDFTeWRVMzRjRUlCNHVLRnJhR09ibg?oc=5",
+   "ts": "Fri, 25 Dec 2026 19:48:36 GMT"
   }
  ]
 }
